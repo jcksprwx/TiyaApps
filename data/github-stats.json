@@ -13,8 +13,8 @@
     "htmlUrl": "https://github.com/justshivv/Opentune",
     "pushedAt": "2026-12-18T18:57:27Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T06:02:53.673Z",
-    "etag": "W/\"65246c219f923005bcee6e168ee72a811bdf1cfdfdf2245e1c0cc9e24602488b\"",
+    "lastSyncedAt": "2026-12-19T06:17:55.379Z",
+    "etag": "W/\"781d3c61840ccf5f33b6e3b9dde69f05f3f667fa8b0dcfb0b83f5edb2b67c6c0\"",
     "error": null
   },
   "vlc": {
@@ -29,10 +29,10 @@
     "primaryLanguage": "C",
     "defaultBranch": "master",
     "htmlUrl": "https://github.com/videolan/vlc",
-    "pushedAt": "2026-12-19T05:01:20Z",
+    "pushedAt": "2026-12-19T06:03:23Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T06:02:56.357Z",
-    "etag": "W/\"dfd912a1b1ba17653ad6da35caddd0c43d20596ac85bd58b3b1ab9e2693ca488\"",
+    "lastSyncedAt": "2026-12-19T06:17:59.938Z",
+    "etag": "W/\"e867f492ca835adb5b869945ecb49df6328742d66cbc6018556b2cf2d092471e\"",
     "error": null
   },
   "obs-studio": {
@@ -49,8 +49,8 @@
     "htmlUrl": "https://github.com/obsproject/obs-studio",
     "pushedAt": "2026-12-19T00:38:49Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T06:02:53.171Z",
-    "etag": "W/\"f49437bbb0e7f893d0bd1ff8a6b94f7621f216f05196cbdf53b39d3cf2cb58d6\"",
+    "lastSyncedAt": "2026-12-19T06:17:54.902Z",
+    "etag": "W/\"eafac54f9660a9fde069879f6b1e817545652c7544bc9838b28816235575a8ad\"",
     "error": null
   },
   "sharex": {
@@ -67,8 +67,8 @@
     "htmlUrl": "https://github.com/ShareX/ShareX",
     "pushedAt": "2026-12-12T06:26:52Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T06:02:55.502Z",
-    "etag": "W/\"4609bf75238575d20107ee66a7aa8d7ac15ea72db28af6420bf349a06e8009da\"",
+    "lastSyncedAt": "2026-12-19T06:17:57.210Z",
+    "etag": "W/\"bb447c8a4e300be11b46890e6b86c629a8a60d29cb587d2cd3bbc138d0b5bbca\"",
     "error": null
   },
   "7zip": {
@@ -85,15 +85,15 @@
     "htmlUrl": "https://github.com/ip7z/7zip",
     "pushedAt": "2026-11-07T11:22:53Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T06:02:47.288Z",
-    "etag": "W/\"668e9e59a97aa65452a9c136387184756ad61fd2afe90117f95d885f92b31370\"",
+    "lastSyncedAt": "2026-12-19T06:17:49.596Z",
+    "etag": "W/\"02ed11b4ff4b9c6bc1ebb05caddd120c84e1724de5f8df0954f624f3da6d3b55\"",
     "error": null
   },
   "powertoys": {
     "appId": "powertoys",
     "repo": "microsoft/PowerToys",
     "stars": 142536,
-    "forks": 8776,
+    "forks": 8775,
     "openIssues": 6615,
     "watchers": 1222,
     "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
@@ -103,8 +103,8 @@
     "htmlUrl": "https://github.com/microsoft/PowerToys",
     "pushedAt": "2026-12-18T16:41:07Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T06:02:54.180Z",
-    "etag": "W/\"4448cc06bed85c8941c6509a9409e80fd9d03d93c3a06134e8d778a96f6ff691\"",
+    "lastSyncedAt": "2026-12-19T06:17:55.889Z",
+    "etag": "W/\"4211a94ad8a6e0dac0578ccaa778e01a1370ddbf4625779daa95192ccd2def96\"",
     "error": null
   },
   "krita": {
@@ -121,8 +121,8 @@
     "htmlUrl": "https://github.com/KDE/krita",
     "pushedAt": "2026-12-19T02:03:21Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T06:02:51.063Z",
-    "etag": "W/\"eefa25b78ec11896ca88c9873b3409cb3c5e031c4a3b8419ab57c3e8aa7aef1b\"",
+    "lastSyncedAt": "2026-12-19T06:17:53.137Z",
+    "etag": "W/\"a5d118db8b4a6ac00e9b1b120e621def3a3a9b82b9197d11d5fd1fa674283925\"",
     "error": null
   },
   "audacity": {
@@ -139,14 +139,14 @@
     "htmlUrl": "https://github.com/audacity/audacity",
     "pushedAt": "2026-12-18T13:36:40Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T06:02:48.373Z",
-    "etag": "W/\"58027acf526316afa37a5aed3a88375182743c49ed50ff8adb71fe63961f5ca3\"",
+    "lastSyncedAt": "2026-12-19T06:17:50.537Z",
+    "etag": "W/\"b11a9077c95731d9492d58632f4b05a247533182f8d977156b4f7ea07ad803b0\"",
     "error": null
   },
   "qbittorrent": {
     "appId": "qbittorrent",
     "repo": "qbittorrent/qBittorrent",
-    "stars": 42843,
+    "stars": 42844,
     "forks": 5095,
     "openIssues": 2832,
     "watchers": 431,
@@ -157,14 +157,14 @@
     "htmlUrl": "https://github.com/qbittorrent/qBittorrent",
     "pushedAt": "2026-12-14T14:27:25Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T06:02:54.602Z",
-    "etag": "W/\"497e7eb72bcb95af99f45c3a66ce7be9f390797ab1aac340b377535b56be84fd\"",
+    "lastSyncedAt": "2026-12-19T06:17:56.386Z",
+    "etag": "W/\"ec7f9b803c62d8d6b6d66f128f99958fbb5a6705eb2b6dbc7b25a0625d1c339d\"",
     "error": null
   },
   "localsend": {
     "appId": "localsend",
     "repo": "localsend/localsend",
-    "stars": 104777,
+    "stars": 104779,
     "forks": 6115,
     "openIssues": 1114,
     "watchers": 389,
@@ -175,8 +175,8 @@
     "htmlUrl": "https://github.com/localsend/localsend",
     "pushedAt": "2026-12-14T16:11:33Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T06:02:51.526Z",
-    "etag": "W/\"d750437fabe34e488944b85cb3b0e85d7840a8b694fab5398ccbc61684953a05\"",
+    "lastSyncedAt": "2026-12-19T06:17:53.622Z",
+    "etag": "W/\"4b1186fcb9d6dd77458ebabeb188070b249d8dba71e282dc5b9b7172794dacd9\"",
     "error": null
   },
   "handbrake": {
@@ -193,8 +193,8 @@
     "htmlUrl": "https://github.com/HandBrake/HandBrake",
     "pushedAt": "2026-12-18T19:57:57Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T06:02:49.720Z",
-    "etag": "W/\"f8d10c14500c27a1c164aa5bde81c4fd1aebf2a0d5f597c66d28cadec1b12532\"",
+    "lastSyncedAt": "2026-12-19T06:17:51.810Z",
+    "etag": "W/\"8a5f3090b7bc8ac5c4018e810cbaf5dc8e7e1668bc46cbd2c8d20fd94223aa56\"",
     "error": null
   },
   "keepassxc": {
@@ -211,8 +211,8 @@
     "htmlUrl": "https://github.com/keepassxreboot/keepassxc",
     "pushedAt": "2026-12-15T23:25:27Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T06:02:50.172Z",
-    "etag": "W/\"6d313cefd418c72380f5ab60667054c175e530f07d3902ac6924f9ee758509f3\"",
+    "lastSyncedAt": "2026-12-19T06:17:52.214Z",
+    "etag": "W/\"2ad7812fe3c0caa025c1fe5024c98b867f0991689324a40ef173045c100e55d3\"",
     "error": null
   },
   "notepad-plus-plus": {
@@ -229,8 +229,8 @@
     "htmlUrl": "https://github.com/notepad-plus-plus/notepad-plus-plus",
     "pushedAt": "2026-12-19T00:42:49Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T06:02:52.667Z",
-    "etag": "W/\"b68d9e0b68ce3e49e5b47610c4edf15ac275e76ace99444bc101cd5017bf738c\"",
+    "lastSyncedAt": "2026-12-19T06:17:54.476Z",
+    "etag": "W/\"825d90435700e38a1bd2cfede9c4bcb17b34e9e81da48e43467980fe692ee735\"",
     "error": null
   },
   "godot": {
@@ -247,15 +247,15 @@
     "htmlUrl": "https://github.com/godotengine/godot",
     "pushedAt": "2026-12-18T21:57:18Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T06:02:49.287Z",
-    "etag": "W/\"c40fed4c010b50e1e1c8cd590cdb2581276ddc55e593d3c6272822584ba19154\"",
+    "lastSyncedAt": "2026-12-19T06:17:51.368Z",
+    "etag": "W/\"7abb759751851a63624785d126340d9860aec5e42d4ba1919a896f7395fc510b\"",
     "error": null
   },
   "rustdesk": {
     "appId": "rustdesk",
     "repo": "rustdesk/rustdesk",
-    "stars": 136284,
-    "forks": 22505,
+    "stars": 136286,
+    "forks": 22506,
     "openIssues": 278,
     "watchers": 678,
     "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
@@ -265,8 +265,8 @@
     "htmlUrl": "https://github.com/rustdesk/rustdesk",
     "pushedAt": "2026-12-18T18:54:49Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T06:02:55.090Z",
-    "etag": "W/\"4265c21222fe6159ffab5fd2914aa7f1762ab6f26ee5093cef6fd1e8f81ca757\"",
+    "lastSyncedAt": "2026-12-19T06:17:56.842Z",
+    "etag": "W/\"93c96914af5e3723cd79087c958f12f2ea85be322e1ffc4f0f914146a039fed1\"",
     "error": null
   },
   "neovim": {
@@ -283,8 +283,8 @@
     "htmlUrl": "https://github.com/neovim/neovim",
     "pushedAt": "2026-12-19T05:23:32Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T06:02:52.086Z",
-    "etag": "W/\"fb67b681560145f10dfa96bac6a6775f71b7eedf85d8a5d35b6f75af5ce7201c\"",
+    "lastSyncedAt": "2026-12-19T06:17:54.061Z",
+    "etag": "W/\"eafe7292afeffddd5b241a4637ee841afb513d59174967d2775836d363e90adf\"",
     "error": null
   },
   "drawio-desktop": {
@@ -301,8 +301,8 @@
     "htmlUrl": "https://github.com/jgraph/drawio-desktop",
     "pushedAt": "2026-12-15T08:24:32Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T06:02:48.851Z",
-    "etag": "W/\"9591d20e17aadf5788d87db993009ecc596d94b53b0c811744e30dc677110bef\"",
+    "lastSyncedAt": "2026-12-19T06:17:50.946Z",
+    "etag": "W/\"d539627995c0a4395bb283693e577cd936f9142c8e2f3383fd4c60bccd268af8\"",
     "error": null
   },
   "vscodium": {
@@ -319,8 +319,8 @@
     "htmlUrl": "https://github.com/VSCodium/vscodium",
     "pushedAt": "2026-12-17T00:28:41Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T06:02:56.809Z",
-    "etag": "W/\"1565c1e4b476bc347e16dfde356d2eeab58a3ab7a372be3d47bf16887420327d\"",
+    "lastSyncedAt": "2026-12-19T06:18:00.322Z",
+    "etag": "W/\"397717e3b41a1cc21b611034bd6a5f74a83d8fbdb31c06b47efee3cb6fae9fa9\"",
     "error": null
   },
   "syncthing": {
@@ -337,8 +337,8 @@
     "htmlUrl": "https://github.com/syncthing/syncthing",
     "pushedAt": "2026-12-15T01:07:54Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T06:02:55.955Z",
-    "etag": "W/\"23aae938ab68649fdb46c7f9b18c7016a364d3459a02a4b7c1f44a2eb852527e\"",
+    "lastSyncedAt": "2026-12-19T06:17:57.627Z",
+    "etag": "W/\"a902c4bf48bb8eb19f1ce3f53ea658eff90326b96685a86cd1dc1049fdfb699d\"",
     "error": null
   },
   "koreader": {
@@ -355,8 +355,8 @@
     "htmlUrl": "https://github.com/koreader/koreader",
     "pushedAt": "2026-12-19T05:18:57Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T06:02:50.594Z",
-    "etag": "W/\"232a8eb70a754e61f51d6732903db8502bac0c902300ce910f7db40fca3b235e\"",
+    "lastSyncedAt": "2026-12-19T06:17:52.716Z",
+    "etag": "W/\"5edd786be41746b3d08321e3824197cbc71d06150072d9f831171fa4f956b0ad\"",
     "error": null
   },
   "ankidroid": {
@@ -373,8 +373,8 @@
     "htmlUrl": "https://github.com/ankidroid/Anki-Android",
     "pushedAt": "2026-12-18T10:06:24Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T06:02:47.933Z",
-    "etag": "W/\"055277ee2c0073ee23ac45aaec40cfbe6c4f1a83c9feaf34944733e543b068a7\"",
+    "lastSyncedAt": "2026-12-19T06:17:50.118Z",
+    "etag": "W/\"0f0191cfa0341e76ecbd545a43aaeb9724171d0ea36c1ffe4c16725519abaedf\"",
     "error": null
   },
   "tiya-download-manager": {
@@ -391,8 +391,8 @@
     "htmlUrl": "https://github.com/jcksprwx/Tiya-Download-Manager",
     "pushedAt": "2026-12-18T09:46:07Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T06:17:16.953Z",
-    "etag": "\"9e4d6b5124128d0db66a526d4040654e948e4812f378b17ba2eabd6f7641409b\"",
+    "lastSyncedAt": "2026-12-19T06:17:58.102Z",
+    "etag": "W/\"98f9ce28b374bbc4553264f3cf3ad4663065a875c0e2a31e1b6c268ed14b8da5\"",
     "error": null
   },
   "tiyamusic": {
@@ -409,8 +409,8 @@
     "htmlUrl": "https://github.com/jcksprwx/TiyaMusic",
     "pushedAt": "2026-12-18T09:44:27Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T06:17:16.953Z",
-    "etag": "\"e0a652b62b126e79621ba248de83c3f1c7657078848f3269ba8d8a1d295e1fbc\"",
+    "lastSyncedAt": "2026-12-19T06:17:58.583Z",
+    "etag": "W/\"b37bff11c55d7674efe19f1043675ba720101cedeb0399b3b3d37f6d4dc895d7\"",
     "error": null
   },
   "tiyatube": {
@@ -427,8 +427,8 @@
     "htmlUrl": "https://github.com/jcksprwx/TiyaTube",
     "pushedAt": "2026-12-18T09:45:21Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T06:17:16.953Z",
-    "etag": "\"c9c4f7f36877e5540406fb2b0e4a09096b9641fb2542ec6defc8d2a163c68f46\"",
+    "lastSyncedAt": "2026-12-19T06:17:59.460Z",
+    "etag": "W/\"4beb691517f8e88c2636cb4452a327f0cbc9ed48bcdb30123b3ef82fd1484c51\"",
     "error": null
   },
   "tiyaphotos": {
@@ -445,8 +445,8 @@
     "htmlUrl": "https://github.com/jcksprwx/TiyaPhotos",
     "pushedAt": "2026-12-09T07:50:59Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T06:17:16.953Z",
-    "etag": "\"ae99fc59d6958933e08e0ecf7ef0c4b75c0a3065da934234f321b26b5028d265\"",
+    "lastSyncedAt": "2026-12-19T06:17:59.030Z",
+    "etag": "W/\"bde92de69cb73541ecfa2e740248bdbe100b8b543245c887c7e56722a6bee83c\"",
     "error": null
   }
 }
