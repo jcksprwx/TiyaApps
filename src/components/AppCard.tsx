@@ -1,6 +1,6 @@
 import { AnimatePresence, motion } from 'framer-motion';
-import { ArrowRight, ChevronDown, ChevronUp, GitCompare, Heart } from 'lucide-react';
-import { useEffect, useState } from 'react';
+import { ArrowRight, ChevronDown, ChevronUp, GitCompare, Heart, Sparkles } from 'lucide-react';
+import { useEffect, useRef, useState } from 'react';
 import type { EnrichedApp } from '../utils/schema';
 import { distributionLabel } from '../utils/format';
 import { getCompareList, getFavorites, toggleCompare, toggleFavorite } from '../utils/client-store';
@@ -20,8 +20,10 @@ export function AppCard({ app, className = '' }: AppCardProps) {
   const [expandedMobile, setExpandedMobile] = useState(false);
   const [isFav, setIsFav] = useState(false);
   const [inCompare, setInCompare] = useState(false);
+  const cardRef = useRef<HTMLElement | null>(null);
 
   const isPreviewOpen = hovered || expandedMobile;
+  const catColor = app.categoryInfo?.color ?? 'var(--accent)';
   const downloadUrl =
     app.release?.assets?.[0]?.downloadUrl ??
     app.release?.htmlUrl ??
@@ -47,9 +49,19 @@ export function AppCard({ app, className = '' }: AppCardProps) {
     };
   }, [app.slug]);
 
+  const handleMouseMove = (e: React.MouseEvent<HTMLElement>) => {
+    const el = cardRef.current;
+    if (!el) return;
+    const rect = el.getBoundingClientRect();
+    el.style.setProperty('--mx', `${e.clientX - rect.left}px`);
+    el.style.setProperty('--my', `${e.clientY - rect.top}px`);
+  };
+
   return (
     <motion.article
+      ref={cardRef}
       layout="position"
+      onMouseMove={handleMouseMove}
       onHoverStart={() => setHovered(true)}
       onHoverEnd={() => setHovered(false)}
       onFocusCapture={() => setHovered(true)}
@@ -58,28 +70,56 @@ export function AppCard({ app, className = '' }: AppCardProps) {
           setHovered(false);
         }
       }}
-      animate={{
-        y: 0,
-      }}
-      transition={{ type: 'spring', stiffness: 360, damping: 28, mass: 0.8 }}
+      transition={{ type: 'spring', stiffness: 360, damping: 30, mass: 0.8 }}
+      style={{ '--card-accent': catColor } as React.CSSProperties}
       className={[
-        'hover-sweep group relative flex flex-col overflow-hidden border transition-colors duration-200',
-        'bg-[var(--bg-elevated)]',
+        'group relative flex flex-col overflow-hidden border bg-[var(--bg-elevated)] transition-[border-color,background-color,box-shadow] duration-250',
         isPreviewOpen
-          ? 'border-[var(--line-strong)] bg-[var(--bg-subtle)]/40'
+          ? 'z-10 border-[var(--line-strong)] shadow-[0_18px_40px_-24px_rgba(0,0,0,0.45)]'
           : 'border-[var(--line)]',
         className,
       ].join(' ')}
     >
+      {/* Animated top category-colored accent sweep */}
+      <span
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 top-0 z-20 h-[2px] origin-left transition-transform duration-300 ease-out"
+        style={{
+          background: `linear-gradient(90deg, ${catColor}, var(--accent))`,
+          transform: isPreviewOpen ? 'scaleX(1)' : 'scaleX(0)',
+        }}
+      />
 
-      <div className="relative flex flex-1 flex-col p-5">
+      {/* Ambient corner color glow + cursor-following spotlight */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 transition-opacity duration-300"
+        style={{
+          opacity: isPreviewOpen ? 1 : 0,
+          background: `radial-gradient(280px circle at var(--mx, 50%) var(--my, 20%), color-mix(in srgb, ${catColor} 14%, transparent), transparent 68%), radial-gradient(360px circle at 100% 0%, color-mix(in srgb, ${catColor} 12%, transparent), transparent 62%)`,
+        }}
+      />
+
+      <div className="relative z-10 flex flex-1 flex-col p-5">
         {/* Header row */}
         <div className="flex items-start justify-between gap-3">
           <a href={`/apps/${app.slug}`} className="flex min-w-0 flex-1 items-center gap-3.5">
             <motion.div
-              animate={{ scale: isPreviewOpen ? 1.06 : 1, rotate: isPreviewOpen ? -2 : 0 }}
-              transition={{ type: 'spring', stiffness: 380, damping: 22 }}
-              className="h-12 w-12 shrink-0 overflow-hidden rounded-xl border border-[var(--border)] bg-[var(--bg-subtle)] shadow-sm"
+              animate={{
+                scale: isPreviewOpen ? 1.07 : 1,
+                y: isPreviewOpen ? -2 : 0,
+                rotate: isPreviewOpen ? -2 : 0,
+              }}
+              transition={{ type: 'spring', stiffness: 400, damping: 22 }}
+              className="h-12 w-12 shrink-0 overflow-hidden rounded-xl border border-[var(--line)] bg-[var(--bg-subtle)] transition-shadow duration-300"
+              style={
+                isPreviewOpen
+                  ? {
+                      borderColor: `color-mix(in srgb, ${catColor} 55%, var(--line))`,
+                      boxShadow: `0 10px 24px -8px color-mix(in srgb, ${catColor} 45%, transparent)`,
+                    }
+                  : undefined
+              }
             >
               <img
                 src={app.logo}
@@ -92,16 +132,26 @@ export function AppCard({ app, className = '' }: AppCardProps) {
             </motion.div>
             <div className="min-w-0 flex-1">
               <div className="flex items-center gap-2">
-                <h3 className="truncate text-base font-semibold tracking-tight text-[var(--text)] transition-colors group-hover:text-indigo-600 dark:group-hover:text-indigo-300">
+                <h3
+                  className="truncate text-base font-semibold tracking-tight text-[var(--text-strong)] transition-colors duration-200"
+                  style={isPreviewOpen ? { color: catColor } : undefined}
+                >
                   {app.name}
                 </h3>
                 {app.featured && (
-                  <span className="hidden shrink-0 rounded-full bg-indigo-500/10 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-indigo-600 sm:inline-block dark:text-indigo-300">
+                  <span
+                    className="hidden shrink-0 border px-1.5 py-0.5 font-mono text-[9px] font-bold uppercase tracking-[0.08em] sm:inline-block"
+                    style={{
+                      borderColor: `color-mix(in srgb, ${catColor} 40%, transparent)`,
+                      backgroundColor: `color-mix(in srgb, ${catColor} 12%, transparent)`,
+                      color: catColor,
+                    }}
+                  >
                     Featured
                   </span>
                 )}
               </div>
-              <p className="truncate text-xs text-[var(--text-muted)]">
+              <p className="mt-0.5 truncate font-mono text-[10px] uppercase tracking-[0.06em] text-[var(--text-muted)]">
                 {app.categoryInfo?.name ?? app.category} · {app.license}
               </p>
             </div>
@@ -114,10 +164,10 @@ export function AppCard({ app, className = '' }: AppCardProps) {
               aria-label={isFav ? `Remove ${app.name} from favorites` : `Save ${app.name} to favorites`}
               aria-pressed={isFav}
               className={[
-                'inline-flex h-8 w-8 items-center justify-center rounded-lg border transition-colors',
+                'inline-flex h-8 w-8 items-center justify-center border transition-colors',
                 isFav
-                  ? 'border-rose-500/30 bg-rose-500/10 text-rose-500'
-                  : 'border-transparent text-[var(--text-muted)] hover:border-[var(--border)] hover:bg-[var(--bg-subtle)] hover:text-[var(--text)]',
+                  ? 'border-rose-500/35 bg-rose-500/10 text-rose-500'
+                  : 'border-transparent text-[var(--text-muted)] hover:border-[var(--line)] hover:bg-[var(--bg-subtle)] hover:text-[var(--text-strong)]',
               ].join(' ')}
             >
               <Heart className="h-3.5 w-3.5" fill={isFav ? 'currentColor' : 'none'} aria-hidden="true" />
@@ -129,10 +179,10 @@ export function AppCard({ app, className = '' }: AppCardProps) {
               aria-pressed={inCompare}
               title={inCompare ? 'Added to compare' : 'Add to compare'}
               className={[
-                'inline-flex h-8 w-8 items-center justify-center rounded-lg border transition-colors',
+                'inline-flex h-8 w-8 items-center justify-center border transition-colors',
                 inCompare
-                  ? 'border-indigo-500/35 bg-indigo-500/10 text-indigo-600 dark:text-indigo-300'
-                  : 'border-transparent text-[var(--text-muted)] hover:border-[var(--border)] hover:bg-[var(--bg-subtle)] hover:text-[var(--text)]',
+                  ? 'border-[var(--accent)]/40 bg-[var(--accent-soft)] text-[var(--accent-ink)]'
+                  : 'border-transparent text-[var(--text-muted)] hover:border-[var(--line)] hover:bg-[var(--bg-subtle)] hover:text-[var(--text-strong)]',
               ].join(' ')}
             >
               <GitCompare className="h-3.5 w-3.5" aria-hidden="true" />
@@ -147,7 +197,7 @@ export function AppCard({ app, className = '' }: AppCardProps) {
           </p>
         </a>
 
-        {/* Animated preview expansion (features + compatibility) */}
+        {/* Stylish framed preview reveal (features + highlights) */}
         <AnimatePresence initial={false}>
           {isPreviewOpen && (
             <motion.div
@@ -155,14 +205,41 @@ export function AppCard({ app, className = '' }: AppCardProps) {
               initial={{ opacity: 0, height: 0 }}
               animate={{ opacity: 1, height: 'auto' }}
               exit={{ opacity: 0, height: 0 }}
-              transition={{ duration: 0.22, ease: 'easeOut' }}
+              transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }}
               className="overflow-hidden"
             >
-              <div className="mt-3.5 border-t border-[var(--border)] pt-3">
-                <p className="mb-2 text-[11px] font-semibold uppercase tracking-wider text-[var(--text-muted)]">
-                  Highlights
-                </p>
-                <FeatureList features={app.features} limit={3} animate compact />
+              <div
+                className="relative mt-4 border bg-[var(--bg)]/75 p-3.5 backdrop-blur-sm"
+                style={{
+                  borderColor: `color-mix(in srgb, ${catColor} 32%, var(--line))`,
+                }}
+              >
+                <span
+                  aria-hidden="true"
+                  className="absolute inset-y-0 left-0 w-[2px]"
+                  style={{ backgroundColor: catColor }}
+                />
+                <div className="mb-2.5 flex items-center justify-between gap-2">
+                  <span
+                    className="inline-flex items-center gap-1.5 font-mono text-[10px] font-bold uppercase tracking-[0.14em]"
+                    style={{ color: catColor }}
+                  >
+                    <Sparkles className="h-3 w-3" aria-hidden="true" />
+                    Key Highlights
+                  </span>
+                  {app.release?.tagName && (
+                    <span className="font-mono text-[9px] font-medium uppercase tracking-[0.08em] text-[var(--text-muted)]">
+                      {app.release.tagName}
+                    </span>
+                  )}
+                </div>
+                <FeatureList
+                  features={app.features}
+                  limit={3}
+                  animate
+                  compact
+                  accentColor={catColor}
+                />
               </div>
             </motion.div>
           )}
@@ -175,14 +252,14 @@ export function AppCard({ app, className = '' }: AppCardProps) {
             <LanguageBadge languages={app.languages} limit={isPreviewOpen ? 2 : 1} />
           </div>
           <div className="flex items-center gap-2">
-            <span className="rounded-md bg-emerald-500/10 px-1.5 py-0.5 text-[10px] font-semibold text-emerald-700 dark:text-emerald-300">
+            <span className="rounded-sm border border-emerald-500/25 bg-emerald-500/10 px-1.5 py-0.5 font-mono text-[9px] font-semibold uppercase tracking-[0.06em] text-emerald-700 dark:text-emerald-300">
               {distributionLabel(app.distributionType)}
             </span>
           </div>
         </div>
 
         {/* Stats + actions footer (always accessible on mobile & desktop) */}
-        <div className="mt-3.5 flex items-center justify-between gap-2 border-t border-[var(--border)] pt-3.5">
+        <div className="mt-3.5 flex items-center justify-between gap-2 border-t border-[var(--line)] pt-3.5">
           <GitHubStats
             stars={app.stats?.stars}
             version={app.release?.tagName}
@@ -193,7 +270,7 @@ export function AppCard({ app, className = '' }: AppCardProps) {
               onClick={() => setExpandedMobile((v) => !v)}
               aria-expanded={expandedMobile}
               aria-label={expandedMobile ? `Collapse ${app.name} preview` : `Expand ${app.name} preview`}
-              className="inline-flex h-8 w-8 items-center justify-center rounded-lg border border-[var(--border)] text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)] md:hidden"
+              className="inline-flex h-8 w-8 items-center justify-center border border-[var(--line)] text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)] md:hidden"
             >
               {expandedMobile ? (
                 <ChevronUp className="h-3.5 w-3.5" aria-hidden="true" />
@@ -204,10 +281,10 @@ export function AppCard({ app, className = '' }: AppCardProps) {
             <DownloadButton href={downloadUrl} label="Get" />
             <a
               href={`/apps/${app.slug}`}
-              className="inline-flex h-8 items-center gap-1 rounded-lg border border-[var(--border)] px-2.5 text-xs font-medium text-[var(--text)] transition-colors hover:border-indigo-500/40 hover:bg-[var(--bg-subtle)]"
+              className="inline-flex h-8 items-center gap-1 border border-[var(--line)] bg-[var(--bg)] px-2.5 font-mono text-[10px] font-semibold uppercase tracking-[0.08em] text-[var(--text)] transition-colors hover:border-[var(--accent)] hover:bg-[var(--accent)] hover:text-[#0b0b0c]"
             >
               <span>Details</span>
-              <ArrowRight className="h-3 w-3" aria-hidden="true" />
+              <ArrowRight className="h-3 w-3 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
             </a>
           </div>
         </div>
