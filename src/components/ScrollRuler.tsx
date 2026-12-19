@@ -1,246 +1,307 @@
 import { useEffect, useRef, useState } from 'react';
 
-const LABELED_TICKS = Array.from({ length: 21 }, (_, i) => i * 5); // 0, 5, 10, ..., 100
-const FINE_TICKS = Array.from({ length: 101 }, (_, i) => i).filter((n) => n % 5 !== 0);
-const EDGE_PAD = 14;
+const ALL_TICKS = Array.from({ length: 101 }, (_, i) => i);
+const DIGITS = Array.from({ length: 10 }, (_, i) => i);
+const TOP_INSET = 60;
+const BOTTOM_INSET = 12;
 
 function clamp(v: number, min = 0, max = 1): number {
   return v < min ? min : v > max ? max : v;
 }
 
+function lerp(a: number, b: number, t: number): number {
+  return a + (b - a) * t;
+}
+
 export function ScrollRuler() {
   const [scrollable, setScrollable] = useState(true);
-  const [hovered, setHovered] = useState(false);
-  const [dragging, setDragging] = useState(false);
 
   const asideRef = useRef<HTMLElement | null>(null);
+  const tickRefs = useRef<Array<HTMLDivElement | null>>([]);
   const viewportBandRef = useRef<HTMLDivElement | null>(null);
   const accentLineRef = useRef<HTMLDivElement | null>(null);
-  const badgeRef = useRef<HTMLDivElement | null>(null);
-  const labelRef = useRef<HTMLSpanElement | null>(null);
   const cursorLineRef = useRef<HTMLDivElement | null>(null);
-  const cursorLabelRef = useRef<HTMLSpanElement | null>(null);
+  const digitColRefs = useRef<Array<HTMLSpanElement | null>>([null, null, null]);
 
   useEffect(() => {
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const el = asideRef.current;
+    if (!el) return;
+
     let rafId = 0;
     let isRunning = false;
+    let isHovered = false;
     let isDragging = false;
-    let current = 0;
-    let target = 0;
-    let lastRounded = -1;
-    let trackHeight = 0;
-    let viewFraction = 0.15;
 
-    const getScrollMetrics = () => {
-      const doc = document.documentElement;
-      const scrollH = doc.scrollHeight;
-      const viewH = window.innerHeight;
-      const max = scrollH - viewH;
-      if (max <= 24) {
-        return { valid: false, ratio: 0, viewFrac: 1 };
-      }
-      return {
-        valid: true,
-        ratio: clamp(window.scrollY / max),
-        viewFrac: clamp(viewH / scrollH, 0.04, 1),
-      };
+    let vh = window.innerHeight;
+    let scrollH = document.documentElement.scrollHeight;
+    let maxScroll = Math.max(0, scrollH - vh);
+    let trackH = Math.max(1, vh - TOP_INSET - BOTTOM_INSET);
+
+    // Animated state
+    let scrollCurrent = window.scrollY;
+    let scrollTarget = window.scrollY;
+    let zoomCurrent = 0; // 0 = resting 1:1 document scale, 1 = hovered 0..100 overview
+    let zoomTarget = 0;
+    let bandOpacity = 0;
+    let cursorY = TOP_INSET;
+    let lastPct = -1;
+    let scrubTargetScroll: number | null = null;
+
+    const measure = () => {
+      vh = window.innerHeight;
+      scrollH = document.documentElement.scrollHeight;
+      maxScroll = Math.max(0, scrollH - vh);
+      trackH = Math.max(1, vh - TOP_INSET - BOTTOM_INSET);
+      setScrollable(maxScroll > 24);
     };
 
-    const ratioToY = (ratio: number) => {
-      const usable = Math.max(1, trackHeight - EDGE_PAD * 2);
-      return EDGE_PAD + ratio * usable;
-    };
-
-    const clientYToRatio = (clientY: number) => {
-      const rect = asideRef.current?.getBoundingClientRect();
-      if (!rect) return 0;
-      const usable = Math.max(1, rect.height - EDGE_PAD * 2);
-      return clamp((clientY - rect.top - EDGE_PAD) / usable);
-    };
-
-    const applyVisuals = (ratio: number) => {
-      const usable = Math.max(1, trackHeight - EDGE_PAD * 2);
-      const y = ratioToY(ratio);
-
-      // Shaded viewport slice representing visible portion of the document
-      if (viewportBandRef.current) {
-        const bandH = Math.max(18, usable * viewFraction);
-        const bandMaxTop = Math.max(EDGE_PAD, trackHeight - EDGE_PAD - bandH);
-        const bandTop = clamp(y - bandH * 0.5, EDGE_PAD, bandMaxTop);
-        viewportBandRef.current.style.transform = `translate3d(0, ${bandTop.toFixed(2)}px, 0) scaleY(${(bandH / 100).toFixed(4)})`;
-      }
-
-      // Blue accent horizontal scroll line
-      if (accentLineRef.current) {
-        accentLineRef.current.style.transform = `translate3d(0, ${y.toFixed(2)}px, 0) translateY(-50%)`;
-      }
-
-      // Current percentage readout pinned to accent line
-      if (badgeRef.current) {
-        badgeRef.current.style.transform = `translate3d(0, ${y.toFixed(2)}px, 0) translateY(-50%)`;
-      }
-
-      const rounded = Math.round(ratio * 100);
-      if (rounded !== lastRounded) {
-        lastRounded = rounded;
-        if (labelRef.current) {
-          labelRef.current.textContent = `${String(rounded).padStart(3, '0')}%`;
+    const setOdometer = (pct: number) => {
+      if (pct === lastPct) return;
+      lastPct = pct;
+      const d0 = Math.floor(pct / 100) % 10;
+      const d1 = Math.floor(pct / 10) % 10;
+      const d2 = pct % 10;
+      const vals = [d0, d1, d2];
+      for (let i = 0; i < 3; i++) {
+        const col = digitColRefs.current[i];
+        if (col) {
+          col.style.transform = `translate3d(0, -${vals[i]}em, 0)`;
         }
-        asideRef.current?.setAttribute('aria-valuenow', String(rounded));
-        asideRef.current?.setAttribute('aria-label', `Page scroll progress: ${rounded} percent`);
+      }
+      el.setAttribute('aria-valuenow', String(pct));
+      el.setAttribute('aria-label', `Page position: ${pct} percent`);
+    };
+
+    const renderFrame = () => {
+      const ratio = maxScroll > 0 ? clamp(scrollCurrent / maxScroll) : 0;
+
+      // 1) Update all 101 ticks: smoothly compress from document-scale slice -> full 0..100 track
+      // Resting scale uses document height directly (so only local ~10-15% slice is visible)
+      const docSpan = Math.max(scrollH, trackH * 2);
+      for (let i = 0; i <= 100; i++) {
+        const node = tickRefs.current[i];
+        if (!node) continue;
+        const t = i / 100;
+        // Resting position: 1:1 document scale sliding past viewport
+        const yDoc = TOP_INSET + t * docSpan - scrollCurrent;
+        // Hovered overview position: compressed full 0..100 inside track
+        const yFull = TOP_INSET + t * trackH;
+        const y = lerp(yDoc, yFull, zoomCurrent);
+
+        // Hide offscreen ticks to keep paint minimal
+        if (y < -20 || y > vh + 20) {
+          node.style.visibility = 'hidden';
+        } else {
+          node.style.visibility = 'visible';
+          node.style.transform = `translate3d(0, ${y.toFixed(2)}px, 0)`;
+        }
+      }
+
+      // 2) Viewport window band (shown cleanly on hover/drag)
+      const bandEl = viewportBandRef.current;
+      if (bandEl) {
+        const bandH = scrollH > 0 ? clamp(vh / scrollH, 0.03, 1) * trackH : trackH;
+        const bandTop = scrollH > 0 ? TOP_INSET + (scrollCurrent / scrollH) * trackH : TOP_INSET;
+        bandEl.style.opacity = bandOpacity.toFixed(3);
+        bandEl.style.height = `${bandH.toFixed(2)}px`;
+        bandEl.style.transform = `translate3d(0, ${bandTop.toFixed(2)}px, 0)`;
+      }
+
+      // 3) Glowing 1px accent line + rolling odometer (fades in once scrolled past 0%)
+      const accentEl = accentLineRef.current;
+      if (accentEl) {
+        const lineY = TOP_INSET + ratio * trackH;
+        const lineVisible = scrollCurrent > 2 || zoomCurrent > 0.05 ? 1 : 0;
+        accentEl.style.opacity = String(lineVisible);
+        accentEl.style.transform = `translate3d(0, ${lineY.toFixed(2)}px, 0)`;
+      }
+
+      // 4) Rolling 3-digit odometer percentage
+      setOdometer(Math.round(ratio * 100));
+
+      // 5) Hover 3px solid cursor crosshair (instant 1:1 tracking)
+      const cLine = cursorLineRef.current;
+      if (cLine) {
+        cLine.style.opacity = isHovered || isDragging ? '1' : '0';
+        cLine.style.transform = `translate3d(0, ${cursorY.toFixed(2)}px, 0) translateY(-50%)`;
       }
     };
 
-    const updateCursorPreview = (clientY: number) => {
-      const r = clientYToRatio(clientY);
-      const y = ratioToY(r);
-      if (cursorLineRef.current) {
-        cursorLineRef.current.style.transform = `translate3d(0, ${y.toFixed(2)}px, 0) translateY(-50%)`;
-      }
-      if (cursorLabelRef.current) {
-        cursorLabelRef.current.textContent = `${String(Math.round(r * 100)).padStart(3, '0')}%`;
-      }
-    };
+    const tick = () => {
+      // Smoothly interpolate zoom (accordion compression)
+      const zDiff = zoomTarget - zoomCurrent;
+      const bTarget = isHovered || isDragging ? 1 : 0;
+      const bDiff = bTarget - bandOpacity;
 
-    const scrollToRatio = (ratio: number, instant = true) => {
-      const doc = document.documentElement;
-      const max = Math.max(0, doc.scrollHeight - window.innerHeight);
-      window.scrollTo({
-        top: ratio * max,
-        behavior: instant || reducedMotion ? 'auto' : 'smooth',
-      });
-    };
+      if (reducedMotion) {
+        zoomCurrent = zoomTarget;
+        bandOpacity = bTarget;
+      } else {
+        zoomCurrent += zDiff * 0.22;
+        bandOpacity += bDiff * 0.24;
+      }
 
-    const step = () => {
-      const diff = target - current;
-      if (reducedMotion || isDragging || Math.abs(diff) < 0.0004) {
-        current = target;
-        applyVisuals(current);
+      // Smoothly scrub window scroll when clicking/dragging on the ruler
+      if (scrubTargetScroll !== null) {
+        const sDiff = scrubTargetScroll - window.scrollY;
+        if (reducedMotion || Math.abs(sDiff) < 0.75) {
+          window.scrollTo({ top: scrubTargetScroll, behavior: 'auto' });
+          scrollCurrent = scrubTargetScroll;
+          scrollTarget = scrubTargetScroll;
+          if (!isDragging) scrubTargetScroll = null;
+        } else {
+          const nextY = window.scrollY + sDiff * 0.24;
+          window.scrollTo({ top: nextY, behavior: 'auto' });
+          scrollCurrent = nextY;
+          scrollTarget = nextY;
+        }
+      } else {
+        const sDiff = scrollTarget - scrollCurrent;
+        if (reducedMotion || Math.abs(sDiff) < 0.5) {
+          scrollCurrent = scrollTarget;
+        } else {
+          scrollCurrent += sDiff * 0.28;
+        }
+      }
+
+      renderFrame();
+
+      const settled =
+        Math.abs(zoomTarget - zoomCurrent) < 0.001 &&
+        Math.abs(bTarget - bandOpacity) < 0.002 &&
+        Math.abs(scrollTarget - scrollCurrent) < 0.5 &&
+        scrubTargetScroll === null;
+
+      if (settled && !isDragging) {
+        zoomCurrent = zoomTarget;
+        bandOpacity = bTarget;
+        scrollCurrent = scrollTarget;
+        renderFrame();
         isRunning = false;
         return;
       }
-      current += diff * 0.22;
-      applyVisuals(current);
-      rafId = requestAnimationFrame(step);
+
+      rafId = requestAnimationFrame(tick);
     };
 
-    const kick = () => {
+    const startLoop = () => {
       if (!isRunning) {
         isRunning = true;
-        rafId = requestAnimationFrame(step);
+        rafId = requestAnimationFrame(tick);
       }
     };
 
-    const measureAndSync = () => {
-      trackHeight = asideRef.current?.clientHeight ?? window.innerHeight - 56;
-      const { valid, ratio, viewFrac } = getScrollMetrics();
-      setScrollable(valid);
-      viewFraction = viewFrac;
-      target = ratio;
-      current = ratio;
-      applyVisuals(current);
+    const clientYToScroll = (clientY: number) => {
+      const r = clamp((clientY - TOP_INSET) / trackH);
+      return r * maxScroll;
     };
 
     const onScroll = () => {
-      const { valid, ratio, viewFrac } = getScrollMetrics();
-      if (!valid) {
-        setScrollable(false);
-        return;
+      if (scrubTargetScroll === null) {
+        scrollTarget = window.scrollY;
       }
-      setScrollable(true);
-      viewFraction = viewFrac;
-      target = ratio;
-      if (isDragging) {
-        current = ratio;
-        applyVisuals(current);
-      } else {
-        kick();
-      }
+      startLoop();
     };
 
-    const el = asideRef.current;
+    const onResize = () => {
+      measure();
+      scrollTarget = window.scrollY;
+      startLoop();
+    };
+
+    const onMouseEnter = (e: MouseEvent) => {
+      isHovered = true;
+      zoomTarget = 1;
+      cursorY = clamp(e.clientY, TOP_INSET, vh - BOTTOM_INSET);
+      startLoop();
+    };
+
+    const onMouseLeave = () => {
+      isHovered = false;
+      if (!isDragging) {
+        zoomTarget = 0;
+      }
+      startLoop();
+    };
 
     const onPointerDown = (e: PointerEvent) => {
-      if (e.button !== 0 || !el) return;
+      if (e.button !== 0) return;
       isDragging = true;
-      setDragging(true);
+      isHovered = true;
+      zoomTarget = 1;
+      cursorY = clamp(e.clientY, TOP_INSET, vh - BOTTOM_INSET);
+      scrubTargetScroll = clientYToScroll(e.clientY);
       el.setPointerCapture(e.pointerId);
-      const r = clientYToRatio(e.clientY);
-      target = r;
-      current = r;
-      updateCursorPreview(e.clientY);
-      scrollToRatio(r, true);
-      applyVisuals(current);
+      startLoop();
     };
 
     const onPointerMove = (e: PointerEvent) => {
-      updateCursorPreview(e.clientY);
-      if (!isDragging) return;
-      const r = clientYToRatio(e.clientY);
-      target = r;
-      current = r;
-      scrollToRatio(r, true);
-      applyVisuals(current);
+      cursorY = clamp(e.clientY, TOP_INSET, vh - BOTTOM_INSET);
+      if (isDragging) {
+        scrubTargetScroll = clientYToScroll(e.clientY);
+      }
+      startLoop();
     };
 
     const onPointerUp = (e: PointerEvent) => {
       if (!isDragging) return;
       isDragging = false;
-      setDragging(false);
       try {
-        el?.releasePointerCapture(e.pointerId);
+        el.releasePointerCapture(e.pointerId);
       } catch {
         // Ignore if capture already released
       }
+      if (!isHovered) {
+        zoomTarget = 0;
+      }
+      startLoop();
     };
 
-    measureAndSync();
-    window.addEventListener('scroll', onScroll, { passive: true });
-    window.addEventListener('resize', measureAndSync, { passive: true });
-    el?.addEventListener('pointerdown', onPointerDown);
-    el?.addEventListener('pointermove', onPointerMove);
-    el?.addEventListener('pointerup', onPointerUp);
-    el?.addEventListener('pointercancel', onPointerUp);
-
     const ro = new ResizeObserver(() => {
-      trackHeight = asideRef.current?.clientHeight ?? window.innerHeight - 56;
-      const { valid, ratio, viewFrac } = getScrollMetrics();
-      setScrollable(valid);
-      viewFraction = viewFrac;
-      target = ratio;
-      applyVisuals(current);
+      measure();
+      startLoop();
     });
     ro.observe(document.documentElement);
+
+    measure();
+    renderFrame();
+
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onResize, { passive: true });
+    el.addEventListener('mouseenter', onMouseEnter);
+    el.addEventListener('mouseleave', onMouseLeave);
+    el.addEventListener('pointerdown', onPointerDown);
+    el.addEventListener('pointermove', onPointerMove);
+    el.addEventListener('pointerup', onPointerUp);
+    el.addEventListener('pointercancel', onPointerUp);
 
     return () => {
       cancelAnimationFrame(rafId);
       ro.disconnect();
       window.removeEventListener('scroll', onScroll);
-      window.removeEventListener('resize', measureAndSync);
-      el?.removeEventListener('pointerdown', onPointerDown);
-      el?.removeEventListener('pointermove', onPointerMove);
-      el?.removeEventListener('pointerup', onPointerUp);
-      el?.removeEventListener('pointercancel', onPointerUp);
+      window.removeEventListener('resize', onResize);
+      el.removeEventListener('mouseenter', onMouseEnter);
+      el.removeEventListener('mouseleave', onMouseLeave);
+      el.removeEventListener('pointerdown', onPointerDown);
+      el.removeEventListener('pointermove', onPointerMove);
+      el.removeEventListener('pointerup', onPointerUp);
+      el.removeEventListener('pointercancel', onPointerUp);
     };
   }, []);
 
   if (!scrollable) return null;
 
-  const isExpanded = hovered || dragging;
-
   return (
     <aside
       ref={asideRef}
-      role="slider"
+      role="scrollbar"
       tabIndex={0}
-      aria-label="Page scroll progress: 0 percent"
+      aria-label="Page position"
       aria-valuemin={0}
       aria-valuemax={100}
       aria-valuenow={0}
       aria-orientation="vertical"
-      onMouseEnter={() => setHovered(true)}
-      onMouseLeave={() => setHovered(false)}
       onKeyDown={(e) => {
         const doc = document.documentElement;
         const max = Math.max(0, doc.scrollHeight - window.innerHeight);
@@ -258,113 +319,99 @@ export function ScrollRuler() {
           window.scrollTo({ top: max, behavior: 'smooth' });
         }
       }}
-      className={`pointer-events-auto fixed bottom-0 right-0 top-14 z-30 hidden select-none border-l border-[var(--line)] bg-[var(--bg)]/80 backdrop-blur-md transition-[width,background-color] duration-200 xl:block ${
-        isExpanded ? 'w-16 cursor-ns-resize bg-[var(--bg)]/95' : 'w-12 cursor-crosshair'
-      }`}
+      className="fixed inset-y-0 right-0 z-40 hidden w-[60px] cursor-crosshair select-none overflow-hidden xl:block"
     >
-      {/* Translucent viewport window slice showing currently visible portion */}
+      {/* Seamless blurred horizontal fade background (matches ArtCraft, no hard border) */}
       <div
-        ref={viewportBandRef}
         aria-hidden="true"
-        className={`pointer-events-none absolute inset-x-0 top-0 h-[100px] origin-top border-y will-change-transform transition-colors duration-200 ${
-          isExpanded
-            ? 'border-[var(--line-strong)] bg-[var(--text)]/[0.11]'
-            : 'border-[var(--line)] bg-[var(--text)]/[0.06]'
-        }`}
-        style={{ transform: 'translate3d(0, 14px, 0) scaleY(0.15)' }}
+        className="pointer-events-none absolute inset-0"
+        style={{
+          backdropFilter: 'blur(9px)',
+          WebkitBackdropFilter: 'blur(9px)',
+          backgroundColor: 'color-mix(in srgb, var(--bg) 55%, transparent)',
+          maskImage:
+            'linear-gradient(to left, black 40%, rgba(0,0,0,0.745) 47.5%, rgba(0,0,0,0.53) 55%, rgba(0,0,0,0.357) 62.5%, rgba(0,0,0,0.22) 70%, rgba(0,0,0,0.118) 77.5%, rgba(0,0,0,0.047) 85%, rgba(0,0,0,0.01) 92.5%, transparent 100%)',
+          WebkitMaskImage:
+            'linear-gradient(to left, black 40%, rgba(0,0,0,0.745) 47.5%, rgba(0,0,0,0.53) 55%, rgba(0,0,0,0.357) 62.5%, rgba(0,0,0,0.22) 70%, rgba(0,0,0,0.118) 77.5%, rgba(0,0,0,0.047) 85%, rgba(0,0,0,0.01) 92.5%, transparent 100%)',
+        }}
       />
 
-      {/* Fine 1% ticks revealed on hover for precision scrubbing */}
-      <div
-        aria-hidden="true"
-        className={`pointer-events-none absolute inset-x-0 bottom-[14px] top-[14px] transition-opacity duration-200 ${
-          isExpanded ? 'opacity-100' : 'opacity-0'
-        }`}
-      >
-        {FINE_TICKS.map((tick) => (
-          <span
-            key={`f-${tick}`}
-            className="absolute right-0 h-px w-1.5 bg-[var(--line)]"
-            style={{ top: `${tick}%` }}
-          />
-        ))}
-      </div>
-
-      {/* Every-5% labeled ticks */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 bottom-[14px] top-[14px]"
-      >
-        {LABELED_TICKS.map((tick) => {
-          const isMajor = tick % 25 === 0;
-          const showLabel = isExpanded || isMajor;
+      {/* All 101 ticks (0..100): document scale at rest, smoothly compress into full track on hover */}
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0">
+        {ALL_TICKS.map((n) => {
+          const isMajor = n % 5 === 0;
           return (
             <div
-              key={`t-${tick}`}
-              className="absolute right-0 flex -translate-y-1/2 items-center gap-1"
-              style={{ top: `${tick}%` }}
+              key={n}
+              ref={(el) => {
+                tickRefs.current[n] = el;
+              }}
+              className="absolute left-0 right-0 top-0 flex items-center justify-end will-change-transform"
+              style={{ height: 0 }}
             >
+              {isMajor && (
+                <span className="absolute right-[24px] font-mono text-[9px] leading-none tracking-[0.08em] text-[var(--text)] opacity-50">
+                  {n}
+                </span>
+              )}
               <span
-                className={`font-mono text-[9px] tabular-nums transition-opacity duration-200 ${
-                  isMajor ? 'font-semibold text-[var(--text-secondary)]' : 'text-[var(--text-muted)]'
-                } ${showLabel ? 'opacity-100' : 'opacity-0'}`}
-              >
-                {tick}
-              </span>
-              <span
-                className={`h-px transition-[width,background-color] duration-200 ${
+                className={
                   isMajor
-                    ? 'w-3.5 bg-[var(--line-strong)]'
-                    : isExpanded
-                      ? 'w-2.5 bg-[var(--text-muted)]'
-                      : 'w-2 bg-[var(--line)]'
-                }`}
+                    ? 'block h-px w-[20px] bg-[var(--text)] opacity-80'
+                    : 'block h-px w-[10px] bg-[var(--text)] opacity-40'
+                }
               />
             </div>
           );
         })}
       </div>
 
-      {/* Live accent scroll position line */}
+      {/* Viewport window band: visible smoothly on hover/drag */}
+      <div
+        ref={viewportBandRef}
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 top-0 border-y border-[var(--text)]/50 bg-[var(--text)]/10 will-change-transform"
+        style={{ opacity: 0, height: '80px', transform: 'translate3d(0, 60px, 0)' }}
+      />
+
+      {/* Glowing 1px accent line + 3-digit rolling odometer percentage */}
       <div
         ref={accentLineRef}
         aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 top-0 h-[1.5px] bg-[var(--accent)] shadow-[0_0_8px_var(--accent)] will-change-transform"
-        style={{ transform: 'translate3d(0, 14px, 0) translateY(-50%)' }}
-      />
-
-      {/* Current percentage readout pinned to accent line */}
-      <div
-        ref={badgeRef}
-        aria-hidden="true"
-        className="pointer-events-none absolute left-1 top-0 will-change-transform"
-        style={{ transform: 'translate3d(0, 14px, 0) translateY(-50%)' }}
+        className="pointer-events-none absolute inset-x-0 top-0 will-change-transform"
+        style={{ opacity: 0, transform: 'translate3d(0, 60px, 0)' }}
       >
         <span
-          ref={labelRef}
-          className="font-mono text-[9px] font-bold tabular-nums leading-none text-[var(--accent-ink)]"
-        >
-          000%
+          className="block h-px w-full bg-[var(--accent)]"
+          style={{ boxShadow: '0 0 6px var(--accent)' }}
+        />
+        <span className="absolute right-[2px] top-[4px] inline-flex items-center gap-[1px] font-mono text-[9px] font-medium leading-none tracking-[0.08em] text-[var(--accent-ink)]">
+          <span className="ruler-digits">
+            {[0, 1, 2].map((colIdx) => (
+              <span
+                key={colIdx}
+                ref={(el) => {
+                  digitColRefs.current[colIdx] = el;
+                }}
+                className="ruler-digit-col"
+              >
+                {DIGITS.map((d) => (
+                  <span key={d}>{d}</span>
+                ))}
+              </span>
+            ))}
+          </span>
+          <span>%</span>
         </span>
       </div>
 
-      {/* Interactive hover crosshair line tracking cursor Y */}
+      {/* Instant 1:1 hover crosshair (3px solid bar tracking cursor Y, no attached badge) */}
       <div
         ref={cursorLineRef}
         aria-hidden="true"
-        className={`pointer-events-none absolute inset-x-0 top-0 flex items-center will-change-transform transition-opacity duration-150 ${
-          isExpanded ? 'opacity-100' : 'opacity-0'
-        }`}
-        style={{ transform: 'translate3d(0, 14px, 0) translateY(-50%)' }}
-      >
-        <span className="h-[2px] w-full bg-[var(--text-strong)]" />
-        <span
-          ref={cursorLabelRef}
-          className="absolute right-full mr-1.5 bg-[var(--invert-bg)] px-1.5 py-0.5 font-mono text-[9px] font-bold tabular-nums leading-none text-[var(--invert-fg)]"
-        >
-          000%
-        </span>
-      </div>
+        className="pointer-events-none absolute inset-x-0 top-0 h-[3px] bg-[var(--text-strong)] will-change-transform"
+        style={{ opacity: 0, transform: 'translate3d(0, 60px, 0) translateY(-50%)' }}
+      />
     </aside>
   );
 }
