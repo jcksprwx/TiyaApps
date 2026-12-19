@@ -406,7 +406,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:54.915Z",
+    "lastSyncedAt": "2026-12-19T07:28:23.569Z",
     "error": null
   },
   "vlc": {
@@ -419,7 +419,7 @@
     "htmlUrl": "https://github.com/videolan/vlc/releases",
     "body": "",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T07:25:07.655Z",
+    "lastSyncedAt": "2026-12-19T07:28:34.770Z",
     "error": null
   },
   "obs-studio": {
@@ -534,7 +534,7 @@
         "sizeFormatted": "200 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-arm64.zip",
-        "downloadCount": 4363,
+        "downloadCount": 4364,
         "platform": "windows",
         "arch": "ARM64",
         "format": "ZIP",
@@ -577,7 +577,7 @@
         "label": "Windows x64 Portable (ZIP)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:52.514Z",
+    "lastSyncedAt": "2026-12-19T07:28:20.913Z",
     "error": null
   },
   "sharex": {
@@ -615,7 +615,7 @@
         "label": "Windows x64 Installer"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:25:00.689Z",
+    "lastSyncedAt": "2026-12-19T07:28:29.009Z",
     "error": null
   },
   "7zip": {
@@ -833,7 +833,7 @@
         "label": "Archive (7Z)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:28.990Z",
+    "lastSyncedAt": "2026-12-19T07:27:58.406Z",
     "error": null
   },
   "powertoys": {
@@ -931,7 +931,7 @@
         "label": "Archive (ZIP)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:56.825Z",
+    "lastSyncedAt": "2026-12-19T07:28:25.381Z",
     "error": null
   },
   "krita": {
@@ -944,7 +944,7 @@
     "htmlUrl": "https://github.com/KDE/krita/releases",
     "body": "",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T07:24:48.152Z",
+    "lastSyncedAt": "2026-12-19T07:28:16.693Z",
     "error": null
   },
   "audacity": {
@@ -1035,7 +1035,7 @@
         "sizeFormatted": "31 MB",
         "contentType": "application/x-7z-compressed",
         "downloadUrl": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-win-4.0.2-arm64.7z",
-        "downloadCount": 12944,
+        "downloadCount": 12946,
         "platform": "windows",
         "arch": "ARM64",
         "format": "7Z",
@@ -1090,7 +1090,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:32.593Z",
+    "lastSyncedAt": "2026-12-19T07:28:02.129Z",
     "error": null
   },
   "qbittorrent": {
@@ -1224,7 +1224,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:57.764Z",
+    "lastSyncedAt": "2026-12-19T07:28:26.244Z",
     "error": null
   },
   "localsend": {
@@ -1303,7 +1303,7 @@
         "sizeFormatted": "31 MB",
         "contentType": "application/gzip",
         "downloadUrl": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-linux-arm-64.tar.gz",
-        "downloadCount": 573,
+        "downloadCount": 574,
         "platform": "linux",
         "arch": "Any",
         "format": "TAR.GZ",
@@ -1459,7 +1459,7 @@
         "sizeFormatted": "4.6 MB",
         "contentType": "application/gzip",
         "downloadUrl": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-CLI-1.19.1-linux-x86-64.tar.gz",
-        "downloadCount": 779,
+        "downloadCount": 781,
         "platform": "linux",
         "arch": "x86",
         "format": "TAR.GZ",
@@ -1514,7 +1514,7 @@
         "label": "Windows x86 Installer"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:49.325Z",
+    "lastSyncedAt": "2026-12-19T07:28:17.761Z",
     "error": null
   },
   "handbrake": {
@@ -1653,7 +1653,7 @@
         "sizeFormatted": "28 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-x86_64.flatpak",
-        "downloadCount": 31713,
+        "downloadCount": 31715,
         "platform": "linux",
         "arch": "x64",
         "format": "Flatpak",
@@ -1840,7 +1840,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:45.144Z",
+    "lastSyncedAt": "2026-12-19T07:28:13.994Z",
     "error": null
   },
   "keepassxc": {
@@ -2466,7 +2466,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:47.171Z",
+    "lastSyncedAt": "2026-12-19T07:28:15.781Z",
     "error": null
   },
   "notepad-plus-plus": {
@@ -2725,7 +2725,7 @@
         "sizeFormatted": "3.9 MB",
         "contentType": "application/x-compressed",
         "downloadUrl": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.portable.minimalist.x64.7z",
-        "downloadCount": 4760,
+        "downloadCount": 4761,
         "platform": "other",
         "arch": "x64",
         "format": "7Z",
@@ -2749,7 +2749,7 @@
         "sizeFormatted": "5.9 MB",
         "contentType": "application/x-compressed",
         "downloadUrl": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.portable.x64.7z",
-        "downloadCount": 15324,
+        "downloadCount": 15325,
         "platform": "other",
         "arch": "x64",
         "format": "7Z",
@@ -2816,7 +2816,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:52.030Z",
+    "lastSyncedAt": "2026-12-19T07:28:20.457Z",
     "error": null
   },
   "godot": {
@@ -3051,7 +3051,7 @@
         "sizeFormatted": "70 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_macos.x86_64.zip",
-        "downloadCount": 1995,
+        "downloadCount": 1998,
         "platform": "macos",
         "arch": "x64",
         "format": "ZIP",
@@ -3063,7 +3063,7 @@
         "sizeFormatted": "1.1 GB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_mono_export_templates.tpz",
-        "downloadCount": 5976,
+        "downloadCount": 5977,
         "platform": "other",
         "arch": "Any",
         "format": "TPZ",
@@ -3238,7 +3238,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:44.686Z",
+    "lastSyncedAt": "2026-12-19T07:28:13.611Z",
     "error": null
   },
   "rustdesk": {
@@ -3281,7 +3281,7 @@
         "sizeFormatted": "32 MB",
         "contentType": "application/x-redhat-package-manager",
         "downloadUrl": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-0.aarch64.rpm",
-        "downloadCount": 1151,
+        "downloadCount": 1152,
         "platform": "linux",
         "arch": "ARM64",
         "format": "RPM",
@@ -3305,7 +3305,7 @@
         "sizeFormatted": "33 MB",
         "contentType": "application/x-redhat-package-manager",
         "downloadUrl": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-0.x86_64.rpm",
-        "downloadCount": 8407,
+        "downloadCount": 8409,
         "platform": "linux",
         "arch": "x64",
         "format": "RPM",
@@ -3425,7 +3425,7 @@
         "sizeFormatted": "25 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-riscv64.deb",
-        "downloadCount": 4453,
+        "downloadCount": 4457,
         "platform": "linux",
         "arch": "Any",
         "format": "DEB",
@@ -3449,7 +3449,7 @@
         "sizeFormatted": "257 MB",
         "contentType": "application/gzip",
         "downloadUrl": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-unsigned.tar.gz",
-        "downloadCount": 1030,
+        "downloadCount": 1031,
         "platform": "other",
         "arch": "Any",
         "format": "TAR.GZ",
@@ -3473,7 +3473,7 @@
         "sizeFormatted": "18 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64-sciter.deb",
-        "downloadCount": 2811,
+        "downloadCount": 2813,
         "platform": "linux",
         "arch": "x64",
         "format": "DEB",
@@ -3497,7 +3497,7 @@
         "sizeFormatted": "28 MB",
         "contentType": "application/vnd.android.package-archive",
         "downloadUrl": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64-signed.apk",
-        "downloadCount": 2329,
+        "downloadCount": 2330,
         "platform": "android",
         "arch": "x64",
         "format": "APK",
@@ -3509,7 +3509,7 @@
         "sizeFormatted": "85 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.AppImage",
-        "downloadCount": 7633,
+        "downloadCount": 7637,
         "platform": "linux",
         "arch": "x64",
         "format": "AppImage",
@@ -3612,7 +3612,7 @@
         "label": "rustdesk.sbom.json"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:59.229Z",
+    "lastSyncedAt": "2026-12-19T07:28:27.648Z",
     "error": null
   },
   "neovim": {
@@ -3782,7 +3782,7 @@
         "label": "Windows x64 Portable (ZIP)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:51.095Z",
+    "lastSyncedAt": "2026-12-19T07:28:19.600Z",
     "error": null
   },
   "drawio-desktop": {
@@ -3957,7 +3957,7 @@
         "sizeFormatted": "155 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/draw.io-x64-32.8.8.dmg",
-        "downloadCount": 1189,
+        "downloadCount": 1190,
         "platform": "macos",
         "arch": "x64",
         "format": "DMG",
@@ -3981,7 +3981,7 @@
         "sizeFormatted": "151 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/draw.io-x64-32.8.8.zip",
-        "downloadCount": 3060,
+        "downloadCount": 3061,
         "platform": "other",
         "arch": "x64",
         "format": "ZIP",
@@ -4144,7 +4144,7 @@
         "label": "latest.yml"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:35.578Z",
+    "lastSyncedAt": "2026-12-19T07:28:05.129Z",
     "error": null
   },
   "vscodium": {
@@ -4271,7 +4271,7 @@
         "sizeFormatted": "145 MB",
         "contentType": "application/x-debian-package",
         "downloadUrl": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/codium_1.143.17232_amd64.deb",
-        "downloadCount": 34672,
+        "downloadCount": 34675,
         "platform": "linux",
         "arch": "x64",
         "format": "DEB",
@@ -6107,7 +6107,7 @@
         "sizeFormatted": "197 MB",
         "contentType": "application/x-apple-diskimage",
         "downloadUrl": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium.arm64.1.143.17232.dmg",
-        "downloadCount": 38191,
+        "downloadCount": 38192,
         "platform": "macos",
         "arch": "ARM64",
         "format": "DMG",
@@ -6143,7 +6143,7 @@
         "sizeFormatted": "204 MB",
         "contentType": "application/x-apple-diskimage",
         "downloadUrl": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium.x64.1.143.17232.dmg",
-        "downloadCount": 39477,
+        "downloadCount": 39478,
         "platform": "macos",
         "arch": "x64",
         "format": "DMG",
@@ -6318,7 +6318,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:25:08.115Z",
+    "lastSyncedAt": "2026-12-19T07:28:35.189Z",
     "error": null
   },
   "syncthing": {
@@ -6589,7 +6589,7 @@
         "sizeFormatted": "13 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-macos-arm64-v2.2.0.zip",
-        "downloadCount": 3025,
+        "downloadCount": 3027,
         "platform": "macos",
         "arch": "ARM64",
         "format": "ZIP",
@@ -6752,7 +6752,7 @@
         "label": "Linux DEB"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:25:03.250Z",
+    "lastSyncedAt": "2026-12-19T07:28:31.212Z",
     "error": null
   },
   "koreader": {
@@ -7042,7 +7042,7 @@
         "label": "Linux DEB"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:47.653Z",
+    "lastSyncedAt": "2026-12-19T07:28:16.234Z",
     "error": null
   },
   "ankidroid": {
@@ -7200,7 +7200,7 @@
         "label": "Archive (TAR.GZ)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:30.136Z",
+    "lastSyncedAt": "2026-12-19T07:27:59.801Z",
     "error": null
   },
   "tiya-download-manager": {
@@ -7442,7 +7442,7 @@
         "label": "Windows x64 Archive"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:25:05.508Z",
+    "lastSyncedAt": "2026-12-19T07:28:33.005Z",
     "error": null
   },
   "tiyamusic": {
@@ -7660,7 +7660,7 @@
         "label": "Linux ARM64 DEB"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:25:06.146Z",
+    "lastSyncedAt": "2026-12-19T07:28:33.445Z",
     "error": null
   },
   "tiyatube": {
@@ -7842,7 +7842,7 @@
         "label": "Linux ARM64 DEB"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:25:07.187Z",
+    "lastSyncedAt": "2026-12-19T07:28:34.361Z",
     "error": null
   },
   "tiyaphotos": {
@@ -7880,7 +7880,7 @@
         "label": "Windows x64 Installer"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:25:06.664Z",
+    "lastSyncedAt": "2026-12-19T07:28:33.921Z",
     "error": null
   },
   "artefact": {
@@ -7954,7 +7954,7 @@
         "label": "Android x64 APK"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:32.146Z",
+    "lastSyncedAt": "2026-12-19T07:28:01.646Z",
     "error": null
   },
   "filmcraft": {
@@ -8261,7 +8261,7 @@
         "sizeFormatted": "109 MB",
         "contentType": "application/vnd.appimage",
         "downloadUrl": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-linux-x86_64.AppImage",
-        "downloadCount": 17572,
+        "downloadCount": 17574,
         "platform": "linux",
         "arch": "x64",
         "format": "AppImage",
@@ -8429,7 +8429,7 @@
         "sizeFormatted": "116 MB",
         "contentType": "application/x-gtar",
         "downloadUrl": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-linux-x86_64.tar.gz",
-        "downloadCount": 7712,
+        "downloadCount": 7714,
         "platform": "linux",
         "arch": "x64",
         "format": "TAR.GZ",
@@ -8568,7 +8568,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:36.450Z",
+    "lastSyncedAt": "2026-12-19T07:28:06.106Z",
     "error": null
   },
   "flyphotos": {
@@ -8630,7 +8630,7 @@
         "label": "Archive (ZIP)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:37.492Z",
+    "lastSyncedAt": "2026-12-19T07:28:07.035Z",
     "error": null
   },
   "lightcraft": {
@@ -9129,7 +9129,7 @@
         "sizeFormatted": "153 MB",
         "contentType": "application/x-gtar",
         "downloadUrl": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-linux-x86_64.tar.gz",
-        "downloadCount": 3949,
+        "downloadCount": 3951,
         "platform": "linux",
         "arch": "x64",
         "format": "TAR.GZ",
@@ -9213,7 +9213,7 @@
         "sizeFormatted": "155 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-cli-0.23.0-macos-universal.zip",
-        "downloadCount": 1269,
+        "downloadCount": 1270,
         "platform": "macos",
         "arch": "Universal",
         "format": "ZIP",
@@ -9268,7 +9268,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:48.614Z",
+    "lastSyncedAt": "2026-12-19T07:28:17.199Z",
     "error": null
   },
   "misterdownloadmanager": {
@@ -9695,7 +9695,7 @@
         "sizeFormatted": "27 MB",
         "contentType": "application/x-apple-diskimage",
         "downloadUrl": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.0/MisterDownloadManager-0.6.0-macos-x86_64.dmg",
-        "downloadCount": 1968,
+        "downloadCount": 1969,
         "platform": "macos",
         "arch": "x64",
         "format": "DMG",
@@ -10014,7 +10014,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:50.228Z",
+    "lastSyncedAt": "2026-12-19T07:28:18.629Z",
     "error": null
   },
   "net-merge": {
@@ -10513,7 +10513,7 @@
         "sizeFormatted": "9.2 MB",
         "contentType": "application/x-msdownload",
         "downloadUrl": "https://github.com/net-merge/net-merge/releases/download/v0.4.6/net-merge-setup-0.4.6.exe",
-        "downloadCount": 1044,
+        "downloadCount": 1046,
         "platform": "windows",
         "arch": "Any",
         "format": "EXE",
@@ -10537,7 +10537,7 @@
         "sizeFormatted": "5.6 MB",
         "contentType": "application/vnd.android.package-archive",
         "downloadUrl": "https://github.com/net-merge/net-merge/releases/download/v0.4.6/net-merge_0.4.6_aarch64.apk",
-        "downloadCount": 205,
+        "downloadCount": 206,
         "platform": "android",
         "arch": "ARM64",
         "format": "APK",
@@ -10736,7 +10736,7 @@
         "label": "Android x64 APK"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:51.562Z",
+    "lastSyncedAt": "2026-12-19T07:28:20.045Z",
     "error": null
   },
   "photocraft": {
@@ -10971,7 +10971,7 @@
         "sizeFormatted": "190 MB",
         "contentType": "application/x-gtar",
         "downloadUrl": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-aarch64.tar.gz",
-        "downloadCount": 1490,
+        "downloadCount": 1492,
         "platform": "linux",
         "arch": "ARM64",
         "format": "TAR.GZ",
@@ -11043,7 +11043,7 @@
         "sizeFormatted": "197 MB",
         "contentType": "application/x-gtar",
         "downloadUrl": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-riscv64.tar.gz",
-        "downloadCount": 673,
+        "downloadCount": 675,
         "platform": "linux",
         "arch": "Any",
         "format": "TAR.GZ",
@@ -11091,7 +11091,7 @@
         "sizeFormatted": "325 KB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-x86_64.AppImage.zsync",
-        "downloadCount": 11613,
+        "downloadCount": 11615,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -11271,7 +11271,7 @@
         "sizeFormatted": "196 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-windows-arm64-portable.zip",
-        "downloadCount": 2051,
+        "downloadCount": 2052,
         "platform": "windows",
         "arch": "ARM64",
         "format": "ZIP",
@@ -11319,7 +11319,7 @@
         "sizeFormatted": "9.9 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-windows-x64-symbols.zip",
-        "downloadCount": 1128,
+        "downloadCount": 1130,
         "platform": "windows",
         "arch": "x64",
         "format": "ZIP",
@@ -11343,7 +11343,7 @@
         "sizeFormatted": "136 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-cli-0.24.6-macos-universal.zip",
-        "downloadCount": 3963,
+        "downloadCount": 3964,
         "platform": "macos",
         "arch": "Universal",
         "format": "ZIP",
@@ -11398,7 +11398,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:56.262Z",
+    "lastSyncedAt": "2026-12-19T07:28:24.869Z",
     "error": null
   },
   "prism-download-manager": {
@@ -11429,7 +11429,7 @@
         "sizeFormatted": "22 MB",
         "contentType": "application/x-redhat-package-manager",
         "downloadUrl": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.4.1/Prism-1.4.1-1.x86_64.rpm",
-        "downloadCount": 157,
+        "downloadCount": 158,
         "platform": "linux",
         "arch": "x64",
         "format": "RPM",
@@ -11501,7 +11501,7 @@
         "sizeFormatted": "96 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.4.1/Prism_1.4.1_amd64.AppImage",
-        "downloadCount": 163,
+        "downloadCount": 165,
         "platform": "linux",
         "arch": "x64",
         "format": "AppImage",
@@ -11580,7 +11580,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:57.305Z",
+    "lastSyncedAt": "2026-12-19T07:28:25.832Z",
     "error": null
   },
   "stream-tube-desktop": {
@@ -11623,7 +11623,7 @@
         "sizeFormatted": "44 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/releases/download/v1.0.7/StreamTube-1.0.7-setup.exe",
-        "downloadCount": 5222,
+        "downloadCount": 5225,
         "platform": "windows",
         "arch": "Any",
         "format": "EXE",
@@ -11690,7 +11690,7 @@
         "label": "Linux x64 DEB"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:25:02.657Z",
+    "lastSyncedAt": "2026-12-19T07:28:30.756Z",
     "error": null
   },
   "tailremote": {
@@ -11908,7 +11908,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:25:03.802Z",
+    "lastSyncedAt": "2026-12-19T07:28:31.682Z",
     "error": null
   },
   "tele2drive": {
@@ -11946,7 +11946,7 @@
         "label": "Windows Installer"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:25:04.366Z",
+    "lastSyncedAt": "2026-12-19T07:28:32.124Z",
     "error": null
   },
   "texturecraft": {
@@ -12337,7 +12337,7 @@
         "sizeFormatted": "225 KB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/storytold/texturecraft/releases/download/v0.7.4/texturecraft-0.7.4-linux-x86_64.AppImage.zsync",
-        "downloadCount": 286,
+        "downloadCount": 287,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -12584,7 +12584,7 @@
         "label": "Archive (ZIP)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:25:04.985Z",
+    "lastSyncedAt": "2026-12-19T07:28:32.588Z",
     "error": null
   },
   "wasmdroid": {
@@ -12730,7 +12730,7 @@
         "label": "Archive (ZIP)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:25:09.488Z",
+    "lastSyncedAt": "2026-12-19T07:28:36.462Z",
     "error": null
   },
   "ytm-rs": {
@@ -12761,7 +12761,7 @@
         "sizeFormatted": "17 MB",
         "contentType": "application/x-rpm",
         "downloadUrl": "https://github.com/grapedjuice/ytm-rs/releases/download/v0.4.2/ytm-rs-0.4.2-1.x86_64.rpm",
-        "downloadCount": 606,
+        "downloadCount": 607,
         "platform": "linux",
         "arch": "x64",
         "format": "RPM",
@@ -12785,7 +12785,7 @@
         "sizeFormatted": "22 MB",
         "contentType": "application/x-gtar",
         "downloadUrl": "https://github.com/grapedjuice/ytm-rs/releases/download/v0.4.2/ytm-rs-0.4.2-linux-x86_64.tar.gz",
-        "downloadCount": 2381,
+        "downloadCount": 2382,
         "platform": "linux",
         "arch": "x64",
         "format": "TAR.GZ",
@@ -12912,7 +12912,7 @@
         "label": "Linux x64 DEB"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:25:11.453Z",
+    "lastSyncedAt": "2026-12-19T07:28:38.033Z",
     "error": null
   },
   "codex": {
@@ -13087,7 +13087,7 @@
         "sizeFormatted": "235 MB",
         "contentType": "application/x-apple-diskimage",
         "downloadUrl": "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-aarch64-apple-darwin.dmg",
-        "downloadCount": 733,
+        "downloadCount": 735,
         "platform": "macos",
         "arch": "ARM64",
         "format": "DMG",
@@ -13123,7 +13123,7 @@
         "sizeFormatted": "328 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-aarch64-pc-windows-msvc.exe",
-        "downloadCount": 247,
+        "downloadCount": 249,
         "platform": "windows",
         "arch": "ARM64",
         "format": "EXE",
@@ -13519,7 +13519,7 @@
         "sizeFormatted": "96 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-app-server-x86_64-pc-windows-msvc.exe.zip",
-        "downloadCount": 111,
+        "downloadCount": 113,
         "platform": "windows",
         "arch": "x64",
         "format": "ZIP",
@@ -14035,7 +14035,7 @@
         "sizeFormatted": "82 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-exec-server-x86_64-pc-windows-msvc.exe",
-        "downloadCount": 148,
+        "downloadCount": 149,
         "platform": "windows",
         "arch": "x64",
         "format": "EXE",
@@ -14227,7 +14227,7 @@
         "sizeFormatted": "183 MB",
         "contentType": "application/x-gtar",
         "downloadUrl": "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-package-aarch64-pc-windows-msvc.tar.gz",
-        "downloadCount": 405,
+        "downloadCount": 407,
         "platform": "windows",
         "arch": "ARM64",
         "format": "TAR.GZ",
@@ -15254,7 +15254,7 @@
         "label": "openai_codex_cli_bin-0.179.0-py3-none-win_arm64.whl"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:33.972Z",
+    "lastSyncedAt": "2026-12-19T07:28:03.688Z",
     "error": null
   },
   "flame": {
@@ -15267,7 +15267,7 @@
     "htmlUrl": "https://github.com/marcoarment/flame/releases",
     "body": "",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T07:24:37.005Z",
+    "lastSyncedAt": "2026-12-19T07:28:06.615Z",
     "error": null
   },
   "optimizerduck": {
@@ -15305,7 +15305,7 @@
         "label": "Windows x64 Installer"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:55.365Z",
+    "lastSyncedAt": "2026-12-19T07:28:23.995Z",
     "error": null
   },
   "blip": {
@@ -15403,7 +15403,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:33.468Z",
+    "lastSyncedAt": "2026-12-19T07:28:03.207Z",
     "error": null
   },
   "glint": {
@@ -15465,7 +15465,7 @@
         "label": "latest.json"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:44.237Z",
+    "lastSyncedAt": "2026-12-19T07:28:13.159Z",
     "error": null
   },
   "hexstrike-ai": {
@@ -15478,7 +15478,7 @@
     "htmlUrl": "https://github.com/0x4m4/hexstrike-ai/releases",
     "body": "",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T07:24:46.172Z",
+    "lastSyncedAt": "2026-12-19T07:28:14.905Z",
     "error": null
   },
   "hypermouse": {
@@ -15552,7 +15552,7 @@
         "label": "Linux x64 DEB"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:46.621Z",
+    "lastSyncedAt": "2026-12-19T07:28:15.305Z",
     "error": null
   },
   "mimik": {
@@ -15650,7 +15650,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:49.756Z",
+    "lastSyncedAt": "2026-12-19T07:28:18.227Z",
     "error": null
   },
   "openlauncher": {
@@ -15712,7 +15712,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:54.038Z",
+    "lastSyncedAt": "2026-12-19T07:28:22.693Z",
     "error": null
   },
   "origami-oss": {
@@ -15725,7 +15725,7 @@
     "htmlUrl": "https://github.com/facebookincubator/origami-oss/releases",
     "body": "",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T07:24:55.799Z",
+    "lastSyncedAt": "2026-12-19T07:28:24.429Z",
     "error": null
   },
   "rattle": {
@@ -15738,7 +15738,7 @@
     "htmlUrl": "https://github.com/anthropics/rattle/releases",
     "body": "",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T07:24:58.244Z",
+    "lastSyncedAt": "2026-12-19T07:28:26.689Z",
     "error": null
   },
   "soulshale": {
@@ -15751,7 +15751,7 @@
     "htmlUrl": "https://github.com/hthoene/soulshale/releases",
     "body": "",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T07:25:01.641Z",
+    "lastSyncedAt": "2026-12-19T07:28:29.965Z",
     "error": null
   },
   "win11debloat": {
@@ -15801,7 +15801,7 @@
         "label": "Windows Portable (ZIP)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:25:10.060Z",
+    "lastSyncedAt": "2026-12-19T07:28:36.870Z",
     "error": null
   },
   "anthropic-sdk-rust": {
@@ -15814,7 +15814,7 @@
     "htmlUrl": "https://github.com/anthropics/anthropic-sdk-rust/releases/tag/v0.3.0",
     "body": "### Features\n\n* **api:** add Claude Science to the product filter of the usage and cost reports\n* **api:** add connector file upload and download counts to user analytics\n* **api:** add images in MCP tool results\n\n  Send `mcp-client-2026-11-21` in place of earlier MCP beta headers. In the beta types, the items of `mcp_tool_result` content are now text or image blocks, so code that assumes text needs to check each item's type.\n\n* **api:** add none to Workspace safeguards_storage for zero data retention\n* **api:** add resource-named ID fields to Claude Tag delete responses and deprecate `id`\n* **api:** add the schema_compilation_rate_limit_exceeded error code\n* **api:** remove five webhook events that are never sent\n* **client:** remove field() and extra_fields() from the types\n\n  To read a field that the SDK doesn't know, use `serde_json::to_value(&value)?[\"name\"]`, or call `unvalidated()` on the call. Your program then needs the `serde_json` crate. Unknown fields are still kept, and sent back with the value.\n\n  `Unvalidated` has no `field()`, `header()`, `request_id()` and `request_workspace_id()` of its own any more. For headers and the request id, call `with_response()` or `raw()`. Its getters whose names ended in an underscore are now `field()`, `header()`, `request_id()`, `fallback_from()` and `drag_from()`.\n\n\n### Bug Fixes\n\n* **api:** declare organization_mcp_servers_disabled and organization_media_urls_disabled as 403 errors\n* **client:** accept url versions from 2.5.4\n* **client:** nest the futures of calls less deeply, so that large programs compile\n* **client:** return the kind Conflict for memory conflicts reported in a stream\n\n  `kind()` is now `ApiErrorKind::Conflict`, and `is_client_error()` is `true`, for a `memory_path_conflict_error` or a `memory_precondition_failed_error` inside a successful response, such as an error event in a stream. Neither becomes retryable.\n\n* **client:** say why the JSON of an Unvalidated value could not be parsed\n* **client:** stop waiting for a credential function after two minutes\n* **helpers:** keep the request ID on a streamed message that is still in progress\n\n  `message_so_far()` on a message stream now returns a message with its `request_id()` and `request_workspace_id()`, also after the stream broke off. Before, only the message from `final_message()` had them. `OutputError::Incomplete` now has a `request_id` too. Its message shows the ID, and `Error::request_id()` returns it.\n\n* **helpers:** leave the calls of a model that refused out of tool_uses()\n\n  `tool_uses()` now returns only the calls after the last `fallback` block. The result is the same as before for messages without one.\n\n\n### Chores\n\n* **internal:** remove unreleased code\n* **internal:** use newer TLS and SSH settings in the dev container\n* **tests:** test invalid, unvalidated and cut-off replies\n* **tests:** test more conversions between types\n\n\n### Documentation\n\n* **api:** attaching safeguards storage turns retention on with zero data retention\n* change a field in the examples of update methods",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T07:24:30.731Z",
+    "lastSyncedAt": "2026-12-19T07:28:00.270Z",
     "error": null
   },
   "apkstart": {
@@ -15888,7 +15888,7 @@
         "label": "Windows x64 Portable (ZIP)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:31.198Z",
+    "lastSyncedAt": "2026-12-19T07:28:00.759Z",
     "error": null
   },
   "deepseek-ocr-2": {
@@ -15901,7 +15901,7 @@
     "htmlUrl": "https://github.com/deepseek-ai/DeepSeek-OCR-2/releases",
     "body": "",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T07:24:34.660Z",
+    "lastSyncedAt": "2026-12-19T07:28:04.248Z",
     "error": null
   },
   "deskdive": {
@@ -15987,7 +15987,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:35.167Z",
+    "lastSyncedAt": "2026-12-19T07:28:04.670Z",
     "error": null
   },
   "freefall": {
@@ -16030,7 +16030,7 @@
         "sizeFormatted": "151 KB",
         "contentType": "application/json",
         "downloadUrl": "https://github.com/walidboulanouar/freefall/releases/download/v0.3.0/freefall-sbom.spdx.json",
-        "downloadCount": 703,
+        "downloadCount": 704,
         "platform": "other",
         "arch": "Any",
         "format": "JSON",
@@ -16054,7 +16054,7 @@
         "sizeFormatted": "1.2 KB",
         "contentType": "application/x-ruby",
         "downloadUrl": "https://github.com/walidboulanouar/freefall/releases/download/v0.3.0/freefall.rb",
-        "downloadCount": 422,
+        "downloadCount": 423,
         "platform": "other",
         "arch": "Any",
         "format": "RB",
@@ -16073,7 +16073,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:43.821Z",
+    "lastSyncedAt": "2026-12-19T07:28:12.762Z",
     "error": null
   },
   "heartleo-zlib": {
@@ -16243,7 +16243,7 @@
         "label": "Windows x64 Portable (ZIP)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:45.638Z",
+    "lastSyncedAt": "2026-12-19T07:28:14.459Z",
     "error": null
   },
   "ontology-anything": {
@@ -16329,7 +16329,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:53.070Z",
+    "lastSyncedAt": "2026-12-19T07:28:21.379Z",
     "error": null
   },
   "open-quickshare": {
@@ -16439,7 +16439,7 @@
         "label": "Linux Flatpak"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:53.549Z",
+    "lastSyncedAt": "2026-12-19T07:28:21.789Z",
     "error": null
   },
   "opensky": {
@@ -16585,7 +16585,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:54.453Z",
+    "lastSyncedAt": "2026-12-19T07:28:23.177Z",
     "error": null
   },
   "sdmaid-se": {
@@ -16611,7 +16611,7 @@
         "label": "Android Universal APK"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:25:00.221Z",
+    "lastSyncedAt": "2026-12-19T07:28:28.487Z",
     "error": null
   },
   "sleepytoken": {
@@ -16709,7 +16709,7 @@
         "label": "sleepytoken.rb"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:25:01.153Z",
+    "lastSyncedAt": "2026-12-19T07:28:29.461Z",
     "error": null
   },
   "sparkyfitness": {
@@ -16807,7 +16807,7 @@
         "label": "Android Universal APK"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:25:02.130Z",
+    "lastSyncedAt": "2026-12-19T07:28:30.359Z",
     "error": null
   },
   "agx": {
@@ -16820,7 +16820,7 @@
     "htmlUrl": "https://github.com/xsser/agx/releases",
     "body": "",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T07:24:29.666Z",
+    "lastSyncedAt": "2026-12-19T07:27:59.398Z",
     "error": null
   },
   "argus": {
@@ -17110,7 +17110,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:31.659Z",
+    "lastSyncedAt": "2026-12-19T07:28:01.241Z",
     "error": null
   },
   "awesome-selfhosted-ai": {
@@ -17123,7 +17123,7 @@
     "htmlUrl": "https://github.com/glincker/awesome-selfhosted-ai/releases/tag/v1.0.0",
     "body": "First stable release of Awesome Self-Hosted AI.\n\n**What is in it**\n- 303 self-hostable open-source AI projects in 16 categories: LLM runtimes, chat interfaces, agents, MCP servers, RAG and vector databases, speech, image and video, document OCR, voice agents, home AI and more.\n- A Rising section for new projects (100 to 499 stars, under a year old). They move to their category at 500 stars.\n- A Source-Available section for popular tools whose license adds terms beyond a standard open-source one.\n- LIVE.md: a table with stars, last push, license and a colored status for every project.\n\n**How it stays current**\n- A weekly GitHub Action checks every repo through the GitHub API and opens a refresh PR.\n- Archived, deleted or year-silent projects move to UNMAINTAINED.md and return on their own if they become active.\n- CI validates every pull request (schema, duplicates, star floor, archived check).\n\n**Contribute**\nAdd one object to data/projects.json. Rules are in CONTRIBUTING.md.",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T07:24:33.048Z",
+    "lastSyncedAt": "2026-12-19T07:28:02.757Z",
     "error": null
   },
   "explainer-video": {
@@ -17136,7 +17136,7 @@
     "htmlUrl": "https://github.com/doorlessai/explainer-video/releases",
     "body": "",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T07:24:36.040Z",
+    "lastSyncedAt": "2026-12-19T07:28:05.634Z",
     "error": null
   },
   "myna": {
@@ -17162,7 +17162,7 @@
         "label": "Archive (ZIP)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:50.677Z",
+    "lastSyncedAt": "2026-12-19T07:28:19.190Z",
     "error": null
   },
   "rust-skills": {
@@ -17175,7 +17175,7 @@
     "htmlUrl": "https://github.com/actionbook/rust-skills/releases",
     "body": "",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T07:24:58.687Z",
+    "lastSyncedAt": "2026-12-19T07:28:27.133Z",
     "error": null
   },
   "rusty-teams": {
@@ -17369,7 +17369,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:59.750Z",
+    "lastSyncedAt": "2026-12-19T07:28:28.065Z",
     "error": null
   },
   "vsrustium": {
@@ -17695,7 +17695,7 @@
         "label": "win32-x64.json"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:25:08.641Z",
+    "lastSyncedAt": "2026-12-19T07:28:35.726Z",
     "error": null
   },
   "winfour": {
@@ -17721,7 +17721,7 @@
         "label": "Windows Portable (TAR.XZ)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:25:10.553Z",
+    "lastSyncedAt": "2026-12-19T07:28:37.226Z",
     "error": null
   },
   "wrappli": {
@@ -17740,14 +17740,14 @@
         "sizeFormatted": "8.3 MB",
         "contentType": "application/vnd.android.package-archive",
         "downloadUrl": "https://github.com/arikw/wrappli/releases/download/v0.1.11/wrappli.apk",
-        "downloadCount": 2909,
+        "downloadCount": 2912,
         "platform": "android",
         "arch": "Universal",
         "format": "APK",
         "label": "Android Universal APK"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:25:10.963Z",
+    "lastSyncedAt": "2026-12-19T07:28:37.643Z",
     "error": null
   },
   "form-md": {
@@ -18037,7 +18037,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:37.996Z",
+    "lastSyncedAt": "2026-12-19T07:28:07.424Z",
     "error": null
   },
   "formcel": {
@@ -18183,7 +18183,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:38.506Z",
+    "lastSyncedAt": "2026-12-19T07:28:07.884Z",
     "error": null
   },
   "formcut": {
@@ -18250,7 +18250,7 @@
         "sizeFormatted": "174 MB",
         "contentType": "application/vnd.android.package-archive",
         "downloadUrl": "https://github.com/nodemode-dev/formcut/releases/download/v2.37.1/formcut-2.37.1-android-arm64.apk",
-        "downloadCount": 33,
+        "downloadCount": 34,
         "platform": "android",
         "arch": "ARM64",
         "format": "APK",
@@ -18401,7 +18401,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:39.027Z",
+    "lastSyncedAt": "2026-12-19T07:28:08.340Z",
     "error": null
   },
   "formdesign": {
@@ -18727,7 +18727,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:39.499Z",
+    "lastSyncedAt": "2026-12-19T07:28:08.753Z",
     "error": null
   },
   "formlit": {
@@ -19005,7 +19005,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:39.983Z",
+    "lastSyncedAt": "2026-12-19T07:28:09.186Z",
     "error": null
   },
   "formpath": {
@@ -19283,7 +19283,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:40.443Z",
+    "lastSyncedAt": "2026-12-19T07:28:09.641Z",
     "error": null
   },
   "formpdf": {
@@ -19561,7 +19561,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:40.944Z",
+    "lastSyncedAt": "2026-12-19T07:28:10.140Z",
     "error": null
   },
   "formportal": {
@@ -19827,7 +19827,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:41.445Z",
+    "lastSyncedAt": "2026-12-19T07:28:10.606Z",
     "error": null
   },
   "formtxt": {
@@ -19973,7 +19973,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:41.906Z",
+    "lastSyncedAt": "2026-12-19T07:28:11.025Z",
     "error": null
   },
   "formvfx": {
@@ -20251,7 +20251,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:42.394Z",
+    "lastSyncedAt": "2026-12-19T07:28:11.416Z",
     "error": null
   },
   "formvis": {
@@ -20721,7 +20721,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:42.916Z",
+    "lastSyncedAt": "2026-12-19T07:28:11.820Z",
     "error": null
   },
   "formwav": {
@@ -20927,7 +20927,947 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:24:43.340Z",
+    "lastSyncedAt": "2026-12-19T07:28:12.277Z",
+    "error": null
+  },
+  "ace-music-v1-flash": {
+    "appId": "ace-music-v1-flash",
+    "repo": "ACE-Music/ACE-Music-V1-Flash",
+    "tagName": "v0.3.2",
+    "name": "v0.3.2",
+    "publishedAt": "2026-12-18T03:30:02Z",
+    "prerelease": false,
+    "htmlUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/tag/v0.3.2",
+    "body": "## ACE Music 0.3.2\n\nThis patch improves playback and export, keeps piano roll edits in tune and makes startup failures easier to diagnose.\n\n- **Playback and export** bridge corrupt audio gaps of up to 100 ms per channel. Longer gaps show where the problem occurs. The original recording stays intact. Desktop downloads allow up to 30 minutes for a long export to finish encoding.\n- **Song editing** preserves the pitch of neighboring notes when you change an accidental on the piano roll. Drop an exported inputs JSON file onto the page to reuse the settings.\n- **Startup** switches to native vLLM sampling on Linux when the CUDA compiler lacks `--compress-mode`. On Windows the worker requests DLL errors without a blocking dialog. If a model switch fails, the page shows the restored selection and a log path when available.\n- **Hygon DCU** users can follow the [Linux setup guide](https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/v0.3.2/docs/HYGON_DCU.md). Flash can use the native Qwen3.5 adapter on ROCm builds of vLLM that lack the AMD implementation.\n\nThanks to @HEOJUNFO for the piano roll fix (#174), @sammcj for JSON drag and drop (#181), and @lunar-me for the documentation fixes (#171, #172, #173, #178).\n\n[macOS (Apple silicon)](https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/ACE-Music-macOS-arm64.dmg) · [Windows x64](https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/ACE-Music-Windows-x64-setup.exe) · [Linux x86_64 AppImage](https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/ACE-Music-Linux-x86_64.AppImage) · [Installation guide](https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/v0.3.2/README.md#install)\n\n[Changelog](https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/v0.3.2/docs/CHANGELOG.md) · [中文更新说明](https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/v0.3.2/docs/i18n/zh/docs/CHANGELOG.md) · [日本語](https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/v0.3.2/docs/i18n/ja/docs/CHANGELOG.md) · [한국어](https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/v0.3.2/docs/i18n/ko/docs/CHANGELOG.md)\n\n## What's Changed\n* Document installing and running on a Hygon DCU, and start on a ROCm vLLM without the AMD backbone by @DumoeDss in https://github.com/ACE-Music/ACE-Music-V1-Flash/pull/170\n* Release ACE Music v0.3.2 with playback, startup and score fixes by @ChuxiJ in https://github.com/ACE-Music/ACE-Music-V1-Flash/pull/183\n\n\n**Full Changelog**: https://github.com/ACE-Music/ACE-Music-V1-Flash/compare/v0.3.1...v0.3.2",
+    "assets": [
+      {
+        "name": "ACE-Music-Linux-x86_64.AppImage",
+        "size": 91929080,
+        "sizeFormatted": "88 MB",
+        "contentType": "application/vnd.appimage",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/ACE-Music-Linux-x86_64.AppImage",
+        "downloadCount": 179,
+        "platform": "linux",
+        "arch": "x64",
+        "format": "AppImage",
+        "label": "Linux x64 AppImage"
+      },
+      {
+        "name": "ACE-Music-Linux-x86_64.deb",
+        "size": 14444886,
+        "sizeFormatted": "14 MB",
+        "contentType": "application/x-debian-package",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/ACE-Music-Linux-x86_64.deb",
+        "downloadCount": 81,
+        "platform": "linux",
+        "arch": "x64",
+        "format": "DEB",
+        "label": "Linux x64 DEB"
+      },
+      {
+        "name": "ACE-Music-Linux-x86_64.rpm",
+        "size": 14459968,
+        "sizeFormatted": "14 MB",
+        "contentType": "application/x-rpm",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/ACE-Music-Linux-x86_64.rpm",
+        "downloadCount": 47,
+        "platform": "linux",
+        "arch": "x64",
+        "format": "RPM",
+        "label": "Linux x64 RPM"
+      },
+      {
+        "name": "ACE-Music-macOS-arm64.dmg",
+        "size": 13680705,
+        "sizeFormatted": "13 MB",
+        "contentType": "application/x-apple-diskimage",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/ACE-Music-macOS-arm64.dmg",
+        "downloadCount": 781,
+        "platform": "macos",
+        "arch": "ARM64",
+        "format": "DMG",
+        "label": "macOS ARM64 DMG"
+      },
+      {
+        "name": "ACE-Music-Windows-x64-setup.exe",
+        "size": 307826320,
+        "sizeFormatted": "294 MB",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/ACE-Music-Windows-x64-setup.exe",
+        "downloadCount": 2053,
+        "platform": "windows",
+        "arch": "x64",
+        "format": "EXE",
+        "label": "Windows x64 Installer"
+      },
+      {
+        "name": "ACE-Music-Windows-x64.msi",
+        "size": 307276330,
+        "sizeFormatted": "293 MB",
+        "contentType": "application/x-msi",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/ACE-Music-Windows-x64.msi",
+        "downloadCount": 182,
+        "platform": "windows",
+        "arch": "x64",
+        "format": "MSI",
+        "label": "Windows x64 MSI Installer"
+      },
+      {
+        "name": "ACE.Music-0.3.2-1.x86_64.rpm",
+        "size": 14459968,
+        "sizeFormatted": "14 MB",
+        "contentType": "application/x-rpm",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/ACE.Music-0.3.2-1.x86_64.rpm",
+        "downloadCount": 40,
+        "platform": "linux",
+        "arch": "x64",
+        "format": "RPM",
+        "label": "Linux x64 RPM"
+      },
+      {
+        "name": "ACE.Music-0.3.2-1.x86_64.rpm.sig",
+        "size": 436,
+        "sizeFormatted": "436 B",
+        "contentType": "application/pgp-signature",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/ACE.Music-0.3.2-1.x86_64.rpm.sig",
+        "downloadCount": 12,
+        "platform": "other",
+        "arch": "Any",
+        "format": "CHECKSUM",
+        "label": "Checksum / Verification"
+      },
+      {
+        "name": "ACE.Music.app.tar.gz",
+        "size": 13132065,
+        "sizeFormatted": "13 MB",
+        "contentType": "application/x-gtar",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/ACE.Music.app.tar.gz",
+        "downloadCount": 270,
+        "platform": "other",
+        "arch": "Any",
+        "format": "TAR.GZ",
+        "label": "Archive (TAR.GZ)"
+      },
+      {
+        "name": "ACE.Music.app.tar.gz.sig",
+        "size": 428,
+        "sizeFormatted": "428 B",
+        "contentType": "application/pgp-signature",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/ACE.Music.app.tar.gz.sig",
+        "downloadCount": 10,
+        "platform": "other",
+        "arch": "Any",
+        "format": "CHECKSUM",
+        "label": "Checksum / Verification"
+      },
+      {
+        "name": "ACE.Music_0.3.2_aarch64.dmg",
+        "size": 13680705,
+        "sizeFormatted": "13 MB",
+        "contentType": "application/x-apple-diskimage",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/ACE.Music_0.3.2_aarch64.dmg",
+        "downloadCount": 31,
+        "platform": "macos",
+        "arch": "ARM64",
+        "format": "DMG",
+        "label": "macOS ARM64 DMG"
+      },
+      {
+        "name": "ACE.Music_0.3.2_amd64.AppImage",
+        "size": 91929080,
+        "sizeFormatted": "88 MB",
+        "contentType": "application/vnd.appimage",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/ACE.Music_0.3.2_amd64.AppImage",
+        "downloadCount": 42,
+        "platform": "linux",
+        "arch": "x64",
+        "format": "AppImage",
+        "label": "Linux x64 AppImage"
+      },
+      {
+        "name": "ACE.Music_0.3.2_amd64.AppImage.sig",
+        "size": 440,
+        "sizeFormatted": "440 B",
+        "contentType": "application/pgp-signature",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/ACE.Music_0.3.2_amd64.AppImage.sig",
+        "downloadCount": 10,
+        "platform": "other",
+        "arch": "Any",
+        "format": "CHECKSUM",
+        "label": "Checksum / Verification"
+      },
+      {
+        "name": "ACE.Music_0.3.2_amd64.deb",
+        "size": 14444886,
+        "sizeFormatted": "14 MB",
+        "contentType": "application/x-debian-package",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/ACE.Music_0.3.2_amd64.deb",
+        "downloadCount": 30,
+        "platform": "linux",
+        "arch": "x64",
+        "format": "DEB",
+        "label": "Linux x64 DEB"
+      },
+      {
+        "name": "ACE.Music_0.3.2_amd64.deb.sig",
+        "size": 432,
+        "sizeFormatted": "432 B",
+        "contentType": "application/pgp-signature",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/ACE.Music_0.3.2_amd64.deb.sig",
+        "downloadCount": 10,
+        "platform": "other",
+        "arch": "Any",
+        "format": "CHECKSUM",
+        "label": "Checksum / Verification"
+      },
+      {
+        "name": "ACE.Music_0.3.2_x64-setup.exe",
+        "size": 307826320,
+        "sizeFormatted": "294 MB",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/ACE.Music_0.3.2_x64-setup.exe",
+        "downloadCount": 1192,
+        "platform": "windows",
+        "arch": "x64",
+        "format": "EXE",
+        "label": "Windows x64 Installer"
+      },
+      {
+        "name": "ACE.Music_0.3.2_x64-setup.exe.sig",
+        "size": 440,
+        "sizeFormatted": "440 B",
+        "contentType": "application/pgp-signature",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/ACE.Music_0.3.2_x64-setup.exe.sig",
+        "downloadCount": 20,
+        "platform": "other",
+        "arch": "Any",
+        "format": "CHECKSUM",
+        "label": "Checksum / Verification"
+      },
+      {
+        "name": "ACE.Music_0.3.2_x64_en-US.msi",
+        "size": 307276330,
+        "sizeFormatted": "293 MB",
+        "contentType": "application/x-msi",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/ACE.Music_0.3.2_x64_en-US.msi",
+        "downloadCount": 89,
+        "platform": "windows",
+        "arch": "Any",
+        "format": "MSI",
+        "label": "Windows MSI Installer"
+      },
+      {
+        "name": "ACE.Music_0.3.2_x64_en-US.msi.sig",
+        "size": 440,
+        "sizeFormatted": "440 B",
+        "contentType": "application/pgp-signature",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/ACE.Music_0.3.2_x64_en-US.msi.sig",
+        "downloadCount": 8,
+        "platform": "other",
+        "arch": "Any",
+        "format": "CHECKSUM",
+        "label": "Checksum / Verification"
+      },
+      {
+        "name": "acemusic-cpp-linux-arm64-cpu.tar.gz",
+        "size": 8159383,
+        "sizeFormatted": "7.8 MB",
+        "contentType": "application/x-gtar",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/acemusic-cpp-linux-arm64-cpu.tar.gz",
+        "downloadCount": 17,
+        "platform": "linux",
+        "arch": "ARM64",
+        "format": "TAR.GZ",
+        "label": "Linux ARM64 Archive (TAR.GZ)"
+      },
+      {
+        "name": "acemusic-cpp-linux-arm64-cpu.tar.gz.sha256",
+        "size": 102,
+        "sizeFormatted": "102 B",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/acemusic-cpp-linux-arm64-cpu.tar.gz.sha256",
+        "downloadCount": 11,
+        "platform": "other",
+        "arch": "Any",
+        "format": "CHECKSUM",
+        "label": "Checksum / Verification"
+      },
+      {
+        "name": "acemusic-cpp-linux-x64-cpu.tar.gz",
+        "size": 8912553,
+        "sizeFormatted": "8.5 MB",
+        "contentType": "application/x-gtar",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/acemusic-cpp-linux-x64-cpu.tar.gz",
+        "downloadCount": 61,
+        "platform": "linux",
+        "arch": "x64",
+        "format": "TAR.GZ",
+        "label": "Linux x64 Archive (TAR.GZ)"
+      },
+      {
+        "name": "acemusic-cpp-linux-x64-cpu.tar.gz.sha256",
+        "size": 100,
+        "sizeFormatted": "100 B",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/acemusic-cpp-linux-x64-cpu.tar.gz.sha256",
+        "downloadCount": 43,
+        "platform": "other",
+        "arch": "Any",
+        "format": "CHECKSUM",
+        "label": "Checksum / Verification"
+      },
+      {
+        "name": "acemusic-cpp-linux-x64-vulkan.tar.gz",
+        "size": 51050926,
+        "sizeFormatted": "49 MB",
+        "contentType": "application/x-gtar",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/acemusic-cpp-linux-x64-vulkan.tar.gz",
+        "downloadCount": 51,
+        "platform": "linux",
+        "arch": "x64",
+        "format": "TAR.GZ",
+        "label": "Linux x64 Archive (TAR.GZ)"
+      },
+      {
+        "name": "acemusic-cpp-linux-x64-vulkan.tar.gz.sha256",
+        "size": 103,
+        "sizeFormatted": "103 B",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/acemusic-cpp-linux-x64-vulkan.tar.gz.sha256",
+        "downloadCount": 23,
+        "platform": "other",
+        "arch": "Any",
+        "format": "CHECKSUM",
+        "label": "Checksum / Verification"
+      },
+      {
+        "name": "acemusic-cpp-macos-arm64-metal.tar.gz",
+        "size": 10437848,
+        "sizeFormatted": "10 MB",
+        "contentType": "application/x-gtar",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/acemusic-cpp-macos-arm64-metal.tar.gz",
+        "downloadCount": 34,
+        "platform": "macos",
+        "arch": "ARM64",
+        "format": "TAR.GZ",
+        "label": "macOS ARM64 Archive (TAR.GZ)"
+      },
+      {
+        "name": "acemusic-cpp-macos-arm64-metal.tar.gz.sha256",
+        "size": 104,
+        "sizeFormatted": "104 B",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/acemusic-cpp-macos-arm64-metal.tar.gz.sha256",
+        "downloadCount": 9,
+        "platform": "other",
+        "arch": "Any",
+        "format": "CHECKSUM",
+        "label": "Checksum / Verification"
+      },
+      {
+        "name": "acemusic-cpp-windows-x64-cpu.zip",
+        "size": 5525539,
+        "sizeFormatted": "5.3 MB",
+        "contentType": "application/zip",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/acemusic-cpp-windows-x64-cpu.zip",
+        "downloadCount": 74,
+        "platform": "windows",
+        "arch": "x64",
+        "format": "ZIP",
+        "label": "Windows x64 Portable (ZIP)"
+      },
+      {
+        "name": "acemusic-cpp-windows-x64-cpu.zip.sha256",
+        "size": 100,
+        "sizeFormatted": "100 B",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/acemusic-cpp-windows-x64-cpu.zip.sha256",
+        "downloadCount": 41,
+        "platform": "other",
+        "arch": "Any",
+        "format": "CHECKSUM",
+        "label": "Checksum / Verification"
+      },
+      {
+        "name": "acemusic-cpp-windows-x64-vulkan.zip",
+        "size": 47175646,
+        "sizeFormatted": "45 MB",
+        "contentType": "application/zip",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/acemusic-cpp-windows-x64-vulkan.zip",
+        "downloadCount": 175,
+        "platform": "windows",
+        "arch": "x64",
+        "format": "ZIP",
+        "label": "Windows x64 Portable (ZIP)"
+      },
+      {
+        "name": "acemusic-cpp-windows-x64-vulkan.zip.sha256",
+        "size": 103,
+        "sizeFormatted": "103 B",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/acemusic-cpp-windows-x64-vulkan.zip.sha256",
+        "downloadCount": 69,
+        "platform": "other",
+        "arch": "Any",
+        "format": "CHECKSUM",
+        "label": "Checksum / Verification"
+      },
+      {
+        "name": "acemusic-darwin-arm64.tar.gz",
+        "size": 4873688,
+        "sizeFormatted": "4.6 MB",
+        "contentType": "application/x-gtar",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/acemusic-darwin-arm64.tar.gz",
+        "downloadCount": 513,
+        "platform": "windows",
+        "arch": "ARM64",
+        "format": "TAR.GZ",
+        "label": "Windows ARM64 Portable (TAR.GZ)"
+      },
+      {
+        "name": "acemusic-darwin-arm64.tar.gz.sha256",
+        "size": 95,
+        "sizeFormatted": "95 B",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/acemusic-darwin-arm64.tar.gz.sha256",
+        "downloadCount": 421,
+        "platform": "other",
+        "arch": "Any",
+        "format": "CHECKSUM",
+        "label": "Checksum / Verification"
+      },
+      {
+        "name": "acemusic-linux-x86_64.tar.gz",
+        "size": 5186735,
+        "sizeFormatted": "4.9 MB",
+        "contentType": "application/x-gtar",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/acemusic-linux-x86_64.tar.gz",
+        "downloadCount": 800,
+        "platform": "linux",
+        "arch": "x64",
+        "format": "TAR.GZ",
+        "label": "Linux x64 Archive (TAR.GZ)"
+      },
+      {
+        "name": "acemusic-linux-x86_64.tar.gz.sha256",
+        "size": 95,
+        "sizeFormatted": "95 B",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/acemusic-linux-x86_64.tar.gz.sha256",
+        "downloadCount": 666,
+        "platform": "other",
+        "arch": "Any",
+        "format": "CHECKSUM",
+        "label": "Checksum / Verification"
+      },
+      {
+        "name": "acemusic-windows-amd64.zip",
+        "size": 4722327,
+        "sizeFormatted": "4.5 MB",
+        "contentType": "application/zip",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/acemusic-windows-amd64.zip",
+        "downloadCount": 1310,
+        "platform": "windows",
+        "arch": "x64",
+        "format": "ZIP",
+        "label": "Windows x64 Portable (ZIP)"
+      },
+      {
+        "name": "acemusic-windows-amd64.zip.sha256",
+        "size": 94,
+        "sizeFormatted": "94 B",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/acemusic-windows-amd64.zip.sha256",
+        "downloadCount": 892,
+        "platform": "other",
+        "arch": "Any",
+        "format": "CHECKSUM",
+        "label": "Checksum / Verification"
+      },
+      {
+        "name": "audio-cpu-linux-x64-5372ec3635cbc41bdbd3cb15f648e82ce7c4beca84f6603ac8ba92ae5026c6cc.gz",
+        "size": 31216347,
+        "sizeFormatted": "30 MB",
+        "contentType": "application/gzip",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/audio-cpu-linux-x64-5372ec3635cbc41bdbd3cb15f648e82ce7c4beca84f6603ac8ba92ae5026c6cc.gz",
+        "downloadCount": 52,
+        "platform": "other",
+        "arch": "x64",
+        "format": "GZ",
+        "label": "audio-cpu-linux-x64-5372ec3635cbc41bdbd3cb15f648e82ce7c4beca84f6603ac8ba92ae5026c6cc.gz"
+      },
+      {
+        "name": "audio-cpu-windows-x64-20cef242d44bc502c1ab534b8bc3d81667e3df77061bc5f75eb37843b2c8afbc.gz",
+        "size": 20353579,
+        "sizeFormatted": "19 MB",
+        "contentType": "application/gzip",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/audio-cpu-windows-x64-20cef242d44bc502c1ab534b8bc3d81667e3df77061bc5f75eb37843b2c8afbc.gz",
+        "downloadCount": 672,
+        "platform": "other",
+        "arch": "x64",
+        "format": "GZ",
+        "label": "audio-cpu-windows-x64-20cef242d44bc502c1ab534b8bc3d81667e3df77061bc5f75eb37843b2c8afbc.gz"
+      },
+      {
+        "name": "audio-metal-arm64-363048be81cabc3bedb5dec1aefdf38ac76bf2cc8076cf6884dee5eb519958af.gz",
+        "size": 22596193,
+        "sizeFormatted": "22 MB",
+        "contentType": "application/gzip",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/audio-metal-arm64-363048be81cabc3bedb5dec1aefdf38ac76bf2cc8076cf6884dee5eb519958af.gz",
+        "downloadCount": 111,
+        "platform": "other",
+        "arch": "ARM64",
+        "format": "GZ",
+        "label": "audio-metal-arm64-363048be81cabc3bedb5dec1aefdf38ac76bf2cc8076cf6884dee5eb519958af.gz"
+      },
+      {
+        "name": "install.ps1",
+        "size": 10890,
+        "sizeFormatted": "11 KB",
+        "contentType": "application/x-powershell",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/install.ps1",
+        "downloadCount": 955,
+        "platform": "other",
+        "arch": "Any",
+        "format": "PS1",
+        "label": "install.ps1"
+      },
+      {
+        "name": "install.sh",
+        "size": 5906,
+        "sizeFormatted": "5.8 KB",
+        "contentType": "application/x-shellscript",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/install.sh",
+        "downloadCount": 1143,
+        "platform": "other",
+        "arch": "Any",
+        "format": "SH",
+        "label": "install.sh"
+      },
+      {
+        "name": "latest.json",
+        "size": 5639,
+        "sizeFormatted": "5.5 KB",
+        "contentType": "application/json",
+        "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/latest.json",
+        "downloadCount": 7096,
+        "platform": "other",
+        "arch": "Any",
+        "format": "JSON",
+        "label": "latest.json"
+      }
+    ],
+    "lastSyncedAt": "2026-12-19T07:27:58.887Z",
+    "error": null
+  },
+  "openface": {
+    "appId": "openface",
+    "repo": "openface-ai/openface",
+    "tagName": "v0.4.6",
+    "name": "v0.4.6",
+    "publishedAt": "2026-12-16T10:13:37Z",
+    "prerelease": false,
+    "htmlUrl": "https://github.com/openface-ai/openface/releases/tag/v0.4.6",
+    "body": "",
+    "assets": [
+      {
+        "name": "openface-api-darwin-amd64",
+        "size": 11752640,
+        "sizeFormatted": "11 MB",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/openface-ai/openface/releases/download/v0.4.6/openface-api-darwin-amd64",
+        "downloadCount": 3,
+        "platform": "other",
+        "arch": "x64",
+        "format": "OPENFACE-API-DARWIN-AMD64",
+        "label": "openface-api-darwin-amd64"
+      },
+      {
+        "name": "openface-api-darwin-arm64",
+        "size": 10816098,
+        "sizeFormatted": "10 MB",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/openface-ai/openface/releases/download/v0.4.6/openface-api-darwin-arm64",
+        "downloadCount": 3,
+        "platform": "other",
+        "arch": "ARM64",
+        "format": "OPENFACE-API-DARWIN-ARM64",
+        "label": "openface-api-darwin-arm64"
+      },
+      {
+        "name": "openface-api-linux-amd64",
+        "size": 11497632,
+        "sizeFormatted": "11 MB",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/openface-ai/openface/releases/download/v0.4.6/openface-api-linux-amd64",
+        "downloadCount": 6,
+        "platform": "other",
+        "arch": "x64",
+        "format": "OPENFACE-API-LINUX-AMD64",
+        "label": "openface-api-linux-amd64"
+      },
+      {
+        "name": "openface-api-linux-arm64",
+        "size": 10616992,
+        "sizeFormatted": "10 MB",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/openface-ai/openface/releases/download/v0.4.6/openface-api-linux-arm64",
+        "downloadCount": 3,
+        "platform": "other",
+        "arch": "ARM64",
+        "format": "OPENFACE-API-LINUX-ARM64",
+        "label": "openface-api-linux-arm64"
+      },
+      {
+        "name": "openface-api-windows-amd64.exe",
+        "size": 11827200,
+        "sizeFormatted": "11 MB",
+        "contentType": "application/x-msdos-program",
+        "downloadUrl": "https://github.com/openface-ai/openface/releases/download/v0.4.6/openface-api-windows-amd64.exe",
+        "downloadCount": 3,
+        "platform": "windows",
+        "arch": "x64",
+        "format": "EXE",
+        "label": "Windows x64 Installer"
+      },
+      {
+        "name": "openface-api-windows-arm64.exe",
+        "size": 10672128,
+        "sizeFormatted": "10 MB",
+        "contentType": "application/x-msdos-program",
+        "downloadUrl": "https://github.com/openface-ai/openface/releases/download/v0.4.6/openface-api-windows-arm64.exe",
+        "downloadCount": 3,
+        "platform": "windows",
+        "arch": "ARM64",
+        "format": "EXE",
+        "label": "Windows ARM64 Installer"
+      },
+      {
+        "name": "openface-darwin-amd64",
+        "size": 22789088,
+        "sizeFormatted": "22 MB",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/openface-ai/openface/releases/download/v0.4.6/openface-darwin-amd64",
+        "downloadCount": 2,
+        "platform": "other",
+        "arch": "x64",
+        "format": "OPENFACE-DARWIN-AMD64",
+        "label": "openface-darwin-amd64"
+      },
+      {
+        "name": "openface-darwin-arm64",
+        "size": 21038562,
+        "sizeFormatted": "20 MB",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/openface-ai/openface/releases/download/v0.4.6/openface-darwin-arm64",
+        "downloadCount": 18,
+        "platform": "other",
+        "arch": "ARM64",
+        "format": "OPENFACE-DARWIN-ARM64",
+        "label": "openface-darwin-arm64"
+      },
+      {
+        "name": "openface-linux-amd64",
+        "size": 22261920,
+        "sizeFormatted": "21 MB",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/openface-ai/openface/releases/download/v0.4.6/openface-linux-amd64",
+        "downloadCount": 30,
+        "platform": "other",
+        "arch": "x64",
+        "format": "OPENFACE-LINUX-AMD64",
+        "label": "openface-linux-amd64"
+      },
+      {
+        "name": "openface-linux-arm64",
+        "size": 20447392,
+        "sizeFormatted": "20 MB",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/openface-ai/openface/releases/download/v0.4.6/openface-linux-arm64",
+        "downloadCount": 5,
+        "platform": "other",
+        "arch": "ARM64",
+        "format": "OPENFACE-LINUX-ARM64",
+        "label": "openface-linux-arm64"
+      },
+      {
+        "name": "openface-seeder-darwin-amd64",
+        "size": 18641504,
+        "sizeFormatted": "18 MB",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/openface-ai/openface/releases/download/v0.4.6/openface-seeder-darwin-amd64",
+        "downloadCount": 3,
+        "platform": "other",
+        "arch": "x64",
+        "format": "OPENFACE-SEEDER-DARWIN-AMD64",
+        "label": "openface-seeder-darwin-amd64"
+      },
+      {
+        "name": "openface-seeder-darwin-arm64",
+        "size": 17271442,
+        "sizeFormatted": "16 MB",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/openface-ai/openface/releases/download/v0.4.6/openface-seeder-darwin-arm64",
+        "downloadCount": 8,
+        "platform": "other",
+        "arch": "ARM64",
+        "format": "OPENFACE-SEEDER-DARWIN-ARM64",
+        "label": "openface-seeder-darwin-arm64"
+      },
+      {
+        "name": "openface-seeder-linux-amd64",
+        "size": 18157728,
+        "sizeFormatted": "17 MB",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/openface-ai/openface/releases/download/v0.4.6/openface-seeder-linux-amd64",
+        "downloadCount": 14,
+        "platform": "other",
+        "arch": "x64",
+        "format": "OPENFACE-SEEDER-LINUX-AMD64",
+        "label": "openface-seeder-linux-amd64"
+      },
+      {
+        "name": "openface-seeder-linux-arm64",
+        "size": 16777376,
+        "sizeFormatted": "16 MB",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/openface-ai/openface/releases/download/v0.4.6/openface-seeder-linux-arm64",
+        "downloadCount": 4,
+        "platform": "other",
+        "arch": "ARM64",
+        "format": "OPENFACE-SEEDER-LINUX-ARM64",
+        "label": "openface-seeder-linux-arm64"
+      },
+      {
+        "name": "openface-seeder-windows-amd64.exe",
+        "size": 18623488,
+        "sizeFormatted": "18 MB",
+        "contentType": "application/x-msdos-program",
+        "downloadUrl": "https://github.com/openface-ai/openface/releases/download/v0.4.6/openface-seeder-windows-amd64.exe",
+        "downloadCount": 3,
+        "platform": "windows",
+        "arch": "x64",
+        "format": "EXE",
+        "label": "Windows x64 Installer"
+      },
+      {
+        "name": "openface-seeder-windows-arm64.exe",
+        "size": 16887296,
+        "sizeFormatted": "16 MB",
+        "contentType": "application/x-msdos-program",
+        "downloadUrl": "https://github.com/openface-ai/openface/releases/download/v0.4.6/openface-seeder-windows-arm64.exe",
+        "downloadCount": 2,
+        "platform": "windows",
+        "arch": "ARM64",
+        "format": "EXE",
+        "label": "Windows ARM64 Installer"
+      },
+      {
+        "name": "openface-windows-amd64.exe",
+        "size": 22791680,
+        "sizeFormatted": "22 MB",
+        "contentType": "application/x-msdos-program",
+        "downloadUrl": "https://github.com/openface-ai/openface/releases/download/v0.4.6/openface-windows-amd64.exe",
+        "downloadCount": 36,
+        "platform": "windows",
+        "arch": "x64",
+        "format": "EXE",
+        "label": "Windows x64 Installer"
+      },
+      {
+        "name": "openface-windows-arm64.exe",
+        "size": 20645888,
+        "sizeFormatted": "20 MB",
+        "contentType": "application/x-msdos-program",
+        "downloadUrl": "https://github.com/openface-ai/openface/releases/download/v0.4.6/openface-windows-arm64.exe",
+        "downloadCount": 2,
+        "platform": "windows",
+        "arch": "ARM64",
+        "format": "EXE",
+        "label": "Windows ARM64 Installer"
+      },
+      {
+        "name": "openface.json",
+        "size": 2034,
+        "sizeFormatted": "2 KB",
+        "contentType": "application/json",
+        "downloadUrl": "https://github.com/openface-ai/openface/releases/download/v0.4.6/openface.json",
+        "downloadCount": 4,
+        "platform": "other",
+        "arch": "Any",
+        "format": "JSON",
+        "label": "openface.json"
+      },
+      {
+        "name": "OpenFace.OpenFace.installer.yaml",
+        "size": 704,
+        "sizeFormatted": "704 B",
+        "contentType": "text/yaml",
+        "downloadUrl": "https://github.com/openface-ai/openface/releases/download/v0.4.6/OpenFace.OpenFace.installer.yaml",
+        "downloadCount": 2,
+        "platform": "other",
+        "arch": "Any",
+        "format": "YAML",
+        "label": "OpenFace.OpenFace.installer.yaml"
+      },
+      {
+        "name": "OpenFace.OpenFace.locale.en-US.yaml",
+        "size": 704,
+        "sizeFormatted": "704 B",
+        "contentType": "text/yaml",
+        "downloadUrl": "https://github.com/openface-ai/openface/releases/download/v0.4.6/OpenFace.OpenFace.locale.en-US.yaml",
+        "downloadCount": 2,
+        "platform": "other",
+        "arch": "Any",
+        "format": "YAML",
+        "label": "OpenFace.OpenFace.locale.en-US.yaml"
+      },
+      {
+        "name": "OpenFace.OpenFace.yaml",
+        "size": 216,
+        "sizeFormatted": "216 B",
+        "contentType": "text/yaml",
+        "downloadUrl": "https://github.com/openface-ai/openface/releases/download/v0.4.6/OpenFace.OpenFace.yaml",
+        "downloadCount": 2,
+        "platform": "other",
+        "arch": "Any",
+        "format": "YAML",
+        "label": "OpenFace.OpenFace.yaml"
+      },
+      {
+        "name": "openface.rb",
+        "size": 2485,
+        "sizeFormatted": "2.4 KB",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/openface-ai/openface/releases/download/v0.4.6/openface.rb",
+        "downloadCount": 4,
+        "platform": "other",
+        "arch": "Any",
+        "format": "RB",
+        "label": "openface.rb"
+      },
+      {
+        "name": "openface_ai-0.4.6-py3-none-macosx_12_0_arm64.whl",
+        "size": 8395821,
+        "sizeFormatted": "8 MB",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/openface-ai/openface/releases/download/v0.4.6/openface_ai-0.4.6-py3-none-macosx_12_0_arm64.whl",
+        "downloadCount": 2,
+        "platform": "other",
+        "arch": "ARM64",
+        "format": "WHL",
+        "label": "openface_ai-0.4.6-py3-none-macosx_12_0_arm64.whl"
+      },
+      {
+        "name": "openface_ai-0.4.6-py3-none-macosx_12_0_x86_64.whl",
+        "size": 9080130,
+        "sizeFormatted": "8.7 MB",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/openface-ai/openface/releases/download/v0.4.6/openface_ai-0.4.6-py3-none-macosx_12_0_x86_64.whl",
+        "downloadCount": 2,
+        "platform": "other",
+        "arch": "x64",
+        "format": "WHL",
+        "label": "openface_ai-0.4.6-py3-none-macosx_12_0_x86_64.whl"
+      },
+      {
+        "name": "openface_ai-0.4.6-py3-none-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+        "size": 8083190,
+        "sizeFormatted": "7.7 MB",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/openface-ai/openface/releases/download/v0.4.6/openface_ai-0.4.6-py3-none-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+        "downloadCount": 2,
+        "platform": "other",
+        "arch": "ARM64",
+        "format": "WHL",
+        "label": "openface_ai-0.4.6-py3-none-manylinux_2_17_aarch64.manylinux2014_aarch64.whl"
+      },
+      {
+        "name": "openface_ai-0.4.6-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+        "size": 8925901,
+        "sizeFormatted": "8.5 MB",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/openface-ai/openface/releases/download/v0.4.6/openface_ai-0.4.6-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+        "downloadCount": 2,
+        "platform": "other",
+        "arch": "x64",
+        "format": "WHL",
+        "label": "openface_ai-0.4.6-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
+      },
+      {
+        "name": "openface_ai-0.4.6-py3-none-musllinux_1_1_aarch64.whl",
+        "size": 8083181,
+        "sizeFormatted": "7.7 MB",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/openface-ai/openface/releases/download/v0.4.6/openface_ai-0.4.6-py3-none-musllinux_1_1_aarch64.whl",
+        "downloadCount": 2,
+        "platform": "other",
+        "arch": "ARM64",
+        "format": "WHL",
+        "label": "openface_ai-0.4.6-py3-none-musllinux_1_1_aarch64.whl"
+      },
+      {
+        "name": "openface_ai-0.4.6-py3-none-musllinux_1_1_x86_64.whl",
+        "size": 8925893,
+        "sizeFormatted": "8.5 MB",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/openface-ai/openface/releases/download/v0.4.6/openface_ai-0.4.6-py3-none-musllinux_1_1_x86_64.whl",
+        "downloadCount": 2,
+        "platform": "other",
+        "arch": "x64",
+        "format": "WHL",
+        "label": "openface_ai-0.4.6-py3-none-musllinux_1_1_x86_64.whl"
+      },
+      {
+        "name": "openface_ai-0.4.6-py3-none-win_amd64.whl",
+        "size": 9090780,
+        "sizeFormatted": "8.7 MB",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/openface-ai/openface/releases/download/v0.4.6/openface_ai-0.4.6-py3-none-win_amd64.whl",
+        "downloadCount": 2,
+        "platform": "other",
+        "arch": "x64",
+        "format": "WHL",
+        "label": "openface_ai-0.4.6-py3-none-win_amd64.whl"
+      },
+      {
+        "name": "openface_ai-0.4.6-py3-none-win_arm64.whl",
+        "size": 8149912,
+        "sizeFormatted": "7.8 MB",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/openface-ai/openface/releases/download/v0.4.6/openface_ai-0.4.6-py3-none-win_arm64.whl",
+        "downloadCount": 2,
+        "platform": "other",
+        "arch": "ARM64",
+        "format": "WHL",
+        "label": "openface_ai-0.4.6-py3-none-win_arm64.whl"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 3086,
+        "sizeFormatted": "3 KB",
+        "contentType": "text/plain",
+        "downloadUrl": "https://github.com/openface-ai/openface/releases/download/v0.4.6/SHA256SUMS.txt",
+        "downloadCount": 56,
+        "platform": "other",
+        "arch": "Any",
+        "format": "CHECKSUM",
+        "label": "Checksum / Verification"
+      },
+      {
+        "name": "SHA256SUMS.txt.sig",
+        "size": 129,
+        "sizeFormatted": "129 B",
+        "contentType": "application/pgp-signature",
+        "downloadUrl": "https://github.com/openface-ai/openface/releases/download/v0.4.6/SHA256SUMS.txt.sig",
+        "downloadCount": 32,
+        "platform": "other",
+        "arch": "Any",
+        "format": "CHECKSUM",
+        "label": "Checksum / Verification"
+      }
+    ],
+    "lastSyncedAt": "2026-12-19T07:28:22.160Z",
     "error": null
   }
 }
