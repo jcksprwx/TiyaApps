@@ -1,0 +1,82 @@
+{
+  "id": "tiyamusic",
+  "slug": "tiyamusic",
+  "name": "TiyaMusic",
+  "tagline": "YouTube Music desktop client built in Rust with Sing Mode and live Audio Pipeline.",
+  "description": "A feature-rich open-source YouTube Music client written in Rust featuring Sing Mode vocal reduction, custom audio sources, multi-format downloads, a live Audio Pipeline inspector, and audio-reactive visuals.",
+  "longDescription": "TiyaMusic is a GPL-3.0 open-source music client built on Rust with installers and portable builds for Windows, Linux, and macOS. Release v1.3.4 brings Sing Mode (real-time vocal reduction / karaoke with adjustable vocal level), Custom Audio Sources, Multi-Format Downloads, a live Audio Pipeline inspector, audio-reactive visuals, and lyrics/UI refinements.",
+  "repository": {
+    "owner": "jcksprwx",
+    "name": "TiyaMusic",
+    "url": "https://github.com/jcksprwx/TiyaMusic"
+  },
+  "website": "",
+  "logo": "/assets/logos/tiyamusic.svg",
+  "screenshots": [],
+  "category": "audio-music",
+  "platforms": [
+    "windows",
+    "linux",
+    "macos"
+  ],
+  "license": "GPL-3.0",
+  "licenseUrl": "https://github.com/jcksprwx/TiyaMusic/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "Rust",
+    "Kotlin",
+    "TypeScript"
+  ],
+  "features": [
+    "Sing Mode real-time vocal reduction / karaoke",
+    "Custom audio sources support",
+    "Multi-format music downloads",
+    "Live Audio Pipeline inspector",
+    "Audio-reactive visuals and lyrics improvements"
+  ],
+  "tags": [
+    "music",
+    "youtube-music",
+    "rust",
+    "audio",
+    "lyrics",
+    "karaoke"
+  ],
+  "systemRequirements": [
+    "Windows x64 or ARM64 (installer, standalone EXE, or portable ZIP)",
+    "Linux x86_64 or ARM64 (AppImage, DEB, or tar.gz)",
+    "macOS Apple Silicon or Intel (DMG or portable ZIP)"
+  ],
+  "installationNotes": "Verify downloads against SHA256SUMS.txt in the official GitHub release.",
+  "featured": true,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false,
+    "assetOverrides": [
+      {
+        "match": "TiyaMusic-portable-1.3.4-arm64.zip",
+        "platform": "windows",
+        "arch": "ARM64",
+        "format": "ZIP",
+        "label": "Windows ARM64 Portable"
+      },
+      {
+        "match": "TiyaMusic-portable-1.3.4.zip",
+        "platform": "windows",
+        "arch": "x64",
+        "format": "ZIP",
+        "label": "Windows x64 Portable"
+      },
+      {
+        "match": "TiyaMusic.exe",
+        "platform": "windows",
+        "arch": "x64",
+        "format": "EXE",
+        "label": "Windows x64 Standalone EXE"
+      }
+    ]
+  }
+}

@@ -15,6 +15,7 @@ const LANGUAGE_COLORS: Record<string, string> = {
   Shell: '#89e051',
   Assembly: '#6e4c13',
   'Vim Script': '#199f4b',
+  Slint: '#2379f4',
 };
 
 interface LanguageBadgeProps {

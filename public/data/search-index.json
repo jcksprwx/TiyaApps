@@ -677,6 +677,152 @@
     "featured": false
   },
   {
+    "id": "tiya-download-manager",
+    "slug": "tiya-download-manager",
+    "name": "Tiya Download Manager",
+    "tagline": "Fast, open-source Rust download manager with torrents, Link Grabber, and auto-updater.",
+    "description": "An open-source cross-platform download manager built in Rust featuring Download Statistics, Mini mode, Link Grabber, streamed video preview, torrent support, and Stable/Beta update channels.",
+    "category": "internet-browsers",
+    "categoryName": "Internet & Browsers",
+    "platforms": [
+      "windows",
+      "linux",
+      "macos"
+    ],
+    "license": "GPL-3.0",
+    "distributionType": "open-source",
+    "features": [
+      "Download Statistics window and compact Mini mode",
+      "Upgraded Link Grabber and streamed video preview",
+      "Integrated BitTorrent download support",
+      "Recycle Bin / Trash deletion support",
+      "Stable/Beta update channels and automatic updater"
+    ],
+    "tags": [
+      "download-manager",
+      "rust",
+      "torrent",
+      "link-grabber",
+      "cross-platform",
+      "portable"
+    ],
+    "owner": "jcksprwx",
+    "logo": "/assets/logos/tiya-download-manager.svg",
+    "stars": 0,
+    "version": "v1.2.0",
+    "publishedAt": "2026-12-18T10:53:02Z",
+    "featured": true
+  },
+  {
+    "id": "tiyamusic",
+    "slug": "tiyamusic",
+    "name": "TiyaMusic",
+    "tagline": "YouTube Music desktop client built in Rust with Sing Mode and live Audio Pipeline.",
+    "description": "A feature-rich open-source YouTube Music client written in Rust featuring Sing Mode vocal reduction, custom audio sources, multi-format downloads, a live Audio Pipeline inspector, and audio-reactive visuals.",
+    "category": "audio-music",
+    "categoryName": "Audio & Music",
+    "platforms": [
+      "windows",
+      "linux",
+      "macos"
+    ],
+    "license": "GPL-3.0",
+    "distributionType": "open-source",
+    "features": [
+      "Sing Mode real-time vocal reduction / karaoke",
+      "Custom audio sources support",
+      "Multi-format music downloads",
+      "Live Audio Pipeline inspector",
+      "Audio-reactive visuals and lyrics improvements"
+    ],
+    "tags": [
+      "music",
+      "youtube-music",
+      "rust",
+      "audio",
+      "lyrics",
+      "karaoke"
+    ],
+    "owner": "jcksprwx",
+    "logo": "/assets/logos/tiyamusic.svg",
+    "stars": 0,
+    "version": "v1.3.4",
+    "publishedAt": "2026-12-18T10:52:16Z",
+    "featured": true
+  },
+  {
+    "id": "tiyaphotos",
+    "slug": "tiyaphotos",
+    "name": "Tiya Photos",
+    "tagline": "Blazing-fast Rust photo viewer with instant startup and native WIC thumbnails.",
+    "description": "A fast, low-resource Windows photo viewer built in Rust featuring a zero-starvation startup pipeline, frosted-blur backdrop capture, and hardware/SIMD WIC thumbnail decoding.",
+    "category": "photography-graphics",
+    "categoryName": "Photography & Graphics",
+    "platforms": [
+      "windows"
+    ],
+    "license": "Custom",
+    "distributionType": "source-available",
+    "features": [
+      "Zero-starvation instant photo startup pipeline",
+      "Off-thread folder sibling discovery",
+      "Frosted-blur ambient backdrop capture",
+      "Hardware/SIMD native WIC thumbnails",
+      "Windows x64 and ARM64 setup installers"
+    ],
+    "tags": [
+      "photos",
+      "image-viewer",
+      "rust",
+      "windows",
+      "fast",
+      "gallery"
+    ],
+    "owner": "jcksprwx",
+    "logo": "/assets/logos/tiyaphotos.svg",
+    "stars": 0,
+    "version": "v0.1.5",
+    "publishedAt": "2026-12-09T06:07:50Z",
+    "featured": false
+  },
+  {
+    "id": "tiyatube",
+    "slug": "tiyatube",
+    "name": "TiyaTube",
+    "tagline": "Rust-based YouTube desktop client with a live libmpv Video Pipeline Inspector.",
+    "description": "An open-source, MIT-licensed YouTube desktop client written in Rust featuring a 4-stage live Video Pipeline Inspector powered by libmpv and native builds for Windows, Linux, and macOS.",
+    "category": "video-media",
+    "categoryName": "Video & Media",
+    "platforms": [
+      "windows",
+      "linux",
+      "macos"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "Native Rust YouTube client with libmpv playback",
+      "Live 4-stage Video Pipeline Inspector",
+      "Real-time codec, resolution, and FPS telemetry",
+      "Cross-platform Windows, Linux, and macOS releases",
+      "MIT-licensed open-source codebase"
+    ],
+    "tags": [
+      "youtube",
+      "video",
+      "rust",
+      "mpv",
+      "streaming",
+      "client"
+    ],
+    "owner": "jcksprwx",
+    "logo": "/assets/logos/tiyatube.svg",
+    "stars": 0,
+    "version": "v1.0.6",
+    "publishedAt": "2026-12-18T10:34:48Z",
+    "featured": true
+  },
+  {
     "id": "vlc",
     "slug": "vlc",
     "name": "VLC Media Player",

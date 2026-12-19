@@ -1,0 +1,59 @@
+{
+  "id": "tiyatube",
+  "slug": "tiyatube",
+  "name": "TiyaTube",
+  "tagline": "Rust-based YouTube desktop client with a live libmpv Video Pipeline Inspector.",
+  "description": "An open-source, MIT-licensed YouTube desktop client written in Rust featuring a 4-stage live Video Pipeline Inspector powered by libmpv and native builds for Windows, Linux, and macOS.",
+  "longDescription": "TiyaTube is a lightweight YouTube client built on Rust with a Slint UI and libmpv playback engine. The v1.0.6 release adds a live Video Pipeline Inspector modal showing Source Info, Decoder, Processing & DSP, and Output metrics updated every second, with ready-to-run packages across Windows, Linux, and macOS.",
+  "repository": {
+    "owner": "jcksprwx",
+    "name": "TiyaTube",
+    "url": "https://github.com/jcksprwx/TiyaTube"
+  },
+  "website": "",
+  "logo": "/assets/logos/tiyatube.svg",
+  "screenshots": [],
+  "category": "video-media",
+  "platforms": [
+    "windows",
+    "linux",
+    "macos"
+  ],
+  "license": "MIT",
+  "licenseUrl": "https://github.com/jcksprwx/TiyaTube/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "Rust",
+    "Slint",
+    "Java"
+  ],
+  "features": [
+    "Native Rust YouTube client with libmpv playback",
+    "Live 4-stage Video Pipeline Inspector",
+    "Real-time codec, resolution, and FPS telemetry",
+    "Cross-platform Windows, Linux, and macOS releases",
+    "MIT-licensed open-source codebase"
+  ],
+  "tags": [
+    "youtube",
+    "video",
+    "rust",
+    "mpv",
+    "streaming",
+    "client"
+  ],
+  "systemRequirements": [
+    "Windows x64 or ARM64 (installer or portable ZIP)",
+    "Linux x86_64 or ARM64 (AppImage, DEB, RPM, or tar.gz)",
+    "macOS ARM64 (DMG)"
+  ],
+  "installationNotes": "Verify downloads against SHA256SUMS.txt in the official GitHub release.",
+  "featured": true,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  }
+}

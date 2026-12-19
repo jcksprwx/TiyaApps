@@ -1,0 +1,103 @@
+{
+  "id": "tiya-download-manager",
+  "slug": "tiya-download-manager",
+  "name": "Tiya Download Manager",
+  "tagline": "Fast, open-source Rust download manager with torrents, Link Grabber, and auto-updater.",
+  "description": "An open-source cross-platform download manager built in Rust featuring Download Statistics, Mini mode, Link Grabber, streamed video preview, torrent support, and Stable/Beta update channels.",
+  "longDescription": "Tiya Download Manager (TDM) is an open-source, GPL-3.0 licensed download manager written in Rust with installers for Windows, Linux, and experimental macOS builds. The v1.2.0 stable release introduces a Download Statistics window, compact Mini mode, Recycle Bin / Trash deletion, Streamed Video Preview, upgraded Link Grabber, torrent improvements, and an automatic updater supporting Stable and Beta channels.",
+  "repository": {
+    "owner": "jcksprwx",
+    "name": "Tiya-Download-Manager",
+    "url": "https://github.com/jcksprwx/Tiya-Download-Manager"
+  },
+  "website": "",
+  "logo": "/assets/logos/tiya-download-manager.svg",
+  "screenshots": [],
+  "category": "internet-browsers",
+  "platforms": [
+    "windows",
+    "linux",
+    "macos"
+  ],
+  "license": "GPL-3.0",
+  "licenseUrl": "https://github.com/jcksprwx/Tiya-Download-Manager/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "Rust",
+    "JavaScript",
+    "Python"
+  ],
+  "features": [
+    "Download Statistics window and compact Mini mode",
+    "Upgraded Link Grabber and streamed video preview",
+    "Integrated BitTorrent download support",
+    "Recycle Bin / Trash deletion support",
+    "Stable/Beta update channels and automatic updater"
+  ],
+  "tags": [
+    "download-manager",
+    "rust",
+    "torrent",
+    "link-grabber",
+    "cross-platform",
+    "portable"
+  ],
+  "systemRequirements": [
+    "Windows x64 or ARM64 (installer or portable ZIP)",
+    "Linux x86_64 or ARM64 (AppImage, DEB, RPM, or tar.gz)",
+    "macOS x86_64 or ARM64 (experimental DMG builds)"
+  ],
+  "installationNotes": "Verify checksums against SHA256SUMS.txt included in the official GitHub release. macOS DMG builds are marked experimental upstream.",
+  "featured": true,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false,
+    "assetOverrides": [
+      {
+        "match": "-setup-arm64.exe",
+        "platform": "windows",
+        "arch": "ARM64",
+        "format": "EXE",
+        "label": "Windows ARM64 Installer"
+      },
+      {
+        "match": "-setup.exe",
+        "platform": "windows",
+        "arch": "x64",
+        "format": "EXE",
+        "label": "Windows x64 Installer"
+      },
+      {
+        "match": "-portable-arm64.zip",
+        "platform": "windows",
+        "arch": "ARM64",
+        "format": "ZIP",
+        "label": "Windows ARM64 Portable"
+      },
+      {
+        "match": "-portable.zip",
+        "platform": "windows",
+        "arch": "x64",
+        "format": "ZIP",
+        "label": "Windows x64 Portable"
+      },
+      {
+        "match": "-arm64.zip",
+        "platform": "windows",
+        "arch": "ARM64",
+        "format": "ZIP",
+        "label": "Windows ARM64 Archive"
+      },
+      {
+        "match": "-x64.zip",
+        "platform": "windows",
+        "arch": "x64",
+        "format": "ZIP",
+        "label": "Windows x64 Archive"
+      }
+    ]
+  }
+}

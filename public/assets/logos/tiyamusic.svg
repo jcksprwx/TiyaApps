@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" fill="none">
+  <defs>
+    <linearGradient id="g-tiyamusic" x1="0" y1="0" x2="96" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ec4899"/>
+      <stop offset="55%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="88" height="88" rx="22" fill="url(#g-tiyamusic)"/>
+  <rect x="8" y="8" width="80" height="80" rx="18" stroke="rgba(255,255,255,0.24)" stroke-width="2"/>
+  <path d="M58 26v30.5a9.5 9.5 0 1 1-6-8.8V33l-16 4v25.5a9.5 9.5 0 1 1-6-8.8V32.5a4 4 0 0 1 3-3.9l20-5A4 4 0 0 1 58 26Z" fill="#ffffff"/>
+</svg>
