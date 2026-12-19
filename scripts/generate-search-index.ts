@@ -17,6 +17,7 @@ const apps = getAllApps().map((app) => ({
   license: app.license,
   distributionType: app.distributionType,
   features: app.features,
+  languages: app.languages,
   tags: app.tags,
   owner: app.repository.owner,
   logo: app.logo,

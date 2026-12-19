@@ -21,6 +21,11 @@
       "Self-extracting archive support",
       "Lightweight command-line and desktop tools"
     ],
+    "languages": [
+      "C",
+      "C++",
+      "Assembly"
+    ],
     "tags": [
       "archive",
       "zip",
@@ -57,6 +62,9 @@
       "Runs locally starting at 8 GB VRAM (NVIDIA/AMD/Apple Silicon/CPU)",
       "Apache-2.0 source code with Hugging Face weights"
     ],
+    "languages": [
+      "Python"
+    ],
     "tags": [
       "ai",
       "music-generation",
@@ -90,6 +98,9 @@
     "features": [
       "Accelerates Antigravity and AI coding workflows",
       "Lightweight MIT-licensed developer tool"
+    ],
+    "languages": [
+      "TypeScript"
     ],
     "tags": [
       "antigravity",
@@ -127,6 +138,9 @@
       "Install & manage via Craft Launcher",
       "Apache-2.0 open-source license"
     ],
+    "languages": [
+      "Rust"
+    ],
     "tags": [
       "artcraft",
       "rust",
@@ -160,6 +174,10 @@
       "Supports audio, images, LaTeX, and rich cards",
       "Dark mode, gestures, and study statistics",
       "Official APK downloads on GitHub"
+    ],
+    "languages": [
+      "Kotlin",
+      "Java"
     ],
     "tags": [
       "flashcards",
@@ -195,6 +213,9 @@
       "Strongly typed Anthropic Claude API client",
       "Apache-2.0 open-source license"
     ],
+    "languages": [
+      "Rust"
+    ],
     "tags": [
       "rust",
       "sdk",
@@ -229,6 +250,10 @@
       "MIT-licensed open-source utility",
       "Focused on Android APK workflows"
     ],
+    "languages": [
+      "Kotlin",
+      "Java"
+    ],
     "tags": [
       "android",
       "apk",
@@ -259,6 +284,9 @@
       "Fast modern Windows task manager",
       "Rich real-time system metrics and telemetry",
       "AGPL-3.0 open-source license"
+    ],
+    "languages": [
+      "Rust"
     ],
     "tags": [
       "windows",
@@ -296,6 +324,9 @@
       "Install & manage via Craft Launcher",
       "Apache-2.0 open-source license"
     ],
+    "languages": [
+      "Rust"
+    ],
     "tags": [
       "artcraft",
       "rust",
@@ -329,6 +360,10 @@
       "Modern Kotlin and Jetpack Compose UI",
       "Built-in notes, lists, photos, and voice memos",
       "Document scanning support on Android"
+    ],
+    "languages": [
+      "Rust",
+      "Kotlin"
     ],
     "tags": [
       "android",
@@ -367,6 +402,10 @@
       "Spectrogram view for frequency analysis",
       "VST3, LV2, and Nyquist plugin support"
     ],
+    "languages": [
+      "C++",
+      "C"
+    ],
     "tags": [
       "audio",
       "editor",
@@ -403,6 +442,11 @@
       "Runs locally with zero cloud dependency",
       "AGPL-3.0 open-source license"
     ],
+    "languages": [
+      "JavaScript",
+      "C#",
+      "Python"
+    ],
     "tags": [
       "gaming",
       "clone-hero",
@@ -438,6 +482,9 @@
       "Covers LLMs, agents, vision, and audio tools",
       "Run entirely on your own hardware"
     ],
+    "languages": [
+      "Markdown"
+    ],
     "tags": [
       "awesome-list",
       "ai",
@@ -472,6 +519,9 @@
       "Minimal clutter-free output",
       "MIT-licensed open-source tool"
     ],
+    "languages": [
+      "Go"
+    ],
     "tags": [
       "speedtest",
       "network",
@@ -505,6 +555,9 @@
       "Built with TypeScript",
       "Licensed under AGPL-3.0",
       "Open-source repository on GitHub"
+    ],
+    "languages": [
+      "TypeScript"
     ],
     "tags": [
       "audiobook-player",
@@ -545,6 +598,11 @@
       "Cross-platform: Windows, macOS, Linux, and Android",
       "Official signed release binaries on GitHub"
     ],
+    "languages": [
+      "C++",
+      "TypeScript",
+      "Rust"
+    ],
     "tags": [
       "browser",
       "privacy",
@@ -582,6 +640,9 @@
       "Install & manage via Craft Launcher",
       "Apache-2.0 open-source license"
     ],
+    "languages": [
+      "Rust"
+    ],
     "tags": [
       "artcraft",
       "rust",
@@ -617,6 +678,10 @@
       "Reads codebases, edits files, and runs commands",
       "Supports macOS, Linux, and Windows",
       "Apache-2.0 open-source license"
+    ],
+    "languages": [
+      "Rust",
+      "TypeScript"
     ],
     "tags": [
       "ai",
@@ -655,6 +720,9 @@
       "Install & manage via Craft Launcher",
       "Apache-2.0 open-source license"
     ],
+    "languages": [
+      "Rust"
+    ],
     "tags": [
       "artcraft",
       "rust",
@@ -690,6 +758,9 @@
       "Cross-platform desktop (Windows, macOS, Linux)",
       "Install & manage via Craft Launcher",
       "Apache-2.0 open-source license"
+    ],
+    "languages": [
+      "Rust"
     ],
     "tags": [
       "artcraft",
@@ -727,6 +798,9 @@
       "Install & manage via Craft Launcher",
       "Apache-2.0 open-source license"
     ],
+    "languages": [
+      "Rust"
+    ],
     "tags": [
       "artcraft",
       "rust",
@@ -759,6 +833,9 @@
       "High-accuracy neural OCR from DeepSeek AI",
       "Document and scanned image text extraction",
       "Open-source inference scripts and documentation"
+    ],
+    "languages": [
+      "Python"
     ],
     "tags": [
       "ocr",
@@ -796,6 +873,9 @@
       "Install & manage via Craft Launcher",
       "Apache-2.0 open-source license"
     ],
+    "languages": [
+      "Rust"
+    ],
     "tags": [
       "artcraft",
       "rust",
@@ -828,6 +908,9 @@
     "features": [
       "Open-source desktop utility",
       "Source code and releases on GitHub"
+    ],
+    "languages": [
+      "TypeScript"
     ],
     "tags": [
       "desktop",
@@ -862,6 +945,12 @@
       "100% on-device using Google DeepMind EmbeddingGemma 2",
       "Cross-platform for macOS, Windows, and Linux",
       "MIT-licensed local-first architecture"
+    ],
+    "languages": [
+      "Swift",
+      "Rust",
+      "JavaScript",
+      "Python"
     ],
     "tags": [
       "file-search",
@@ -900,6 +989,10 @@
       "Zero telemetry or mandatory cloud storage",
       "Cross-platform desktop installers"
     ],
+    "languages": [
+      "JavaScript",
+      "TypeScript"
+    ],
     "tags": [
       "diagrams",
       "flowchart",
@@ -936,6 +1029,9 @@
       "Install & manage via Craft Launcher",
       "Apache-2.0 open-source license"
     ],
+    "languages": [
+      "Rust"
+    ],
     "tags": [
       "artcraft",
       "rust",
@@ -969,6 +1065,10 @@
       "Automated explainer video workflows",
       "Multilingual documentation (EN, ZH, JA, KO)",
       "MIT-licensed open-source project"
+    ],
+    "languages": [
+      "TypeScript",
+      "Python"
     ],
     "tags": [
       "video",
@@ -1006,6 +1106,9 @@
       "Install & manage via Craft Launcher",
       "Apache-2.0 open-source license"
     ],
+    "languages": [
+      "Rust"
+    ],
     "tags": [
       "artcraft",
       "rust",
@@ -1040,6 +1143,9 @@
       "Part of the ArtCraft open-source creative suite",
       "Cross-platform desktop support"
     ],
+    "languages": [
+      "Rust"
+    ],
     "tags": [
       "video-editor",
       "rust",
@@ -1073,6 +1179,9 @@
       "Significant quality gains at 64–128 kbit/s CBR",
       "Standard MP3 output playable on every device",
       "Provides libmp3lame.dylib source used by Forecast"
+    ],
+    "languages": [
+      "C"
     ],
     "tags": [
       "audio",
@@ -1109,6 +1218,10 @@
       "Fast, lightweight CCleaner alternative",
       "MIT-licensed open-source codebase"
     ],
+    "languages": [
+      "C#",
+      "PowerShell"
+    ],
     "tags": [
       "cleaner",
       "windows",
@@ -1142,6 +1255,10 @@
       "Built with native WinUI 3, WinRT, and Win2D",
       "Modern replacement for Picasa Photo Viewer",
       "Smooth hardware-accelerated animations"
+    ],
+    "languages": [
+      "C#",
+      "C++"
     ],
     "tags": [
       "photos",
@@ -1178,6 +1295,9 @@
       "Install, update, and roll back via FormPortal",
       "Apache-2.0 open-source license"
     ],
+    "languages": [
+      "Go"
+    ],
     "tags": [
       "formai",
       "open-source",
@@ -1212,6 +1332,9 @@
       "No cloud round-trips or mandatory accounts",
       "Install, update, and roll back via FormPortal",
       "Apache-2.0 open-source license"
+    ],
+    "languages": [
+      "TypeScript"
     ],
     "tags": [
       "formai",
@@ -1248,6 +1371,9 @@
       "Install, update, and roll back via FormPortal",
       "Apache-2.0 open-source license"
     ],
+    "languages": [
+      "Python"
+    ],
     "tags": [
       "formai",
       "open-source",
@@ -1282,6 +1408,9 @@
       "No cloud round-trips or mandatory accounts",
       "Install, update, and roll back via FormPortal",
       "Apache-2.0 open-source license"
+    ],
+    "languages": [
+      "Rust"
     ],
     "tags": [
       "formai",
@@ -1318,6 +1447,9 @@
       "Install, update, and roll back via FormPortal",
       "Apache-2.0 open-source license"
     ],
+    "languages": [
+      "Python"
+    ],
     "tags": [
       "formai",
       "open-source",
@@ -1352,6 +1484,9 @@
       "No cloud round-trips or mandatory accounts",
       "Install, update, and roll back via FormPortal",
       "Apache-2.0 open-source license"
+    ],
+    "languages": [
+      "TypeScript"
     ],
     "tags": [
       "formai",
@@ -1388,6 +1523,9 @@
       "Install, update, and roll back via FormPortal",
       "Apache-2.0 open-source license"
     ],
+    "languages": [
+      "TypeScript"
+    ],
     "tags": [
       "formai",
       "open-source",
@@ -1422,6 +1560,9 @@
       "No cloud round-trips or mandatory accounts",
       "Install, update, and roll back via FormPortal",
       "GPL-3.0 open-source license"
+    ],
+    "languages": [
+      "Rust"
     ],
     "tags": [
       "formai",
@@ -1458,6 +1599,9 @@
       "Install, update, and roll back via FormPortal",
       "Apache-2.0 open-source license"
     ],
+    "languages": [
+      "TypeScript"
+    ],
     "tags": [
       "formai",
       "open-source",
@@ -1492,6 +1636,9 @@
       "No cloud round-trips or mandatory accounts",
       "Install, update, and roll back via FormPortal",
       "Apache-2.0 open-source license"
+    ],
+    "languages": [
+      "Rust"
     ],
     "tags": [
       "formai",
@@ -1528,6 +1675,9 @@
       "Install, update, and roll back via FormPortal",
       "Apache-2.0 open-source license"
     ],
+    "languages": [
+      "TypeScript"
+    ],
     "tags": [
       "formai",
       "open-source",
@@ -1563,6 +1713,9 @@
       "Install, update, and roll back via FormPortal",
       "Apache-2.0 open-source license"
     ],
+    "languages": [
+      "C"
+    ],
     "tags": [
       "formai",
       "open-source",
@@ -1596,6 +1749,9 @@
       "MIT-licensed open-source application",
       "Active development on GitHub"
     ],
+    "languages": [
+      "TypeScript"
+    ],
     "tags": [
       "open-source",
       "utility",
@@ -1626,6 +1782,9 @@
       "Lightweight native Rust architecture",
       "MIT-licensed open-source codebase",
       "Focused on speed and responsiveness"
+    ],
+    "languages": [
+      "Rust"
     ],
     "tags": [
       "file-manager",
@@ -1664,6 +1823,10 @@
       "Export to desktop, mobile, and web",
       "Lightweight standalone binary with fast launch"
     ],
+    "languages": [
+      "C++",
+      "C#"
+    ],
     "tags": [
       "gamedev",
       "engine",
@@ -1698,6 +1861,12 @@
       "Extensible via Model Context Protocol (MCP)",
       "Works with any LLM provider",
       "Fast native Rust desktop and CLI builds"
+    ],
+    "languages": [
+      "Rust",
+      "TypeScript",
+      "Python",
+      "JavaScript"
     ],
     "tags": [
       "ai-agents",
@@ -1735,6 +1904,9 @@
       "Install & manage via Craft Launcher",
       "Apache-2.0 open-source license"
     ],
+    "languages": [
+      "Rust"
+    ],
     "tags": [
       "artcraft",
       "rust",
@@ -1771,6 +1943,11 @@
       "Chapter markers and subtitle pass-through",
       "Hardware encoding acceleration"
     ],
+    "languages": [
+      "C",
+      "C#",
+      "Objective-C"
+    ],
     "tags": [
       "video",
       "transcoder",
@@ -1803,6 +1980,9 @@
     "features": [
       "MIT-licensed open-source repository",
       "Clean modular developer project"
+    ],
+    "languages": [
+      "Rust"
     ],
     "tags": [
       "developer",
@@ -1837,6 +2017,9 @@
       "Built-in LSP client and diagnostics",
       "Tree-sitter syntax highlighting and text objects",
       "Zero-config terminal editor in pure Rust"
+    ],
+    "languages": [
+      "Rust"
     ],
     "tags": [
       "editor",
@@ -1873,6 +2056,9 @@
       "Automated workflows for authorized security research",
       "MIT-licensed open-source framework"
     ],
+    "languages": [
+      "Python"
+    ],
     "tags": [
       "security",
       "ai",
@@ -1906,6 +2092,9 @@
       "Per-game and per-program mouse button profiles",
       "Cross-platform: Linux, Windows, and macOS",
       "GPL-3.0 open-source utility"
+    ],
+    "languages": [
+      "Rust"
     ],
     "tags": [
       "mouse",
@@ -1941,6 +2130,9 @@
       "Built with Python",
       "Licensed under MIT",
       "Open-source repository on GitHub"
+    ],
+    "languages": [
+      "Python"
     ],
     "tags": [
       "agent-skills",
@@ -1978,6 +2170,11 @@
       "Direct APK releases published on GitHub",
       "GPL-3.0 open-source project"
     ],
+    "languages": [
+      "C",
+      "Kotlin",
+      "Rust"
+    ],
     "tags": [
       "android",
       "ios",
@@ -2013,6 +2210,11 @@
       "Native Win32 API compatibility layer",
       "Planned Linux binary compatibility",
       "GPL-3.0 open-source codebase"
+    ],
+    "languages": [
+      "C",
+      "Python",
+      "Shell"
     ],
     "tags": [
       "operating-system",
@@ -2051,6 +2253,9 @@
       "Browser extension integration and Auto-Type",
       "YubiKey and hardware key support"
     ],
+    "languages": [
+      "C++"
+    ],
     "tags": [
       "security",
       "password-manager",
@@ -2085,6 +2290,10 @@
       "Customizable fonts, margins, and hyphenation",
       "Offline dictionary and Wikipedia lookup",
       "OPDS catalog integration and reading stats"
+    ],
+    "languages": [
+      "Lua",
+      "C"
     ],
     "tags": [
       "ebooks",
@@ -2123,6 +2332,10 @@
       "Full color management and HDR support",
       "Resource manager for brush packs and textures"
     ],
+    "languages": [
+      "C++",
+      "Python"
+    ],
     "tags": [
       "painting",
       "art",
@@ -2156,6 +2369,9 @@
       "Built in Rust for responsive photo workflows",
       "Part of the ArtCraft open-source creative suite",
       "Cross-platform desktop architecture"
+    ],
+    "languages": [
+      "Rust"
     ],
     "tags": [
       "raw",
@@ -2192,6 +2408,11 @@
       "No Docker, terminal setup, or config files required",
       "Runs completely on your own hardware in local mode",
       "AGPL-3.0 open-source license"
+    ],
+    "languages": [
+      "TypeScript",
+      "Rust",
+      "Python"
     ],
     "tags": [
       "ai",
@@ -2231,6 +2452,10 @@
       "Send files, folders, and plain text snippets",
       "No account, tracking, or file size limits"
     ],
+    "languages": [
+      "Dart",
+      "Rust"
+    ],
     "tags": [
       "transfer",
       "lan",
@@ -2267,6 +2492,9 @@
       "Install & manage via Craft Launcher",
       "Apache-2.0 open-source license"
     ],
+    "languages": [
+      "Rust"
+    ],
     "tags": [
       "artcraft",
       "rust",
@@ -2298,6 +2526,9 @@
       "Built with Swift",
       "Licensed under MIT",
       "Open-source repository on GitHub"
+    ],
+    "languages": [
+      "Swift"
     ],
     "tags": [
       "swift",
@@ -2332,6 +2563,9 @@
       "Install & manage via Craft Launcher",
       "Apache-2.0 open-source license"
     ],
+    "languages": [
+      "Rust"
+    ],
     "tags": [
       "artcraft",
       "rust",
@@ -2365,6 +2599,11 @@
       "Local audio file playback support",
       "Clean, minimal UI with customizable app icons",
       "GPL-3.0 open-source with direct GitHub APK releases"
+    ],
+    "languages": [
+      "Kotlin",
+      "C++",
+      "Go"
     ],
     "tags": [
       "music",
@@ -2401,6 +2640,9 @@
       "Multi-language documentation support",
       "MIT-licensed codebase"
     ],
+    "languages": [
+      "TypeScript"
+    ],
     "tags": [
       "productivity",
       "browser-extension",
@@ -2435,6 +2677,11 @@
       "Integrated BitTorrent and debrid support",
       "Lightweight native egui interface",
       "Windows, macOS, and Linux builds"
+    ],
+    "languages": [
+      "Rust",
+      "JavaScript",
+      "Python"
     ],
     "tags": [
       "download-manager",
@@ -2472,6 +2719,10 @@
       "Open source with zero ads or subscriptions",
       "Official GitHub release installers"
     ],
+    "languages": [
+      "Dart",
+      "Rust"
+    ],
     "tags": [
       "music",
       "audio",
@@ -2505,6 +2756,12 @@
       "Lossless and FLAC audio support",
       "Flutter + Rust cross-platform architecture",
       "Open source with zero ads or subscriptions"
+    ],
+    "languages": [
+      "Dart",
+      "Rust",
+      "Kotlin",
+      "Swift"
     ],
     "tags": [
       "music",
@@ -2541,6 +2798,12 @@
       "Clean modern Kotlin Android interface",
       "GPL-3.0 open-source with direct GitHub APK releases"
     ],
+    "languages": [
+      "Kotlin",
+      "Shell",
+      "Python",
+      "C"
+    ],
     "tags": [
       "android",
       "apk",
@@ -2573,6 +2836,10 @@
       "Free open-source voice typing for Windows",
       "Fast hands-free dictation workflows",
       "MIT-licensed codebase"
+    ],
+    "languages": [
+      "Rust",
+      "TypeScript"
     ],
     "tags": [
       "voice-typing",
@@ -2610,6 +2877,11 @@
       "Asynchronous plugin architecture",
       "Fast terminal-first modal editing"
     ],
+    "languages": [
+      "C",
+      "Lua",
+      "Vim Script"
+    ],
     "tags": [
       "editor",
       "vim",
@@ -2644,6 +2916,9 @@
       "Reduces interruptions when a single link drops",
       "Clean desktop interface and quick setup"
     ],
+    "languages": [
+      "Rust"
+    ],
     "tags": [
       "networking",
       "bandwidth",
@@ -2677,6 +2952,9 @@
       "Tabbed workspace with split view",
       "Macro recording and playback",
       "Extensive plugin manager"
+    ],
+    "languages": [
+      "C++"
     ],
     "tags": [
       "editor",
@@ -2714,6 +2992,10 @@
       "Hardware-accelerated encoding support",
       "Modular dock UI and rich plugin ecosystem"
     ],
+    "languages": [
+      "C",
+      "C++"
+    ],
     "tags": [
       "streaming",
       "recording",
@@ -2748,6 +3030,9 @@
       "Builds structured knowledge ontologies",
       "Apache-2.0 open-source license"
     ],
+    "languages": [
+      "Python"
+    ],
     "tags": [
       "ai",
       "ontology",
@@ -2779,6 +3064,9 @@
       "Complete Quick Share support for Linux",
       "Send and receive files over local network",
       "GPL-3.0 open-source privacy-first design"
+    ],
+    "languages": [
+      "Rust"
     ],
     "tags": [
       "quickshare",
@@ -2816,6 +3104,9 @@
       "Docker community seeder with configurable storage budget",
       "Works with transformers, vLLM, and diffusers"
     ],
+    "languages": [
+      "Go"
+    ],
     "tags": [
       "ai",
       "bittorrent",
@@ -2849,6 +3140,9 @@
       "Fast one-handed Android navigation",
       "GPL-3.0 open-source privacy-friendly launcher",
       "Lightweight battery and memory footprint"
+    ],
+    "languages": [
+      "Kotlin"
     ],
     "tags": [
       "android",
@@ -2884,6 +3178,10 @@
       "Open-source and MIT licensed",
       "Hands-free desktop productivity"
     ],
+    "languages": [
+      "Python",
+      "TypeScript"
+    ],
     "tags": [
       "voice",
       "accessibility",
@@ -2916,6 +3214,9 @@
       "Background audio listening",
       "Playlist and library management",
       "Official GitHub APK releases"
+    ],
+    "languages": [
+      "Kotlin"
     ],
     "tags": [
       "music",
@@ -2950,6 +3251,9 @@
       "Clean, simple, and transparent open-source UI",
       "Free and GPL-3.0 licensed"
     ],
+    "languages": [
+      "C#"
+    ],
     "tags": [
       "windows",
       "optimization",
@@ -2981,6 +3285,10 @@
       "Rich interactive UI prototyping for macOS",
       "Visual patch editor for animations and logic",
       "Apache-2.0 open-source release by Meta"
+    ],
+    "languages": [
+      "Objective-C",
+      "Swift"
     ],
     "tags": [
       "design",
@@ -3018,6 +3326,9 @@
       "Install & manage via Craft Launcher",
       "Apache-2.0 open-source license"
     ],
+    "languages": [
+      "Rust"
+    ],
     "tags": [
       "artcraft",
       "rust",
@@ -3052,6 +3363,9 @@
       "Built with JavaScript",
       "Licensed under MIT",
       "Open-source repository on GitHub"
+    ],
+    "languages": [
+      "JavaScript"
     ],
     "tags": [
       "ai-coding",
@@ -3089,6 +3403,9 @@
       "Part of the open-source ArtCraft suite",
       "Cross-platform desktop focus"
     ],
+    "languages": [
+      "Rust"
+    ],
     "tags": [
       "photo-editor",
       "graphics",
@@ -3122,6 +3439,9 @@
       "Extensive subtitle formats and sync controls",
       "3D video output and snapshot/playback speed tools",
       "Windows x86, x64, and ARM64 official installers"
+    ],
+    "languages": [
+      "C++"
     ],
     "tags": [
       "media-player",
@@ -3157,6 +3477,10 @@
       "System-wide Color Picker and OCR Text Extractor",
       "Keyboard Manager remapping and shortcuts",
       "Image Resizer, Always on Top, and Awake"
+    ],
+    "languages": [
+      "C#",
+      "C++"
     ],
     "tags": [
       "windows",
@@ -3194,6 +3518,10 @@
       "Integrated BitTorrent client",
       "Crash-safe pause and resume"
     ],
+    "languages": [
+      "Rust",
+      "TypeScript"
+    ],
     "tags": [
       "download-manager",
       "rust",
@@ -3230,6 +3558,9 @@
       "Bandwidth scheduler and IP filtering",
       "Remote Web UI for headless setups"
     ],
+    "languages": [
+      "C++"
+    ],
     "tags": [
       "torrent",
       "p2p",
@@ -3263,6 +3594,9 @@
       "Apache-2.0 licensed source code",
       "Reference implementation for developers"
     ],
+    "languages": [
+      "Rust"
+    ],
     "tags": [
       "research",
       "anthropic",
@@ -3295,6 +3629,9 @@
       "AI-powered Rust engineering workflows",
       "Meta-cognition coding framework",
       "Multilingual docs (EN, ZH, JA)"
+    ],
+    "languages": [
+      "Rust"
     ],
     "tags": [
       "rust",
@@ -3333,6 +3670,10 @@
       "Built-in file transfer and clipboard sync",
       "Lightweight Rust performance"
     ],
+    "languages": [
+      "Rust",
+      "Dart"
+    ],
     "tags": [
       "remote-desktop",
       "rust",
@@ -3367,6 +3708,9 @@
       "Licensed under MIT",
       "Open-source repository on GitHub"
     ],
+    "languages": [
+      "Rust"
+    ],
     "tags": [
       "rust",
       "open-source"
@@ -3397,6 +3741,9 @@
       "Native Microsoft Teams desktop client in Rust",
       "Much lower RAM footprint than Electron",
       "MIT-licensed open-source project"
+    ],
+    "languages": [
+      "Rust"
     ],
     "tags": [
       "teams",
@@ -3432,6 +3779,11 @@
       "Quick Look-style instant previews",
       "Responsive Rust UI that never freezes"
     ],
+    "languages": [
+      "Rust",
+      "Swift",
+      "Python"
+    ],
     "tags": [
       "file-manager",
       "explorer-alternative",
@@ -3465,6 +3817,9 @@
       "Storage analyzer and app cache cleaner",
       "AppControl manager and scheduled cleanup",
       "GPL-3.0 open-source Android utility"
+    ],
+    "languages": [
+      "Kotlin"
     ],
     "tags": [
       "android",
@@ -3500,6 +3855,9 @@
       "Customizable workflows and hotkey automation",
       "OCR, QR code, and color picker utilities"
     ],
+    "languages": [
+      "C#"
+    ],
     "tags": [
       "screenshot",
       "capture",
@@ -3533,6 +3891,9 @@
       "MIT-licensed open-source utility",
       "Clean documentation and active repo"
     ],
+    "languages": [
+      "TypeScript"
+    ],
     "tags": [
       "developer",
       "tokens",
@@ -3565,6 +3926,9 @@
       "Vanilla Minecraft reimplemented in Rust",
       "Low-overhead native performance",
       "Apache-2.0 open-source license"
+    ],
+    "languages": [
+      "Rust"
     ],
     "tags": [
       "minecraft",
@@ -3602,6 +3966,9 @@
       "Install & manage via Craft Launcher",
       "Apache-2.0 open-source license"
     ],
+    "languages": [
+      "Rust"
+    ],
     "tags": [
       "artcraft",
       "rust",
@@ -3636,6 +4003,10 @@
       "Multi-language README and interface support",
       "Clean modern dashboards"
     ],
+    "languages": [
+      "TypeScript",
+      "JavaScript"
+    ],
     "tags": [
       "fitness",
       "health",
@@ -3668,6 +4039,11 @@
       "Tactile themes and clean desktop integration",
       "Smart inline scratchpad",
       "MIT-licensed Tauri (Rust + Svelte) app"
+    ],
+    "languages": [
+      "Svelte",
+      "Rust",
+      "TypeScript"
     ],
     "tags": [
       "sticky-notes",
@@ -3706,6 +4082,11 @@
       "Fast GPUI-powered Rust desktop interface",
       "Windows, Linux, and Android support"
     ],
+    "languages": [
+      "Rust",
+      "Kotlin",
+      "JavaScript"
+    ],
     "tags": [
       "youtube",
       "video",
@@ -3743,6 +4124,9 @@
       "Web-based management interface",
       "No central server, account, or storage quota"
     ],
+    "languages": [
+      "Go"
+    ],
     "tags": [
       "sync",
       "backup",
@@ -3778,6 +4162,11 @@
       "Supports macOS, Windows, and Linux hosts",
       "Low-latency remote screen streaming"
     ],
+    "languages": [
+      "C",
+      "Swift",
+      "Rust"
+    ],
     "tags": [
       "remote-desktop",
       "tailscale",
@@ -3810,6 +4199,10 @@
       "Native File Explorer integration",
       "Uses your own private Telegram account and channel",
       "Simple desktop setup and configuration"
+    ],
+    "languages": [
+      "TypeScript",
+      "JavaScript"
     ],
     "tags": [
       "telegram",
@@ -3844,6 +4237,9 @@
       "Procedural texture and material workflows",
       "Fast native Rust engine",
       "Part of the ArtCraft open-source suite"
+    ],
+    "languages": [
+      "Rust"
     ],
     "tags": [
       "textures",
@@ -3880,6 +4276,11 @@
       "Integrated BitTorrent download support",
       "Recycle Bin / Trash deletion support",
       "Stable/Beta update channels and automatic updater"
+    ],
+    "languages": [
+      "Rust",
+      "JavaScript",
+      "Python"
     ],
     "tags": [
       "download-manager",
@@ -3918,6 +4319,11 @@
       "Live Audio Pipeline inspector",
       "Audio-reactive visuals and lyrics improvements"
     ],
+    "languages": [
+      "Rust",
+      "Kotlin",
+      "TypeScript"
+    ],
     "tags": [
       "music",
       "youtube-music",
@@ -3952,6 +4358,11 @@
       "Frosted-blur ambient backdrop capture",
       "Hardware/SIMD native WIC thumbnails",
       "Windows x64 and ARM64 setup installers"
+    ],
+    "languages": [
+      "Rust",
+      "JavaScript",
+      "HTML"
     ],
     "tags": [
       "photos",
@@ -3990,6 +4401,11 @@
       "Cross-platform Windows, Linux, and macOS releases",
       "MIT-licensed open-source codebase"
     ],
+    "languages": [
+      "Rust",
+      "Slint",
+      "Java"
+    ],
     "tags": [
       "youtube",
       "video",
@@ -4025,6 +4441,10 @@
       "Experimental Postgres wire-protocol support",
       "WebAssembly and cross-platform builds",
       "MIT-licensed open-source database"
+    ],
+    "languages": [
+      "Rust",
+      "C"
     ],
     "tags": [
       "database",
@@ -4063,6 +4483,9 @@
       "Install & manage via Craft Launcher",
       "Apache-2.0 open-source license"
     ],
+    "languages": [
+      "Rust"
+    ],
     "tags": [
       "artcraft",
       "rust",
@@ -4100,6 +4523,10 @@
       "Network streaming and subtitle synchronization",
       "Cross-platform desktop and mobile availability"
     ],
+    "languages": [
+      "C",
+      "C++"
+    ],
     "tags": [
       "media",
       "player",
@@ -4136,6 +4563,10 @@
       "Integrated terminal, debugging, and Git tools",
       "Installers for Windows, macOS, and Linux"
     ],
+    "languages": [
+      "TypeScript",
+      "Shell"
+    ],
     "tags": [
       "ide",
       "editor",
@@ -4169,6 +4600,9 @@
       "Visual Studio Code rebuilt natively in Rust",
       "Low memory overhead and rapid launch",
       "Open-source development on GitHub"
+    ],
+    "languages": [
+      "Rust"
     ],
     "tags": [
       "editor",
@@ -4204,6 +4638,10 @@
       "Active development on GitHub",
       "Source-first architecture for developers"
     ],
+    "languages": [
+      "Rust",
+      "TypeScript"
+    ],
     "tags": [
       "wasm",
       "android",
@@ -4237,6 +4675,9 @@
       "Customizable Explorer and taskbar cleanup",
       "Transparent, MIT-licensed PowerShell script"
     ],
+    "languages": [
+      "PowerShell"
+    ],
     "tags": [
       "windows",
       "debloat",
@@ -4267,6 +4708,9 @@
     "features": [
       "Open-source Windows utility",
       "GPL-3.0 license"
+    ],
+    "languages": [
+      "C#"
     ],
     "tags": [
       "windows",
@@ -4302,6 +4746,9 @@
       "Install & manage via Craft Launcher",
       "Apache-2.0 open-source license"
     ],
+    "languages": [
+      "Rust"
+    ],
     "tags": [
       "artcraft",
       "rust",
@@ -4333,6 +4780,9 @@
       "Turn any website into a standalone Android app",
       "Clean isolated browsing per site",
       "GPL-3.0 open-source Android utility"
+    ],
+    "languages": [
+      "Kotlin"
     ],
     "tags": [
       "android",
@@ -4370,6 +4820,11 @@
       "Batch downloading and queue scheduling",
       "GPL-3.0 open-source project since 2013"
     ],
+    "languages": [
+      "Kotlin",
+      "JavaScript",
+      "Python"
+    ],
     "tags": [
       "download-manager",
       "download-accelerator",
@@ -4405,6 +4860,9 @@
       "30 built-in customizable themes",
       "Discord Rich Presence and Last.fm scrobbling",
       "Windows, macOS, and Linux release packages"
+    ],
+    "languages": [
+      "Rust"
     ],
     "tags": [
       "music",
