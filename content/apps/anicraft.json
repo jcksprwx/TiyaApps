@@ -1,0 +1,53 @@
+{
+  "id": "anicraft",
+  "slug": "anicraft",
+  "name": "AniCraft",
+  "tagline": "Open-source 2D animation editor written from scratch in Rust.",
+  "description": "Open-source 2D animation editor written from scratch in Rust. Part of the open-source ArtCraft creative suite (getartcraft.com/apps) built in pure Rust under Apache-2.0.",
+  "longDescription": "AniCraft is an open-source, clean-room desktop application from the ArtCraft suite (getartcraft.com/apps), written in pure Rust and released under the Apache-2.0 license with zero subscription lock-in.",
+  "repository": {
+    "owner": "storytold",
+    "name": "anicraft",
+    "url": "https://github.com/storytold/anicraft"
+  },
+  "website": "https://getartcraft.com/apps",
+  "logo": "/assets/logos/anicraft.png",
+  "screenshots": [],
+  "category": "video-media",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/storytold/anicraft/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "Rust"
+  ],
+  "features": [
+    "Written from scratch in pure Rust",
+    "Part of the open-source ArtCraft suite",
+    "Cross-platform desktop (Windows, macOS, Linux)",
+    "Install & manage via Craft Launcher",
+    "Apache-2.0 open-source license"
+  ],
+  "tags": [
+    "artcraft",
+    "rust",
+    "creative",
+    "open-source",
+    "cross-platform"
+  ],
+  "systemRequirements": [
+    "Windows, macOS, or Linux desktop"
+  ],
+  "featured": false,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  }
+}

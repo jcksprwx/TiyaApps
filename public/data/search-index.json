@@ -106,6 +106,42 @@
     "featured": false
   },
   {
+    "id": "anicraft",
+    "slug": "anicraft",
+    "name": "AniCraft",
+    "tagline": "Open-source 2D animation editor written from scratch in Rust.",
+    "description": "Open-source 2D animation editor written from scratch in Rust. Part of the open-source ArtCraft creative suite (getartcraft.com/apps) built in pure Rust under Apache-2.0.",
+    "category": "video-media",
+    "categoryName": "Video & Media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Written from scratch in pure Rust",
+      "Part of the open-source ArtCraft suite",
+      "Cross-platform desktop (Windows, macOS, Linux)",
+      "Install & manage via Craft Launcher",
+      "Apache-2.0 open-source license"
+    ],
+    "tags": [
+      "artcraft",
+      "rust",
+      "creative",
+      "open-source",
+      "cross-platform"
+    ],
+    "owner": "storytold",
+    "logo": "/assets/logos/anicraft.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "ankidroid",
     "slug": "ankidroid",
     "name": "AnkiDroid",
@@ -237,6 +273,42 @@
     "version": "v0.9.1",
     "publishedAt": "2026-12-17T20:01:33Z",
     "featured": false
+  },
+  {
+    "id": "artcraft",
+    "slug": "artcraft",
+    "name": "ArtCraft",
+    "tagline": "Intentional crafting engine for artists and designers.",
+    "description": "Intentional crafting engine for artists and designers. Part of the open-source ArtCraft creative suite (getartcraft.com/apps) built in pure Rust under Apache-2.0.",
+    "category": "photography-graphics",
+    "categoryName": "Photography & Graphics",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Written from scratch in pure Rust",
+      "Part of the open-source ArtCraft suite",
+      "Cross-platform desktop (Windows, macOS, Linux)",
+      "Install & manage via Craft Launcher",
+      "Apache-2.0 open-source license"
+    ],
+    "tags": [
+      "artcraft",
+      "rust",
+      "creative",
+      "open-source",
+      "cross-platform"
+    ],
+    "owner": "storytold",
+    "logo": "/assets/logos/artcraft.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": true
   },
   {
     "id": "artefact",
@@ -414,6 +486,42 @@
     "featured": false
   },
   {
+    "id": "cadcraft",
+    "slug": "cadcraft",
+    "name": "CADCraft",
+    "tagline": "Open-source computer-aided design and drafting in pure Rust.",
+    "description": "Open-source computer-aided design and drafting in pure Rust. Part of the open-source ArtCraft creative suite (getartcraft.com/apps) built in pure Rust under Apache-2.0.",
+    "category": "photography-graphics",
+    "categoryName": "Photography & Graphics",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Written from scratch in pure Rust",
+      "Part of the open-source ArtCraft suite",
+      "Cross-platform desktop (Windows, macOS, Linux)",
+      "Install & manage via Craft Launcher",
+      "Apache-2.0 open-source license"
+    ],
+    "tags": [
+      "artcraft",
+      "rust",
+      "creative",
+      "open-source",
+      "cross-platform"
+    ],
+    "owner": "storytold",
+    "logo": "/assets/logos/cadcraft.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "codex",
     "slug": "codex",
     "name": "Codex CLI",
@@ -451,6 +559,114 @@
     "featured": true
   },
   {
+    "id": "craft-anything",
+    "slug": "craft-anything",
+    "name": "Craft Anything",
+    "tagline": "Understand how any software works and craft your own in Rust.",
+    "description": "Understand how any software works and craft your own in Rust. Part of the open-source ArtCraft creative suite (getartcraft.com/apps) built in pure Rust under Apache-2.0.",
+    "category": "developer-tools",
+    "categoryName": "Developer Tools",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Written from scratch in pure Rust",
+      "Part of the open-source ArtCraft suite",
+      "Cross-platform desktop (Windows, macOS, Linux)",
+      "Install & manage via Craft Launcher",
+      "Apache-2.0 open-source license"
+    ],
+    "tags": [
+      "artcraft",
+      "rust",
+      "creative",
+      "open-source",
+      "cross-platform"
+    ],
+    "owner": "storytold",
+    "logo": "/assets/logos/craft-anything.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": true
+  },
+  {
+    "id": "craft-launcher",
+    "slug": "craft-launcher",
+    "name": "Craft Launcher",
+    "tagline": "Official launcher and manager for the entire ArtCraft app suite.",
+    "description": "Official launcher and manager for the entire ArtCraft app suite. Part of the open-source ArtCraft creative suite (getartcraft.com/apps) built in pure Rust under Apache-2.0.",
+    "category": "system-utilities",
+    "categoryName": "System Utilities",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Written from scratch in pure Rust",
+      "Part of the open-source ArtCraft suite",
+      "Cross-platform desktop (Windows, macOS, Linux)",
+      "Install & manage via Craft Launcher",
+      "Apache-2.0 open-source license"
+    ],
+    "tags": [
+      "artcraft",
+      "rust",
+      "creative",
+      "open-source",
+      "cross-platform"
+    ],
+    "owner": "storytold",
+    "logo": "/assets/logos/craft-launcher.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
+    "id": "deckcraft",
+    "slug": "deckcraft",
+    "name": "DeckCraft",
+    "tagline": "Open-source presentations and slide show app in pure Rust.",
+    "description": "Open-source presentations and slide show app in pure Rust. Part of the open-source ArtCraft creative suite (getartcraft.com/apps) built in pure Rust under Apache-2.0.",
+    "category": "productivity",
+    "categoryName": "Productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Written from scratch in pure Rust",
+      "Part of the open-source ArtCraft suite",
+      "Cross-platform desktop (Windows, macOS, Linux)",
+      "Install & manage via Craft Launcher",
+      "Apache-2.0 open-source license"
+    ],
+    "tags": [
+      "artcraft",
+      "rust",
+      "creative",
+      "open-source",
+      "cross-platform"
+    ],
+    "owner": "storytold",
+    "logo": "/assets/logos/deckcraft.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "deepseek-ocr-2",
     "slug": "deepseek-ocr-2",
     "name": "DeepSeek-OCR-2",
@@ -479,6 +695,42 @@
     "owner": "deepseek-ai",
     "logo": "/assets/logos/deepseek-ocr-2.svg",
     "stars": 3686,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
+    "id": "designcraft",
+    "slug": "designcraft",
+    "name": "DesignCraft",
+    "tagline": "Open-source page and layout design editor written in pure Rust.",
+    "description": "Open-source page and layout design editor written in pure Rust. Part of the open-source ArtCraft creative suite (getartcraft.com/apps) built in pure Rust under Apache-2.0.",
+    "category": "photography-graphics",
+    "categoryName": "Photography & Graphics",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Written from scratch in pure Rust",
+      "Part of the open-source ArtCraft suite",
+      "Cross-platform desktop (Windows, macOS, Linux)",
+      "Install & manage via Craft Launcher",
+      "Apache-2.0 open-source license"
+    ],
+    "tags": [
+      "artcraft",
+      "rust",
+      "creative",
+      "open-source",
+      "cross-platform"
+    ],
+    "owner": "storytold",
+    "logo": "/assets/logos/designcraft.png",
+    "stars": 0,
     "version": null,
     "publishedAt": null,
     "featured": false
@@ -551,6 +803,42 @@
     "featured": false
   },
   {
+    "id": "effectcraft",
+    "slug": "effectcraft",
+    "name": "EffectCraft",
+    "tagline": "Open-source motion graphics and compositing tool in pure Rust.",
+    "description": "Open-source motion graphics and compositing tool in pure Rust. Part of the open-source ArtCraft creative suite (getartcraft.com/apps) built in pure Rust under Apache-2.0.",
+    "category": "video-media",
+    "categoryName": "Video & Media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Written from scratch in pure Rust",
+      "Part of the open-source ArtCraft suite",
+      "Cross-platform desktop (Windows, macOS, Linux)",
+      "Install & manage via Craft Launcher",
+      "Apache-2.0 open-source license"
+    ],
+    "tags": [
+      "artcraft",
+      "rust",
+      "creative",
+      "open-source",
+      "cross-platform"
+    ],
+    "owner": "storytold",
+    "logo": "/assets/logos/effectcraft.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": true
+  },
+  {
     "id": "explainer-video",
     "slug": "explainer-video",
     "name": "Explainer Video",
@@ -580,6 +868,42 @@
     "owner": "doorlessai",
     "logo": "/assets/logos/explainer-video.svg",
     "stars": 3704,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
+    "id": "figcraft",
+    "slug": "figcraft",
+    "name": "FigCraft",
+    "tagline": "Open-source interface design and prototyping tool in pure Rust.",
+    "description": "Open-source interface design and prototyping tool in pure Rust. Part of the open-source ArtCraft creative suite (getartcraft.com/apps) built in pure Rust under Apache-2.0.",
+    "category": "photography-graphics",
+    "categoryName": "Photography & Graphics",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Written from scratch in pure Rust",
+      "Part of the open-source ArtCraft suite",
+      "Cross-platform desktop (Windows, macOS, Linux)",
+      "Install & manage via Craft Launcher",
+      "Apache-2.0 open-source license"
+    ],
+    "tags": [
+      "artcraft",
+      "rust",
+      "creative",
+      "open-source",
+      "cross-platform"
+    ],
+    "owner": "storytold",
+    "logo": "/assets/logos/figcraft.png",
+    "stars": 0,
     "version": null,
     "publishedAt": null,
     "featured": false
@@ -1208,6 +1532,42 @@
     "featured": true
   },
   {
+    "id": "gridcraft",
+    "slug": "gridcraft",
+    "name": "GridCraft",
+    "tagline": "Open-source clean-room spreadsheet written in pure Rust.",
+    "description": "Open-source clean-room spreadsheet written in pure Rust. Part of the open-source ArtCraft creative suite (getartcraft.com/apps) built in pure Rust under Apache-2.0.",
+    "category": "productivity",
+    "categoryName": "Productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Written from scratch in pure Rust",
+      "Part of the open-source ArtCraft suite",
+      "Cross-platform desktop (Windows, macOS, Linux)",
+      "Install & manage via Craft Launcher",
+      "Apache-2.0 open-source license"
+    ],
+    "tags": [
+      "artcraft",
+      "rust",
+      "creative",
+      "open-source",
+      "cross-platform"
+    ],
+    "owner": "storytold",
+    "logo": "/assets/logos/gridcraft.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "handbrake",
     "slug": "handbrake",
     "name": "HandBrake",
@@ -1560,6 +1920,42 @@
     "featured": true
   },
   {
+    "id": "loopcraft",
+    "slug": "loopcraft",
+    "name": "LoopCraft",
+    "tagline": "Open-source music production studio and beat maker in pure Rust.",
+    "description": "Open-source music production studio and beat maker in pure Rust. Part of the open-source ArtCraft creative suite (getartcraft.com/apps) built in pure Rust under Apache-2.0.",
+    "category": "audio-music",
+    "categoryName": "Audio & Music",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Written from scratch in pure Rust",
+      "Part of the open-source ArtCraft suite",
+      "Cross-platform desktop (Windows, macOS, Linux)",
+      "Install & manage via Craft Launcher",
+      "Apache-2.0 open-source license"
+    ],
+    "tags": [
+      "artcraft",
+      "rust",
+      "creative",
+      "open-source",
+      "cross-platform"
+    ],
+    "owner": "storytold",
+    "logo": "/assets/logos/loopcraft.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "macamp",
     "slug": "macamp",
     "name": "MacAmp",
@@ -1586,6 +1982,42 @@
     "stars": 312,
     "version": "v0.19",
     "publishedAt": "2026-12-19T02:08:09Z",
+    "featured": false
+  },
+  {
+    "id": "materialcraft",
+    "slug": "materialcraft",
+    "name": "MaterialCraft",
+    "tagline": "Open-source node-based material designer written in pure Rust.",
+    "description": "Open-source node-based material designer written in pure Rust. Part of the open-source ArtCraft creative suite (getartcraft.com/apps) built in pure Rust under Apache-2.0.",
+    "category": "photography-graphics",
+    "categoryName": "Photography & Graphics",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Written from scratch in pure Rust",
+      "Part of the open-source ArtCraft suite",
+      "Cross-platform desktop (Windows, macOS, Linux)",
+      "Install & manage via Craft Launcher",
+      "Apache-2.0 open-source license"
+    ],
+    "tags": [
+      "artcraft",
+      "rust",
+      "creative",
+      "open-source",
+      "cross-platform"
+    ],
+    "owner": "storytold",
+    "logo": "/assets/logos/materialcraft.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
     "featured": false
   },
   {
@@ -2098,6 +2530,42 @@
     "featured": false
   },
   {
+    "id": "pdfcraft",
+    "slug": "pdfcraft",
+    "name": "PdfCraft",
+    "tagline": "Open-source PDF reader and editor written in pure Rust.",
+    "description": "Open-source PDF reader and editor written in pure Rust. Part of the open-source ArtCraft creative suite (getartcraft.com/apps) built in pure Rust under Apache-2.0.",
+    "category": "productivity",
+    "categoryName": "Productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Written from scratch in pure Rust",
+      "Part of the open-source ArtCraft suite",
+      "Cross-platform desktop (Windows, macOS, Linux)",
+      "Install & manage via Craft Launcher",
+      "Apache-2.0 open-source license"
+    ],
+    "tags": [
+      "artcraft",
+      "rust",
+      "creative",
+      "open-source",
+      "cross-platform"
+    ],
+    "owner": "storytold",
+    "logo": "/assets/logos/pdfcraft.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": true
+  },
+  {
     "id": "phonebox",
     "slug": "phonebox",
     "name": "PhoneBox",
@@ -2576,6 +3044,42 @@
     "featured": false
   },
   {
+    "id": "soundcraft",
+    "slug": "soundcraft",
+    "name": "SoundCraft",
+    "tagline": "Open-source clean-room digital audio workstation in pure Rust.",
+    "description": "Open-source clean-room digital audio workstation in pure Rust. Part of the open-source ArtCraft creative suite (getartcraft.com/apps) built in pure Rust under Apache-2.0.",
+    "category": "audio-music",
+    "categoryName": "Audio & Music",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Written from scratch in pure Rust",
+      "Part of the open-source ArtCraft suite",
+      "Cross-platform desktop (Windows, macOS, Linux)",
+      "Install & manage via Craft Launcher",
+      "Apache-2.0 open-source license"
+    ],
+    "tags": [
+      "artcraft",
+      "rust",
+      "creative",
+      "open-source",
+      "cross-platform"
+    ],
+    "owner": "storytold",
+    "logo": "/assets/logos/soundcraft.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "sparkyfitness",
     "slug": "sparkyfitness",
     "name": "SparkyFitness",
@@ -2930,6 +3434,42 @@
     "featured": true
   },
   {
+    "id": "vectorcraft",
+    "slug": "vectorcraft",
+    "name": "VectorCraft",
+    "tagline": "Open-source vector art tool written from scratch in pure Rust.",
+    "description": "Open-source vector art tool written from scratch in pure Rust. Part of the open-source ArtCraft creative suite (getartcraft.com/apps) built in pure Rust under Apache-2.0.",
+    "category": "photography-graphics",
+    "categoryName": "Photography & Graphics",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Written from scratch in pure Rust",
+      "Part of the open-source ArtCraft suite",
+      "Cross-platform desktop (Windows, macOS, Linux)",
+      "Install & manage via Craft Launcher",
+      "Apache-2.0 open-source license"
+    ],
+    "tags": [
+      "artcraft",
+      "rust",
+      "creative",
+      "open-source",
+      "cross-platform"
+    ],
+    "owner": "storytold",
+    "logo": "/assets/logos/vectorcraft.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": true
+  },
+  {
     "id": "vlc",
     "slug": "vlc",
     "name": "VLC Media Player",
@@ -3131,6 +3671,42 @@
     "version": "v1.0.2",
     "publishedAt": "2026-12-17T21:42:43Z",
     "featured": false
+  },
+  {
+    "id": "wordcraft",
+    "slug": "wordcraft",
+    "name": "WordCraft",
+    "tagline": "Open-source clean-room word processor written in pure Rust.",
+    "description": "Open-source clean-room word processor written in pure Rust. Part of the open-source ArtCraft creative suite (getartcraft.com/apps) built in pure Rust under Apache-2.0.",
+    "category": "productivity",
+    "categoryName": "Productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Written from scratch in pure Rust",
+      "Part of the open-source ArtCraft suite",
+      "Cross-platform desktop (Windows, macOS, Linux)",
+      "Install & manage via Craft Launcher",
+      "Apache-2.0 open-source license"
+    ],
+    "tags": [
+      "artcraft",
+      "rust",
+      "creative",
+      "open-source",
+      "cross-platform"
+    ],
+    "owner": "storytold",
+    "logo": "/assets/logos/wordcraft.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": true
   },
   {
     "id": "wrappli",

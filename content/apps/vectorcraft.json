@@ -1,0 +1,53 @@
+{
+  "id": "vectorcraft",
+  "slug": "vectorcraft",
+  "name": "VectorCraft",
+  "tagline": "Open-source vector art tool written from scratch in pure Rust.",
+  "description": "Open-source vector art tool written from scratch in pure Rust. Part of the open-source ArtCraft creative suite (getartcraft.com/apps) built in pure Rust under Apache-2.0.",
+  "longDescription": "VectorCraft is an open-source, clean-room desktop application from the ArtCraft suite (getartcraft.com/apps), written in pure Rust and released under the Apache-2.0 license with zero subscription lock-in.",
+  "repository": {
+    "owner": "storytold",
+    "name": "vectorcraft",
+    "url": "https://github.com/storytold/vectorcraft"
+  },
+  "website": "https://getartcraft.com/apps",
+  "logo": "/assets/logos/vectorcraft.png",
+  "screenshots": [],
+  "category": "photography-graphics",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/storytold/vectorcraft/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "Rust"
+  ],
+  "features": [
+    "Written from scratch in pure Rust",
+    "Part of the open-source ArtCraft suite",
+    "Cross-platform desktop (Windows, macOS, Linux)",
+    "Install & manage via Craft Launcher",
+    "Apache-2.0 open-source license"
+  ],
+  "tags": [
+    "artcraft",
+    "rust",
+    "creative",
+    "open-source",
+    "cross-platform"
+  ],
+  "systemRequirements": [
+    "Windows, macOS, or Linux desktop"
+  ],
+  "featured": true,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  }
+}
