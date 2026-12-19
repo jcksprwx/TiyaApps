@@ -103,9 +103,19 @@ h1, h2, h3 {
   color: var(--text-muted);
 }
 
-/* Accent word / headline color */
+/* Accent gradient text */
 .text-gradient {
-  color: var(--accent-ink);
+  background: linear-gradient(125deg, #4f46e5 0%, #7c3aed 48%, #06b6d4 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.dark .text-gradient {
+  background: linear-gradient(125deg, #a5b4fc 0%, #c084fc 48%, #67e8f9 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 
 /* Crisp inverted industrial primary button */
