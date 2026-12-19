@@ -5,6 +5,7 @@ import { HeroSearch } from '../components/HeroSearch';
 import { FeaturedAppCard } from '../components/FeaturedAppCard';
 import { AppCard } from '../components/AppCard';
 import { CompactAppCard } from '../components/CompactAppCard';
+import { ScrollWordRail, type ScrollSectionItem } from '../components/ScrollWordRail';
 import {
   getAllApps,
   getCategories,
@@ -58,11 +59,22 @@ for (const app of apps) {
     platformCounts.set(p, (platformCounts.get(p) ?? 0) + 1);
   }
 }
+
+const scrollSections: ScrollSectionItem[] = [
+  { id: 'hero', label: 'Tiya Apps' },
+  { id: 'featured', label: 'Featured' },
+  { id: 'categories', label: 'Categories' },
+  { id: 'updates', label: 'Releases' },
+  { id: 'trending', label: 'Trending' },
+  { id: 'platforms', label: 'Platforms' },
+];
 ---
 
 <BaseLayout title={site.name} description={site.description}>
+  <ScrollWordRail client:load sections={scrollSections} />
+
   <!-- Hero -->
-  <section class="cad-rail border-b border-[var(--line)]">
+  <section id="hero" class="cad-rail border-b border-[var(--line)]">
     <div class="border-b border-[var(--line)] bg-[var(--bg-elevated)] px-5 py-2.5 sm:px-8">
       <div class="flex items-center justify-between gap-4">
         <span class="hud-label">00 / OPEN-SOURCE DIRECTORY</span>
@@ -131,7 +143,7 @@ for (const app of apps) {
   <TagMarquee />
 
   <!-- 01 / Featured Applications -->
-  <section class="cad-rail border-b border-[var(--line)]">
+  <section id="featured" class="cad-rail border-b border-[var(--line)]">
     <div class="tick-corner flex items-center justify-between gap-4 border-b border-[var(--line)] bg-[var(--bg)]/80 px-5 py-3.5 backdrop-blur-md sm:px-8">
       <div class="flex items-center gap-3">
         <span class="hud-label">01 / FEATURED LINEUP</span>
@@ -148,7 +160,7 @@ for (const app of apps) {
   </section>
 
   <!-- 02 / Popular Categories -->
-  <section class="cad-rail border-b border-[var(--line)]">
+  <section id="categories" class="cad-rail border-b border-[var(--line)]">
     <div class="tick-corner flex items-center justify-between gap-4 border-b border-[var(--line)] px-5 py-3.5 sm:px-8">
       <span class="hud-label">02 / CATEGORIES</span>
       <a href="/categories" class="hud-label text-[var(--accent-ink)] hover:underline">
@@ -189,7 +201,7 @@ for (const app of apps) {
   </section>
 
   <!-- 03 / Recently Updated & Latest Releases -->
-  <section class="cad-rail border-b border-[var(--line)]">
+  <section id="updates" class="cad-rail border-b border-[var(--line)]">
     <div class="grid grid-cols-1 gap-px bg-[var(--line)] lg:grid-cols-2">
       <div class="bg-[var(--bg)]">
         <div class="flex items-center justify-between border-b border-[var(--line)] px-5 py-3.5 sm:px-8">
@@ -248,7 +260,7 @@ for (const app of apps) {
   </section>
 
   <!-- 05 / Trending Open-Source Projects -->
-  <section class="cad-rail border-b border-[var(--line)]">
+  <section id="trending" class="cad-rail border-b border-[var(--line)]">
     <div class="tick-corner flex items-center justify-between gap-4 border-b border-[var(--line)] px-5 py-3.5 sm:px-8">
       <span class="hud-label">05 / TRENDING OPEN-SOURCE</span>
       <a href="/apps?sort=stars" class="hud-label text-[var(--accent-ink)] hover:underline">
@@ -293,7 +305,7 @@ for (const app of apps) {
   </section>
 
   <!-- 08 / Platform Discovery -->
-  <section class="cad-rail border-b border-[var(--line)]">
+  <section id="platforms" class="cad-rail border-b border-[var(--line)]">
     <div class="tick-corner flex items-center justify-between gap-4 border-b border-[var(--line)] px-5 py-3.5 sm:px-8">
       <span class="hud-label">08 / BROWSE BY PLATFORM</span>
       <span class="hud-label hidden sm:inline">CROSS-PLATFORM</span>
