@@ -11,7 +11,10 @@
     "url": "https://github.com/rokartur/vsrustium"
   },
   "website": "",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/vsrustium-1.png",
+    "/assets/screenshots/vsrustium-2.png"
+  ],
   "category": "developer-tools",
   "platforms": [
     "windows",

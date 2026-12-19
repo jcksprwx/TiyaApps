@@ -11,7 +11,10 @@
     "url": "https://github.com/gelenmedya/rustyfiles"
   },
   "website": "https://rustyfiles.com",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/rustyfiles-1.png",
+    "/assets/screenshots/rustyfiles-2.png"
+  ],
   "category": "file-management",
   "platforms": [
     "windows",

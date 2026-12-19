@@ -12,7 +12,10 @@
   },
   "website": "https://getartcraft.com/apps",
   "logo": "/assets/logos/craft-anything.png",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/craft-anything-1.png",
+    "/assets/screenshots/craft-anything-2.png"
+  ],
   "category": "developer-tools",
   "platforms": [
     "windows",

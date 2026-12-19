@@ -12,7 +12,10 @@
   },
   "website": "https://getartcraft.com/apps",
   "logo": "/assets/logos/wordcraft.png",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/wordcraft-1.png",
+    "/assets/screenshots/wordcraft-2.png"
+  ],
   "category": "productivity",
   "platforms": [
     "windows",

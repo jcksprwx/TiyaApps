@@ -12,7 +12,10 @@
   },
   "website": "https://formai.tools/download/?utm_source=github",
   "logo": "/assets/logos/formportal.svg",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/formportal-1.png",
+    "/assets/screenshots/formportal-2.png"
+  ],
   "category": "system-utilities",
   "platforms": [
     "windows",

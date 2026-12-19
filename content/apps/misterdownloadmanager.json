@@ -11,7 +11,10 @@
     "url": "https://github.com/anefzaoui/misterdownloadmanager"
   },
   "website": "https://misterdownloadmanager.com",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/misterdownloadmanager-1.webp",
+    "/assets/screenshots/misterdownloadmanager-2.webp"
+  ],
   "category": "internet-browsers",
   "platforms": [
     "windows",

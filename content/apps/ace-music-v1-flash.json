@@ -12,7 +12,10 @@
   },
   "website": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
   "logo": "/assets/logos/ace-music-v1-flash.svg",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/ace-music-v1-flash-1.png",
+    "/assets/screenshots/ace-music-v1-flash-2.png"
+  ],
   "category": "audio-music",
   "platforms": [
     "windows",

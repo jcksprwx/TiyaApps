@@ -12,7 +12,10 @@
   },
   "website": "https://learn.microsoft.com/windows/powertoys/",
   "logo": "/assets/logos/powertoys.svg",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/powertoys-1.png",
+    "/assets/screenshots/powertoys-2.png"
+  ],
   "category": "system-utilities",
   "platforms": [
     "windows"

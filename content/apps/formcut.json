@@ -12,7 +12,10 @@
   },
   "website": "https://formai.tools/download/?utm_source=github",
   "logo": "/assets/logos/formcut.svg",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/formcut-1.png",
+    "/assets/screenshots/formcut-2.webp"
+  ],
   "category": "video-media",
   "platforms": [
     "windows",

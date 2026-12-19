@@ -12,7 +12,10 @@
   },
   "website": "https://xtremedownloadmanager.com/",
   "logo": "/assets/logos/xdm.png",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/xdm-1.webp",
+    "/assets/screenshots/xdm-2.webp"
+  ],
   "category": "internet-browsers",
   "platforms": [
     "windows",

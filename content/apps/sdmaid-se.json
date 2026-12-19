@@ -11,7 +11,10 @@
     "url": "https://github.com/d4rken-org/sdmaid-se"
   },
   "website": "",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/sdmaid-se-1.png",
+    "/assets/screenshots/sdmaid-se-2.png"
+  ],
   "category": "android-applications",
   "platforms": [
     "android"

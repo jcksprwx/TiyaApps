@@ -11,7 +11,9 @@
     "url": "https://github.com/helix-editor/helix"
   },
   "website": "https://helix-editor.com",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/helix-1.png"
+  ],
   "category": "developer-tools",
   "platforms": [
     "windows",

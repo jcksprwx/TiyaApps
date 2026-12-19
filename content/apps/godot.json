@@ -12,7 +12,9 @@
   },
   "website": "https://godotengine.org",
   "logo": "/assets/logos/godot.png",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/godot-1.jpg"
+  ],
   "category": "gaming",
   "platforms": [
     "windows",

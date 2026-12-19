@@ -11,7 +11,10 @@
     "url": "https://github.com/storytold/photocraft"
   },
   "website": "https://getartcraft.com/",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/photocraft-1.jpg",
+    "/assets/screenshots/photocraft-2.jpg"
+  ],
   "category": "photography-graphics",
   "platforms": [
     "windows",

@@ -12,7 +12,10 @@
   },
   "website": "https://getartcraft.com/apps",
   "logo": "/assets/logos/effectcraft.png",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/effectcraft-1.png",
+    "/assets/screenshots/effectcraft-2.png"
+  ],
   "category": "video-media",
   "platforms": [
     "windows",

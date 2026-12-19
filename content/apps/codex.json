@@ -12,7 +12,9 @@
   },
   "website": "https://developers.openai.com/codex",
   "logo": "/assets/logos/codex.svg",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/codex-1.png"
+  ],
   "category": "developer-tools",
   "platforms": [
     "windows",

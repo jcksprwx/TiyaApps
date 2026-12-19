@@ -12,7 +12,9 @@
   },
   "website": "https://builtbybel.github.io/FluentCleaner/",
   "logo": "/assets/logos/fluentcleaner.png",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/fluentcleaner-1.png"
+  ],
   "category": "system-utilities",
   "platforms": [
     "windows"

@@ -12,7 +12,10 @@
   },
   "website": "https://getartcraft.com/apps",
   "logo": "/assets/logos/pdfcraft.png",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/pdfcraft-1.png",
+    "/assets/screenshots/pdfcraft-2.png"
+  ],
   "category": "productivity",
   "platforms": [
     "windows",

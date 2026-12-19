@@ -11,7 +11,9 @@
     "url": "https://github.com/Raphire/Win11Debloat"
   },
   "website": "",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/win11debloat-1.png"
+  ],
   "category": "system-utilities",
   "platforms": [
     "windows"

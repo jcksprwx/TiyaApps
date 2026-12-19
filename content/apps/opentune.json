@@ -12,7 +12,10 @@
   },
   "website": "https://justshivv.github.io/Opentune/",
   "logo": "/assets/logos/opentune.png",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/opentune-1.webp",
+    "/assets/screenshots/opentune-2.webp"
+  ],
   "category": "audio-music",
   "platforms": [
     "android"

@@ -12,7 +12,10 @@
   },
   "website": "",
   "logo": "/assets/logos/tiya-download-manager.png",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/tiya-download-manager-1.png",
+    "/assets/screenshots/tiya-download-manager-2.png"
+  ],
   "category": "internet-browsers",
   "platforms": [
     "windows",

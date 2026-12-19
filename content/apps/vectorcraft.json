@@ -12,7 +12,10 @@
   },
   "website": "https://getartcraft.com/apps",
   "logo": "/assets/logos/vectorcraft.png",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/vectorcraft-1.png",
+    "/assets/screenshots/vectorcraft-2.png"
+  ],
   "category": "photography-graphics",
   "platforms": [
     "windows",
