@@ -378,6 +378,42 @@
     "featured": false
   },
   {
+    "id": "bookorbit",
+    "slug": "bookorbit",
+    "name": "BookOrbit",
+    "tagline": "BookOrbit: Your Reading Space",
+    "description": "BookOrbit: Your Reading Space",
+    "category": "education",
+    "categoryName": "Education",
+    "platforms": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "license": "AGPL-3.0",
+    "distributionType": "open-source",
+    "features": [
+      "Built with TypeScript",
+      "Licensed under AGPL-3.0",
+      "Open-source repository on GitHub"
+    ],
+    "tags": [
+      "audiobook-player",
+      "digital-library",
+      "docker",
+      "ebook-reader",
+      "library-management",
+      "typescript",
+      "open-source"
+    ],
+    "owner": "bookorbit",
+    "logo": "/assets/logos/bookorbit.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "codex",
     "slug": "codex",
     "name": "Codex CLI",
@@ -1309,6 +1345,42 @@
     "featured": false
   },
   {
+    "id": "icon-design",
+    "slug": "icon-design",
+    "name": "Icon Design",
+    "tagline": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.",
+    "description": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.",
+    "category": "photography-graphics",
+    "categoryName": "Photography & Graphics",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "Built with Python",
+      "Licensed under MIT",
+      "Open-source repository on GitHub"
+    ],
+    "tags": [
+      "agent-skills",
+      "claude-code-plugin",
+      "codex-plugin",
+      "cursor-plugin",
+      "design-systems",
+      "python",
+      "open-source"
+    ],
+    "owner": "Jaksenc",
+    "logo": "/assets/logos/icon-design.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "keepassxc",
     "slug": "keepassxc",
     "name": "KeePassXC",
@@ -1486,6 +1558,35 @@
     "version": "v1.19.1",
     "publishedAt": "2026-12-12T13:22:09Z",
     "featured": true
+  },
+  {
+    "id": "macamp",
+    "slug": "macamp",
+    "name": "MacAmp",
+    "tagline": "Winamp 2.95 for the Mac: the classic skinned player, pixel for pixel, in Swift with AppKit and SwiftUI.",
+    "description": "Winamp 2.95 for the Mac: the classic skinned player, pixel for pixel, in Swift with AppKit and SwiftUI.",
+    "category": "audio-music",
+    "categoryName": "Audio & Music",
+    "platforms": [
+      "macos"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "Built with Swift",
+      "Licensed under MIT",
+      "Open-source repository on GitHub"
+    ],
+    "tags": [
+      "swift",
+      "open-source"
+    ],
+    "owner": "alexrel",
+    "logo": "/assets/logos/macamp.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
   },
   {
     "id": "mimik",
@@ -1997,6 +2098,43 @@
     "featured": false
   },
   {
+    "id": "phonebox",
+    "slug": "phonebox",
+    "name": "PhoneBox",
+    "tagline": "Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35",
+    "description": "Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and automation, in 25 languages. USB or paired Wi-Fi; no root, no account, no cloud.",
+    "category": "android-applications",
+    "categoryName": "Android Applications",
+    "platforms": [
+      "android",
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "Built with JavaScript",
+      "Licensed under MIT",
+      "Open-source repository on GitHub"
+    ],
+    "tags": [
+      "ai-coding",
+      "android",
+      "claude-code",
+      "codex",
+      "control-deck",
+      "javascript",
+      "open-source"
+    ],
+    "owner": "ersinkoc",
+    "logo": "/assets/logos/phonebox.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "photocraft",
     "slug": "photocraft",
     "name": "PhotoCraft",
@@ -2238,6 +2376,37 @@
     "version": "1.5.5",
     "publishedAt": "2026-12-08T11:40:02Z",
     "featured": true
+  },
+  {
+    "id": "rustjx",
+    "slug": "rustjx",
+    "name": "RustJX",
+    "tagline": "Server-rendered React applications with a native Rust server.",
+    "description": "Server-rendered React applications with a native Rust server.",
+    "category": "developer-tools",
+    "categoryName": "Developer Tools",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "Built with Rust",
+      "Licensed under MIT",
+      "Open-source repository on GitHub"
+    ],
+    "tags": [
+      "rust",
+      "open-source"
+    ],
+    "owner": "RustJX",
+    "logo": "/assets/logos/rustjx.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
   },
   {
     "id": "rusty-teams",

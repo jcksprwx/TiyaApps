@@ -1,0 +1,53 @@
+{
+  "id": "icon-design",
+  "slug": "icon-design",
+  "name": "Icon Design",
+  "tagline": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.",
+  "description": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.",
+  "longDescription": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch. Visit the official Jaksenc/icon-design GitHub repository for documentation, source code, and official releases.",
+  "repository": {
+    "owner": "Jaksenc",
+    "name": "icon-design",
+    "url": "https://github.com/Jaksenc/icon-design"
+  },
+  "website": "",
+  "logo": "/assets/logos/icon-design.svg",
+  "screenshots": [],
+  "category": "photography-graphics",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "license": "MIT",
+  "licenseUrl": "https://github.com/Jaksenc/icon-design",
+  "distributionType": "open-source",
+  "languages": [
+    "Python"
+  ],
+  "features": [
+    "Built with Python",
+    "Licensed under MIT",
+    "Open-source repository on GitHub"
+  ],
+  "tags": [
+    "agent-skills",
+    "claude-code-plugin",
+    "codex-plugin",
+    "cursor-plugin",
+    "design-systems",
+    "python",
+    "open-source"
+  ],
+  "systemRequirements": [
+    "See official GitHub repository README"
+  ],
+  "featured": false,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  }
+}

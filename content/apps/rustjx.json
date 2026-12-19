@@ -1,0 +1,48 @@
+{
+  "id": "rustjx",
+  "slug": "rustjx",
+  "name": "RustJX",
+  "tagline": "Server-rendered React applications with a native Rust server.",
+  "description": "Server-rendered React applications with a native Rust server.",
+  "longDescription": "Server-rendered React applications with a native Rust server. Visit the official RustJX/rustjx GitHub repository for documentation, source code, and official releases.",
+  "repository": {
+    "owner": "RustJX",
+    "name": "rustjx",
+    "url": "https://github.com/RustJX/rustjx"
+  },
+  "website": "",
+  "logo": "/assets/logos/rustjx.svg",
+  "screenshots": [],
+  "category": "developer-tools",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "license": "MIT",
+  "licenseUrl": "https://github.com/RustJX/rustjx",
+  "distributionType": "open-source",
+  "languages": [
+    "Rust"
+  ],
+  "features": [
+    "Built with Rust",
+    "Licensed under MIT",
+    "Open-source repository on GitHub"
+  ],
+  "tags": [
+    "rust",
+    "open-source"
+  ],
+  "systemRequirements": [
+    "See official GitHub repository README"
+  ],
+  "featured": false,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  }
+}
