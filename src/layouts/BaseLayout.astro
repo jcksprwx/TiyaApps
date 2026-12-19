@@ -3,6 +3,7 @@ import '../styles/global.css';
 import Navbar from '../components/Navbar.astro';
 import Footer from '../components/Footer.astro';
 import { CustomCursor } from '../components/CustomCursor';
+import { ScrollRuler } from '../components/ScrollRuler';
 import { getAllApps, getSiteConfig } from '../utils/catalog';
 
 interface Props {
@@ -125,6 +126,7 @@ const schemas = jsonLd
     </main>
 
     <Footer />
+    <ScrollRuler client:load />
     <CustomCursor client:load />
   </body>
 </html>
