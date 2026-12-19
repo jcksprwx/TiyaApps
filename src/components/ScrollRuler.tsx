@@ -144,17 +144,25 @@ export function ScrollRuler() {
 
       // Smoothly scrub window scroll when clicking/dragging on the ruler
       if (scrubTargetScroll !== null) {
-        const sDiff = scrubTargetScroll - window.scrollY;
-        if (reducedMotion || Math.abs(sDiff) < 0.75) {
-          window.scrollTo({ top: scrubTargetScroll, behavior: 'auto' });
-          scrollCurrent = scrubTargetScroll;
-          scrollTarget = scrubTargetScroll;
+        const clampedTarget = Math.round(clamp(scrubTargetScroll, 0, maxScroll));
+        const curY = window.scrollY;
+        const sDiff = clampedTarget - curY;
+        if (reducedMotion || Math.abs(sDiff) <= 1.5) {
+          window.scrollTo({ top: clampedTarget, behavior: 'auto' });
+          scrollCurrent = clampedTarget;
+          scrollTarget = clampedTarget;
           if (!isDragging) scrubTargetScroll = null;
         } else {
-          const nextY = window.scrollY + sDiff * 0.24;
+          const prevY = curY;
+          const nextY = curY + sDiff * 0.28;
           window.scrollTo({ top: nextY, behavior: 'auto' });
-          scrollCurrent = nextY;
-          scrollTarget = nextY;
+          const actualY = window.scrollY;
+          scrollCurrent = actualY;
+          scrollTarget = actualY;
+          // Stop scrubbing if browser clamped us at top/bottom boundary
+          if (!isDragging && Math.abs(actualY - prevY) < 0.2) {
+            scrubTargetScroll = null;
+          }
         }
       } else {
         const sDiff = scrollTarget - scrollCurrent;
@@ -197,7 +205,15 @@ export function ScrollRuler() {
       return r * maxScroll;
     };
 
+    const cancelScrub = () => {
+      scrubTargetScroll = null;
+      isDragging = false;
+      scrollTarget = window.scrollY;
+      startLoop();
+    };
+
     const onScroll = () => {
+      measure();
       if (scrubTargetScroll === null) {
         scrollTarget = window.scrollY;
       }
@@ -227,6 +243,7 @@ export function ScrollRuler() {
 
     const onPointerDown = (e: PointerEvent) => {
       if (e.button !== 0) return;
+      measure();
       isDragging = true;
       isHovered = true;
       zoomTarget = 1;
@@ -252,6 +269,10 @@ export function ScrollRuler() {
       } catch {
         // Ignore if capture already released
       }
+      // If already at or right next to target, release scrub immediately
+      if (scrubTargetScroll !== null && Math.abs(window.scrollY - scrubTargetScroll) <= 2) {
+        scrubTargetScroll = null;
+      }
       if (!isHovered) {
         zoomTarget = 0;
       }
@@ -269,6 +290,9 @@ export function ScrollRuler() {
 
     window.addEventListener('scroll', onScroll, { passive: true });
     window.addEventListener('resize', onResize, { passive: true });
+    window.addEventListener('wheel', cancelScrub, { passive: true });
+    window.addEventListener('touchstart', cancelScrub, { passive: true });
+    window.addEventListener('blur', cancelScrub);
     el.addEventListener('mouseenter', onMouseEnter);
     el.addEventListener('mouseleave', onMouseLeave);
     el.addEventListener('pointerdown', onPointerDown);
@@ -281,6 +305,9 @@ export function ScrollRuler() {
       ro.disconnect();
       window.removeEventListener('scroll', onScroll);
       window.removeEventListener('resize', onResize);
+      window.removeEventListener('wheel', cancelScrub);
+      window.removeEventListener('touchstart', cancelScrub);
+      window.removeEventListener('blur', cancelScrub);
       el.removeEventListener('mouseenter', onMouseEnter);
       el.removeEventListener('mouseleave', onMouseLeave);
       el.removeEventListener('pointerdown', onPointerDown);
