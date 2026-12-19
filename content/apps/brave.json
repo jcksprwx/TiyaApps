@@ -1,0 +1,57 @@
+{
+  "id": "brave",
+  "slug": "brave",
+  "name": "Brave Browser",
+  "tagline": "Fast, privacy-first open-source browser with built-in ad and tracker blocking.",
+  "description": "Brave is a free, open-source, privacy-focused web browser for Android, Linux, macOS, and Windows that blocks ads and trackers by default via Brave Shields.",
+  "longDescription": "Built on Chromium under the MPL-2.0 license, Brave Browser blocks third-party ads, cross-site trackers, and fingerprinting right out of the box. It delivers faster page loads, lower memory/battery usage, and official installers for Windows, macOS, Linux, and Android published directly on GitHub.",
+  "repository": {
+    "owner": "brave",
+    "name": "brave-browser",
+    "url": "https://github.com/brave/brave-browser"
+  },
+  "website": "https://brave.com",
+  "logo": "/assets/logos/brave.png",
+  "screenshots": [],
+  "category": "internet-browsers",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android"
+  ],
+  "license": "MPL-2.0",
+  "licenseUrl": "https://github.com/brave/brave-browser/blob/master/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "C++",
+    "TypeScript",
+    "Rust"
+  ],
+  "features": [
+    "Built-in Brave Shields for ad and tracker blocking",
+    "Anti-fingerprinting and HTTPS Everywhere upgrades",
+    "Compatible with Chrome extensions",
+    "Cross-platform: Windows, macOS, Linux, and Android",
+    "Official signed release binaries on GitHub"
+  ],
+  "tags": [
+    "browser",
+    "privacy",
+    "ad-blocker",
+    "chromium",
+    "security",
+    "cross-platform"
+  ],
+  "systemRequirements": [
+    "Windows 10/11, macOS, Linux, or Android"
+  ],
+  "featured": true,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  }
+}

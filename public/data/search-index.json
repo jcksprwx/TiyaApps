@@ -523,6 +523,44 @@
     "featured": false
   },
   {
+    "id": "brave",
+    "slug": "brave",
+    "name": "Brave Browser",
+    "tagline": "Fast, privacy-first open-source browser with built-in ad and tracker blocking.",
+    "description": "Brave is a free, open-source, privacy-focused web browser for Android, Linux, macOS, and Windows that blocks ads and trackers by default via Brave Shields.",
+    "category": "internet-browsers",
+    "categoryName": "Internet & Browsers",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android"
+    ],
+    "license": "MPL-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Built-in Brave Shields for ad and tracker blocking",
+      "Anti-fingerprinting and HTTPS Everywhere upgrades",
+      "Compatible with Chrome extensions",
+      "Cross-platform: Windows, macOS, Linux, and Android",
+      "Official signed release binaries on GitHub"
+    ],
+    "tags": [
+      "browser",
+      "privacy",
+      "ad-blocker",
+      "chromium",
+      "security",
+      "cross-platform"
+    ],
+    "owner": "brave",
+    "logo": "/assets/logos/brave.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": true
+  },
+  {
     "id": "cadcraft",
     "slug": "cadcraft",
     "name": "CADCraft",
