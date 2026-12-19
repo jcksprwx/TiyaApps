@@ -75,6 +75,19 @@ body {
   overflow-x: hidden;
 }
 
+/* Hide native browser scrollbar on desktop where custom interactive ScrollRuler is shown */
+@media (min-width: 1280px) {
+  html {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  html::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+}
+
 h1, h2, h3 {
   font-family: var(--font-display);
 }
