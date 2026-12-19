@@ -169,9 +169,9 @@
     ],
     "owner": "picogeeks",
     "logo": "/assets/logos/blip.svg",
-    "stars": 0,
-    "version": null,
-    "publishedAt": null,
+    "stars": 227,
+    "version": "v0.7.5",
+    "publishedAt": "2026-12-19T06:59:39Z",
     "featured": false
   },
   {
@@ -206,7 +206,7 @@
     ],
     "owner": "openai",
     "logo": "/assets/logos/codex.svg",
-    "stars": 139111,
+    "stars": 139112,
     "version": "rust-v0.179.0",
     "publishedAt": "2026-12-17T22:51:58Z",
     "featured": true
@@ -377,9 +377,9 @@
     ],
     "owner": "shadijhade",
     "logo": "/assets/logos/glint.svg",
-    "stars": 0,
-    "version": null,
-    "publishedAt": null,
+    "stars": 214,
+    "version": "v0.24.0",
+    "publishedAt": "2026-12-19T00:52:15Z",
     "featured": false
   },
   {
@@ -484,7 +484,7 @@
     ],
     "owner": "0x4m4",
     "logo": "/assets/logos/hexstrike-ai.png",
-    "stars": 0,
+    "stars": 15335,
     "version": null,
     "publishedAt": null,
     "featured": false
@@ -519,9 +519,9 @@
     ],
     "owner": "Dazfasta",
     "logo": "/assets/logos/hypermouse.svg",
-    "stars": 0,
-    "version": null,
-    "publishedAt": null,
+    "stars": 94,
+    "version": "v1.2.0",
+    "publishedAt": "2026-12-19T04:43:32Z",
     "featured": false
   },
   {
@@ -698,7 +698,7 @@
     ],
     "owner": "localsend",
     "logo": "/assets/logos/localsend.png",
-    "stars": 104787,
+    "stars": 104790,
     "version": "v1.19.1",
     "publishedAt": "2026-12-12T13:22:09Z",
     "featured": true
@@ -731,9 +731,9 @@
     ],
     "owner": "westpoint-io",
     "logo": "/assets/logos/mimik.svg",
-    "stars": 0,
-    "version": null,
-    "publishedAt": null,
+    "stars": 2621,
+    "version": "desktop-v1.4.0",
+    "publishedAt": "2026-12-15T19:45:50Z",
     "featured": false
   },
   {
@@ -767,7 +767,7 @@
     ],
     "owner": "anefzaoui",
     "logo": "/assets/logos/misterdownloadmanager.png",
-    "stars": 25737,
+    "stars": 25742,
     "version": "v0.6.0",
     "publishedAt": "2026-12-14T12:22:46Z",
     "featured": true
@@ -803,7 +803,7 @@
     ],
     "owner": "neovim",
     "logo": "/assets/logos/neovim.png",
-    "stars": 104447,
+    "stars": 104448,
     "version": "v0.13.0",
     "publishedAt": "2026-12-09T17:42:01Z",
     "featured": false
@@ -907,7 +907,7 @@
     ],
     "owner": "obsproject",
     "logo": "/assets/logos/obs-studio.png",
-    "stars": 81204,
+    "stars": 81205,
     "version": "33.0.3",
     "publishedAt": "2026-11-22T02:06:35Z",
     "featured": true
@@ -940,9 +940,9 @@
     ],
     "owner": "bonfiglioalessio",
     "logo": "/assets/logos/openlauncher.png",
-    "stars": 0,
-    "version": null,
-    "publishedAt": null,
+    "stars": 142,
+    "version": "v1.5.0",
+    "publishedAt": "2026-12-16T16:08:42Z",
     "featured": false
   },
   {
@@ -1039,7 +1039,7 @@
     ],
     "owner": "facebookincubator",
     "logo": "/assets/logos/origami-oss.svg",
-    "stars": 0,
+    "stars": 563,
     "version": null,
     "publishedAt": null,
     "featured": false
@@ -1143,7 +1143,7 @@
     ],
     "owner": "FortoGraphy",
     "logo": "/assets/logos/prism-download-manager.png",
-    "stars": 5736,
+    "stars": 5737,
     "version": "v1.4.1",
     "publishedAt": "2026-12-18T16:40:08Z",
     "featured": false
@@ -1211,7 +1211,7 @@
     ],
     "owner": "anthropics",
     "logo": "/assets/logos/rattle.svg",
-    "stars": 0,
+    "stars": 12674,
     "version": null,
     "publishedAt": null,
     "featured": false
@@ -1248,7 +1248,7 @@
     ],
     "owner": "rustdesk",
     "logo": "/assets/logos/rustdesk.png",
-    "stars": 136295,
+    "stars": 136297,
     "version": "1.5.5",
     "publishedAt": "2026-12-08T11:40:02Z",
     "featured": true
@@ -1316,7 +1316,7 @@
     ],
     "owner": "hthoene",
     "logo": "/assets/logos/soulshale.svg",
-    "stars": 0,
+    "stars": 261,
     "version": null,
     "publishedAt": null,
     "featured": false
@@ -1424,7 +1424,7 @@
     ],
     "owner": "LewisOrton",
     "logo": "/assets/logos/tailremote.png",
-    "stars": 11282,
+    "stars": 11283,
     "version": "v2.3.1",
     "publishedAt": "2026-12-19T05:47:03Z",
     "featured": false
@@ -1744,7 +1744,7 @@
     ],
     "owner": "Aditya1404Sal",
     "logo": "/assets/logos/wasmdroid.svg",
-    "stars": 2115,
+    "stars": 2116,
     "version": "v0.0.1",
     "publishedAt": "2026-12-11T07:41:43Z",
     "featured": false
@@ -1777,9 +1777,9 @@
     ],
     "owner": "Raphire",
     "logo": "/assets/logos/win11debloat.svg",
-    "stars": 0,
-    "version": null,
-    "publishedAt": null,
+    "stars": 66106,
+    "version": "2026.12.09",
+    "publishedAt": "2026-12-09T20:09:09Z",
     "featured": true
   },
   {
