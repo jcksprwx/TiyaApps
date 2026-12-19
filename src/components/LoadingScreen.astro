@@ -4,13 +4,26 @@ import { getSiteConfig } from '../utils/catalog';
 const site = getSiteConfig();
 ---
 
-<!-- Prevent loader flash on repeat navigations within the same session -->
+<!-- Decide loader mode before first paint:
+     - First visit in session: full brand intro (000% -> 100%)
+     - Internal link navigation: instant zero-delay transition overlay
+     - Repeat load / reduced motion: skip completely -->
 <script is:inline>
   (() => {
     try {
-      const seen = sessionStorage.getItem('tiya-apps:loaded') === '1';
       const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (seen || reduced) {
+      if (reduced) {
+        document.documentElement.classList.add('loader-skip');
+        return;
+      }
+      const navPending = sessionStorage.getItem('tiya-apps:nav') === '1';
+      if (navPending) {
+        sessionStorage.removeItem('tiya-apps:nav');
+        document.documentElement.classList.add('loader-nav');
+        return;
+      }
+      const seen = sessionStorage.getItem('tiya-apps:loaded') === '1';
+      if (seen) {
         document.documentElement.classList.add('loader-skip');
       }
     } catch {
@@ -60,7 +73,7 @@ const site = getSiteConfig();
         <div id="tiya-loader-bar" class="tiya-loader-bar"></div>
       </div>
       <div class="tiya-loader-meta">
-        <span class="tiya-loader-status">INITIALIZING DIRECTORY</span>
+        <span id="tiya-loader-status" class="tiya-loader-status">INITIALIZING DIRECTORY</span>
         <span id="tiya-loader-pct" class="tiya-loader-pct">000%</span>
       </div>
     </div>
@@ -84,13 +97,39 @@ const site = getSiteConfig();
     overflow: hidden;
     clip-path: inset(0 0 0 0);
     transition:
-      clip-path 620ms cubic-bezier(0.76, 0, 0.24, 1),
-      opacity 420ms ease;
+      clip-path 560ms cubic-bezier(0.76, 0, 0.24, 1),
+      opacity 220ms ease;
   }
 
   .tiya-loader.is-done {
     clip-path: inset(0 0 100% 0);
     pointer-events: none;
+  }
+
+  /* Zero-delay navigation mode: instant fade-in, fast exit */
+  .tiya-loader.is-nav {
+    display: flex !important;
+    clip-path: inset(0 0 0 0);
+    opacity: 1;
+    pointer-events: auto;
+    transition: opacity 220ms ease;
+  }
+
+  .tiya-loader.is-nav.is-nav-exit {
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  :global(html.loader-nav) .tiya-loader-bar,
+  .tiya-loader.is-nav .tiya-loader-bar {
+    width: 42% !important;
+    transition: none;
+    animation: tiya-indeterminate 0.9s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  }
+
+  :global(html.loader-nav) .tiya-loader-pct,
+  .tiya-loader.is-nav .tiya-loader-pct {
+    visibility: hidden;
   }
 
   .tiya-loader-grid {
@@ -130,11 +169,11 @@ const site = getSiteConfig();
     align-items: center;
     gap: 1.5rem;
     padding: 2rem;
-    transition: transform 520ms cubic-bezier(0.76, 0, 0.24, 1), opacity 320ms ease;
+    transition: transform 420ms cubic-bezier(0.76, 0, 0.24, 1), opacity 240ms ease;
   }
 
   .tiya-loader.is-done .tiya-loader-inner {
-    transform: translateY(-28px) scale(0.96);
+    transform: translateY(-24px) scale(0.96);
     opacity: 0;
   }
 
@@ -181,7 +220,7 @@ const site = getSiteConfig();
     flex-direction: column;
     align-items: center;
     gap: 0.35rem;
-    animation: tiya-rise 520ms cubic-bezier(0.22, 1, 0.36, 1) both;
+    animation: tiya-rise 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
   }
 
   .tiya-loader-title {
@@ -279,6 +318,15 @@ const site = getSiteConfig();
     }
   }
 
+  @keyframes tiya-indeterminate {
+    0% {
+      transform: translateX(-110%);
+    }
+    100% {
+      transform: translateX(260%);
+    }
+  }
+
   @keyframes tiya-rise {
     from {
       opacity: 0;
@@ -296,10 +344,95 @@ const site = getSiteConfig();
     const loader = document.getElementById('tiya-loader');
     const bar = document.getElementById('tiya-loader-bar');
     const pct = document.getElementById('tiya-loader-pct');
-    if (!loader || document.documentElement.classList.contains('loader-skip')) {
+    const status = document.getElementById('tiya-loader-status');
+    const root = document.documentElement;
+    if (!loader) return;
+
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    const hideNow = () => {
+      root.classList.remove('loader-nav');
+      root.classList.add('loader-skip');
+      loader.classList.remove('is-nav', 'is-nav-exit', 'is-done');
+    };
+
+    const showNavOverlay = () => {
+      if (reduced) return;
+      if (status) status.textContent = 'LOADING PAGE';
+      root.classList.remove('loader-skip');
+      root.classList.add('loader-nav');
+      loader.classList.remove('is-done', 'is-nav-exit');
+      loader.classList.add('is-nav');
+    };
+
+    // Always clear stuck loader when navigating via Back/Forward cache
+    window.addEventListener('pageshow', (e) => {
+      if (e.persisted) hideNow();
+    });
+
+    // Zero-delay navigation loader on internal link clicks
+    document.addEventListener(
+      'click',
+      (e) => {
+        if (reduced || e.defaultPrevented || e.button !== 0) return;
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+        const target = e.target;
+        if (!(target instanceof Element)) return;
+        const anchor = target.closest('a[href]');
+        if (!anchor) return;
+        if (anchor.hasAttribute('download')) return;
+        const tgt = anchor.getAttribute('target');
+        if (tgt && tgt !== '_self') return;
+
+        let url;
+        try {
+          url = new URL(anchor.href, window.location.href);
+        } catch {
+          return;
+        }
+        if (url.origin !== window.location.origin) return;
+        if (url.protocol !== 'http:' && url.protocol !== 'https:') return;
+        // Skip pure same-page hash jumps
+        if (
+          url.pathname === window.location.pathname &&
+          url.search === window.location.search &&
+          url.hash !== ''
+        ) {
+          return;
+        }
+        // Skip clicking link to exact current URL
+        if (url.href === window.location.href) return;
+
+        try {
+          sessionStorage.setItem('tiya-apps:nav', '1');
+        } catch {
+          // Ignore storage errors
+        }
+        // Show immediately without blocking or delaying native navigation
+        showNavOverlay();
+      },
+      { capture: true }
+    );
+
+    // Mode 1: Arriving from an internal link click -> fade out immediately on paint
+    if (root.classList.contains('loader-nav')) {
+      if (status) status.textContent = 'LOADING PAGE';
+      loader.classList.add('is-nav');
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
+          loader.classList.add('is-nav-exit');
+          setTimeout(hideNow, 240);
+        });
+      });
       return;
     }
 
+    // Mode 2: Already seen in this session (or reduced motion)
+    if (root.classList.contains('loader-skip')) {
+      return;
+    }
+
+    // Mode 3: First visit in session -> smooth brand intro
     const duration = 950;
     const start = performance.now();
     let dismissed = false;
@@ -316,15 +449,12 @@ const site = getSiteConfig();
       }
       requestAnimationFrame(() => {
         loader.classList.add('is-done');
-        setTimeout(() => {
-          loader.remove();
-        }, 680);
+        setTimeout(hideNow, 600);
       });
     };
 
     const tick = (now) => {
       const t = Math.min(1, (now - start) / duration);
-      // Smooth ease-out-cubic progression
       const eased = 1 - Math.pow(1 - t, 3);
       const val = Math.round(eased * 100);
       if (bar) bar.style.width = `${eased * 100}%`;
@@ -337,7 +467,6 @@ const site = getSiteConfig();
     };
 
     requestAnimationFrame(tick);
-    // Hard safety fallback so the loader can never hang
     setTimeout(finish, 1800);
   })();
 </script>
