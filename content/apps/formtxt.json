@@ -12,7 +12,10 @@
   },
   "website": "https://formai.tools/download/?utm_source=github",
   "logo": "/assets/logos/formtxt.svg",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/formtxt-1.png",
+    "/assets/screenshots/formtxt-2.png"
+  ],
   "category": "productivity",
   "platforms": [
     "windows",

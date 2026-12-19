@@ -11,7 +11,10 @@
     "url": "https://github.com/RoutineMiku/apkstart"
   },
   "website": "",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/apkstart-1.png",
+    "/assets/screenshots/apkstart-2.png"
+  ],
   "category": "android-applications",
   "platforms": [
     "android",

@@ -12,7 +12,10 @@
   },
   "website": "https://koreader.rocks",
   "logo": "/assets/logos/koreader.svg",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/koreader-1.png",
+    "/assets/screenshots/koreader-2.png"
+  ],
   "category": "education",
   "platforms": [
     "android",

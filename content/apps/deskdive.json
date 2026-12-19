@@ -11,7 +11,10 @@
     "url": "https://github.com/lymvista/DeskDive"
   },
   "website": "",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/deskdive-1.png",
+    "/assets/screenshots/deskdive-2.png"
+  ],
   "category": "productivity",
   "platforms": [
     "windows",

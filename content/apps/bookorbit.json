@@ -12,7 +12,10 @@
   },
   "website": "https://bookorbit.app",
   "logo": "/assets/logos/bookorbit.svg",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/bookorbit-1.webp",
+    "/assets/screenshots/bookorbit-2.webp"
+  ],
   "category": "education",
   "platforms": [
     "linux",

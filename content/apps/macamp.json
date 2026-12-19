@@ -12,7 +12,10 @@
   },
   "website": "https://alexrel.com/macamp",
   "logo": "/assets/logos/macamp.svg",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/macamp-1.webp",
+    "/assets/screenshots/macamp-2.webp"
+  ],
   "category": "audio-music",
   "platforms": [
     "macos"

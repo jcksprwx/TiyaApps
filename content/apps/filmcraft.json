@@ -11,7 +11,10 @@
     "url": "https://github.com/storytold/filmcraft"
   },
   "website": "https://getartcraft.com/",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/filmcraft-1.png",
+    "/assets/screenshots/filmcraft-2.png"
+  ],
   "category": "video-media",
   "platforms": [
     "windows",

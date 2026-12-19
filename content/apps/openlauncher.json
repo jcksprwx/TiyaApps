@@ -11,7 +11,10 @@
     "url": "https://github.com/bonfiglioalessio/openLauncher"
   },
   "website": "",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/openlauncher-1.png",
+    "/assets/screenshots/openlauncher-2.png"
+  ],
   "category": "android-applications",
   "platforms": [
     "android"

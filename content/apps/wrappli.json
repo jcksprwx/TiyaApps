@@ -11,7 +11,10 @@
     "url": "https://github.com/arikw/wrappli"
   },
   "website": "",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/wrappli-1.webp",
+    "/assets/screenshots/wrappli-2.png"
+  ],
   "category": "android-applications",
   "platforms": [
     "android"

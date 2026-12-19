@@ -12,7 +12,10 @@
   },
   "website": "https://getartcraft.com/apps",
   "logo": "/assets/logos/gridcraft.png",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/gridcraft-1.png",
+    "/assets/screenshots/gridcraft-2.png"
+  ],
   "category": "productivity",
   "platforms": [
     "windows",

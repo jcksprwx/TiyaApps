@@ -11,7 +11,10 @@
     "url": "https://github.com/storytold/texturecraft"
   },
   "website": "https://getartcraft.com/",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/texturecraft-1.png",
+    "/assets/screenshots/texturecraft-2.png"
+  ],
   "category": "photography-graphics",
   "platforms": [
     "windows",

@@ -11,7 +11,9 @@
     "url": "https://github.com/deepseek-ai/DeepSeek-OCR-2"
   },
   "website": "",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/deepseek-ocr-2-1.png"
+  ],
   "category": "productivity",
   "platforms": [
     "linux",

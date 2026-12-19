@@ -12,7 +12,9 @@
   },
   "website": "https://impossibleos.co/",
   "logo": "/assets/logos/impossible-os.svg",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/impossible-os-1.png"
+  ],
   "category": "system-utilities",
   "platforms": [
     "windows",

@@ -12,7 +12,10 @@
   },
   "website": "https://getartcraft.com/apps",
   "logo": "/assets/logos/craft-launcher.svg",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/craft-launcher-1.png",
+    "/assets/screenshots/craft-launcher-2.png"
+  ],
   "category": "system-utilities",
   "platforms": [
     "windows",

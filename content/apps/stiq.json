@@ -12,7 +12,10 @@
   },
   "website": "https://stiqnotes.com",
   "logo": "/assets/logos/stiq.png",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/stiq-1.png",
+    "/assets/screenshots/stiq-2.png"
+  ],
   "category": "productivity",
   "platforms": [
     "windows"

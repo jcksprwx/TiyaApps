@@ -11,7 +11,10 @@
     "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop"
   },
   "website": "",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/stream-tube-desktop-1.png",
+    "/assets/screenshots/stream-tube-desktop-2.png"
+  ],
   "category": "video-media",
   "platforms": [
     "windows",

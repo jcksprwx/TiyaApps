@@ -12,7 +12,10 @@
   },
   "website": "https://formai.tools/download/?utm_source=github",
   "logo": "/assets/logos/formwav.svg",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/formwav-1.webp",
+    "/assets/screenshots/formwav-2.webp"
+  ],
   "category": "audio-music",
   "platforms": [
     "windows",

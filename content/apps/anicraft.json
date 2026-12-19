@@ -12,7 +12,10 @@
   },
   "website": "https://getartcraft.com/apps",
   "logo": "/assets/logos/anicraft.png",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/anicraft-1.png",
+    "/assets/screenshots/anicraft-2.png"
+  ],
   "category": "video-media",
   "platforms": [
     "windows",

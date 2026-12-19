@@ -12,7 +12,10 @@
   },
   "website": "https://getartcraft.com/apps",
   "logo": "/assets/logos/soundcraft.png",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/soundcraft-1.png",
+    "/assets/screenshots/soundcraft-2.png"
+  ],
   "category": "audio-music",
   "platforms": [
     "windows",

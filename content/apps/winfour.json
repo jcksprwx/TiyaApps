@@ -11,7 +11,9 @@
     "url": "https://github.com/blue0x1/winFour"
   },
   "website": "",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/winfour-1.jpg"
+  ],
   "category": "system-utilities",
   "platforms": [
     "windows"

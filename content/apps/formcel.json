@@ -12,7 +12,10 @@
   },
   "website": "https://formai.tools/download/?utm_source=github",
   "logo": "/assets/logos/formcel.svg",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/formcel-1.jpg",
+    "/assets/screenshots/formcel-2.png"
+  ],
   "category": "productivity",
   "platforms": [
     "windows",

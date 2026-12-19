@@ -11,7 +11,10 @@
     "url": "https://github.com/walidboulanouar/freefall"
   },
   "website": "",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/freefall-1.png",
+    "/assets/screenshots/freefall-2.png"
+  ],
   "category": "system-utilities",
   "platforms": [
     "windows",

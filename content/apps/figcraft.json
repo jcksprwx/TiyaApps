@@ -12,7 +12,10 @@
   },
   "website": "https://getartcraft.com/apps",
   "logo": "/assets/logos/figcraft.png",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/figcraft-1.png",
+    "/assets/screenshots/figcraft-2.png"
+  ],
   "category": "photography-graphics",
   "platforms": [
     "windows",

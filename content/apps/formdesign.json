@@ -12,7 +12,10 @@
   },
   "website": "https://formai.tools/download/?utm_source=github",
   "logo": "/assets/logos/formdesign.svg",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/formdesign-1.png",
+    "/assets/screenshots/formdesign-2.png"
+  ],
   "category": "photography-graphics",
   "platforms": [
     "windows",

@@ -12,7 +12,10 @@
   },
   "website": "https://getartcraft.com/apps",
   "logo": "/assets/logos/deckcraft.png",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/deckcraft-1.png",
+    "/assets/screenshots/deckcraft-2.png"
+  ],
   "category": "productivity",
   "platforms": [
     "windows",

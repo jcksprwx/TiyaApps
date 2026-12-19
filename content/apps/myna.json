@@ -11,7 +11,10 @@
     "url": "https://github.com/swole/myna"
   },
   "website": "",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/myna-1.png",
+    "/assets/screenshots/myna-2.png"
+  ],
   "category": "productivity",
   "platforms": [
     "windows"

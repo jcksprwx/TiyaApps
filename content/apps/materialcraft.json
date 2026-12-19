@@ -12,7 +12,10 @@
   },
   "website": "https://getartcraft.com/apps",
   "logo": "/assets/logos/materialcraft.png",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/materialcraft-1.png",
+    "/assets/screenshots/materialcraft-2.png"
+  ],
   "category": "photography-graphics",
   "platforms": [
     "windows",

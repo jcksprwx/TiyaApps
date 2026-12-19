@@ -11,7 +11,9 @@
     "url": "https://github.com/0x4m4/hexstrike-ai"
   },
   "website": "",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/hexstrike-ai-1.png"
+  ],
   "category": "security-privacy",
   "platforms": [
     "linux",

@@ -11,7 +11,10 @@
     "url": "https://github.com/storytold/lightcraft"
   },
   "website": "https://getartcraft.com/",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/lightcraft-1.jpg",
+    "/assets/screenshots/lightcraft-2.jpg"
+  ],
   "category": "photography-graphics",
   "platforms": [
     "windows",

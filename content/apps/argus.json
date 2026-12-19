@@ -11,7 +11,9 @@
     "url": "https://github.com/Ray-lea/Argus"
   },
   "website": "",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/argus-1.png"
+  ],
   "category": "system-utilities",
   "platforms": [
     "windows"

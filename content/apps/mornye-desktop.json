@@ -12,7 +12,9 @@
   },
   "website": "https://desktop.mornye.com",
   "logo": "/assets/logos/mornye-desktop.png",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/mornye-desktop-1.png"
+  ],
   "category": "audio-music",
   "platforms": [
     "macos",

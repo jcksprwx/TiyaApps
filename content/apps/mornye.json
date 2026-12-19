@@ -11,7 +11,9 @@
     "url": "https://github.com/mornyeapp/Mornye"
   },
   "website": "https://mornye.com",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/mornye-1.png"
+  ],
   "category": "audio-music",
   "platforms": [
     "android"

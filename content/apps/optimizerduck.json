@@ -12,7 +12,9 @@
   },
   "website": "https://optimizerduck.app/",
   "logo": "/assets/logos/optimizerduck.png",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/optimizerduck-1.png"
+  ],
   "category": "system-utilities",
   "platforms": [
     "windows"

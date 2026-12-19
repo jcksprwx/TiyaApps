@@ -11,7 +11,9 @@
     "url": "https://github.com/ignotusbucius/open-quickshare"
   },
   "website": "",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/open-quickshare-1.png"
+  ],
   "category": "file-management",
   "platforms": [
     "linux"

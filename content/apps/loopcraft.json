@@ -12,7 +12,10 @@
   },
   "website": "https://getartcraft.com/apps",
   "logo": "/assets/logos/loopcraft.png",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/loopcraft-1.png",
+    "/assets/screenshots/loopcraft-2.png"
+  ],
   "category": "audio-music",
   "platforms": [
     "windows",

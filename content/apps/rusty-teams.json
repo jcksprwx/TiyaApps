@@ -11,7 +11,9 @@
     "url": "https://github.com/danieldaeschle/rusty-teams"
   },
   "website": "",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/rusty-teams-1.jpg"
+  ],
   "category": "communication",
   "platforms": [
     "windows",

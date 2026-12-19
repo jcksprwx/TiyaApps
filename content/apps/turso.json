@@ -11,7 +11,10 @@
     "url": "https://github.com/tursodatabase/turso"
   },
   "website": "",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/turso-1.png",
+    "/assets/screenshots/turso-2.jpg"
+  ],
   "category": "developer-tools",
   "platforms": [
     "linux",

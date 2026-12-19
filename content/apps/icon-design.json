@@ -12,7 +12,9 @@
   },
   "website": "",
   "logo": "/assets/logos/icon-design.svg",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/icon-design-1.png"
+  ],
   "category": "photography-graphics",
   "platforms": [
     "windows",

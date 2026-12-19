@@ -12,7 +12,10 @@
   },
   "website": "https://formai.tools/download/?utm_source=github",
   "logo": "/assets/logos/formpath.svg",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/formpath-1.jpg",
+    "/assets/screenshots/formpath-2.webp"
+  ],
   "category": "photography-graphics",
   "platforms": [
     "windows",

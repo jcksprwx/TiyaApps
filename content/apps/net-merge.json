@@ -11,7 +11,10 @@
     "url": "https://github.com/net-merge/net-merge"
   },
   "website": "",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/net-merge-1.png",
+    "/assets/screenshots/net-merge-2.png"
+  ],
   "category": "internet-browsers",
   "platforms": [
     "windows",

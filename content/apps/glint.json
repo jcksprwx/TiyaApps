@@ -11,7 +11,10 @@
     "url": "https://github.com/shadijhade/glint"
   },
   "website": "",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/glint-1.png",
+    "/assets/screenshots/glint-2.png"
+  ],
   "category": "file-management",
   "platforms": [
     "windows"

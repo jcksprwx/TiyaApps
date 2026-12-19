@@ -11,7 +11,10 @@
     "url": "https://github.com/ArtefactApp/Artefact"
   },
   "website": "https://github.com/ArtefactApp/Artefact/releases/latest",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/artefact-1.png",
+    "/assets/screenshots/artefact-2.png"
+  ],
   "category": "android-applications",
   "platforms": [
     "android"

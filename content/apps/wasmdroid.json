@@ -11,7 +11,10 @@
     "url": "https://github.com/Aditya1404Sal/wasmdroid"
   },
   "website": "",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/wasmdroid-1.png",
+    "/assets/screenshots/wasmdroid-2.png"
+  ],
   "category": "developer-tools",
   "platforms": [
     "linux",

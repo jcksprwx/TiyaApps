@@ -11,7 +11,10 @@
     "url": "https://github.com/saadkamal/opensky"
   },
   "website": "https://saadkamal.github.io/opensky/",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/opensky-1.jpg",
+    "/assets/screenshots/opensky-2.jpg"
+  ],
   "category": "productivity",
   "platforms": [
     "windows",

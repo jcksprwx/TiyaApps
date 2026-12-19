@@ -12,7 +12,10 @@
   },
   "website": "https://ersinkoc.github.io/phonebox/",
   "logo": "/assets/logos/phonebox.svg",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/phonebox-1.png",
+    "/assets/screenshots/phonebox-2.png"
+  ],
   "category": "android-applications",
   "platforms": [
     "android",

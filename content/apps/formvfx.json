@@ -12,7 +12,10 @@
   },
   "website": "https://formai.tools/download/?utm_source=github",
   "logo": "/assets/logos/formvfx.svg",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/formvfx-1.jpg",
+    "/assets/screenshots/formvfx-2.webp"
+  ],
   "category": "video-media",
   "platforms": [
     "windows",

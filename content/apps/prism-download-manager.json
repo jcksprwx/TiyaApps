@@ -11,7 +11,10 @@
     "url": "https://github.com/FortoGraphy/prism-download-manager"
   },
   "website": "https://prismdl.site",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/prism-download-manager-1.png",
+    "/assets/screenshots/prism-download-manager-2.png"
+  ],
   "category": "internet-browsers",
   "platforms": [
     "windows",

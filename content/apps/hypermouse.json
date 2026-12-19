@@ -11,7 +11,10 @@
     "url": "https://github.com/Dazfasta/hypermouse"
   },
   "website": "",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/hypermouse-1.png",
+    "/assets/screenshots/hypermouse-2.png"
+  ],
   "category": "customization",
   "platforms": [
     "linux",

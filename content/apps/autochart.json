@@ -12,7 +12,10 @@
   },
   "website": "",
   "logo": "/assets/logos/autochart.svg",
-  "screenshots": [],
+  "screenshots": [
+    "/assets/screenshots/autochart-1.png",
+    "/assets/screenshots/autochart-2.png"
+  ],
   "category": "gaming",
   "platforms": [
     "windows",
