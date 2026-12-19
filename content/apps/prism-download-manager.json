@@ -1,0 +1,54 @@
+{
+  "id": "prism-download-manager",
+  "slug": "prism-download-manager",
+  "name": "Prism Download Manager",
+  "tagline": "Open-source Rust IDM alternative with up to 32 connections.",
+  "description": "A free, open-source download manager for Windows, macOS, and Linux featuring up to 32 parallel connections, browser extensions, video & MP3 downloads, torrents, and crash-safe resume.",
+  "longDescription": "Prism Download Manager is an MIT-licensed alternative to IDM built in Rust. It supports multi-connection acceleration (up to 32 segments), Chromium & Firefox browser integration, video/MP3 extraction, BitTorrent downloads, and crash-safe resuming.",
+  "repository": {
+    "owner": "FortoGraphy",
+    "name": "prism-download-manager",
+    "url": "https://github.com/FortoGraphy/prism-download-manager"
+  },
+  "website": "https://prismdl.site",
+  "screenshots": [],
+  "category": "internet-browsers",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "license": "MIT",
+  "licenseUrl": "https://github.com/FortoGraphy/prism-download-manager/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "Rust",
+    "TypeScript"
+  ],
+  "features": [
+    "Up to 32 parallel download connections",
+    "Chromium and Firefox browser extensions",
+    "Video and MP3 download support",
+    "Integrated BitTorrent client",
+    "Crash-safe pause and resume"
+  ],
+  "tags": [
+    "download-manager",
+    "rust",
+    "torrent",
+    "browser-extension",
+    "cross-platform"
+  ],
+  "systemRequirements": [
+    "Windows, macOS, or Linux desktop"
+  ],
+  "featured": false,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "logo": "/assets/logos/prism-download-manager.svg"
+}

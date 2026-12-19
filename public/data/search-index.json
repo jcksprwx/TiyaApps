@@ -70,6 +70,41 @@
     "featured": false
   },
   {
+    "id": "artefact",
+    "slug": "artefact",
+    "name": "Artefact",
+    "tagline": "Offline Android PDF reader and document editor powered by Rust.",
+    "description": "A free, open-source PDF reader and document editor for Android. Edit PDF, Word, and Excel files offline alongside notes, lists, photos, and voice memos using a Rust engine and Kotlin UI.",
+    "category": "android-applications",
+    "categoryName": "Android Applications",
+    "platforms": [
+      "android"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Offline PDF, Word (DOCX), and Excel editing",
+      "High-performance Rust document engine",
+      "Modern Kotlin and Jetpack Compose UI",
+      "Built-in notes, lists, photos, and voice memos",
+      "Document scanning support on Android"
+    ],
+    "tags": [
+      "android",
+      "pdf",
+      "office",
+      "rust",
+      "kotlin",
+      "offline"
+    ],
+    "owner": "ArtefactApp",
+    "logo": "/assets/logos/artefact.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "audacity",
     "slug": "audacity",
     "name": "Audacity",
@@ -139,6 +174,73 @@
     "stars": 64516,
     "version": "v32.8.8",
     "publishedAt": "2026-12-15T08:25:32Z",
+    "featured": false
+  },
+  {
+    "id": "filmcraft",
+    "slug": "filmcraft",
+    "name": "FilmCraft",
+    "tagline": "Open-source Rust video editor from the ArtCraft suite.",
+    "description": "A modern, open-source non-linear video editing application written in Rust as part of the ArtCraft suite.",
+    "category": "video-media",
+    "categoryName": "Video & Media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "Native Rust video editing architecture",
+      "Part of the ArtCraft open-source creative suite",
+      "Cross-platform desktop support"
+    ],
+    "tags": [
+      "video-editor",
+      "rust",
+      "artcraft",
+      "creative",
+      "media"
+    ],
+    "owner": "storytold",
+    "logo": "/assets/logos/filmcraft.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
+    "id": "flyphotos",
+    "slug": "flyphotos",
+    "name": "Fly Photos",
+    "tagline": "Ultra-fast Windows photo viewer built with WinUI 3 and Win2D.",
+    "description": "One of the fastest photo viewers for Windows, designed as a modern replacement for Google Picasa Photo Viewer using WinUI 3, WinRT, and Win2D.",
+    "category": "photography-graphics",
+    "categoryName": "Photography & Graphics",
+    "platforms": [
+      "windows"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "Ultra-fast startup and image switching",
+      "Built with native WinUI 3, WinRT, and Win2D",
+      "Modern replacement for Picasa Photo Viewer",
+      "Smooth hardware-accelerated animations"
+    ],
+    "tags": [
+      "photos",
+      "image-viewer",
+      "windows",
+      "winui3",
+      "fast"
+    ],
+    "owner": "riyasy",
+    "logo": "/assets/logos/flyphotos.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
     "featured": false
   },
   {
@@ -323,6 +425,40 @@
     "featured": false
   },
   {
+    "id": "lightcraft",
+    "slug": "lightcraft",
+    "name": "LightCraft",
+    "tagline": "Open-source photo library and RAW developer from ArtCraft.",
+    "description": "A Rust-powered open-source RAW photo processor and catalog tool from the ArtCraft creative suite.",
+    "category": "photography-graphics",
+    "categoryName": "Photography & Graphics",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "Built in Rust for responsive photo workflows",
+      "Part of the ArtCraft open-source creative suite",
+      "Cross-platform desktop architecture"
+    ],
+    "tags": [
+      "raw",
+      "lightroom-alternative",
+      "photography",
+      "rust",
+      "artcraft"
+    ],
+    "owner": "storytold",
+    "logo": "/assets/logos/lightcraft.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "localsend",
     "slug": "localsend",
     "name": "LocalSend",
@@ -360,6 +496,42 @@
     "featured": true
   },
   {
+    "id": "misterdownloadmanager",
+    "slug": "misterdownloadmanager",
+    "name": "Mister Download Manager",
+    "tagline": "Clean-room open-source download manager written in pure Rust.",
+    "description": "An open-source, clean-room download manager written from scratch in pure Rust with egui for Windows, macOS, and Linux, supporting acceleration, BitTorrent, and debrid services.",
+    "category": "internet-browsers",
+    "categoryName": "Internet & Browsers",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "GPL-3.0",
+    "distributionType": "open-source",
+    "features": [
+      "Clean-room download manager written in pure Rust",
+      "Multi-connection download acceleration",
+      "Integrated BitTorrent and debrid support",
+      "Lightweight native egui interface",
+      "Windows, macOS, and Linux builds"
+    ],
+    "tags": [
+      "download-manager",
+      "rust",
+      "bittorrent",
+      "egui",
+      "accelerator"
+    ],
+    "owner": "anefzaoui",
+    "logo": "/assets/logos/misterdownloadmanager.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": true
+  },
+  {
     "id": "neovim",
     "slug": "neovim",
     "name": "Neovim",
@@ -393,6 +565,40 @@
     "stars": 104446,
     "version": "v0.13.0",
     "publishedAt": "2026-12-09T17:42:01Z",
+    "featured": false
+  },
+  {
+    "id": "net-merge",
+    "slug": "net-merge",
+    "name": "net-merge",
+    "tagline": "Combine Wi-Fi, Ethernet, and mobile hotspots simultaneously.",
+    "description": "An open-source networking utility that combines multiple internet connections—Wi-Fi, Ethernet, and phone hotspots—so downloads, games, and browsers utilize your combined bandwidth.",
+    "category": "internet-browsers",
+    "categoryName": "Internet & Browsers",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "Use Wi-Fi, Ethernet, and hotspots at the same time",
+      "Higher throughput for downloads and browsers",
+      "Reduces interruptions when a single link drops",
+      "Clean desktop interface and quick setup"
+    ],
+    "tags": [
+      "networking",
+      "bandwidth",
+      "bonding",
+      "internet",
+      "utility"
+    ],
+    "owner": "net-merge",
+    "logo": "/assets/logos/net-merge.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
     "featured": false
   },
   {
@@ -500,6 +706,40 @@
     "featured": true
   },
   {
+    "id": "photocraft",
+    "slug": "photocraft",
+    "name": "PhotoCraft",
+    "tagline": "Open-source raster photo editor from the ArtCraft suite.",
+    "description": "Part of the open-source ArtCraft creative suite built in Rust for photo editing, retouching, and layered raster workflows.",
+    "category": "photography-graphics",
+    "categoryName": "Photography & Graphics",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "Fast native Rust creative engine",
+      "Part of the open-source ArtCraft suite",
+      "Cross-platform desktop focus"
+    ],
+    "tags": [
+      "photo-editor",
+      "graphics",
+      "rust",
+      "artcraft",
+      "creative"
+    ],
+    "owner": "storytold",
+    "logo": "/assets/logos/photocraft.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "powertoys",
     "slug": "powertoys",
     "name": "PowerToys",
@@ -532,6 +772,42 @@
     "version": "v0.102.3290",
     "publishedAt": "2026-12-01T04:59:17Z",
     "featured": true
+  },
+  {
+    "id": "prism-download-manager",
+    "slug": "prism-download-manager",
+    "name": "Prism Download Manager",
+    "tagline": "Open-source Rust IDM alternative with up to 32 connections.",
+    "description": "A free, open-source download manager for Windows, macOS, and Linux featuring up to 32 parallel connections, browser extensions, video & MP3 downloads, torrents, and crash-safe resume.",
+    "category": "internet-browsers",
+    "categoryName": "Internet & Browsers",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "Up to 32 parallel download connections",
+      "Chromium and Firefox browser extensions",
+      "Video and MP3 download support",
+      "Integrated BitTorrent client",
+      "Crash-safe pause and resume"
+    ],
+    "tags": [
+      "download-manager",
+      "rust",
+      "torrent",
+      "browser-extension",
+      "cross-platform"
+    ],
+    "owner": "FortoGraphy",
+    "logo": "/assets/logos/prism-download-manager.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
   },
   {
     "id": "qbittorrent",
@@ -641,6 +917,43 @@
     "featured": true
   },
   {
+    "id": "stream-tube-desktop",
+    "slug": "stream-tube-desktop",
+    "name": "StreamTube",
+    "tagline": "Native YouTube client with SponsorBlock, DeArrow, and Return Dislike.",
+    "description": "A fast, ad-free, tracking-free YouTube client for Windows, Linux, and Android built in Rust with mpv, featuring built-in SponsorBlock, DeArrow, and Return YouTube Dislike.",
+    "category": "video-media",
+    "categoryName": "Video & Media",
+    "platforms": [
+      "windows",
+      "linux",
+      "android"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "Built-in SponsorBlock and DeArrow integration",
+      "Return YouTube Dislike support",
+      "Ad-free and tracking-free native playback via mpv",
+      "Fast GPUI-powered Rust desktop interface",
+      "Windows, Linux, and Android support"
+    ],
+    "tags": [
+      "youtube",
+      "video",
+      "rust",
+      "sponsorblock",
+      "mpv",
+      "privacy"
+    ],
+    "owner": "Avaneesh-Inamdar",
+    "logo": "/assets/logos/stream-tube-desktop.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "syncthing",
     "slug": "syncthing",
     "name": "Syncthing",
@@ -674,6 +987,108 @@
     "stars": 91825,
     "version": "v2.2.0",
     "publishedAt": "2026-12-08T10:17:33Z",
+    "featured": false
+  },
+  {
+    "id": "tailremote",
+    "slug": "tailremote",
+    "name": "TailRemote",
+    "tagline": "Ultra-fast 0.5 MB native remote desktop over Tailscale & LAN.",
+    "description": "A blazing-fast remote desktop host (~0.5 MB native binary) for macOS, Windows, and Linux over Tailscale and local networks.",
+    "category": "communication",
+    "categoryName": "Communication",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "Tiny ~0.5 MB native remote desktop host",
+      "Works over Tailscale and local LAN networks",
+      "Supports macOS, Windows, and Linux hosts",
+      "Low-latency remote screen streaming"
+    ],
+    "tags": [
+      "remote-desktop",
+      "tailscale",
+      "lan",
+      "native",
+      "fast"
+    ],
+    "owner": "LewisOrton",
+    "logo": "/assets/logos/tailremote.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
+    "id": "tele2drive",
+    "slug": "tele2drive",
+    "name": "Tele2Drive",
+    "tagline": "Mount a private Telegram channel as a Windows drive letter.",
+    "description": "Turn Telegram into a virtual drive on Windows (e.g. T:) mounted directly inside File Explorer with files stored in your own private Telegram channel.",
+    "category": "backup-storage",
+    "categoryName": "Backup & Storage",
+    "platforms": [
+      "windows"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "Mounts private Telegram channel as a Windows drive letter",
+      "Native File Explorer integration",
+      "Uses your own private Telegram account and channel",
+      "Simple desktop setup and configuration"
+    ],
+    "tags": [
+      "telegram",
+      "cloud-storage",
+      "windows",
+      "drive",
+      "backup"
+    ],
+    "owner": "dimzfrantic",
+    "logo": "/assets/logos/tele2drive.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
+    "id": "texturecraft",
+    "slug": "texturecraft",
+    "name": "TextureCraft",
+    "tagline": "Open-source procedural texture and material editor in Rust.",
+    "description": "Part of the ArtCraft creative suite built in Rust for procedural textures, PBR materials, and 3D asset workflows.",
+    "category": "photography-graphics",
+    "categoryName": "Photography & Graphics",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "Procedural texture and material workflows",
+      "Fast native Rust engine",
+      "Part of the ArtCraft open-source suite"
+    ],
+    "tags": [
+      "textures",
+      "3d",
+      "materials",
+      "rust",
+      "artcraft"
+    ],
+    "owner": "storytold",
+    "logo": "/assets/logos/texturecraft.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
     "featured": false
   },
   {
@@ -894,5 +1309,76 @@
     "version": "1.143.17232",
     "publishedAt": "2026-10-28T08:54:31Z",
     "featured": true
+  },
+  {
+    "id": "wasmdroid",
+    "slug": "wasmdroid",
+    "name": "wasmdroid",
+    "tagline": "Independent open-source WebAssembly Android project.",
+    "description": "An independent open-source project bringing WebAssembly-based Android tooling and experimentation to developers.",
+    "category": "developer-tools",
+    "categoryName": "Developer Tools",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "license": "Custom",
+    "distributionType": "open-source",
+    "features": [
+      "Independent open-source WebAssembly Android project",
+      "Active development on GitHub",
+      "Source-first architecture for developers"
+    ],
+    "tags": [
+      "wasm",
+      "android",
+      "developer",
+      "emulator",
+      "experimental"
+    ],
+    "owner": "Aditya1404Sal",
+    "logo": "/assets/logos/wasmdroid.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
+    "id": "ytm-rs",
+    "slug": "ytm-rs",
+    "name": "ytm-rs",
+    "tagline": "Fast, native YouTube Music desktop app built in Rust.",
+    "description": "A fast, native YouTube Music desktop client for Windows, macOS, and Linux written in Rust with egui. Features synced karaoke lyrics, 30 themes, Discord Rich Presence, and Last.fm scrobbling.",
+    "category": "audio-music",
+    "categoryName": "Audio & Music",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "GPL-3.0",
+    "distributionType": "open-source",
+    "features": [
+      "Fast native Rust desktop client (no Electron)",
+      "Synced karaoke lyrics view",
+      "30 built-in customizable themes",
+      "Discord Rich Presence and Last.fm scrobbling",
+      "Windows, macOS, and Linux release packages"
+    ],
+    "tags": [
+      "music",
+      "youtube-music",
+      "rust",
+      "egui",
+      "lyrics",
+      "cross-platform"
+    ],
+    "owner": "grapedjuice",
+    "logo": "/assets/logos/ytm-rs.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
   }
 ]

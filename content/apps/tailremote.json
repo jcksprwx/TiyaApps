@@ -1,0 +1,53 @@
+{
+  "id": "tailremote",
+  "slug": "tailremote",
+  "name": "TailRemote",
+  "tagline": "Ultra-fast 0.5 MB native remote desktop over Tailscale & LAN.",
+  "description": "A blazing-fast remote desktop host (~0.5 MB native binary) for macOS, Windows, and Linux over Tailscale and local networks.",
+  "longDescription": "TailRemote focuses on ultra-low latency and minimal overhead with a tiny native host binary connecting macOS, Windows, and Linux machines securely over Tailscale or LAN.",
+  "repository": {
+    "owner": "LewisOrton",
+    "name": "tailremote",
+    "url": "https://github.com/LewisOrton/tailremote"
+  },
+  "website": "https://tailremote.com",
+  "screenshots": [],
+  "category": "communication",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "license": "MIT",
+  "distributionType": "open-source",
+  "languages": [
+    "C",
+    "Swift",
+    "Rust"
+  ],
+  "features": [
+    "Tiny ~0.5 MB native remote desktop host",
+    "Works over Tailscale and local LAN networks",
+    "Supports macOS, Windows, and Linux hosts",
+    "Low-latency remote screen streaming"
+  ],
+  "tags": [
+    "remote-desktop",
+    "tailscale",
+    "lan",
+    "native",
+    "fast"
+  ],
+  "systemRequirements": [
+    "Tailscale or local network connection"
+  ],
+  "featured": false,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "logo": "/assets/logos/tailremote.png"
+}

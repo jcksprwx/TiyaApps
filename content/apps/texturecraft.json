@@ -1,0 +1,50 @@
+{
+  "id": "texturecraft",
+  "slug": "texturecraft",
+  "name": "TextureCraft",
+  "tagline": "Open-source procedural texture and material editor in Rust.",
+  "description": "Part of the ArtCraft creative suite built in Rust for procedural textures, PBR materials, and 3D asset workflows.",
+  "longDescription": "TextureCraft is an open-source material and texture authoring tool built by Storytold / ArtCraft in Rust.",
+  "repository": {
+    "owner": "storytold",
+    "name": "texturecraft",
+    "url": "https://github.com/storytold/texturecraft"
+  },
+  "website": "https://getartcraft.com/",
+  "screenshots": [],
+  "category": "photography-graphics",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "license": "MIT",
+  "distributionType": "open-source",
+  "languages": [
+    "Rust"
+  ],
+  "features": [
+    "Procedural texture and material workflows",
+    "Fast native Rust engine",
+    "Part of the ArtCraft open-source suite"
+  ],
+  "tags": [
+    "textures",
+    "3d",
+    "materials",
+    "rust",
+    "artcraft"
+  ],
+  "systemRequirements": [
+    "Windows, macOS, or Linux desktop"
+  ],
+  "featured": false,
+  "recommended": false,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "logo": "/assets/logos/texturecraft.svg"
+}

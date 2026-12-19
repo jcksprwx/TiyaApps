@@ -1,0 +1,53 @@
+{
+  "id": "artefact",
+  "slug": "artefact",
+  "name": "Artefact",
+  "tagline": "Offline Android PDF reader and document editor powered by Rust.",
+  "description": "A free, open-source PDF reader and document editor for Android. Edit PDF, Word, and Excel files offline alongside notes, lists, photos, and voice memos using a Rust engine and Kotlin UI.",
+  "longDescription": "Artefact combines a high-performance Rust document engine with a modern Kotlin and Jetpack Compose Android interface. It lets you read and edit PDF, DOCX, and XLSX documents completely offline with built-in scanning, notes, and voice memos.",
+  "repository": {
+    "owner": "ArtefactApp",
+    "name": "Artefact",
+    "url": "https://github.com/ArtefactApp/Artefact"
+  },
+  "website": "https://github.com/ArtefactApp/Artefact/releases/latest",
+  "screenshots": [],
+  "category": "android-applications",
+  "platforms": [
+    "android"
+  ],
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/ArtefactApp/Artefact/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "Rust",
+    "Kotlin"
+  ],
+  "features": [
+    "Offline PDF, Word (DOCX), and Excel editing",
+    "High-performance Rust document engine",
+    "Modern Kotlin and Jetpack Compose UI",
+    "Built-in notes, lists, photos, and voice memos",
+    "Document scanning support on Android"
+  ],
+  "tags": [
+    "android",
+    "pdf",
+    "office",
+    "rust",
+    "kotlin",
+    "offline"
+  ],
+  "systemRequirements": [
+    "Android smartphone or tablet"
+  ],
+  "featured": false,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "logo": "/assets/logos/artefact.svg"
+}

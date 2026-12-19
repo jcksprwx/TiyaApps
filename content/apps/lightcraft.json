@@ -1,0 +1,50 @@
+{
+  "id": "lightcraft",
+  "slug": "lightcraft",
+  "name": "LightCraft",
+  "tagline": "Open-source photo library and RAW developer from ArtCraft.",
+  "description": "A Rust-powered open-source RAW photo processor and catalog tool from the ArtCraft creative suite.",
+  "longDescription": "LightCraft is an ArtCraft desktop application written in Rust focused on non-destructive photo development, color grading, and library workflows.",
+  "repository": {
+    "owner": "storytold",
+    "name": "lightcraft",
+    "url": "https://github.com/storytold/lightcraft"
+  },
+  "website": "https://getartcraft.com/",
+  "screenshots": [],
+  "category": "photography-graphics",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "license": "MIT",
+  "distributionType": "open-source",
+  "languages": [
+    "Rust"
+  ],
+  "features": [
+    "Built in Rust for responsive photo workflows",
+    "Part of the ArtCraft open-source creative suite",
+    "Cross-platform desktop architecture"
+  ],
+  "tags": [
+    "raw",
+    "lightroom-alternative",
+    "photography",
+    "rust",
+    "artcraft"
+  ],
+  "systemRequirements": [
+    "Windows, macOS, or Linux desktop"
+  ],
+  "featured": false,
+  "recommended": false,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "logo": "/assets/logos/lightcraft.svg"
+}

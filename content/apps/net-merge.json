@@ -1,0 +1,50 @@
+{
+  "id": "net-merge",
+  "slug": "net-merge",
+  "name": "net-merge",
+  "tagline": "Combine Wi-Fi, Ethernet, and mobile hotspots simultaneously.",
+  "description": "An open-source networking utility that combines multiple internet connections—Wi-Fi, Ethernet, and phone hotspots—so downloads, games, and browsers utilize your combined bandwidth.",
+  "longDescription": "net-merge aggregates all available network interfaces simultaneously, letting you bond Wi-Fi, Ethernet, and tethered mobile hotspots for faster downloads and resilient connectivity.",
+  "repository": {
+    "owner": "net-merge",
+    "name": "net-merge",
+    "url": "https://github.com/net-merge/net-merge"
+  },
+  "website": "",
+  "screenshots": [],
+  "category": "internet-browsers",
+  "platforms": [
+    "windows",
+    "linux"
+  ],
+  "license": "MIT",
+  "distributionType": "open-source",
+  "languages": [
+    "Rust"
+  ],
+  "features": [
+    "Use Wi-Fi, Ethernet, and hotspots at the same time",
+    "Higher throughput for downloads and browsers",
+    "Reduces interruptions when a single link drops",
+    "Clean desktop interface and quick setup"
+  ],
+  "tags": [
+    "networking",
+    "bandwidth",
+    "bonding",
+    "internet",
+    "utility"
+  ],
+  "systemRequirements": [
+    "Two or more active network connections"
+  ],
+  "featured": false,
+  "recommended": false,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "logo": "/assets/logos/net-merge.png"
+}

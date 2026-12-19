@@ -1,0 +1,55 @@
+{
+  "id": "misterdownloadmanager",
+  "slug": "misterdownloadmanager",
+  "name": "Mister Download Manager",
+  "tagline": "Clean-room open-source download manager written in pure Rust.",
+  "description": "An open-source, clean-room download manager written from scratch in pure Rust with egui for Windows, macOS, and Linux, supporting acceleration, BitTorrent, and debrid services.",
+  "longDescription": "Mister Download Manager is a GPL-3.0 licensed, pure-Rust download accelerator featuring an egui native interface, multi-part downloads, BitTorrent client support, debrid integration, and cross-platform releases.",
+  "repository": {
+    "owner": "anefzaoui",
+    "name": "misterdownloadmanager",
+    "url": "https://github.com/anefzaoui/misterdownloadmanager"
+  },
+  "website": "https://misterdownloadmanager.com",
+  "screenshots": [],
+  "category": "internet-browsers",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "license": "GPL-3.0",
+  "licenseUrl": "https://github.com/anefzaoui/misterdownloadmanager/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "Rust",
+    "JavaScript",
+    "Python"
+  ],
+  "features": [
+    "Clean-room download manager written in pure Rust",
+    "Multi-connection download acceleration",
+    "Integrated BitTorrent and debrid support",
+    "Lightweight native egui interface",
+    "Windows, macOS, and Linux builds"
+  ],
+  "tags": [
+    "download-manager",
+    "rust",
+    "bittorrent",
+    "egui",
+    "accelerator"
+  ],
+  "systemRequirements": [
+    "Windows, macOS, or Linux desktop"
+  ],
+  "featured": true,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "logo": "/assets/logos/misterdownloadmanager.svg"
+}

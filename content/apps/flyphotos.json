@@ -1,0 +1,50 @@
+{
+  "id": "flyphotos",
+  "slug": "flyphotos",
+  "name": "Fly Photos",
+  "tagline": "Ultra-fast Windows photo viewer built with WinUI 3 and Win2D.",
+  "description": "One of the fastest photo viewers for Windows, designed as a modern replacement for Google Picasa Photo Viewer using WinUI 3, WinRT, and Win2D.",
+  "longDescription": "Fly Photos brings instant photo launching, smooth zooming, and fluid hardware-accelerated animations to Windows desktops via WinUI 3, WinRT, and Win2D.",
+  "repository": {
+    "owner": "riyasy",
+    "name": "FlyPhotos",
+    "url": "https://github.com/riyasy/FlyPhotos"
+  },
+  "website": "",
+  "screenshots": [],
+  "category": "photography-graphics",
+  "platforms": [
+    "windows"
+  ],
+  "license": "MIT",
+  "distributionType": "open-source",
+  "languages": [
+    "C#",
+    "C++"
+  ],
+  "features": [
+    "Ultra-fast startup and image switching",
+    "Built with native WinUI 3, WinRT, and Win2D",
+    "Modern replacement for Picasa Photo Viewer",
+    "Smooth hardware-accelerated animations"
+  ],
+  "tags": [
+    "photos",
+    "image-viewer",
+    "windows",
+    "winui3",
+    "fast"
+  ],
+  "systemRequirements": [
+    "Windows 10 or Windows 11"
+  ],
+  "featured": false,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "logo": "/assets/logos/flyphotos.svg"
+}
