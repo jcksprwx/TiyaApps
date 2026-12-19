@@ -1,0 +1,53 @@
+{
+  "id": "fluentcleaner",
+  "slug": "fluentcleaner",
+  "name": "FluentCleaner",
+  "tagline": "Fast, native WinUI 3 CCleaner alternative with 4,000+ open cleaning rules.",
+  "description": "A fast, beautiful CCleaner alternative for Windows built with native WinUI 3, featuring 4,000+ open rules and a transparent preview so you see everything before it is deleted.",
+  "longDescription": "FluentCleaner is an MIT-licensed open-source Windows cleanup utility by builtbybel. Built with native WinUI 3 in C# and PowerShell, it uses 4,000+ open cleaning rules and always lets you preview every file before removing it.",
+  "repository": {
+    "owner": "builtbybel",
+    "name": "FluentCleaner",
+    "url": "https://github.com/builtbybel/FluentCleaner"
+  },
+  "website": "https://builtbybel.github.io/FluentCleaner/",
+  "logo": "/assets/logos/fluentcleaner.png",
+  "screenshots": [],
+  "category": "system-utilities",
+  "platforms": [
+    "windows"
+  ],
+  "license": "MIT",
+  "licenseUrl": "https://github.com/builtbybel/FluentCleaner/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "C#",
+    "PowerShell"
+  ],
+  "features": [
+    "Native WinUI 3 interface for Windows 10 and 11",
+    "4,000+ open, auditable cleaning rules",
+    "Preview every item before deletion",
+    "Fast, lightweight CCleaner alternative",
+    "MIT-licensed open-source codebase"
+  ],
+  "tags": [
+    "cleaner",
+    "windows",
+    "winui3",
+    "ccleaner-alternative",
+    "utilities",
+    "privacy"
+  ],
+  "systemRequirements": [
+    "Windows 10 or Windows 11"
+  ],
+  "featured": true,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  }
+}

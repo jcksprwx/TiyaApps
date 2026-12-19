@@ -978,6 +978,41 @@
     "featured": false
   },
   {
+    "id": "fluentcleaner",
+    "slug": "fluentcleaner",
+    "name": "FluentCleaner",
+    "tagline": "Fast, native WinUI 3 CCleaner alternative with 4,000+ open cleaning rules.",
+    "description": "A fast, beautiful CCleaner alternative for Windows built with native WinUI 3, featuring 4,000+ open rules and a transparent preview so you see everything before it is deleted.",
+    "category": "system-utilities",
+    "categoryName": "System Utilities",
+    "platforms": [
+      "windows"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "Native WinUI 3 interface for Windows 10 and 11",
+      "4,000+ open, auditable cleaning rules",
+      "Preview every item before deletion",
+      "Fast, lightweight CCleaner alternative",
+      "MIT-licensed open-source codebase"
+    ],
+    "tags": [
+      "cleaner",
+      "windows",
+      "winui3",
+      "ccleaner-alternative",
+      "utilities",
+      "privacy"
+    ],
+    "owner": "builtbybel",
+    "logo": "/assets/logos/fluentcleaner.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": true
+  },
+  {
     "id": "flyphotos",
     "slug": "flyphotos",
     "name": "Fly Photos",
