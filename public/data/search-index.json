@@ -2347,6 +2347,41 @@
     "featured": false
   },
   {
+    "id": "melo",
+    "slug": "melo",
+    "name": "Melo",
+    "tagline": "Minimal Android music player for Spotify, YouTube Music, and local audio.",
+    "description": "A native, minimal Android music player supporting YouTube Music playback, Spotify library/playlists/recommendations, and local audio files under GPL-3.0.",
+    "category": "audio-music",
+    "categoryName": "Audio & Music",
+    "platforms": [
+      "android"
+    ],
+    "license": "GPL-3.0",
+    "distributionType": "open-source",
+    "features": [
+      "Native YouTube Music client for Android (InnerTube)",
+      "Spotify integration for library, playlists, and recommendations",
+      "Local audio file playback support",
+      "Clean, minimal UI with customizable app icons",
+      "GPL-3.0 open-source with direct GitHub APK releases"
+    ],
+    "tags": [
+      "music",
+      "android",
+      "youtube-music",
+      "spotify",
+      "kotlin",
+      "audio-player"
+    ],
+    "owner": "aarush-io",
+    "logo": "/assets/logos/melo.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": true
+  },
+  {
     "id": "mimik",
     "slug": "mimik",
     "name": "Mimik",

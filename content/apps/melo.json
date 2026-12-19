@@ -1,0 +1,59 @@
+{
+  "id": "melo",
+  "slug": "melo",
+  "name": "Melo",
+  "tagline": "Minimal Android music player for Spotify, YouTube Music, and local audio.",
+  "description": "A native, minimal Android music player supporting YouTube Music playback, Spotify library/playlists/recommendations, and local audio files under GPL-3.0.",
+  "longDescription": "Melo is an open-source, GPL-3.0 native Android music player built with Kotlin, C++, and Go. It brings together YouTube Music playback via InnerTube, Spotify integration for your library, playlists, and recommendations, plus local audio playback in a clean, distraction-free interface with customizable app icons and themes.",
+  "repository": {
+    "owner": "aarush-io",
+    "name": "melo",
+    "url": "https://github.com/aarush-io/melo"
+  },
+  "website": "https://melo.aarushsagar.com",
+  "logo": "/assets/logos/melo.png",
+  "screenshots": [
+    "/assets/screenshots/melo-1.png",
+    "/assets/screenshots/melo-2.png"
+  ],
+  "category": "audio-music",
+  "platforms": [
+    "android"
+  ],
+  "license": "GPL-3.0",
+  "licenseUrl": "https://github.com/aarush-io/melo/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "Kotlin",
+    "C++",
+    "Go"
+  ],
+  "features": [
+    "Native YouTube Music client for Android (InnerTube)",
+    "Spotify integration for library, playlists, and recommendations",
+    "Local audio file playback support",
+    "Clean, minimal UI with customizable app icons",
+    "GPL-3.0 open-source with direct GitHub APK releases"
+  ],
+  "tags": [
+    "music",
+    "android",
+    "youtube-music",
+    "spotify",
+    "kotlin",
+    "audio-player"
+  ],
+  "systemRequirements": [
+    "Android smartphone or tablet",
+    "Allow installing APKs from trusted sources"
+  ],
+  "installationNotes": "Download the official APK from the GitHub releases list below.",
+  "featured": true,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  }
+}
