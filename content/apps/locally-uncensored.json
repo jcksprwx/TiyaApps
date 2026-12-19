@@ -1,0 +1,60 @@
+{
+  "id": "locally-uncensored",
+  "slug": "locally-uncensored",
+  "name": "Locally Uncensored",
+  "tagline": "All-in-one local AI studio for chat, images, video, and a coding agent.",
+  "description": "A free, open-source desktop AI studio uniting local chat, image generation, video creation, and a built-in coding agent—no Docker, no terminal, and no config files required.",
+  "longDescription": "Locally Uncensored is an AGPL-3.0 open-source desktop application designed to make local AI effortless. Everything runs locally on your own hardware: pick a model and start chatting, generating images and videos, or running the built-in coding agent directly from one clean interface.",
+  "repository": {
+    "owner": "PurpleDoubleD",
+    "name": "locally-uncensored",
+    "url": "https://github.com/PurpleDoubleD/locally-uncensored"
+  },
+  "website": "",
+  "logo": "/assets/logos/locally-uncensored.png",
+  "screenshots": [
+    "/assets/screenshots/locally-uncensored-1.webp",
+    "/assets/screenshots/locally-uncensored-2.webp"
+  ],
+  "category": "productivity",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "license": "AGPL-3.0",
+  "licenseUrl": "https://github.com/PurpleDoubleD/locally-uncensored/blob/master/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "TypeScript",
+    "Rust",
+    "Python"
+  ],
+  "features": [
+    "All-in-one local AI chat, image, and video studio",
+    "Built-in AI coding agent mode and review workflow",
+    "No Docker, terminal setup, or config files required",
+    "Runs completely on your own hardware in local mode",
+    "AGPL-3.0 open-source license"
+  ],
+  "tags": [
+    "ai",
+    "local-llm",
+    "image-generation",
+    "video-generation",
+    "coding-agent",
+    "privacy"
+  ],
+  "systemRequirements": [
+    "Windows, macOS, or Linux desktop",
+    "Local GPU recommended for faster inference"
+  ],
+  "featured": true,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  }
+}

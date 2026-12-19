@@ -2137,6 +2137,43 @@
     "featured": false
   },
   {
+    "id": "locally-uncensored",
+    "slug": "locally-uncensored",
+    "name": "Locally Uncensored",
+    "tagline": "All-in-one local AI studio for chat, images, video, and a coding agent.",
+    "description": "A free, open-source desktop AI studio uniting local chat, image generation, video creation, and a built-in coding agent—no Docker, no terminal, and no config files required.",
+    "category": "productivity",
+    "categoryName": "Productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "AGPL-3.0",
+    "distributionType": "open-source",
+    "features": [
+      "All-in-one local AI chat, image, and video studio",
+      "Built-in AI coding agent mode and review workflow",
+      "No Docker, terminal setup, or config files required",
+      "Runs completely on your own hardware in local mode",
+      "AGPL-3.0 open-source license"
+    ],
+    "tags": [
+      "ai",
+      "local-llm",
+      "image-generation",
+      "video-generation",
+      "coding-agent",
+      "privacy"
+    ],
+    "owner": "PurpleDoubleD",
+    "logo": "/assets/logos/locally-uncensored.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": true
+  },
+  {
     "id": "localsend",
     "slug": "localsend",
     "name": "LocalSend",
