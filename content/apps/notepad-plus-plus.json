@@ -1,0 +1,51 @@
+{
+  "id": "notepad-plus-plus",
+  "slug": "notepad-plus-plus",
+  "name": "Notepad++",
+  "tagline": "Fast, lightweight source code editor for Windows.",
+  "description": "A classic free source code editor and Notepad replacement supporting dozens of languages with a tiny memory footprint.",
+  "longDescription": "Written in C++ using pure Win32 APIs, Notepad++ delivers instantaneous startup, syntax highlighting, macro recording, regex find-and-replace, tabbed editing, and a huge community plugin ecosystem.",
+  "repository": {
+    "owner": "notepad-plus-plus",
+    "name": "notepad-plus-plus",
+    "url": "https://github.com/notepad-plus-plus/notepad-plus-plus"
+  },
+  "website": "https://notepad-plus-plus.org",
+  "logo": "/assets/logos/notepad-plus-plus.svg",
+  "screenshots": [],
+  "category": "developer-tools",
+  "platforms": [
+    "windows"
+  ],
+  "license": "GPL-3.0",
+  "licenseUrl": "https://github.com/notepad-plus-plus/notepad-plus-plus/blob/master/LICENSE",
+  "distributionType": "open-source",
+  "features": [
+    "Syntax highlighting and code folding",
+    "Fast multi-file regex search and replace",
+    "Tabbed workspace with split view",
+    "Macro recording and playback",
+    "Extensive plugin manager"
+  ],
+  "tags": [
+    "editor",
+    "code",
+    "text",
+    "windows",
+    "developer"
+  ],
+  "systemRequirements": [
+    "Windows 7, 8, 10, or 11 (x64 / x86 / ARM64)"
+  ],
+  "featured": false,
+  "recommended": true,
+  "addedAt": "2026-12-08",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "languages": [
+    "C++"
+  ]
+}

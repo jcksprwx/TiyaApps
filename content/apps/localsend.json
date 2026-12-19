@@ -1,0 +1,57 @@
+{
+  "id": "localsend",
+  "slug": "localsend",
+  "name": "LocalSend",
+  "tagline": "Share files securely across devices on your local network.",
+  "description": "An open-source, cross-platform alternative to AirDrop that sends files and messages over your local Wi-Fi without cloud servers.",
+  "longDescription": "LocalSend lets you transfer photos, videos, folders, and text between Windows, macOS, Linux, and Android devices on the same local network. All transfers use end-to-end TLS encryption with zero internet connection or account required.",
+  "repository": {
+    "owner": "localsend",
+    "name": "localsend",
+    "url": "https://github.com/localsend/localsend"
+  },
+  "website": "https://localsend.org",
+  "logo": "/assets/logos/localsend.svg",
+  "screenshots": [],
+  "category": "file-management",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android"
+  ],
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/localsend/localsend/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "features": [
+    "Local Wi-Fi transfers with zero cloud dependency",
+    "Encrypted peer-to-peer communication over HTTPS",
+    "Cross-platform support for desktop and Android",
+    "Send files, folders, and plain text snippets",
+    "No account, tracking, or file size limits"
+  ],
+  "tags": [
+    "transfer",
+    "lan",
+    "airdrop",
+    "sharing",
+    "cross-platform"
+  ],
+  "systemRequirements": [
+    "Local network (Wi-Fi or LAN) connection",
+    "Same subnet between sender and receiver"
+  ],
+  "installationNotes": "Download the matching installer for your OS or APK for Android directly from GitHub releases.",
+  "featured": true,
+  "recommended": true,
+  "addedAt": "2026-12-04",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "languages": [
+    "Dart",
+    "Rust"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "vscodium",
+  "slug": "vscodium",
+  "name": "VSCodium",
+  "tagline": "Telemetry-free community builds of VS Code.",
+  "description": "Free and open-source binary releases of VS Code built directly from source without Microsoft telemetry or proprietary licensing.",
+  "longDescription": "VSCodium automatically compiles MIT-licensed VS Code source code into ready-to-use desktop binaries for Windows, macOS, and Linux, giving developers the familiar editor experience with privacy by default.",
+  "repository": {
+    "owner": "VSCodium",
+    "name": "vscodium",
+    "url": "https://github.com/VSCodium/vscodium"
+  },
+  "website": "https://vscodium.com",
+  "logo": "/assets/logos/vscodium.svg",
+  "screenshots": [],
+  "category": "developer-tools",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "license": "MIT",
+  "licenseUrl": "https://github.com/VSCodium/vscodium/blob/master/LICENSE",
+  "distributionType": "open-source",
+  "features": [
+    "Compiled from MIT-licensed VS Code source",
+    "Telemetry and tracking disabled by default",
+    "Uses Open VSX extension registry",
+    "Integrated terminal, debugging, and Git tools",
+    "Installers for Windows, macOS, and Linux"
+  ],
+  "tags": [
+    "ide",
+    "editor",
+    "vscode",
+    "privacy",
+    "developer"
+  ],
+  "systemRequirements": [
+    "Windows 10+, macOS, or Linux",
+    "4 GB RAM recommended"
+  ],
+  "featured": true,
+  "recommended": true,
+  "addedAt": "2026-12-10",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "languages": [
+    "TypeScript",
+    "Shell"
+  ]
+}

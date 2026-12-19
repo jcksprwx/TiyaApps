@@ -1,0 +1,53 @@
+{
+  "id": "sharex",
+  "slug": "sharex",
+  "name": "ShareX",
+  "tagline": "Lightweight screen capture, file sharing, and productivity tool.",
+  "description": "A free and open-source Windows utility for capturing or recording any area of your screen and automating workflows.",
+  "longDescription": "ShareX combines fast screenshot capture, scrolling capture, GIF/video recording, annotations, and customizable post-capture actions in a lightweight open-source package with no ads or bloatware.",
+  "repository": {
+    "owner": "ShareX",
+    "name": "ShareX",
+    "url": "https://github.com/ShareX/ShareX"
+  },
+  "website": "https://getsharex.com",
+  "logo": "/assets/logos/sharex.svg",
+  "screenshots": [],
+  "category": "productivity",
+  "platforms": [
+    "windows"
+  ],
+  "license": "GPL-3.0",
+  "licenseUrl": "https://github.com/ShareX/ShareX/blob/develop/LICENSE.txt",
+  "distributionType": "open-source",
+  "features": [
+    "Region, window, monitor, and scrolling capture",
+    "Built-in image editor and annotation tools",
+    "Screen recording to video or animated GIF",
+    "Customizable workflows and hotkey automation",
+    "OCR, QR code, and color picker utilities"
+  ],
+  "tags": [
+    "screenshot",
+    "capture",
+    "windows",
+    "productivity",
+    "recording"
+  ],
+  "systemRequirements": [
+    "Windows 10 or Windows 11",
+    ".NET runtime bundled with installer"
+  ],
+  "installationNotes": "Use the standard setup EXE or portable ZIP from the official ShareX GitHub releases.",
+  "featured": true,
+  "recommended": false,
+  "addedAt": "2026-12-05",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "languages": [
+    "C#"
+  ]
+}

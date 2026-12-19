@@ -1,0 +1,26 @@
+[
+  {
+    "id": "windows",
+    "name": "Windows",
+    "shortName": "Win",
+    "description": "Windows 10 / 11 installers, MSI packages, and portable archives."
+  },
+  {
+    "id": "linux",
+    "name": "Linux",
+    "shortName": "Linux",
+    "description": "AppImage, DEB, RPM, and tarball builds for Linux distributions."
+  },
+  {
+    "id": "macos",
+    "name": "macOS",
+    "shortName": "macOS",
+    "description": "DMG disk images and universal/Apple Silicon archives for macOS."
+  },
+  {
+    "id": "android",
+    "name": "Android",
+    "shortName": "Android",
+    "description": "Official APK packages for Android smartphones and tablets."
+  }
+]

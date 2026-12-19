@@ -1,0 +1,94 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { DirectoryBrowser } from '../../components/DirectoryBrowser';
+import { getAllApps, getCategories, getPlatforms } from '../../utils/catalog';
+
+export function getStaticPaths() {
+  const categories = getCategories();
+  return categories.map((category) => ({
+    params: { slug: category.slug },
+    props: { category },
+  }));
+}
+
+const { category } = Astro.props;
+const allCategories = getCategories();
+const platforms = getPlatforms();
+const allApps = getAllApps();
+const categoryApps = allApps.filter((a) => a.category === category.id);
+const relatedCategories = allCategories.filter((c) => c.id !== category.id).slice(0, 6);
+---
+
+<BaseLayout
+  title={category.name}
+  description={`${category.description} Discover ${categoryApps.length} curated ${category.name.toLowerCase()} applications on Tiya Apps.`}
+>
+  <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+    <nav aria-label="Breadcrumb" class="mb-3 text-xs text-[var(--text-muted)]">
+      <a href="/" class="hover:text-[var(--text)]">Home</a>
+      <span class="mx-1.5">/</span>
+      <a href="/categories" class="hover:text-[var(--text)]">Categories</a>
+      <span class="mx-1.5">/</span>
+      <span class="text-[var(--text)]">{category.name}</span>
+    </nav>
+
+    <div class="mb-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+      <div class="flex items-start gap-4">
+        <span
+          class="inline-flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl text-lg font-extrabold text-white shadow-sm"
+          style={`background-color: ${category.color};`}
+        >
+          {category.name.slice(0, 2).toUpperCase()}
+        </span>
+        <div>
+          <h1 class="text-3xl font-extrabold tracking-tight text-[var(--text)] sm:text-4xl">
+            {category.name}
+          </h1>
+          <p class="mt-1.5 max-w-2xl text-sm text-[var(--text-secondary)] sm:text-base">
+            {category.description}
+          </p>
+        </div>
+      </div>
+      <span class="self-start rounded-full border border-[var(--border)] bg-[var(--bg-elevated)] px-3.5 py-1.5 text-sm font-semibold tabular-nums text-[var(--text)]">
+        {categoryApps.length} {categoryApps.length === 1 ? 'application' : 'applications'}
+      </span>
+    </div>
+
+    {categoryApps.length > 0 ? (
+      <DirectoryBrowser
+        client:load
+        apps={categoryApps}
+        categories={allCategories}
+        platforms={platforms}
+        initialCategory={category.id}
+      />
+    ) : (
+      <div class="rounded-2xl border border-dashed border-[var(--border-strong)] bg-[var(--bg-elevated)] p-12 text-center">
+        <h2 class="text-lg font-semibold text-[var(--text)]">No verified apps in this category yet</h2>
+        <p class="mt-2 text-sm text-[var(--text-secondary)]">
+          Contribute a verified open-source project via pull request on GitHub.
+        </p>
+        <a
+          href="/apps"
+          class="mt-5 inline-flex h-10 items-center rounded-xl bg-indigo-600 px-5 text-sm font-medium text-white hover:bg-indigo-500"
+        >
+          Browse all apps
+        </a>
+      </div>
+    )}
+
+    <section class="mt-16 border-t border-[var(--border)] pt-10">
+      <h2 class="mb-4 text-lg font-bold text-[var(--text)]">Related Categories</h2>
+      <div class="flex flex-wrap gap-2.5">
+        {relatedCategories.map((cat) => (
+          <a
+            href={`/categories/${cat.slug}`}
+            class="rounded-xl border border-[var(--border)] bg-[var(--bg-elevated)] px-4 py-2 text-sm font-medium text-[var(--text)] transition-colors hover:border-indigo-500/40"
+          >
+            {cat.name}
+          </a>
+        ))}
+      </div>
+    </section>
+  </div>
+</BaseLayout>

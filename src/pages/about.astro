@@ -1,0 +1,51 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getSiteConfig } from '../utils/catalog';
+
+const site = getSiteConfig();
+---
+
+<BaseLayout
+  title="About Tiya Apps"
+  description="Learn how Tiya Apps curates third-party open-source software, syncs release metadata from GitHub, and links directly to official downloads."
+>
+  <div class="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
+    <h1 class="text-3xl font-extrabold tracking-tight text-[var(--text)] sm:text-4xl">
+      About {site.name}
+    </h1>
+    <p class="mt-3 text-lg text-[var(--text-secondary)]">{site.tagline}</p>
+
+    <div class="mt-8 space-y-6 rounded-3xl border border-[var(--border)] bg-[var(--bg-elevated)] p-6 text-sm leading-relaxed text-[var(--text-secondary)] shadow-[var(--shadow-card)] sm:p-8 sm:text-base">
+      <section>
+        <h2 class="text-xl font-bold text-[var(--text)]">What Tiya Apps Is</h2>
+        <p class="mt-2">
+          Tiya Apps is an independent, static-first directory of third-party open-source and freeware applications. Our goal is to make discovering trustworthy software clean, fast, and transparent.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="text-xl font-bold text-[var(--text)]">How Applications Are Selected</h2>
+        <p class="mt-2">
+          Every application in the catalog is defined as a structured JSON file in GitHub and checked by automated schema validation. We verify repository ownership, licensing, platform support, and release availability before publishing.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="text-xl font-bold text-[var(--text)]">How Release Tracking & Downloads Work</h2>
+        <p class="mt-2">
+          GitHub Actions periodically queries the official GitHub REST API to collect repository metrics, release tags, notes, and release asset metadata. All download links point directly to official GitHub release assets (<code class="font-mono text-xs">browser_download_url</code>). Tiya Apps never rehosts, repackages, or modifies third-party binaries.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="text-xl font-bold text-[var(--text)]">Report Incorrect Information</h2>
+        <p class="mt-2">
+          Spot an outdated link, wrong license, or missing platform? Every application page includes a prefilled <strong>Report incorrect information</strong> link that opens an issue directly in our{' '}
+          <a href={site.repository.url} target="_blank" rel="noopener noreferrer" class="font-medium text-indigo-600 underline dark:text-indigo-300">
+            GitHub repository
+          </a>.
+        </p>
+      </section>
+    </div>
+  </div>
+</BaseLayout>

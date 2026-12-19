@@ -1,0 +1,37 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SearchPageView } from '../components/SearchPageView';
+import { getAllApps, getCategories, getPlatforms } from '../utils/catalog';
+
+const apps = getAllApps();
+const categories = getCategories();
+const platforms = getPlatforms();
+---
+
+<BaseLayout
+  title="Search Applications"
+  description="Instant typo-tolerant search across Tiya Apps by name, features, category, developer, or platform."
+>
+  <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+    <nav aria-label="Breadcrumb" class="mb-3 text-xs text-[var(--text-muted)]">
+      <a href="/" class="hover:text-[var(--text)]">Home</a>
+      <span class="mx-1.5">/</span>
+      <span class="text-[var(--text)]">Search</span>
+    </nav>
+    <h1 class="text-3xl font-extrabold tracking-tight text-[var(--text)] sm:text-4xl">
+      Search Applications
+    </h1>
+    <p class="mt-2 max-w-2xl text-sm text-[var(--text-secondary)] sm:text-base">
+      Instant client-side search powered by Fuse.js with typo tolerance, suggestions, and local history.
+    </p>
+
+    <div class="mt-8">
+      <SearchPageView
+        client:load
+        apps={apps}
+        categories={categories}
+        platforms={platforms}
+      />
+    </div>
+  </div>
+</BaseLayout>

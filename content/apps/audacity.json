@@ -1,0 +1,55 @@
+{
+  "id": "audacity",
+  "slug": "audacity",
+  "name": "Audacity",
+  "tagline": "Multi-track audio editor and recorder.",
+  "description": "Easy-to-use, multi-track audio editing and recording software for podcasters, musicians, and sound designers.",
+  "longDescription": "Audacity is one of the world’s most popular open-source audio editors. Record live audio, splice and mix multiple tracks, apply effects like noise reduction and EQ, and export to WAV, FLAC, MP3, and more.",
+  "repository": {
+    "owner": "audacity",
+    "name": "audacity",
+    "url": "https://github.com/audacity/audacity"
+  },
+  "website": "https://www.audacityteam.org",
+  "logo": "/assets/logos/audacity.svg",
+  "screenshots": [],
+  "category": "audio-music",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "license": "GPL-3.0",
+  "licenseUrl": "https://github.com/audacity/audacity/blob/master/LICENSE.txt",
+  "distributionType": "open-source",
+  "features": [
+    "Multi-track audio recording and editing",
+    "Noise reduction, compression, and EQ effects",
+    "Supports WAV, AIFF, FLAC, MP3, and Ogg Vorbis",
+    "Spectrogram view for frequency analysis",
+    "VST3, LV2, and Nyquist plugin support"
+  ],
+  "tags": [
+    "audio",
+    "editor",
+    "podcast",
+    "recording",
+    "sound"
+  ],
+  "systemRequirements": [
+    "Windows 10+, macOS 12+, or modern Linux",
+    "Minimum 2 GB RAM recommended"
+  ],
+  "featured": true,
+  "recommended": true,
+  "addedAt": "2026-12-06",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "languages": [
+    "C++",
+    "C"
+  ]
+}

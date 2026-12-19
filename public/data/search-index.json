@@ -1,0 +1,752 @@
+[
+  {
+    "id": "7zip",
+    "slug": "7zip",
+    "name": "7-Zip",
+    "tagline": "High-compression open-source file archiver.",
+    "description": "A fast, lightweight file archiver supporting 7z, ZIP, TAR, GZIP, RAR extraction, and strong AES-256 encryption.",
+    "category": "file-management",
+    "categoryName": "File Management",
+    "platforms": [
+      "windows",
+      "linux",
+      "macos"
+    ],
+    "license": "LGPL-2.1",
+    "distributionType": "open-source",
+    "features": [
+      "High compression ratio with 7z LZMA2 format",
+      "Strong AES-256 encryption in 7z and ZIP archives",
+      "Extracts dozens of archive and disk image formats",
+      "Self-extracting archive support",
+      "Lightweight command-line and desktop tools"
+    ],
+    "tags": [
+      "archive",
+      "zip",
+      "compression",
+      "extractor",
+      "7z"
+    ],
+    "owner": "ip7z",
+    "logo": "/assets/logos/7zip.svg",
+    "stars": 4842,
+    "version": "26.06",
+    "publishedAt": "2026-11-07T00:00:00Z",
+    "featured": false
+  },
+  {
+    "id": "ankidroid",
+    "slug": "ankidroid",
+    "name": "AnkiDroid",
+    "tagline": "Spaced-repetition flashcards for Android.",
+    "description": "The official open-source Android companion for Anki flashcards, helping you memorize efficiently with spaced repetition.",
+    "category": "android-applications",
+    "categoryName": "Android Applications",
+    "platforms": [
+      "android"
+    ],
+    "license": "GPL-3.0",
+    "distributionType": "open-source",
+    "features": [
+      "Proven spaced-repetition scheduling algorithm",
+      "Synchronizes with Anki desktop via AnkiWeb",
+      "Supports audio, images, LaTeX, and rich cards",
+      "Dark mode, gestures, and study statistics",
+      "Official APK downloads on GitHub"
+    ],
+    "tags": [
+      "flashcards",
+      "education",
+      "android",
+      "learning",
+      "memory"
+    ],
+    "owner": "ankidroid",
+    "logo": "/assets/logos/ankidroid.svg",
+    "stars": 12501,
+    "version": "v2.25.3",
+    "publishedAt": "2026-10-17T00:00:00Z",
+    "featured": false
+  },
+  {
+    "id": "audacity",
+    "slug": "audacity",
+    "name": "Audacity",
+    "tagline": "Multi-track audio editor and recorder.",
+    "description": "Easy-to-use, multi-track audio editing and recording software for podcasters, musicians, and sound designers.",
+    "category": "audio-music",
+    "categoryName": "Audio & Music",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "GPL-3.0",
+    "distributionType": "open-source",
+    "features": [
+      "Multi-track audio recording and editing",
+      "Noise reduction, compression, and EQ effects",
+      "Supports WAV, AIFF, FLAC, MP3, and Ogg Vorbis",
+      "Spectrogram view for frequency analysis",
+      "VST3, LV2, and Nyquist plugin support"
+    ],
+    "tags": [
+      "audio",
+      "editor",
+      "podcast",
+      "recording",
+      "sound"
+    ],
+    "owner": "audacity",
+    "logo": "/assets/logos/audacity.svg",
+    "stars": 19374,
+    "version": "Audacity-4.0.2",
+    "publishedAt": "2026-11-02T00:00:00Z",
+    "featured": true
+  },
+  {
+    "id": "drawio-desktop",
+    "slug": "drawio-desktop",
+    "name": "draw.io Desktop",
+    "tagline": "Offline diagramming and flowchart desktop application.",
+    "description": "Official Electron desktop wrapper for draw.io allowing private, offline diagram creation with full local file control.",
+    "category": "productivity",
+    "categoryName": "Productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "GPL-3.0",
+    "distributionType": "open-source",
+    "features": [
+      "Fully offline diagramming and flowchart studio",
+      "Rich libraries for UML, AWS, network, and UI diagrams",
+      "Export to SVG, PNG, PDF, and VSDX",
+      "Zero telemetry or mandatory cloud storage",
+      "Cross-platform desktop installers"
+    ],
+    "tags": [
+      "diagrams",
+      "flowchart",
+      "uml",
+      "architecture",
+      "productivity"
+    ],
+    "owner": "jgraph",
+    "logo": "/assets/logos/drawio-desktop.svg",
+    "stars": 64515,
+    "version": "v32.8.8",
+    "publishedAt": "2026-12-15T00:00:00Z",
+    "featured": false
+  },
+  {
+    "id": "godot",
+    "slug": "godot",
+    "name": "Godot Engine",
+    "tagline": "Feature-packed open-source 2D and 3D game engine.",
+    "description": "A free, cross-platform game engine providing a unified scene-based editor for creating 2D and 3D games.",
+    "category": "gaming",
+    "categoryName": "Gaming",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "Dedicated 2D and 3D scene-based editors",
+      "GDScript, C#, and GDExtension support",
+      "MIT licensed with zero royalties",
+      "Export to desktop, mobile, and web",
+      "Lightweight standalone binary with fast launch"
+    ],
+    "tags": [
+      "gamedev",
+      "engine",
+      "2d",
+      "3d",
+      "gaming"
+    ],
+    "owner": "godotengine",
+    "logo": "/assets/logos/godot.svg",
+    "stars": 122456,
+    "version": "4.8-stable",
+    "publishedAt": "2026-12-10T00:00:00Z",
+    "featured": true
+  },
+  {
+    "id": "handbrake",
+    "slug": "handbrake",
+    "name": "HandBrake",
+    "tagline": "Open-source video transcoder for modern codecs.",
+    "description": "Convert video from nearly any format into modern, widely supported MP4, MKV, or WebM files with fine-grained presets.",
+    "category": "video-media",
+    "categoryName": "Video & Media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "GPL-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Built-in presets for devices and web delivery",
+      "Supports H.264, H.265, AV1, and VP9 codecs",
+      "Batch scanning and encoding queues",
+      "Chapter markers and subtitle pass-through",
+      "Hardware encoding acceleration"
+    ],
+    "tags": [
+      "video",
+      "transcoder",
+      "converter",
+      "ffmpeg",
+      "encoding"
+    ],
+    "owner": "HandBrake",
+    "logo": "/assets/logos/handbrake.svg",
+    "stars": 25438,
+    "version": "1.11.2",
+    "publishedAt": "2026-06-07T00:00:00Z",
+    "featured": false
+  },
+  {
+    "id": "keepassxc",
+    "slug": "keepassxc",
+    "name": "KeePassXC",
+    "tagline": "Cross-platform offline password manager.",
+    "description": "Store your passwords safely in an encrypted local database using AES-256, ChaCha20, or Twofish with zero cloud lock-in.",
+    "category": "security-privacy",
+    "categoryName": "Security & Privacy",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "GPL-3.0",
+    "distributionType": "open-source",
+    "features": [
+      "Encrypted offline KDBX password database",
+      "Built-in password generator and health reports",
+      "TOTP two-factor authentication code support",
+      "Browser extension integration and Auto-Type",
+      "YubiKey and hardware key support"
+    ],
+    "tags": [
+      "security",
+      "password-manager",
+      "privacy",
+      "encryption",
+      "offline"
+    ],
+    "owner": "keepassxreboot",
+    "logo": "/assets/logos/keepassxc.svg",
+    "stars": 30709,
+    "version": "2.8.0",
+    "publishedAt": "2026-10-21T00:00:00Z",
+    "featured": true
+  },
+  {
+    "id": "koreader",
+    "slug": "koreader",
+    "name": "KOReader",
+    "tagline": "Document viewer for e-ink readers and Android devices.",
+    "description": "A fast, customizable open-source e-book and PDF reader built for e-ink devices, Android tablets, and Linux.",
+    "category": "education",
+    "categoryName": "Education",
+    "platforms": [
+      "android",
+      "linux"
+    ],
+    "license": "AGPL-3.0",
+    "distributionType": "open-source",
+    "features": [
+      "Supports EPUB, PDF, DjVu, CBZ, and FB2",
+      "Advanced PDF cropping and reflow tools",
+      "Customizable fonts, margins, and hyphenation",
+      "Offline dictionary and Wikipedia lookup",
+      "OPDS catalog integration and reading stats"
+    ],
+    "tags": [
+      "ebooks",
+      "reader",
+      "pdf",
+      "epub",
+      "android"
+    ],
+    "owner": "koreader",
+    "logo": "/assets/logos/koreader.svg",
+    "stars": 31892,
+    "version": "v2026.07.1",
+    "publishedAt": "2026-08-01T00:00:00Z",
+    "featured": false
+  },
+  {
+    "id": "krita",
+    "slug": "krita",
+    "name": "Krita",
+    "tagline": "Professional free and open-source digital painting program.",
+    "description": "Built by artists for concept art, texture and matte painters, and illustrations with a powerful brush engine.",
+    "category": "photography-graphics",
+    "categoryName": "Photography & Graphics",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android"
+    ],
+    "license": "GPL-3.0",
+    "distributionType": "open-source",
+    "features": [
+      "Customizable brush engines and stabilizers",
+      "Vector tools, layer masks, and blending modes",
+      "Built-in 2D frame-by-frame animation",
+      "Full color management and HDR support",
+      "Resource manager for brush packs and textures"
+    ],
+    "tags": [
+      "painting",
+      "art",
+      "graphics",
+      "illustration",
+      "design"
+    ],
+    "owner": "KDE",
+    "logo": "/assets/logos/krita.svg",
+    "stars": 10986,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
+    "id": "localsend",
+    "slug": "localsend",
+    "name": "LocalSend",
+    "tagline": "Share files securely across devices on your local network.",
+    "description": "An open-source, cross-platform alternative to AirDrop that sends files and messages over your local Wi-Fi without cloud servers.",
+    "category": "file-management",
+    "categoryName": "File Management",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Local Wi-Fi transfers with zero cloud dependency",
+      "Encrypted peer-to-peer communication over HTTPS",
+      "Cross-platform support for desktop and Android",
+      "Send files, folders, and plain text snippets",
+      "No account, tracking, or file size limits"
+    ],
+    "tags": [
+      "transfer",
+      "lan",
+      "airdrop",
+      "sharing",
+      "cross-platform"
+    ],
+    "owner": "localsend",
+    "logo": "/assets/logos/localsend.svg",
+    "stars": 104772,
+    "version": "v1.19.1",
+    "publishedAt": "2026-12-12T00:00:00Z",
+    "featured": true
+  },
+  {
+    "id": "neovim",
+    "slug": "neovim",
+    "name": "Neovim",
+    "tagline": "Hyperextensible Vim-based text editor.",
+    "description": "A modernized Vim fork focused on extensibility, Lua scripting, built-in LSP support, and asynchronous plugins.",
+    "category": "developer-tools",
+    "categoryName": "Developer Tools",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Built-in LSP client and diagnostics",
+      "First-class Lua configuration and API",
+      "Tree-sitter structural syntax highlighting",
+      "Asynchronous plugin architecture",
+      "Fast terminal-first modal editing"
+    ],
+    "tags": [
+      "editor",
+      "vim",
+      "terminal",
+      "lua",
+      "developer"
+    ],
+    "owner": "neovim",
+    "logo": "/assets/logos/neovim.svg",
+    "stars": 104445,
+    "version": "v0.13.0",
+    "publishedAt": "2026-12-09T00:00:00Z",
+    "featured": false
+  },
+  {
+    "id": "notepad-plus-plus",
+    "slug": "notepad-plus-plus",
+    "name": "Notepad++",
+    "tagline": "Fast, lightweight source code editor for Windows.",
+    "description": "A classic free source code editor and Notepad replacement supporting dozens of languages with a tiny memory footprint.",
+    "category": "developer-tools",
+    "categoryName": "Developer Tools",
+    "platforms": [
+      "windows"
+    ],
+    "license": "GPL-3.0",
+    "distributionType": "open-source",
+    "features": [
+      "Syntax highlighting and code folding",
+      "Fast multi-file regex search and replace",
+      "Tabbed workspace with split view",
+      "Macro recording and playback",
+      "Extensive plugin manager"
+    ],
+    "tags": [
+      "editor",
+      "code",
+      "text",
+      "windows",
+      "developer"
+    ],
+    "owner": "notepad-plus-plus",
+    "logo": "/assets/logos/notepad-plus-plus.svg",
+    "stars": 30190,
+    "version": "v8.9.9.1",
+    "publishedAt": "2026-11-12T00:00:00Z",
+    "featured": false
+  },
+  {
+    "id": "obs-studio",
+    "slug": "obs-studio",
+    "name": "OBS Studio",
+    "tagline": "Free and open-source video recording and live streaming suite.",
+    "description": "Industry-standard open-source software for high-performance real-time video/audio capturing, mixing, and live streaming.",
+    "category": "video-media",
+    "categoryName": "Video & Media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "GPL-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "High-performance real-time video and audio capture",
+      "Unlimited scenes with smooth transitions",
+      "Intuitive audio mixer with VST plugin filters",
+      "Hardware-accelerated encoding support",
+      "Modular dock UI and rich plugin ecosystem"
+    ],
+    "tags": [
+      "streaming",
+      "recording",
+      "video",
+      "broadcast",
+      "screencast"
+    ],
+    "owner": "obsproject",
+    "logo": "/assets/logos/obs-studio.svg",
+    "stars": 81199,
+    "version": "33.0.3",
+    "publishedAt": "2026-11-22T00:00:00Z",
+    "featured": true
+  },
+  {
+    "id": "opentune",
+    "slug": "opentune",
+    "name": "OpenTune",
+    "tagline": "Ad-free open-source Android music player with synced lyrics.",
+    "description": "A free, open-source Android music application featuring ad-free playback, synchronized lyrics, and background listening.",
+    "category": "audio-music",
+    "categoryName": "Audio & Music",
+    "platforms": [
+      "android"
+    ],
+    "license": "GPL-3.0",
+    "distributionType": "open-source",
+    "features": [
+      "Ad-free music playback",
+      "Synchronized lyrics view",
+      "Background audio listening",
+      "Playlist and library management",
+      "Official GitHub APK releases"
+    ],
+    "tags": [
+      "music",
+      "audio",
+      "android",
+      "lyrics",
+      "player"
+    ],
+    "owner": "justshivv",
+    "logo": "/assets/logos/opentune.svg",
+    "stars": 1485,
+    "version": "v1.2.0",
+    "publishedAt": "2026-12-09T00:00:00Z",
+    "featured": true
+  },
+  {
+    "id": "powertoys",
+    "slug": "powertoys",
+    "name": "PowerToys",
+    "tagline": "A suite of utilities for Windows power users to boost productivity.",
+    "description": "Microsoft PowerToys is a collection of open-source utilities that streamline and supercharge the Windows experience.",
+    "category": "system-utilities",
+    "categoryName": "System Utilities",
+    "platforms": [
+      "windows"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "FancyZones advanced window layout manager",
+      "PowerToys Run instant command launcher",
+      "System-wide Color Picker and OCR Text Extractor",
+      "Keyboard Manager remapping and shortcuts",
+      "Image Resizer, Always on Top, and Awake"
+    ],
+    "tags": [
+      "windows",
+      "utilities",
+      "productivity",
+      "window-manager",
+      "launcher"
+    ],
+    "owner": "microsoft",
+    "logo": "/assets/logos/powertoys.svg",
+    "stars": 142535,
+    "version": "v0.102.3290",
+    "publishedAt": "2026-12-01T00:00:00Z",
+    "featured": true
+  },
+  {
+    "id": "qbittorrent",
+    "slug": "qbittorrent",
+    "name": "qBittorrent",
+    "tagline": "Lightweight, ad-free BitTorrent client.",
+    "description": "An open-source BitTorrent client offering a clean interface, integrated search engine, sequential downloading, and zero ads.",
+    "category": "internet-browsers",
+    "categoryName": "Internet & Browsers",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "GPL-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Clean, ad-free interface",
+      "Sequential downloading and file prioritization",
+      "Built-in RSS feed reader with auto-download rules",
+      "Bandwidth scheduler and IP filtering",
+      "Remote Web UI for headless setups"
+    ],
+    "tags": [
+      "torrent",
+      "p2p",
+      "download",
+      "network",
+      "client"
+    ],
+    "owner": "qbittorrent",
+    "logo": "/assets/logos/qbittorrent.svg",
+    "stars": 42843,
+    "version": "release-5.3.1",
+    "publishedAt": "2026-11-24T00:00:00Z",
+    "featured": false
+  },
+  {
+    "id": "rustdesk",
+    "slug": "rustdesk",
+    "name": "RustDesk",
+    "tagline": "Open-source remote desktop with self-hosting support.",
+    "description": "A fast, open-source remote desktop application written in Rust that works out of the box and supports self-hosted relay servers.",
+    "category": "communication",
+    "categoryName": "Communication",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android"
+    ],
+    "license": "AGPL-3.0",
+    "distributionType": "open-source",
+    "features": [
+      "Self-hostable open-source remote desktop",
+      "End-to-end encrypted sessions",
+      "Cross-platform desktop and mobile clients",
+      "Built-in file transfer and clipboard sync",
+      "Lightweight Rust performance"
+    ],
+    "tags": [
+      "remote-desktop",
+      "rust",
+      "self-hosted",
+      "support",
+      "cross-platform"
+    ],
+    "owner": "rustdesk",
+    "logo": "/assets/logos/rustdesk.svg",
+    "stars": 136279,
+    "version": "1.5.5",
+    "publishedAt": "2026-12-08T00:00:00Z",
+    "featured": true
+  },
+  {
+    "id": "sharex",
+    "slug": "sharex",
+    "name": "ShareX",
+    "tagline": "Lightweight screen capture, file sharing, and productivity tool.",
+    "description": "A free and open-source Windows utility for capturing or recording any area of your screen and automating workflows.",
+    "category": "productivity",
+    "categoryName": "Productivity",
+    "platforms": [
+      "windows"
+    ],
+    "license": "GPL-3.0",
+    "distributionType": "open-source",
+    "features": [
+      "Region, window, monitor, and scrolling capture",
+      "Built-in image editor and annotation tools",
+      "Screen recording to video or animated GIF",
+      "Customizable workflows and hotkey automation",
+      "OCR, QR code, and color picker utilities"
+    ],
+    "tags": [
+      "screenshot",
+      "capture",
+      "windows",
+      "productivity",
+      "recording"
+    ],
+    "owner": "ShareX",
+    "logo": "/assets/logos/sharex.svg",
+    "stars": 42404,
+    "version": "v22.5.0",
+    "publishedAt": "2026-11-26T00:00:00Z",
+    "featured": true
+  },
+  {
+    "id": "syncthing",
+    "slug": "syncthing",
+    "name": "Syncthing",
+    "tagline": "Continuous decentralized file synchronization.",
+    "description": "Open-source peer-to-peer file synchronization that keeps folders in sync across your devices securely without a central cloud.",
+    "category": "backup-storage",
+    "categoryName": "Backup & Storage",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "MPL-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Decentralized peer-to-peer folder synchronization",
+      "End-to-end TLS encryption between devices",
+      "Cryptographic node authentication",
+      "Web-based management interface",
+      "No central server, account, or storage quota"
+    ],
+    "tags": [
+      "sync",
+      "backup",
+      "p2p",
+      "storage",
+      "privacy"
+    ],
+    "owner": "syncthing",
+    "logo": "/assets/logos/syncthing.svg",
+    "stars": 91824,
+    "version": "v2.2.0",
+    "publishedAt": "2026-12-08T00:00:00Z",
+    "featured": false
+  },
+  {
+    "id": "vlc",
+    "slug": "vlc",
+    "name": "VLC Media Player",
+    "tagline": "Universal open-source multimedia player.",
+    "description": "A free and open-source cross-platform media player that plays most multimedia files, discs, and network streams.",
+    "category": "video-media",
+    "categoryName": "Video & Media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android"
+    ],
+    "license": "GPL-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Plays virtually all audio and video codecs natively",
+      "Hardware-accelerated decoding",
+      "No spyware, ads, or user tracking",
+      "Network streaming and subtitle synchronization",
+      "Cross-platform desktop and mobile availability"
+    ],
+    "tags": [
+      "media",
+      "player",
+      "video",
+      "audio",
+      "streaming"
+    ],
+    "owner": "videolan",
+    "logo": "/assets/logos/vlc.svg",
+    "stars": 20860,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
+    "id": "vscodium",
+    "slug": "vscodium",
+    "name": "VSCodium",
+    "tagline": "Telemetry-free community builds of VS Code.",
+    "description": "Free and open-source binary releases of VS Code built directly from source without Microsoft telemetry or proprietary licensing.",
+    "category": "developer-tools",
+    "categoryName": "Developer Tools",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "Compiled from MIT-licensed VS Code source",
+      "Telemetry and tracking disabled by default",
+      "Uses Open VSX extension registry",
+      "Integrated terminal, debugging, and Git tools",
+      "Installers for Windows, macOS, and Linux"
+    ],
+    "tags": [
+      "ide",
+      "editor",
+      "vscode",
+      "privacy",
+      "developer"
+    ],
+    "owner": "VSCodium",
+    "logo": "/assets/logos/vscodium.svg",
+    "stars": 34557,
+    "version": "1.143.17232",
+    "publishedAt": "2026-10-28T00:00:00Z",
+    "featured": true
+  }
+]

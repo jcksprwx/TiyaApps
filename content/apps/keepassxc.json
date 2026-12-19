@@ -1,0 +1,53 @@
+{
+  "id": "keepassxc",
+  "slug": "keepassxc",
+  "name": "KeePassXC",
+  "tagline": "Cross-platform offline password manager.",
+  "description": "Store your passwords safely in an encrypted local database using AES-256, ChaCha20, or Twofish with zero cloud lock-in.",
+  "longDescription": "KeePassXC is a community fork of KeePassX focused on security, privacy, and cross-platform usability. It supports browser integration, TOTP two-factor codes, YubiKey hardware keys, Auto-Type, and SSH agent integration.",
+  "repository": {
+    "owner": "keepassxreboot",
+    "name": "keepassxc",
+    "url": "https://github.com/keepassxreboot/keepassxc"
+  },
+  "website": "https://keepassxc.org",
+  "logo": "/assets/logos/keepassxc.svg",
+  "screenshots": [],
+  "category": "security-privacy",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "license": "GPL-3.0",
+  "licenseUrl": "https://github.com/keepassxreboot/keepassxc/blob/develop/COPYING",
+  "distributionType": "open-source",
+  "features": [
+    "Encrypted offline KDBX password database",
+    "Built-in password generator and health reports",
+    "TOTP two-factor authentication code support",
+    "Browser extension integration and Auto-Type",
+    "YubiKey and hardware key support"
+  ],
+  "tags": [
+    "security",
+    "password-manager",
+    "privacy",
+    "encryption",
+    "offline"
+  ],
+  "systemRequirements": [
+    "Windows 10+, macOS, or Linux"
+  ],
+  "featured": true,
+  "recommended": true,
+  "addedAt": "2026-12-07",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "languages": [
+    "C++"
+  ]
+}

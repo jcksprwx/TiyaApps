@@ -1,0 +1,56 @@
+{
+  "id": "obs-studio",
+  "slug": "obs-studio",
+  "name": "OBS Studio",
+  "tagline": "Free and open-source video recording and live streaming suite.",
+  "description": "Industry-standard open-source software for high-performance real-time video/audio capturing, mixing, and live streaming.",
+  "longDescription": "OBS Studio empowers creators, educators, and broadcasters to capture displays, cameras, and audio sources into unlimited scenes with custom transitions. It supports hardware-accelerated encoding and streams directly to popular platforms across Windows, macOS, and Linux.",
+  "repository": {
+    "owner": "obsproject",
+    "name": "obs-studio",
+    "url": "https://github.com/obsproject/obs-studio"
+  },
+  "website": "https://obsproject.com",
+  "logo": "/assets/logos/obs-studio.svg",
+  "screenshots": [],
+  "category": "video-media",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "license": "GPL-2.0",
+  "licenseUrl": "https://github.com/obsproject/obs-studio/blob/master/COPYING",
+  "distributionType": "open-source",
+  "features": [
+    "High-performance real-time video and audio capture",
+    "Unlimited scenes with smooth transitions",
+    "Intuitive audio mixer with VST plugin filters",
+    "Hardware-accelerated encoding support",
+    "Modular dock UI and rich plugin ecosystem"
+  ],
+  "tags": [
+    "streaming",
+    "recording",
+    "video",
+    "broadcast",
+    "screencast"
+  ],
+  "systemRequirements": [
+    "DirectX 10.1 / OpenGL 3.3 compatible GPU",
+    "Windows 10+, macOS 12+, or modern Linux"
+  ],
+  "installationNotes": "Installers are published directly on GitHub for Windows and macOS; Linux packages are also available via Flatpak and distro repositories.",
+  "featured": true,
+  "recommended": true,
+  "addedAt": "2026-12-02",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "languages": [
+    "C",
+    "C++"
+  ]
+}

@@ -1,0 +1,37 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { AppCard } from '../components/AppCard';
+import { getAllApps } from '../utils/catalog';
+
+const apps = getAllApps()
+  .filter((a) => a.release?.publishedAt)
+  .sort(
+    (a, b) =>
+      new Date(b.release!.publishedAt!).getTime() - new Date(a.release!.publishedAt!).getTime()
+  );
+---
+
+<BaseLayout
+  title="Recently Updated"
+  description="Applications with recently published official GitHub releases tracked by Tiya Apps."
+>
+  <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+    <nav aria-label="Breadcrumb" class="mb-3 text-xs text-[var(--text-muted)]">
+      <a href="/" class="hover:text-[var(--text)]">Home</a>
+      <span class="mx-1.5">/</span>
+      <span class="text-[var(--text)]">Recently Updated</span>
+    </nav>
+    <h1 class="text-3xl font-extrabold tracking-tight text-[var(--text)] sm:text-4xl">
+      Recently Updated
+    </h1>
+    <p class="mt-2 max-w-2xl text-sm text-[var(--text-secondary)] sm:text-base">
+      Actively maintained applications ordered by their latest official GitHub release date.
+    </p>
+
+    <div class="mt-8 grid grid-cols-1 gap-5 md:grid-cols-2 xl:grid-cols-3">
+      {apps.map((app) => (
+        <AppCard client:visible app={app} />
+      ))}
+    </div>
+  </div>
+</BaseLayout>

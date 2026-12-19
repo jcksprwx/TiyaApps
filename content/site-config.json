@@ -1,0 +1,28 @@
+{
+  "name": "Tiya Apps",
+  "tagline": "Discover. Explore. Download.",
+  "description": "An independent directory of third-party open-source and freeware applications. Discover software, explore features, inspect GitHub repositories, and download official releases directly.",
+  "url": "https://tiyaapps.pages.dev",
+  "repository": {
+    "owner": "tiyaapps",
+    "name": "tiya-apps",
+    "url": "https://github.com/tiyaapps/tiya-apps"
+  },
+  "disclaimer": "Tiya Apps provides links to software published by independent third-party developers. Downloads are hosted by their respective official GitHub repositories. Tiya Apps does not create, modify, or independently certify third-party binaries.",
+  "email": "contact@tiyaapps.pages.dev",
+  "social": {
+    "github": "https://github.com/tiyaapps/tiya-apps"
+  },
+  "hero": {
+    "heading": "Discover Software Worth Using.",
+    "subtitle": "Explore amazing open-source applications, discover powerful tools, and download software directly from official GitHub releases.",
+    "primaryCta": {
+      "label": "Explore Applications",
+      "href": "/apps"
+    },
+    "secondaryCta": {
+      "label": "Browse Categories",
+      "href": "/categories"
+    }
+  }
+}

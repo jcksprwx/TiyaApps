@@ -1,0 +1,419 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { HeroSearch } from '../components/HeroSearch';
+import { FeaturedAppCard } from '../components/FeaturedAppCard';
+import { AppCard } from '../components/AppCard';
+import { CompactAppCard } from '../components/CompactAppCard';
+import {
+  getAllApps,
+  getCategories,
+  getDirectoryStats,
+  getPlatforms,
+  getSiteConfig,
+} from '../utils/catalog';
+import { formatDate } from '../utils/format';
+
+const site = getSiteConfig();
+const apps = getAllApps();
+const categories = getCategories();
+const platforms = getPlatforms();
+const stats = getDirectoryStats();
+
+const featuredApps = apps
+  .filter((a) => a.featured)
+  .sort((a, b) => (b.stats?.stars ?? 0) - (a.stats?.stars ?? 0))
+  .slice(0, 4);
+
+const recentlyAdded = [...apps]
+  .sort((a, b) => b.addedAt.localeCompare(a.addedAt))
+  .slice(0, 6);
+
+const recentlyUpdated = [...apps]
+  .filter((a) => a.release?.publishedAt)
+  .sort(
+    (a, b) =>
+      new Date(b.release!.publishedAt!).getTime() - new Date(a.release!.publishedAt!).getTime()
+  )
+  .slice(0, 6);
+
+const trendingApps = [...apps]
+  .sort((a, b) => (b.stats?.stars ?? 0) - (a.stats?.stars ?? 0))
+  .slice(0, 6);
+
+const recommendedApps = apps
+  .filter((a) => a.recommended)
+  .sort((a, b) => (b.stats?.stars ?? 0) - (a.stats?.stars ?? 0))
+  .slice(0, 4);
+
+const categoryCounts = new Map<string, number>();
+for (const app of apps) {
+  categoryCounts.set(app.category, (categoryCounts.get(app.category) ?? 0) + 1);
+}
+const popularCategories = categories.slice(0, 8);
+
+const platformCounts = new Map<string, number>();
+for (const app of apps) {
+  for (const p of app.platforms) {
+    platformCounts.set(p, (platformCounts.get(p) ?? 0) + 1);
+  }
+}
+
+const platformGradients: Record<string, string> = {
+  windows: 'from-sky-500/15 via-blue-500/5 to-transparent hover:border-sky-500/45',
+  macos: 'from-violet-500/15 via-fuchsia-500/5 to-transparent hover:border-violet-500/45',
+  linux: 'from-amber-500/15 via-orange-500/5 to-transparent hover:border-amber-500/45',
+  android: 'from-emerald-500/15 via-teal-500/5 to-transparent hover:border-emerald-500/45',
+};
+
+const platformDots: Record<string, string> = {
+  windows: 'bg-sky-500',
+  macos: 'bg-violet-500',
+  linux: 'bg-amber-500',
+  android: 'bg-emerald-500',
+};
+---
+
+<BaseLayout title={site.name} description={site.description}>
+  <!-- Aurora Hero -->
+  <section class="hero-surface overflow-hidden border-b border-[var(--border)]">
+    <div class="mx-auto max-w-7xl px-4 pb-20 pt-16 text-center sm:px-6 sm:pb-24 sm:pt-24 lg:px-8">
+      <!-- Floating glowing badge -->
+      <div class="mx-auto inline-flex items-center gap-2 rounded-full border border-indigo-500/30 bg-[var(--bg-elevated)]/80 px-4 py-1.5 text-xs font-semibold text-indigo-700 shadow-sm backdrop-blur-md dark:text-indigo-300">
+        <span class="relative flex h-2 w-2">
+          <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-indigo-400 opacity-75"></span>
+          <span class="relative inline-flex h-2 w-2 rounded-full bg-indigo-500"></span>
+        </span>
+        <span>{site.tagline}</span>
+        <span class="text-[var(--border-strong)]">•</span>
+        <span class="font-medium text-[var(--text-muted)]">Official GitHub Releases</span>
+      </div>
+
+      <h1 class="mx-auto mt-7 max-w-4xl text-4xl font-extrabold tracking-tight text-[var(--text)] sm:text-6xl lg:text-[4.25rem] lg:leading-[1.06]">
+        Discover Software{' '}
+        <span class="text-gradient">Worth Using.</span>
+      </h1>
+
+      <p class="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-[var(--text-secondary)] sm:text-lg">
+        {site.hero.subtitle}
+      </p>
+
+      <HeroSearch client:load />
+
+      <div class="mt-8 flex flex-wrap items-center justify-center gap-3.5">
+        <a
+          href={site.hero.primaryCta.href}
+          class="btn-gradient inline-flex h-12 items-center justify-center gap-2 rounded-2xl px-7 text-sm font-semibold text-white"
+        >
+          <span>{site.hero.primaryCta.label}</span>
+          <span aria-hidden="true">→</span>
+        </a>
+        <a
+          href={site.hero.secondaryCta.href}
+          class="inline-flex h-12 items-center justify-center rounded-2xl border border-[var(--border-strong)] bg-[var(--bg-elevated)]/85 px-7 text-sm font-semibold text-[var(--text)] shadow-sm backdrop-blur-md transition-all hover:-translate-y-0.5 hover:border-indigo-500/45 hover:bg-[var(--bg-elevated)]"
+        >
+          {site.hero.secondaryCta.label}
+        </a>
+      </div>
+
+      <!-- Glassmorphic Stats Bar -->
+      <dl class="mx-auto mt-16 grid max-w-4xl grid-cols-2 overflow-hidden rounded-3xl border border-[var(--border)] bg-[var(--bg-elevated)]/75 shadow-[var(--shadow-card)] backdrop-blur-xl sm:grid-cols-4 sm:divide-x sm:divide-[var(--border)]">
+        <div class="px-5 py-5">
+          <dt class="flex items-center justify-center gap-1.5 text-xs font-medium text-[var(--text-muted)]">
+            <span class="h-1.5 w-1.5 rounded-full bg-indigo-500" aria-hidden="true"></span>
+            Applications
+          </dt>
+          <dd class="mt-1.5 text-3xl font-extrabold tabular-nums tracking-tight text-[var(--text)]">
+            {stats.totalApps}
+          </dd>
+        </div>
+        <div class="px-5 py-5">
+          <dt class="flex items-center justify-center gap-1.5 text-xs font-medium text-[var(--text-muted)]">
+            <span class="h-1.5 w-1.5 rounded-full bg-violet-500" aria-hidden="true"></span>
+            Categories
+          </dt>
+          <dd class="mt-1.5 text-3xl font-extrabold tabular-nums tracking-tight text-[var(--text)]">
+            {stats.totalCategories}
+          </dd>
+        </div>
+        <div class="px-5 py-5">
+          <dt class="flex items-center justify-center gap-1.5 text-xs font-medium text-[var(--text-muted)]">
+            <span class="h-1.5 w-1.5 rounded-full bg-cyan-500" aria-hidden="true"></span>
+            Platforms
+          </dt>
+          <dd class="mt-1.5 text-3xl font-extrabold tabular-nums tracking-tight text-[var(--text)]">
+            {stats.supportedPlatforms}
+          </dd>
+        </div>
+        <div class="px-5 py-5">
+          <dt class="flex items-center justify-center gap-1.5 text-xs font-medium text-[var(--text-muted)]">
+            <span class="h-1.5 w-1.5 rounded-full bg-emerald-500" aria-hidden="true"></span>
+            Tracked Repos
+          </dt>
+          <dd class="mt-1.5 text-3xl font-extrabold tabular-nums tracking-tight text-[var(--text)]">
+            {stats.trackedRepos}
+          </dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- Featured Applications -->
+  <section class="mx-auto max-w-7xl px-4 pt-20 sm:px-6 lg:px-8">
+    <div class="mb-8 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+      <div>
+        <p class="section-eyebrow">
+          <span class="h-1.5 w-1.5 rounded-full bg-indigo-500" aria-hidden="true"></span>
+          Handpicked Showcase
+        </p>
+        <h2 class="mt-2 text-3xl font-extrabold tracking-tight text-[var(--text)] sm:text-4xl">
+          Featured Applications
+        </h2>
+        <p class="mt-1.5 text-sm text-[var(--text-secondary)]">
+          Standout open-source tools trusted by developers, creators, and everyday users.
+        </p>
+      </div>
+      <a
+        href="/apps?featured=1"
+        class="inline-flex items-center gap-1 text-sm font-semibold text-indigo-600 hover:underline dark:text-indigo-300"
+      >
+        View all featured →
+      </a>
+    </div>
+    <div class="grid grid-cols-1 gap-6 lg:grid-cols-2">
+      {featuredApps.map((app) => (
+        <FeaturedAppCard client:visible app={app} />
+      ))}
+    </div>
+  </section>
+
+  <!-- Popular Categories -->
+  <section class="mx-auto max-w-7xl px-4 pt-20 sm:px-6 lg:px-8">
+    <div class="mb-8 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+      <div>
+        <p class="section-eyebrow">
+          <span class="h-1.5 w-1.5 rounded-full bg-violet-500" aria-hidden="true"></span>
+          Explore by Domain
+        </p>
+        <h2 class="mt-2 text-3xl font-extrabold tracking-tight text-[var(--text)] sm:text-4xl">
+          Popular Categories
+        </h2>
+      </div>
+      <a
+        href="/categories"
+        class="inline-flex items-center gap-1 text-sm font-semibold text-indigo-600 hover:underline dark:text-indigo-300"
+      >
+        All {categories.length} categories →
+      </a>
+    </div>
+    <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      {popularCategories.map((cat) => (
+        <a
+          href={`/categories/${cat.slug}`}
+          class="group relative overflow-hidden rounded-2xl border border-[var(--border)] bg-[var(--bg-elevated)] p-5 shadow-[var(--shadow-card)] transition-all duration-200 hover:-translate-y-1 hover:border-indigo-500/40 hover:shadow-[var(--shadow-card-hover)]"
+        >
+          <div
+            aria-hidden="true"
+            class="pointer-events-none absolute -right-10 -top-10 h-28 w-28 rounded-full opacity-15 blur-2xl transition-opacity duration-300 group-hover:opacity-30"
+            style={`background-color: ${cat.color};`}
+          />
+          <div class="relative flex items-center justify-between">
+            <span
+              class="inline-flex h-11 w-11 items-center justify-center rounded-xl text-sm font-extrabold text-white shadow-md ring-1 ring-white/20 transition-transform duration-200 group-hover:scale-105"
+              style={`background-color: ${cat.color};`}
+            >
+              {cat.name.slice(0, 2).toUpperCase()}
+            </span>
+            <span class="rounded-full border border-[var(--border)] bg-[var(--bg-subtle)] px-2.5 py-0.5 text-xs font-semibold tabular-nums text-[var(--text-secondary)]">
+              {categoryCounts.get(cat.id) ?? 0}
+            </span>
+          </div>
+          <h3 class="relative mt-4 text-base font-bold text-[var(--text)] transition-colors group-hover:text-indigo-600 dark:group-hover:text-indigo-300">
+            {cat.name}
+          </h3>
+          <p class="relative mt-1.5 line-clamp-2 text-xs leading-relaxed text-[var(--text-secondary)]">
+            {cat.description}
+          </p>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <!-- Recently Updated & Latest Releases -->
+  <section class="mx-auto max-w-7xl px-4 pt-20 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 gap-10 lg:grid-cols-2">
+      <div>
+        <div class="mb-5 flex items-end justify-between">
+          <div>
+            <p class="section-eyebrow">Live Updates</p>
+            <h2 class="mt-1.5 text-2xl font-extrabold tracking-tight text-[var(--text)] sm:text-3xl">
+              Recently Updated
+            </h2>
+          </div>
+          <a href="/recently-updated" class="text-sm font-semibold text-indigo-600 hover:underline dark:text-indigo-300">
+            See all →
+          </a>
+        </div>
+        <div class="space-y-3">
+          {recentlyUpdated.slice(0, 5).map((app) => (
+            <CompactAppCard app={app} showDate />
+          ))}
+        </div>
+      </div>
+
+      <div>
+        <div class="mb-5 flex items-end justify-between">
+          <div>
+            <p class="section-eyebrow">GitHub Tags</p>
+            <h2 class="mt-1.5 text-2xl font-extrabold tracking-tight text-[var(--text)] sm:text-3xl">
+              Latest Releases
+            </h2>
+          </div>
+          <a href="/releases" class="text-sm font-semibold text-indigo-600 hover:underline dark:text-indigo-300">
+            All releases →
+          </a>
+        </div>
+        <div class="overflow-hidden rounded-3xl border border-[var(--border)] bg-[var(--bg-elevated)] shadow-[var(--shadow-card)]">
+          <ul class="divide-y divide-[var(--border)]">
+            {recentlyUpdated.slice(0, 5).map((app) => (
+              <li class="flex items-center justify-between gap-4 px-5 py-4 transition-colors hover:bg-[var(--bg-subtle)]/60">
+                <a href={`/apps/${app.slug}`} class="group flex min-w-0 items-center gap-3.5">
+                  <img
+                    src={app.logo}
+                    alt=""
+                    width={40}
+                    height={40}
+                    class="h-10 w-10 shrink-0 rounded-xl border border-[var(--border)] shadow-sm transition-transform group-hover:scale-105"
+                  />
+                  <div class="min-w-0">
+                    <div class="truncate text-sm font-semibold text-[var(--text)] group-hover:text-indigo-600 dark:group-hover:text-indigo-300">
+                      {app.name}
+                    </div>
+                    <div class="text-xs text-[var(--text-muted)]">
+                      {app.release?.publishedAt ? formatDate(app.release.publishedAt) : 'Tracked'}
+                    </div>
+                  </div>
+                </a>
+                <a
+                  href={app.release?.htmlUrl ?? `${app.repository.url}/releases`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="shrink-0 rounded-xl border border-indigo-500/25 bg-indigo-500/10 px-3 py-1 font-mono text-xs font-semibold text-indigo-700 transition-colors hover:bg-indigo-600 hover:text-white dark:text-indigo-300 dark:hover:bg-indigo-500 dark:hover:text-white"
+                >
+                  {app.release?.tagName ?? 'Releases'}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trending Open-Source Projects -->
+  <section class="mx-auto max-w-7xl px-4 pt-20 sm:px-6 lg:px-8">
+    <div class="mb-8 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+      <div>
+        <p class="section-eyebrow">Community Favorites</p>
+        <h2 class="mt-2 text-3xl font-extrabold tracking-tight text-[var(--text)] sm:text-4xl">
+          Trending Open-Source Projects
+        </h2>
+        <p class="mt-1.5 text-sm text-[var(--text-secondary)]">
+          Most starred repositories currently indexed in Tiya Apps.
+        </p>
+      </div>
+      <a href="/apps?sort=stars" class="text-sm font-semibold text-indigo-600 hover:underline dark:text-indigo-300">
+        Explore all →
+      </a>
+    </div>
+    <div class="grid grid-cols-1 gap-5 md:grid-cols-2 xl:grid-cols-3">
+      {trendingApps.map((app) => (
+        <AppCard client:visible app={app} />
+      ))}
+    </div>
+  </section>
+
+  <!-- Recently Added & Recommended -->
+  <section class="mx-auto max-w-7xl px-4 pt-20 sm:px-6 lg:px-8">
+    <div class="mb-6 flex items-end justify-between gap-4">
+      <div>
+        <p class="section-eyebrow">Fresh Entries</p>
+        <h2 class="mt-1.5 text-2xl font-extrabold tracking-tight text-[var(--text)] sm:text-3xl">
+          Recently Added
+        </h2>
+      </div>
+      <a href="/apps?sort=recently-added" class="text-sm font-semibold text-indigo-600 hover:underline dark:text-indigo-300">
+        View newest →
+      </a>
+    </div>
+    <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {recentlyAdded.map((app) => (
+        <CompactAppCard app={app} />
+      ))}
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-7xl px-4 pt-20 sm:px-6 lg:px-8">
+    <div class="mb-6 flex items-end justify-between gap-4">
+      <div>
+        <p class="section-eyebrow">Editor&apos;s Picks</p>
+        <h2 class="mt-1.5 text-2xl font-extrabold tracking-tight text-[var(--text)] sm:text-3xl">
+          Recommended Essentials
+        </h2>
+      </div>
+      <a href="/compare" class="text-sm font-semibold text-indigo-600 hover:underline dark:text-indigo-300">
+        Compare apps →
+      </a>
+    </div>
+    <div class="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-4">
+      {recommendedApps.map((app) => (
+        <CompactAppCard app={app} />
+      ))}
+    </div>
+  </section>
+
+  <!-- Elevated Platform Discovery -->
+  <section class="mx-auto max-w-7xl px-4 pt-20 sm:px-6 lg:px-8">
+    <div class="relative overflow-hidden rounded-[2rem] border border-[var(--border)] bg-[var(--bg-elevated)] p-7 shadow-[var(--shadow-card)] sm:p-11">
+      <div
+        aria-hidden="true"
+        class="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-indigo-500/15 blur-3xl"
+      />
+      <div class="relative max-w-2xl">
+        <p class="section-eyebrow">Cross-Platform Directory</p>
+        <h2 class="mt-2 text-3xl font-extrabold tracking-tight text-[var(--text)] sm:text-4xl">
+          Browse by Platform
+        </h2>
+        <p class="mt-2 text-sm text-[var(--text-secondary)] sm:text-base">
+          Filter applications built for your operating system and download official release files directly.
+        </p>
+      </div>
+      <div class="relative mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        {platforms.map((platform) => (
+          <a
+            href={`/apps?platform=${platform.id}`}
+            class:list={[
+              'group rounded-2xl border border-[var(--border)] bg-gradient-to-br p-5 transition-all duration-200 hover:-translate-y-1 hover:shadow-lg',
+              platformGradients[platform.id] ?? 'from-indigo-500/10 to-transparent',
+            ]}
+          >
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-2">
+                <span class:list={['h-2.5 w-2.5 rounded-full', platformDots[platform.id] ?? 'bg-indigo-500']} aria-hidden="true" />
+                <h3 class="text-base font-bold text-[var(--text)]">{platform.name}</h3>
+              </div>
+              <span class="rounded-full bg-[var(--bg-elevated)]/80 px-2.5 py-0.5 text-xs font-semibold tabular-nums text-[var(--text-secondary)]">
+                {platformCounts.get(platform.id) ?? 0} apps
+              </span>
+            </div>
+            <p class="mt-3 text-xs leading-relaxed text-[var(--text-secondary)]">
+              {platform.description}
+            </p>
+            <span class="mt-4 inline-flex items-center text-xs font-semibold text-indigo-600 transition-transform group-hover:translate-x-0.5 dark:text-indigo-300">
+              Explore {platform.name} →
+            </span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

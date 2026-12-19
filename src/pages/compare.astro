@@ -1,0 +1,30 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { CompareView } from '../components/CompareView';
+import { getAllApps } from '../utils/catalog';
+
+const apps = getAllApps();
+---
+
+<BaseLayout
+  title="Compare Applications"
+  description="Compare open-source applications side-by-side by features, platforms, license, stars, and latest release."
+>
+  <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+    <nav aria-label="Breadcrumb" class="mb-3 text-xs text-[var(--text-muted)]">
+      <a href="/" class="hover:text-[var(--text)]">Home</a>
+      <span class="mx-1.5">/</span>
+      <span class="text-[var(--text)]">Compare</span>
+    </nav>
+    <h1 class="text-3xl font-extrabold tracking-tight text-[var(--text)] sm:text-4xl">
+      Compare Applications
+    </h1>
+    <p class="mt-2 max-w-2xl text-sm text-[var(--text-secondary)] sm:text-base">
+      Select up to four applications to inspect their features, supported platforms, licenses, and release status side-by-side.
+    </p>
+
+    <div class="mt-8">
+      <CompareView client:load apps={apps} />
+    </div>
+  </div>
+</BaseLayout>

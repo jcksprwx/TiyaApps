@@ -1,0 +1,53 @@
+{
+  "id": "opentune",
+  "slug": "opentune",
+  "name": "OpenTune",
+  "tagline": "Ad-free open-source Android music player with synced lyrics.",
+  "description": "A free, open-source Android music application featuring ad-free playback, synchronized lyrics, and background listening.",
+  "longDescription": "OpenTune is an independent, community-driven Android music client built for distraction-free listening. It offers synchronized lyrics, background playback, playlist management, and direct APK releases published through its official GitHub repository.",
+  "repository": {
+    "owner": "justshivv",
+    "name": "Opentune",
+    "url": "https://github.com/justshivv/Opentune"
+  },
+  "website": "https://justshivv.github.io/Opentune/",
+  "logo": "/assets/logos/opentune.svg",
+  "screenshots": [],
+  "category": "audio-music",
+  "platforms": [
+    "android"
+  ],
+  "license": "GPL-3.0",
+  "licenseUrl": "https://github.com/justshivv/Opentune/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "features": [
+    "Ad-free music playback",
+    "Synchronized lyrics view",
+    "Background audio listening",
+    "Playlist and library management",
+    "Official GitHub APK releases"
+  ],
+  "tags": [
+    "music",
+    "audio",
+    "android",
+    "lyrics",
+    "player"
+  ],
+  "systemRequirements": [
+    "Android smartphone or tablet",
+    "Allow installing APKs from trusted sources"
+  ],
+  "installationNotes": "Download the APK matching your device architecture (or universal APK) from the official GitHub releases.",
+  "featured": true,
+  "recommended": true,
+  "addedAt": "2026-12-01",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "languages": [
+    "Kotlin"
+  ]
+}

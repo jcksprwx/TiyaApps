@@ -1,0 +1,54 @@
+{
+  "id": "powertoys",
+  "slug": "powertoys",
+  "name": "PowerToys",
+  "tagline": "A suite of utilities for Windows power users to boost productivity.",
+  "description": "Microsoft PowerToys is a collection of open-source utilities that streamline and supercharge the Windows experience.",
+  "longDescription": "Built by Microsoft and the open-source community, PowerToys includes FancyZones window management, PowerToys Run launcher, Color Picker, Text Extractor, Keyboard Manager, Awake, and dozens of focused productivity tools tailored for Windows.",
+  "repository": {
+    "owner": "microsoft",
+    "name": "PowerToys",
+    "url": "https://github.com/microsoft/PowerToys"
+  },
+  "website": "https://learn.microsoft.com/windows/powertoys/",
+  "logo": "/assets/logos/powertoys.svg",
+  "screenshots": [],
+  "category": "system-utilities",
+  "platforms": [
+    "windows"
+  ],
+  "license": "MIT",
+  "licenseUrl": "https://github.com/microsoft/PowerToys/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "features": [
+    "FancyZones advanced window layout manager",
+    "PowerToys Run instant command launcher",
+    "System-wide Color Picker and OCR Text Extractor",
+    "Keyboard Manager remapping and shortcuts",
+    "Image Resizer, Always on Top, and Awake"
+  ],
+  "tags": [
+    "windows",
+    "utilities",
+    "productivity",
+    "window-manager",
+    "launcher"
+  ],
+  "systemRequirements": [
+    "Windows 10 (2004+) or Windows 11",
+    "x64 or ARM64 processor"
+  ],
+  "installationNotes": "Choose the x64 or ARM64 installer matching your Windows PC architecture.",
+  "featured": true,
+  "recommended": true,
+  "addedAt": "2026-12-03",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "languages": [
+    "C#",
+    "C++"
+  ]
+}

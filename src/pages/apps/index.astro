@@ -1,0 +1,37 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { DirectoryBrowser } from '../../components/DirectoryBrowser';
+import { getAllApps, getCategories, getPlatforms } from '../../utils/catalog';
+
+const apps = getAllApps();
+const categories = getCategories();
+const platforms = getPlatforms();
+---
+
+<BaseLayout
+  title="Application Directory"
+  description="Browse, filter, sort, and discover verified open-source and freeware applications with direct official GitHub release links."
+>
+  <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+    <div class="mb-8">
+      <nav aria-label="Breadcrumb" class="mb-3 text-xs text-[var(--text-muted)]">
+        <a href="/" class="hover:text-[var(--text)]">Home</a>
+        <span class="mx-1.5">/</span>
+        <span class="text-[var(--text)]">Applications</span>
+      </nav>
+      <h1 class="text-3xl font-extrabold tracking-tight text-[var(--text)] sm:text-4xl">
+        Application Directory
+      </h1>
+      <p class="mt-2 max-w-2xl text-sm text-[var(--text-secondary)] sm:text-base">
+        Explore all {apps.length} curated third-party applications. Filter by category, platform, license, or release activity.
+      </p>
+    </div>
+
+    <DirectoryBrowser
+      client:load
+      apps={apps}
+      categories={categories}
+      platforms={platforms}
+    />
+  </div>
+</BaseLayout>

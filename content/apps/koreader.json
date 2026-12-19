@@ -1,0 +1,53 @@
+{
+  "id": "koreader",
+  "slug": "koreader",
+  "name": "KOReader",
+  "tagline": "Document viewer for e-ink readers and Android devices.",
+  "description": "A fast, customizable open-source e-book and PDF reader built for e-ink devices, Android tablets, and Linux.",
+  "longDescription": "KOReader excels at rendering EPUB, PDF, DjVu, CBZ, and Markdown documents with crisp typography, PDF reflow, dictionary lookups, OPDS catalog support, and progress syncing.",
+  "repository": {
+    "owner": "koreader",
+    "name": "koreader",
+    "url": "https://github.com/koreader/koreader"
+  },
+  "website": "https://koreader.rocks",
+  "logo": "/assets/logos/koreader.svg",
+  "screenshots": [],
+  "category": "education",
+  "platforms": [
+    "android",
+    "linux"
+  ],
+  "license": "AGPL-3.0",
+  "licenseUrl": "https://github.com/koreader/koreader/blob/master/COPYING",
+  "distributionType": "open-source",
+  "features": [
+    "Supports EPUB, PDF, DjVu, CBZ, and FB2",
+    "Advanced PDF cropping and reflow tools",
+    "Customizable fonts, margins, and hyphenation",
+    "Offline dictionary and Wikipedia lookup",
+    "OPDS catalog integration and reading stats"
+  ],
+  "tags": [
+    "ebooks",
+    "reader",
+    "pdf",
+    "epub",
+    "android"
+  ],
+  "systemRequirements": [
+    "Android, supported e-ink reader, or Linux"
+  ],
+  "featured": false,
+  "recommended": false,
+  "addedAt": "2026-12-11",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "languages": [
+    "Lua",
+    "C"
+  ]
+}

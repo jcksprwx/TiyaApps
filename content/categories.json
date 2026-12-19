@@ -1,0 +1,122 @@
+[
+  {
+    "id": "audio-music",
+    "slug": "audio-music",
+    "name": "Audio & Music",
+    "description": "Music players, audio editors, synthesizers, and sound processing tools.",
+    "icon": "Music",
+    "color": "#ec4899"
+  },
+  {
+    "id": "video-media",
+    "slug": "video-media",
+    "name": "Video & Media",
+    "description": "Media players, screen recorders, streaming suites, and video transcoders.",
+    "icon": "Video",
+    "color": "#8b5cf6"
+  },
+  {
+    "id": "productivity",
+    "slug": "productivity",
+    "name": "Productivity",
+    "description": "Tools that streamline workflows, capture screenshots, draw diagrams, and organize notes.",
+    "icon": "Sparkles",
+    "color": "#0ea5e9"
+  },
+  {
+    "id": "developer-tools",
+    "slug": "developer-tools",
+    "name": "Developer Tools",
+    "description": "Code editors, terminal tools, game engines, and utilities built for developers.",
+    "icon": "Code2",
+    "color": "#10b981"
+  },
+  {
+    "id": "file-management",
+    "slug": "file-management",
+    "name": "File Management",
+    "description": "Archivers, file explorers, transfer utilities, and disk organizers.",
+    "icon": "FolderOpen",
+    "color": "#f59e0b"
+  },
+  {
+    "id": "internet-browsers",
+    "slug": "internet-browsers",
+    "name": "Internet & Browsers",
+    "description": "Web browsers, download managers, BitTorrent clients, and network utilities.",
+    "icon": "Globe",
+    "color": "#3b82f6"
+  },
+  {
+    "id": "photography-graphics",
+    "slug": "photography-graphics",
+    "name": "Photography & Graphics",
+    "description": "Image editors, digital painting apps, vector studios, and photo workflows.",
+    "icon": "Palette",
+    "color": "#f43f5e"
+  },
+  {
+    "id": "security-privacy",
+    "slug": "security-privacy",
+    "name": "Security & Privacy",
+    "description": "Password managers, encryption tools, and privacy-respecting utilities.",
+    "icon": "ShieldCheck",
+    "color": "#14b8a6"
+  },
+  {
+    "id": "android-applications",
+    "slug": "android-applications",
+    "name": "Android Applications",
+    "description": "Open-source Android apps distributed via official APK releases.",
+    "icon": "Smartphone",
+    "color": "#22c55e"
+  },
+  {
+    "id": "system-utilities",
+    "slug": "system-utilities",
+    "name": "System Utilities",
+    "description": "OS power tools, remote desktop clients, and system enhancers.",
+    "icon": "Cpu",
+    "color": "#6366f1"
+  },
+  {
+    "id": "gaming",
+    "slug": "gaming",
+    "name": "Gaming",
+    "description": "Game engines, launchers, emulators, and gaming companion utilities.",
+    "icon": "Gamepad2",
+    "color": "#a855f7"
+  },
+  {
+    "id": "education",
+    "slug": "education",
+    "name": "Education",
+    "description": "Flashcards, e-book readers, research tools, and learning applications.",
+    "icon": "GraduationCap",
+    "color": "#eab308"
+  },
+  {
+    "id": "communication",
+    "slug": "communication",
+    "name": "Communication",
+    "description": "Private messaging, collaboration tools, and remote connection apps.",
+    "icon": "MessageSquare",
+    "color": "#06b6d4"
+  },
+  {
+    "id": "backup-storage",
+    "slug": "backup-storage",
+    "name": "Backup & Storage",
+    "description": "File synchronization, backup tools, and self-hosted storage clients.",
+    "icon": "HardDrive",
+    "color": "#64748b"
+  },
+  {
+    "id": "customization",
+    "slug": "customization",
+    "name": "Customization",
+    "description": "Desktop theming, window managers, and visual personalization utilities.",
+    "icon": "SlidersHorizontal",
+    "color": "#d946ef"
+  }
+]

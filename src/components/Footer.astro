@@ -1,0 +1,59 @@
+---
+import { getSiteConfig } from '../utils/catalog';
+
+const site = getSiteConfig();
+const year = new Date().getFullYear();
+---
+
+<footer class="mt-20 border-t border-[var(--border)] bg-[var(--bg-elevated)]">
+  <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 gap-8 md:grid-cols-4">
+      <div class="md:col-span-2">
+        <a href="/" class="inline-flex items-center gap-2.5 text-lg font-bold tracking-tight text-[var(--text)]">
+          <img src="/favicon.svg" alt="" width="28" height="28" class="h-7 w-7 rounded-lg" />
+          <span>Tiya <span class="text-indigo-600 dark:text-indigo-400">Apps</span></span>
+        </a>
+        <p class="mt-3 max-w-md text-sm leading-relaxed text-[var(--text-secondary)]">
+          {site.tagline} {site.disclaimer}
+        </p>
+      </div>
+
+      <div>
+        <h3 class="text-xs font-semibold uppercase tracking-wider text-[var(--text-muted)]">Directory</h3>
+        <ul class="mt-3 space-y-2 text-sm">
+          <li><a href="/apps" class="text-[var(--text-secondary)] hover:text-[var(--text)]">All Applications</a></li>
+          <li><a href="/categories" class="text-[var(--text-secondary)] hover:text-[var(--text)]">Categories</a></li>
+          <li><a href="/releases" class="text-[var(--text-secondary)] hover:text-[var(--text)]">Latest Releases</a></li>
+          <li><a href="/recently-updated" class="text-[var(--text-secondary)] hover:text-[var(--text)]">Recently Updated</a></li>
+          <li><a href="/compare" class="text-[var(--text-secondary)] hover:text-[var(--text)]">Compare Apps</a></li>
+          <li><a href="/search" class="text-[var(--text-secondary)] hover:text-[var(--text)]">Search</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-xs font-semibold uppercase tracking-wider text-[var(--text-muted)]">Transparency</h3>
+        <ul class="mt-3 space-y-2 text-sm">
+          <li><a href="/about" class="text-[var(--text-secondary)] hover:text-[var(--text)]">About Tiya Apps</a></li>
+          <li><a href="/privacy" class="text-[var(--text-secondary)] hover:text-[var(--text)]">Privacy Policy</a></li>
+          <li><a href="/disclaimer" class="text-[var(--text-secondary)] hover:text-[var(--text)]">Disclaimer</a></li>
+          <li><a href="/licenses" class="text-[var(--text-secondary)] hover:text-[var(--text)]">Licenses</a></li>
+          <li>
+            <a
+              href={site.repository.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-[var(--text-secondary)] hover:text-[var(--text)]"
+            >
+              GitHub Repository
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="mt-10 flex flex-col items-start justify-between gap-4 border-t border-[var(--border)] pt-6 text-xs text-[var(--text-muted)] sm:flex-row sm:items-center">
+      <p>© {year} {site.name}. Independent directory of third-party open-source software.</p>
+      <p>All binaries are hosted directly on their official GitHub repositories.</p>
+    </div>
+  </div>
+</footer>

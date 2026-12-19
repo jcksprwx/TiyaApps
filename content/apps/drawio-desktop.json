@@ -1,0 +1,54 @@
+{
+  "id": "drawio-desktop",
+  "slug": "drawio-desktop",
+  "name": "draw.io Desktop",
+  "tagline": "Offline diagramming and flowchart desktop application.",
+  "description": "Official Electron desktop wrapper for draw.io allowing private, offline diagram creation with full local file control.",
+  "longDescription": "Create architecture diagrams, flowcharts, UML models, wireframes, and ER diagrams completely offline. draw.io Desktop keeps your diagram files local and exports cleanly to SVG, PNG, PDF, and XML.",
+  "repository": {
+    "owner": "jgraph",
+    "name": "drawio-desktop",
+    "url": "https://github.com/jgraph/drawio-desktop"
+  },
+  "website": "https://www.drawio.com",
+  "logo": "/assets/logos/drawio-desktop.svg",
+  "screenshots": [],
+  "category": "productivity",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "license": "GPL-3.0",
+  "licenseUrl": "https://github.com/jgraph/drawio-desktop/blob/dev/LICENSE",
+  "distributionType": "open-source",
+  "features": [
+    "Fully offline diagramming and flowchart studio",
+    "Rich libraries for UML, AWS, network, and UI diagrams",
+    "Export to SVG, PNG, PDF, and VSDX",
+    "Zero telemetry or mandatory cloud storage",
+    "Cross-platform desktop installers"
+  ],
+  "tags": [
+    "diagrams",
+    "flowchart",
+    "uml",
+    "architecture",
+    "productivity"
+  ],
+  "systemRequirements": [
+    "Windows 10+, macOS, or Linux"
+  ],
+  "featured": false,
+  "recommended": false,
+  "addedAt": "2026-12-10",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "languages": [
+    "JavaScript",
+    "TypeScript"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "krita",
+  "slug": "krita",
+  "name": "Krita",
+  "tagline": "Professional free and open-source digital painting program.",
+  "description": "Built by artists for concept art, texture and matte painters, and illustrations with a powerful brush engine.",
+  "longDescription": "Krita delivers professional digital painting tools including brush stabilizers, pop-up palettes, layer masks, HDR painting, and animation timelines. Official binary releases are hosted on krita.org.",
+  "repository": {
+    "owner": "KDE",
+    "name": "krita",
+    "url": "https://github.com/KDE/krita"
+  },
+  "website": "https://krita.org",
+  "logo": "/assets/logos/krita.svg",
+  "screenshots": [],
+  "category": "photography-graphics",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android"
+  ],
+  "license": "GPL-3.0",
+  "licenseUrl": "https://github.com/KDE/krita/blob/master/COPYING",
+  "distributionType": "open-source",
+  "features": [
+    "Customizable brush engines and stabilizers",
+    "Vector tools, layer masks, and blending modes",
+    "Built-in 2D frame-by-frame animation",
+    "Full color management and HDR support",
+    "Resource manager for brush packs and textures"
+  ],
+  "tags": [
+    "painting",
+    "art",
+    "graphics",
+    "illustration",
+    "design"
+  ],
+  "systemRequirements": [
+    "OpenGL 3.0+ GPU",
+    "4 GB RAM minimum (8 GB+ recommended)"
+  ],
+  "installationNotes": "Official compiled binaries are hosted on krita.org; this GitHub repository mirrors Krita source code.",
+  "featured": false,
+  "recommended": false,
+  "addedAt": "2026-12-13",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "languages": [
+    "C++",
+    "Python"
+  ]
+}

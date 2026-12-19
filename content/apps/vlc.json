@@ -1,0 +1,56 @@
+{
+  "id": "vlc",
+  "slug": "vlc",
+  "name": "VLC Media Player",
+  "tagline": "Universal open-source multimedia player.",
+  "description": "A free and open-source cross-platform media player that plays most multimedia files, discs, and network streams.",
+  "longDescription": "Created by the VideoLAN project, VLC plays virtually every video and audio codec without requiring external codec packs. Note: official compiled installers are distributed via videolan.org rather than GitHub Releases.",
+  "repository": {
+    "owner": "videolan",
+    "name": "vlc",
+    "url": "https://github.com/videolan/vlc"
+  },
+  "website": "https://www.videolan.org/vlc/",
+  "logo": "/assets/logos/vlc.svg",
+  "screenshots": [],
+  "category": "video-media",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android"
+  ],
+  "license": "GPL-2.0",
+  "licenseUrl": "https://github.com/videolan/vlc/blob/master/COPYING",
+  "distributionType": "open-source",
+  "features": [
+    "Plays virtually all audio and video codecs natively",
+    "Hardware-accelerated decoding",
+    "No spyware, ads, or user tracking",
+    "Network streaming and subtitle synchronization",
+    "Cross-platform desktop and mobile availability"
+  ],
+  "tags": [
+    "media",
+    "player",
+    "video",
+    "audio",
+    "streaming"
+  ],
+  "systemRequirements": [
+    "Windows, macOS, Linux, or Android"
+  ],
+  "installationNotes": "VLC mirrors its source code on GitHub; download official binaries from videolan.org.",
+  "featured": false,
+  "recommended": true,
+  "addedAt": "2026-12-12",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "languages": [
+    "C",
+    "C++"
+  ]
+}

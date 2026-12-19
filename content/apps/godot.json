@@ -1,0 +1,56 @@
+{
+  "id": "godot",
+  "slug": "godot",
+  "name": "Godot Engine",
+  "tagline": "Feature-packed open-source 2D and 3D game engine.",
+  "description": "A free, cross-platform game engine providing a unified scene-based editor for creating 2D and 3D games.",
+  "longDescription": "Godot Engine gives indie developers and studios full ownership of their games under the permissive MIT license. It includes dedicated 2D and 3D renderers, GDScript and C# support, animation timelines, and multi-platform export templates.",
+  "repository": {
+    "owner": "godotengine",
+    "name": "godot",
+    "url": "https://github.com/godotengine/godot"
+  },
+  "website": "https://godotengine.org",
+  "logo": "/assets/logos/godot.svg",
+  "screenshots": [],
+  "category": "gaming",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android"
+  ],
+  "license": "MIT",
+  "licenseUrl": "https://github.com/godotengine/godot/blob/master/LICENSE.txt",
+  "distributionType": "open-source",
+  "features": [
+    "Dedicated 2D and 3D scene-based editors",
+    "GDScript, C#, and GDExtension support",
+    "MIT licensed with zero royalties",
+    "Export to desktop, mobile, and web",
+    "Lightweight standalone binary with fast launch"
+  ],
+  "tags": [
+    "gamedev",
+    "engine",
+    "2d",
+    "3d",
+    "gaming"
+  ],
+  "systemRequirements": [
+    "Vulkan 1.0 or OpenGL 3.3 compatible GPU",
+    "Windows, macOS, Linux, or Android"
+  ],
+  "featured": true,
+  "recommended": true,
+  "addedAt": "2026-12-08",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "languages": [
+    "C++",
+    "C#"
+  ]
+}

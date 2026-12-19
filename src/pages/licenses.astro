@@ -1,0 +1,57 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getAllApps } from '../utils/catalog';
+
+const apps = getAllApps();
+---
+
+<BaseLayout
+  title="Licenses"
+  description="Open-source license attribution for Tiya Apps and every third-party project listed in the directory."
+>
+  <div class="mx-auto max-w-5xl px-4 py-12 sm:px-6 lg:px-8">
+    <h1 class="text-3xl font-extrabold tracking-tight text-[var(--text)] sm:text-4xl">
+      Licenses & Attribution
+    </h1>
+    <p class="mt-2 max-w-2xl text-sm text-[var(--text-secondary)] sm:text-base">
+      Tiya Apps website source code is licensed under the MIT License. Every listed application remains governed by its own upstream license.
+    </p>
+
+    <div class="mt-8 overflow-x-auto rounded-2xl border border-[var(--border)] bg-[var(--bg-elevated)] shadow-[var(--shadow-card)]">
+      <table class="w-full border-collapse text-left text-sm">
+        <thead>
+          <tr class="border-b border-[var(--border)] bg-[var(--bg-subtle)]/60 text-xs font-semibold uppercase tracking-wider text-[var(--text-muted)]">
+            <th class="px-4 py-3">Application</th>
+            <th class="px-4 py-3">Owner</th>
+            <th class="px-4 py-3">License</th>
+            <th class="px-4 py-3">Source</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-[var(--border)]">
+          {apps.map((app) => (
+            <tr>
+              <td class="px-4 py-3 font-medium text-[var(--text)]">
+                <a href={`/apps/${app.slug}`} class="hover:underline">{app.name}</a>
+              </td>
+              <td class="px-4 py-3 text-[var(--text-secondary)]">{app.repository.owner}</td>
+              <td class="px-4 py-3">
+                {app.licenseUrl ? (
+                  <a href={app.licenseUrl} target="_blank" rel="noopener noreferrer" class="font-mono text-xs text-indigo-600 hover:underline dark:text-indigo-300">
+                    {app.license}
+                  </a>
+                ) : (
+                  <span class="font-mono text-xs">{app.license}</span>
+                )}
+              </td>
+              <td class="px-4 py-3">
+                <a href={app.repository.url} target="_blank" rel="noopener noreferrer" class="text-xs text-[var(--text-secondary)] hover:underline">
+                  {app.repository.owner}/{app.repository.name} ↗
+                </a>
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</BaseLayout>

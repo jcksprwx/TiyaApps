@@ -1,0 +1,53 @@
+{
+  "id": "qbittorrent",
+  "slug": "qbittorrent",
+  "name": "qBittorrent",
+  "tagline": "Lightweight, ad-free BitTorrent client.",
+  "description": "An open-source BitTorrent client offering a clean interface, integrated search engine, sequential downloading, and zero ads.",
+  "longDescription": "qBittorrent aims to provide a clean, fast, open-source alternative to bloated torrent clients. It includes RSS automation, IP filtering, bandwidth scheduling, Web UI control, and strong cross-platform support.",
+  "repository": {
+    "owner": "qbittorrent",
+    "name": "qBittorrent",
+    "url": "https://github.com/qbittorrent/qBittorrent"
+  },
+  "website": "https://www.qbittorrent.org",
+  "logo": "/assets/logos/qbittorrent.svg",
+  "screenshots": [],
+  "category": "internet-browsers",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "license": "GPL-2.0",
+  "licenseUrl": "https://github.com/qbittorrent/qBittorrent/blob/master/COPYING",
+  "distributionType": "open-source",
+  "features": [
+    "Clean, ad-free interface",
+    "Sequential downloading and file prioritization",
+    "Built-in RSS feed reader with auto-download rules",
+    "Bandwidth scheduler and IP filtering",
+    "Remote Web UI for headless setups"
+  ],
+  "tags": [
+    "torrent",
+    "p2p",
+    "download",
+    "network",
+    "client"
+  ],
+  "systemRequirements": [
+    "Windows 10+, macOS, or Linux desktop"
+  ],
+  "featured": false,
+  "recommended": true,
+  "addedAt": "2026-12-06",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "languages": [
+    "C++"
+  ]
+}

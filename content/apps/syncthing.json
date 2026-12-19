@@ -1,0 +1,53 @@
+{
+  "id": "syncthing",
+  "slug": "syncthing",
+  "name": "Syncthing",
+  "tagline": "Continuous decentralized file synchronization.",
+  "description": "Open-source peer-to-peer file synchronization that keeps folders in sync across your devices securely without a central cloud.",
+  "longDescription": "Syncthing synchronizes files directly between two or more computers in real time using TLS encryption and cryptographic device IDs. Your data stays entirely on your own hardware.",
+  "repository": {
+    "owner": "syncthing",
+    "name": "syncthing",
+    "url": "https://github.com/syncthing/syncthing"
+  },
+  "website": "https://syncthing.net",
+  "logo": "/assets/logos/syncthing.svg",
+  "screenshots": [],
+  "category": "backup-storage",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "license": "MPL-2.0",
+  "licenseUrl": "https://github.com/syncthing/syncthing/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "features": [
+    "Decentralized peer-to-peer folder synchronization",
+    "End-to-end TLS encryption between devices",
+    "Cryptographic node authentication",
+    "Web-based management interface",
+    "No central server, account, or storage quota"
+  ],
+  "tags": [
+    "sync",
+    "backup",
+    "p2p",
+    "storage",
+    "privacy"
+  ],
+  "systemRequirements": [
+    "Windows, macOS, or Linux"
+  ],
+  "featured": false,
+  "recommended": true,
+  "addedAt": "2026-12-11",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "languages": [
+    "Go"
+  ]
+}

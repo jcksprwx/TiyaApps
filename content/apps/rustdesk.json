@@ -1,0 +1,55 @@
+{
+  "id": "rustdesk",
+  "slug": "rustdesk",
+  "name": "RustDesk",
+  "tagline": "Open-source remote desktop with self-hosting support.",
+  "description": "A fast, open-source remote desktop application written in Rust that works out of the box and supports self-hosted relay servers.",
+  "longDescription": "RustDesk provides a modern alternative to proprietary remote desktop tools. Connect across Windows, macOS, Linux, and Android with end-to-end encryption, file transfers, and full control over your infrastructure.",
+  "repository": {
+    "owner": "rustdesk",
+    "name": "rustdesk",
+    "url": "https://github.com/rustdesk/rustdesk"
+  },
+  "website": "https://rustdesk.com",
+  "logo": "/assets/logos/rustdesk.svg",
+  "screenshots": [],
+  "category": "communication",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android"
+  ],
+  "license": "AGPL-3.0",
+  "licenseUrl": "https://github.com/rustdesk/rustdesk/blob/master/LICENCE",
+  "distributionType": "open-source",
+  "features": [
+    "Self-hostable open-source remote desktop",
+    "End-to-end encrypted sessions",
+    "Cross-platform desktop and mobile clients",
+    "Built-in file transfer and clipboard sync",
+    "Lightweight Rust performance"
+  ],
+  "tags": [
+    "remote-desktop",
+    "rust",
+    "self-hosted",
+    "support",
+    "cross-platform"
+  ],
+  "systemRequirements": [
+    "Active internet or local network connection"
+  ],
+  "featured": true,
+  "recommended": false,
+  "addedAt": "2026-12-09",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "languages": [
+    "Rust",
+    "Dart"
+  ]
+}
