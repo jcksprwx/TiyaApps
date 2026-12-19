@@ -2522,6 +2522,41 @@
     "featured": false
   },
   {
+    "id": "morphe-manager",
+    "slug": "morphe-manager",
+    "name": "Morphe Manager",
+    "tagline": "Open-source Android app patcher for customizing APKs on-device.",
+    "description": "Morphe Manager is a GPL-3.0 open-source Android application that lets you manage and apply community patches to supported Android apps right on your device.",
+    "category": "android-applications",
+    "categoryName": "Android Applications",
+    "platforms": [
+      "android"
+    ],
+    "license": "GPL-3.0",
+    "distributionType": "open-source",
+    "features": [
+      "On-device Android APK patching without root",
+      "Browse and apply official Morphe patches",
+      "Built-in patcher management and updates",
+      "Clean modern Kotlin Android interface",
+      "GPL-3.0 open-source with direct GitHub APK releases"
+    ],
+    "tags": [
+      "android",
+      "apk",
+      "patcher",
+      "morphe",
+      "customization",
+      "kotlin"
+    ],
+    "owner": "MorpheApp",
+    "logo": "/assets/logos/morphe-manager.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": true
+  },
+  {
     "id": "myna",
     "slug": "myna",
     "name": "Myna",
