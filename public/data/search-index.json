@@ -2270,6 +2270,43 @@
     "featured": true
   },
   {
+    "id": "mornye-desktop",
+    "slug": "mornye-desktop",
+    "name": "Mornye Desktop",
+    "tagline": "Desktop music player for macOS, Windows, and Linux built with Flutter and Rust.",
+    "description": "Desktop music player for your personal library on macOS, Windows, and Linux. Built with Flutter and Rust—lossless FLAC friendly, open source, no ads, and no subscription.",
+    "category": "audio-music",
+    "categoryName": "Audio & Music",
+    "platforms": [
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "license": "LGPL-3.0",
+    "distributionType": "open-source",
+    "features": [
+      "Desktop music player for macOS, Windows, and Linux",
+      "Lossless and FLAC personal library playback",
+      "Built with Flutter and Rust",
+      "Open source with zero ads or subscriptions",
+      "Official GitHub release installers"
+    ],
+    "tags": [
+      "music",
+      "audio",
+      "desktop",
+      "flutter",
+      "rust",
+      "flac"
+    ],
+    "owner": "mornyeapp",
+    "logo": "/assets/logos/mornye-desktop.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "mornye",
     "slug": "mornye",
     "name": "Mornye",
