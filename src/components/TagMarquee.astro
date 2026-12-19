@@ -1,0 +1,43 @@
+---
+interface Props {
+  tags?: string[];
+}
+
+const {
+  tags = [
+    'Open Source',
+    'Direct GitHub Releases',
+    'Rust',
+    'C++',
+    'Kotlin',
+    'TypeScript',
+    'Windows',
+    'macOS',
+    'Linux',
+    'Android',
+    'Zero Ads',
+    'No Telemetry',
+    'Freeware',
+    'Verified Repos',
+  ],
+} = Astro.props;
+---
+
+<div class="marquee" aria-label="Directory highlights">
+  <ul class="marquee-track">
+    {tags.map((tag) => (
+      <li class="hud-label flex shrink-0 items-center gap-6 px-4 py-3 whitespace-nowrap">
+        <span>{tag}</span>
+        <span class="inline-block h-1.5 w-1.5 bg-[var(--accent-ink)]" aria-hidden="true" />
+      </li>
+    ))}
+  </ul>
+  <ul class="marquee-track" aria-hidden="true">
+    {tags.map((tag) => (
+      <li class="hud-label flex shrink-0 items-center gap-6 px-4 py-3 whitespace-nowrap">
+        <span>{tag}</span>
+        <span class="inline-block h-1.5 w-1.5 bg-[var(--accent-ink)]" aria-hidden="true" />
+      </li>
+    ))}
+  </ul>
+</div>

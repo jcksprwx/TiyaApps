@@ -23,17 +23,8 @@ export function FeaturedAppCard({ app }: FeaturedAppCardProps) {
       onHoverEnd={() => setHovered(false)}
       animate={{ y: hovered ? -5 : 0 }}
       transition={{ type: 'spring', stiffness: 320, damping: 26 }}
-      className="group relative flex flex-col justify-between overflow-hidden rounded-3xl border border-[var(--border)] bg-[var(--bg-elevated)] p-6 shadow-[var(--shadow-card)] transition-all duration-200 hover:border-indigo-500/50 hover:shadow-[var(--shadow-card-hover)] sm:p-7"
+      className="hover-sweep group relative flex flex-col justify-between bg-[var(--bg-elevated)] p-6 transition-colors duration-200 hover:bg-[var(--bg-subtle)]/55 sm:p-7"
     >
-      {/* Top gradient hairline accent */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-indigo-500/60 to-transparent opacity-60 transition-opacity group-hover:opacity-100"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -right-16 -top-16 h-56 w-56 rounded-full bg-gradient-to-br from-indigo-500/18 via-violet-500/12 to-cyan-500/10 blur-3xl transition-opacity duration-300 group-hover:opacity-100"
-      />
       <div className="relative">
         <div className="flex items-start justify-between gap-4">
           <a href={`/apps/${app.slug}`} className="flex items-center gap-4">

@@ -57,25 +57,18 @@ export function AppCard({ app, className = '' }: AppCardProps) {
         }
       }}
       animate={{
-        y: hovered ? -4 : 0,
+        y: 0,
       }}
       transition={{ type: 'spring', stiffness: 360, damping: 28, mass: 0.8 }}
       className={[
-        'group relative flex flex-col overflow-hidden rounded-2xl border transition-colors duration-200',
+        'hover-sweep group relative flex flex-col overflow-hidden border transition-colors duration-200',
         'bg-[var(--bg-elevated)]',
         isPreviewOpen
-          ? 'border-indigo-500/45 shadow-[var(--shadow-card-hover)]'
-          : 'border-[var(--border)] shadow-[var(--shadow-card)]',
+          ? 'border-[var(--line-strong)] bg-[var(--bg-subtle)]/40'
+          : 'border-[var(--line)]',
         className,
       ].join(' ')}
     >
-      {/* Subtle animated gradient wash on hover */}
-      <motion.div
-        aria-hidden="true"
-        animate={{ opacity: isPreviewOpen ? 1 : 0 }}
-        transition={{ duration: 0.2 }}
-        className="pointer-events-none absolute inset-0 bg-gradient-to-br from-indigo-500/[0.06] via-transparent to-cyan-500/[0.06]"
-      />
 
       <div className="relative flex flex-1 flex-col p-5">
         {/* Header row */}

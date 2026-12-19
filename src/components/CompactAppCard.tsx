@@ -13,7 +13,7 @@ export function CompactAppCard({ app, showDate = false }: CompactAppCardProps) {
   return (
     <a
       href={`/apps/${app.slug}`}
-      className="group flex items-center gap-3.5 rounded-2xl border border-[var(--border)] bg-[var(--bg-elevated)] p-3.5 shadow-[var(--shadow-card)] transition-all duration-200 hover:-translate-y-0.5 hover:border-indigo-500/40 hover:shadow-[var(--shadow-card-hover)]"
+      className="hover-sweep group flex items-center gap-3.5 bg-[var(--bg-elevated)] p-4 transition-colors duration-150 hover:bg-[var(--bg-subtle)]/60"
     >
       <img
         src={app.logo}
@@ -21,7 +21,7 @@ export function CompactAppCard({ app, showDate = false }: CompactAppCardProps) {
         width={44}
         height={44}
         loading="lazy"
-        className="h-11 w-11 shrink-0 rounded-xl border border-[var(--border)] bg-[var(--bg-subtle)] object-contain p-1"
+        className="h-11 w-11 shrink-0 border border-[var(--line)] bg-[var(--bg-sunken)] object-contain p-1 transition-transform duration-200 group-hover:-translate-y-0.5"
       />
       <div className="min-w-0 flex-1">
         <div className="flex items-center justify-between gap-2">
