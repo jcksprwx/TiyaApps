@@ -1,0 +1,55 @@
+{
+  "id": "xdm",
+  "slug": "xdm",
+  "name": "Xtreme Download Manager",
+  "tagline": "Fast, reliable open-source download accelerator and video downloader.",
+  "description": "Xtreme Download Manager (XDM) is a proven, GPL-3.0 open-source download accelerator and video downloader actively maintained since 2013 with browser integration and batch downloading.",
+  "longDescription": "Xtreme Download Manager (XDM) boosts download speeds across Windows, Linux, and macOS with dynamic segmentation, pause/resume support, browser extensions for Chrome and Firefox, video capture, and batch downloading.",
+  "repository": {
+    "owner": "subhra74",
+    "name": "xdm",
+    "url": "https://github.com/subhra74/xdm"
+  },
+  "website": "https://xtremedownloadmanager.com/",
+  "logo": "/assets/logos/xdm.png",
+  "screenshots": [],
+  "category": "internet-browsers",
+  "platforms": [
+    "windows",
+    "linux",
+    "macos"
+  ],
+  "license": "GPL-3.0",
+  "licenseUrl": "https://github.com/subhra74/xdm/blob/master/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "Kotlin",
+    "JavaScript",
+    "Python"
+  ],
+  "features": [
+    "High-speed download acceleration with resume support",
+    "Built-in video downloader and stream capture",
+    "Chrome and Firefox browser extensions",
+    "Batch downloading and queue scheduling",
+    "GPL-3.0 open-source project since 2013"
+  ],
+  "tags": [
+    "download-manager",
+    "download-accelerator",
+    "video-downloader",
+    "browser-extension",
+    "kotlin"
+  ],
+  "systemRequirements": [
+    "Windows, Linux, or macOS desktop"
+  ],
+  "featured": true,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  }
+}

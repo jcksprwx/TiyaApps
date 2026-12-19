@@ -1,0 +1,58 @@
+{
+  "id": "digup",
+  "slug": "digup",
+  "name": "DigUp",
+  "tagline": "On-device AI search across your photos, PDFs, docs, audio, video, and code.",
+  "description": "Search your computer by what is actually inside your files—photos, PDFs, documents, recordings, videos, and code—completely on-device across Mac, Windows, and Linux using Google DeepMind's EmbeddingGemma 2.",
+  "longDescription": "DigUp is an MIT-licensed, local-first semantic file search engine built in Swift, Rust, JavaScript, and Python. Powered by Google DeepMind's EmbeddingGemma 2 and llama.cpp, it indexes photos, PDFs, documents, recordings, videos, and code directly on your computer with zero cloud uploads.",
+  "repository": {
+    "owner": "ARahim3",
+    "name": "DigUp",
+    "url": "https://github.com/ARahim3/DigUp"
+  },
+  "website": "https://digup.arahim.dev",
+  "logo": "/assets/logos/digup.svg",
+  "screenshots": [],
+  "category": "file-management",
+  "platforms": [
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "license": "MIT",
+  "licenseUrl": "https://github.com/ARahim3/DigUp/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "Swift",
+    "Rust",
+    "JavaScript",
+    "Python"
+  ],
+  "features": [
+    "Search files by content, meaning, or visual context",
+    "Supports photos, PDFs, documents, audio, video, and code",
+    "100% on-device using Google DeepMind EmbeddingGemma 2",
+    "Cross-platform for macOS, Windows, and Linux",
+    "MIT-licensed local-first architecture"
+  ],
+  "tags": [
+    "file-search",
+    "ai",
+    "semantic-search",
+    "local-first",
+    "embeddings",
+    "privacy"
+  ],
+  "systemRequirements": [
+    "macOS, Windows, or Linux desktop",
+    "Local disk space for EmbeddingGemma 2 model weights"
+  ],
+  "featured": true,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  }
+}

@@ -767,6 +767,43 @@
     "featured": false
   },
   {
+    "id": "digup",
+    "slug": "digup",
+    "name": "DigUp",
+    "tagline": "On-device AI search across your photos, PDFs, docs, audio, video, and code.",
+    "description": "Search your computer by what is actually inside your files—photos, PDFs, documents, recordings, videos, and code—completely on-device across Mac, Windows, and Linux using Google DeepMind's EmbeddingGemma 2.",
+    "category": "file-management",
+    "categoryName": "File Management",
+    "platforms": [
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "Search files by content, meaning, or visual context",
+      "Supports photos, PDFs, documents, audio, video, and code",
+      "100% on-device using Google DeepMind EmbeddingGemma 2",
+      "Cross-platform for macOS, Windows, and Linux",
+      "MIT-licensed local-first architecture"
+    ],
+    "tags": [
+      "file-search",
+      "ai",
+      "semantic-search",
+      "local-first",
+      "embeddings",
+      "privacy"
+    ],
+    "owner": "ARahim3",
+    "logo": "/assets/logos/digup.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": true
+  },
+  {
     "id": "drawio-desktop",
     "slug": "drawio-desktop",
     "name": "draw.io Desktop",
@@ -3774,6 +3811,42 @@
     "version": "v0.1.11",
     "publishedAt": "2026-12-15T13:46:25Z",
     "featured": false
+  },
+  {
+    "id": "xdm",
+    "slug": "xdm",
+    "name": "Xtreme Download Manager",
+    "tagline": "Fast, reliable open-source download accelerator and video downloader.",
+    "description": "Xtreme Download Manager (XDM) is a proven, GPL-3.0 open-source download accelerator and video downloader actively maintained since 2013 with browser integration and batch downloading.",
+    "category": "internet-browsers",
+    "categoryName": "Internet & Browsers",
+    "platforms": [
+      "windows",
+      "linux",
+      "macos"
+    ],
+    "license": "GPL-3.0",
+    "distributionType": "open-source",
+    "features": [
+      "High-speed download acceleration with resume support",
+      "Built-in video downloader and stream capture",
+      "Chrome and Firefox browser extensions",
+      "Batch downloading and queue scheduling",
+      "GPL-3.0 open-source project since 2013"
+    ],
+    "tags": [
+      "download-manager",
+      "download-accelerator",
+      "video-downloader",
+      "browser-extension",
+      "kotlin"
+    ],
+    "owner": "subhra74",
+    "logo": "/assets/logos/xdm.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": true
   },
   {
     "id": "ytm-rs",
