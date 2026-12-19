@@ -45,7 +45,7 @@ export function FeaturedAppCard({ app }: FeaturedAppCardProps) {
               width={60}
               height={60}
               loading="lazy"
-              className="h-[60px] w-[60px] rounded-2xl border border-[var(--border)] shadow-sm"
+              className="h-[60px] w-[60px] rounded-2xl border border-[var(--border)] bg-[var(--bg-subtle)] object-contain p-1.5 shadow-sm"
             />
             <div>
               <div className="mb-1 inline-flex items-center gap-1 rounded-full bg-indigo-500/10 px-2.5 py-0.5 text-[11px] font-semibold text-indigo-600 dark:text-indigo-300">

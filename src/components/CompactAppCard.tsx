@@ -21,7 +21,7 @@ export function CompactAppCard({ app, showDate = false }: CompactAppCardProps) {
         width={44}
         height={44}
         loading="lazy"
-        className="h-11 w-11 shrink-0 rounded-xl border border-[var(--border)]"
+        className="h-11 w-11 shrink-0 rounded-xl border border-[var(--border)] bg-[var(--bg-subtle)] object-contain p-1"
       />
       <div className="min-w-0 flex-1">
         <div className="flex items-center justify-between gap-2">
