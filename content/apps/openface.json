@@ -1,0 +1,55 @@
+{
+  "id": "openface",
+  "slug": "openface",
+  "name": "OpenFace",
+  "tagline": "Decentralized archival protocol and BitTorrent v2 proxy for open-weight AI models.",
+  "description": "An open-source archival protocol, CLI tool, self-healing BitTorrent v2 seeder network, and drop-in HF_ENDPOINT proxy keeping open-weight AI models and public datasets permanently verifiable and downloadable.",
+  "longDescription": "OpenFace (openface.co) protects open-weight AI models and datasets against takedowns and central hub outages. It includes a canonical BEP-52 packer and CLI for SHA-256 verification, a lightweight catalog API, Docker-based community seeders, and drop-in compatibility with transformers, vLLM, and diffusers via P2P failover.",
+  "repository": {
+    "owner": "openface-ai",
+    "name": "openface",
+    "url": "https://github.com/openface-ai/openface"
+  },
+  "website": "https://openface.co",
+  "logo": "/assets/logos/openface.svg",
+  "screenshots": [],
+  "category": "backup-storage",
+  "platforms": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "license": "MIT",
+  "licenseUrl": "https://github.com/openface-ai/openface/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "Go"
+  ],
+  "features": [
+    "Canonical BEP-52 BitTorrent v2 packer and CLI",
+    "Drop-in HF_ENDPOINT proxy with P2P failover",
+    "SHA-256 verified open-weight AI models and datasets",
+    "Docker community seeder with configurable storage budget",
+    "Works with transformers, vLLM, and diffusers"
+  ],
+  "tags": [
+    "ai",
+    "bittorrent",
+    "archival",
+    "huggingface",
+    "models",
+    "go"
+  ],
+  "systemRequirements": [
+    "Go runtime or Docker for seeder nodes",
+    "Linux, macOS, or Windows"
+  ],
+  "featured": false,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  }
+}

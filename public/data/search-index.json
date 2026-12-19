@@ -1758,6 +1758,43 @@
     "featured": false
   },
   {
+    "id": "openface",
+    "slug": "openface",
+    "name": "OpenFace",
+    "tagline": "Decentralized archival protocol and BitTorrent v2 proxy for open-weight AI models.",
+    "description": "An open-source archival protocol, CLI tool, self-healing BitTorrent v2 seeder network, and drop-in HF_ENDPOINT proxy keeping open-weight AI models and public datasets permanently verifiable and downloadable.",
+    "category": "backup-storage",
+    "categoryName": "Backup & Storage",
+    "platforms": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "Canonical BEP-52 BitTorrent v2 packer and CLI",
+      "Drop-in HF_ENDPOINT proxy with P2P failover",
+      "SHA-256 verified open-weight AI models and datasets",
+      "Docker community seeder with configurable storage budget",
+      "Works with transformers, vLLM, and diffusers"
+    ],
+    "tags": [
+      "ai",
+      "bittorrent",
+      "archival",
+      "huggingface",
+      "models",
+      "go"
+    ],
+    "owner": "openface-ai",
+    "logo": "/assets/logos/openface.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "openlauncher",
     "slug": "openlauncher",
     "name": "OpenLauncher",
