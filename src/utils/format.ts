@@ -65,3 +65,15 @@ export function buildReportIssueUrl(
   );
   return `${repoUrl}/issues/new?title=${title}&body=${body}`;
 }
+
+export function buildScreenshotIssueUrl(
+  repoUrl: string,
+  appName: string,
+  appSlug: string
+): string {
+  const title = encodeURIComponent(`[Screenshot] ${appName} (${appSlug})`);
+  const body = encodeURIComponent(
+    `### Application\n- Name: ${appName}\n- Page: /apps/${appSlug}\n\n### Official Screenshot(s)\nAttach or drag-and-drop PNG/WebP screenshots from the official project here (or link the official source).\n\n### Source / Attribution\nLink to the official repository or website showing where the screenshot came from.`
+  );
+  return `${repoUrl}/issues/new?title=${title}&body=${body}`;
+}

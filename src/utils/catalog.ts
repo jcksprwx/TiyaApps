@@ -30,14 +30,14 @@ export function getSiteConfig() {
     description: 'An independent directory of third-party open-source and freeware applications.',
     url: 'https://tiyaapps.pages.dev',
     repository: {
-      owner: 'tiyaapps',
-      name: 'tiya-apps',
-      url: 'https://github.com/tiyaapps/tiya-apps',
+      owner: 'jcksprwx',
+      name: 'TiyaApps',
+      url: 'https://github.com/jcksprwx/TiyaApps',
     },
     disclaimer:
       'Tiya Apps provides links to software published by independent third-party developers. Downloads are hosted by their respective official GitHub repositories. Tiya Apps does not create, modify, or independently certify third-party binaries.',
     email: 'contact@tiyaapps.pages.dev',
-    social: { github: 'https://github.com/tiyaapps/tiya-apps' },
+    social: { github: 'https://github.com/jcksprwx/TiyaApps' },
     hero: {
       heading: 'Discover Software Worth Using.',
       subtitle:

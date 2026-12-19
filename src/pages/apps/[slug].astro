@@ -8,6 +8,7 @@ import { getAllApps, getRelatedApps, getSiteConfig } from '../../utils/catalog';
 import { groupAssetsByPlatform, platformLabel } from '../../utils/assets';
 import {
   buildReportIssueUrl,
+  buildScreenshotIssueUrl,
   distributionLabel,
   formatDate,
   formatNumber,
@@ -30,6 +31,7 @@ const groupedAssets = groupAssetsByPlatform(app.release?.assets ?? []);
 const hasAssets = Object.keys(groupedAssets).length > 0;
 const releaseNotesHtml = renderSafeMarkdown(app.release?.body);
 const reportUrl = buildReportIssueUrl(site.repository.url, app.name, app.slug);
+const screenshotSubmitUrl = buildScreenshotIssueUrl(site.repository.url, app.name, app.slug);
 
 const canonicalUrl = new URL(`/apps/${app.slug}`, site.url).toString();
 const jsonLd = [
@@ -184,7 +186,7 @@ const jsonLd = [
           screenshots={app.screenshots}
           repoUrl={app.repository.url}
           website={app.website}
-          contributeUrl={reportUrl}
+          contributeUrl={screenshotSubmitUrl}
         />
 
         <!-- Downloads -->
