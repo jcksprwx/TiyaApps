@@ -20,7 +20,7 @@ const {
   title,
   description = site.description,
   canonical,
-  ogImage = '/favicon.svg',
+  ogImage = '/assets/branding/tiya-apps-logo.png',
   jsonLd,
   noIndex = false,
 } = Astro.props;
@@ -48,7 +48,7 @@ const baseSchema = [
     '@type': 'Organization',
     name: site.name,
     url: site.url,
-    logo: new URL('/favicon.svg', site.url).toString(),
+    logo: new URL('/assets/branding/tiya-apps-logo.png', site.url).toString(),
   },
 ];
 
@@ -64,7 +64,8 @@ const schemas = jsonLd
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="canonical" href={canonicalUrl} />
     <link rel="sitemap" href="/sitemap-index.xml" />
 

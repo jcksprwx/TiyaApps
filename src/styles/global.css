@@ -23,10 +23,10 @@
   --text-strong: #000000;
   --text-secondary: rgba(16, 16, 20, 0.68);
   --text-muted: rgba(16, 16, 20, 0.48);
-  --accent: #2d81ff;
-  --accent-hover: #1659c4;
-  --accent-ink: #1659c4;
-  --accent-soft: rgba(45, 129, 255, 0.10);
+  --accent: #0ea5e9;
+  --accent-hover: #0284c7;
+  --accent-ink: #0284c7;
+  --accent-soft: rgba(14, 165, 233, 0.10);
   --invert-bg: #101014;
   --invert-fg: #f2f1ee;
   --shadow-card: none;
@@ -48,10 +48,10 @@
   --text-strong: #ffffff;
   --text-secondary: rgba(242, 241, 238, 0.66);
   --text-muted: rgba(242, 241, 238, 0.44);
-  --accent: #2d81ff;
-  --accent-hover: #74aaff;
-  --accent-ink: #74aaff;
-  --accent-soft: rgba(45, 129, 255, 0.14);
+  --accent: #38bdf8;
+  --accent-hover: #7dd3fc;
+  --accent-ink: #38bdf8;
+  --accent-soft: rgba(56, 189, 248, 0.14);
   --invert-bg: #f2f1ee;
   --invert-fg: #0b0b0c;
   --shadow-card: none;
@@ -103,16 +103,16 @@ h1, h2, h3 {
   color: var(--text-muted);
 }
 
-/* Accent gradient text */
+/* Accent gradient text matched to Tiya Apps parrot mascot */
 .text-gradient {
-  background: linear-gradient(125deg, #4f46e5 0%, #7c3aed 48%, #06b6d4 100%);
+  background: linear-gradient(120deg, #16a34a 0%, #0284c7 52%, #7c3aed 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
 }
 
 .dark .text-gradient {
-  background: linear-gradient(125deg, #a5b4fc 0%, #c084fc 48%, #67e8f9 100%);
+  background: linear-gradient(120deg, #4ade80 0%, #38bdf8 52%, #facc15 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
