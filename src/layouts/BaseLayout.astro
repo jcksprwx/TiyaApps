@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import Navbar from '../components/Navbar.astro';
 import Footer from '../components/Footer.astro';
+import { CustomCursor } from '../components/CustomCursor';
 import { getAllApps, getSiteConfig } from '../utils/catalog';
 
 interface Props {
@@ -124,5 +125,6 @@ const schemas = jsonLd
     </main>
 
     <Footer />
+    <CustomCursor client:load />
   </body>
 </html>

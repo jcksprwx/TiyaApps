@@ -141,6 +141,43 @@
     "featured": true
   },
   {
+    "id": "codex",
+    "slug": "codex",
+    "name": "Codex CLI",
+    "tagline": "Lightweight coding agent from OpenAI that runs locally in your terminal.",
+    "description": "An open-source terminal-based coding agent from OpenAI written in Rust that runs locally on your computer to inspect code, edit files, run commands, and accelerate software development.",
+    "category": "developer-tools",
+    "categoryName": "Developer Tools",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Local terminal coding agent from OpenAI",
+      "Fast native Rust CLI architecture",
+      "Reads codebases, edits files, and runs commands",
+      "Supports macOS, Linux, and Windows",
+      "Apache-2.0 open-source license"
+    ],
+    "tags": [
+      "ai",
+      "coding-agent",
+      "cli",
+      "rust",
+      "openai",
+      "developer"
+    ],
+    "owner": "openai",
+    "logo": "/assets/logos/codex.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": true
+  },
+  {
     "id": "drawio-desktop",
     "slug": "drawio-desktop",
     "name": "draw.io Desktop",

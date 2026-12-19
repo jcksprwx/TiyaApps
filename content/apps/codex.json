@@ -1,0 +1,56 @@
+{
+  "id": "codex",
+  "slug": "codex",
+  "name": "Codex CLI",
+  "tagline": "Lightweight coding agent from OpenAI that runs locally in your terminal.",
+  "description": "An open-source terminal-based coding agent from OpenAI written in Rust that runs locally on your computer to inspect code, edit files, run commands, and accelerate software development.",
+  "longDescription": "Codex CLI is OpenAI’s open-source local coding agent. Built in Rust for fast startup and low overhead, it runs directly in your terminal across macOS, Linux, and Windows to understand repositories, propose edits, execute tests, and streamline engineering workflows.",
+  "repository": {
+    "owner": "openai",
+    "name": "codex",
+    "url": "https://github.com/openai/codex"
+  },
+  "website": "https://developers.openai.com/codex",
+  "logo": "/assets/logos/codex.svg",
+  "screenshots": [],
+  "category": "developer-tools",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/openai/codex/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "Rust",
+    "TypeScript"
+  ],
+  "features": [
+    "Local terminal coding agent from OpenAI",
+    "Fast native Rust CLI architecture",
+    "Reads codebases, edits files, and runs commands",
+    "Supports macOS, Linux, and Windows",
+    "Apache-2.0 open-source license"
+  ],
+  "tags": [
+    "ai",
+    "coding-agent",
+    "cli",
+    "rust",
+    "openai",
+    "developer"
+  ],
+  "systemRequirements": [
+    "macOS, Linux, or Windows terminal environment",
+    "OpenAI API key or supported ChatGPT plan"
+  ],
+  "featured": true,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  }
+}
