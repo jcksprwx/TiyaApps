@@ -1,0 +1,55 @@
+{
+  "id": "impossible-os",
+  "slug": "impossible-os",
+  "name": "Impossible OS",
+  "tagline": "64-bit operating system built from scratch with UEFI boot and native Win32 API.",
+  "description": "A 64-bit operating system built completely from scratch for modern x86-64 hardware, featuring a custom UEFI bootloader, SMP kernel, compositing desktop environment, and native Win32 API.",
+  "longDescription": "Impossible OS (impossibleos.co) is an open-source, GPL-3.0 operating system written in C by Rizonesoft. It boots via UEFI on modern x86-64 hardware with its own SMP kernel, compositing desktop, native Win32 API compatibility, and planned Linux binary support.",
+  "repository": {
+    "owner": "rizonesoft",
+    "name": "impossible-os",
+    "url": "https://github.com/rizonesoft/impossible-os"
+  },
+  "website": "https://impossibleos.co/",
+  "logo": "/assets/logos/impossible-os.svg",
+  "screenshots": [],
+  "category": "system-utilities",
+  "platforms": [
+    "windows",
+    "linux"
+  ],
+  "license": "GPL-3.0",
+  "licenseUrl": "https://github.com/rizonesoft/impossible-os/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "C",
+    "Python",
+    "Shell"
+  ],
+  "features": [
+    "Custom 64-bit UEFI bootloader and SMP kernel",
+    "Built-in compositing desktop environment",
+    "Native Win32 API compatibility layer",
+    "Planned Linux binary compatibility",
+    "GPL-3.0 open-source codebase"
+  ],
+  "tags": [
+    "operating-system",
+    "os",
+    "kernel",
+    "uefi",
+    "win32",
+    "c"
+  ],
+  "systemRequirements": [
+    "Modern x86-64 hardware or VM (QEMU / VirtualBox / VMware) with UEFI"
+  ],
+  "featured": false,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  }
+}

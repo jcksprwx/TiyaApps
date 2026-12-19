@@ -1959,6 +1959,42 @@
     "featured": false
   },
   {
+    "id": "impossible-os",
+    "slug": "impossible-os",
+    "name": "Impossible OS",
+    "tagline": "64-bit operating system built from scratch with UEFI boot and native Win32 API.",
+    "description": "A 64-bit operating system built completely from scratch for modern x86-64 hardware, featuring a custom UEFI bootloader, SMP kernel, compositing desktop environment, and native Win32 API.",
+    "category": "system-utilities",
+    "categoryName": "System Utilities",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "license": "GPL-3.0",
+    "distributionType": "open-source",
+    "features": [
+      "Custom 64-bit UEFI bootloader and SMP kernel",
+      "Built-in compositing desktop environment",
+      "Native Win32 API compatibility layer",
+      "Planned Linux binary compatibility",
+      "GPL-3.0 open-source codebase"
+    ],
+    "tags": [
+      "operating-system",
+      "os",
+      "kernel",
+      "uefi",
+      "win32",
+      "c"
+    ],
+    "owner": "rizonesoft",
+    "logo": "/assets/logos/impossible-os.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "keepassxc",
     "slug": "keepassxc",
     "name": "KeePassXC",
