@@ -1,0 +1,54 @@
+{
+  "id": "stiq",
+  "slug": "stiq",
+  "name": "stiq",
+  "tagline": "Fast, offline-first sticky notes for Windows 11 with magnetized edge stickers.",
+  "description": "Fast, offline-first sticky notes for Windows 11 featuring magnetized edge stickers, tactile themes, and a smart inline scratchpad.",
+  "longDescription": "stiq is an MIT-licensed, offline-first sticky notes app for Windows 11 built with Tauri, Svelte, Rust, and TypeScript. It offers magnetized edge stickers, tactile themes, and a smart inline scratchpad for effortless note-taking without cloud bloat.",
+  "repository": {
+    "owner": "yaji33",
+    "name": "stiq",
+    "url": "https://github.com/yaji33/stiq"
+  },
+  "website": "https://stiqnotes.com",
+  "logo": "/assets/logos/stiq.png",
+  "screenshots": [],
+  "category": "productivity",
+  "platforms": [
+    "windows"
+  ],
+  "license": "MIT",
+  "licenseUrl": "https://github.com/yaji33/stiq/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "Svelte",
+    "Rust",
+    "TypeScript"
+  ],
+  "features": [
+    "Fast, offline-first sticky notes for Windows 11",
+    "Magnetized edge stickers for quick access",
+    "Tactile themes and clean desktop integration",
+    "Smart inline scratchpad",
+    "MIT-licensed Tauri (Rust + Svelte) app"
+  ],
+  "tags": [
+    "sticky-notes",
+    "windows",
+    "offline-first",
+    "productivity",
+    "svelte",
+    "rust"
+  ],
+  "systemRequirements": [
+    "Windows 10 or Windows 11"
+  ],
+  "featured": false,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  }
+}

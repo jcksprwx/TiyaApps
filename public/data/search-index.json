@@ -3185,6 +3185,41 @@
     "featured": false
   },
   {
+    "id": "stiq",
+    "slug": "stiq",
+    "name": "stiq",
+    "tagline": "Fast, offline-first sticky notes for Windows 11 with magnetized edge stickers.",
+    "description": "Fast, offline-first sticky notes for Windows 11 featuring magnetized edge stickers, tactile themes, and a smart inline scratchpad.",
+    "category": "productivity",
+    "categoryName": "Productivity",
+    "platforms": [
+      "windows"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "Fast, offline-first sticky notes for Windows 11",
+      "Magnetized edge stickers for quick access",
+      "Tactile themes and clean desktop integration",
+      "Smart inline scratchpad",
+      "MIT-licensed Tauri (Rust + Svelte) app"
+    ],
+    "tags": [
+      "sticky-notes",
+      "windows",
+      "offline-first",
+      "productivity",
+      "svelte",
+      "rust"
+    ],
+    "owner": "yaji33",
+    "logo": "/assets/logos/stiq.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "stream-tube-desktop",
     "slug": "stream-tube-desktop",
     "name": "StreamTube",
