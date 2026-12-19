@@ -1,0 +1,50 @@
+{
+  "id": "apkstart",
+  "slug": "apkstart",
+  "name": "ApkStart",
+  "tagline": "Open-source multilingual Android APK utility.",
+  "description": "An MIT-licensed open-source project with full multilingual UI translations for launching and working with Android APK files.",
+  "longDescription": "ApkStart provides a clean, translated interface (English, Chinese, Portuguese, Russian, Vietnamese, Spanish, Japanese, Korean) under the MIT license.",
+  "repository": {
+    "owner": "RoutineMiku",
+    "name": "apkstart",
+    "url": "https://github.com/RoutineMiku/apkstart"
+  },
+  "website": "",
+  "screenshots": [],
+  "category": "android-applications",
+  "platforms": [
+    "android",
+    "windows"
+  ],
+  "license": "MIT",
+  "licenseUrl": "https://github.com/RoutineMiku/apkstart/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "Kotlin",
+    "Java"
+  ],
+  "features": [
+    "Multilingual UI (8+ languages)",
+    "MIT-licensed open-source utility",
+    "Focused on Android APK workflows"
+  ],
+  "tags": [
+    "android",
+    "apk",
+    "launcher",
+    "utility"
+  ],
+  "systemRequirements": [
+    "See repository README"
+  ],
+  "featured": false,
+  "recommended": false,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "logo": "/assets/logos/apkstart.svg"
+}

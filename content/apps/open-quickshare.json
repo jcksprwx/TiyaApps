@@ -1,0 +1,49 @@
+{
+  "id": "open-quickshare",
+  "slug": "open-quickshare",
+  "name": "Open QuickShare",
+  "tagline": "Complete Quick Share client for Linux desktops.",
+  "description": "A GPL-3.0 open-source implementation bringing Android Quick Share file transfers cleanly to Linux.",
+  "longDescription": "Open QuickShare enables seamless local wireless file sharing between Android devices and Linux desktops without relying on proprietary cloud tools.",
+  "repository": {
+    "owner": "ignotusbucius",
+    "name": "open-quickshare",
+    "url": "https://github.com/ignotusbucius/open-quickshare"
+  },
+  "website": "",
+  "screenshots": [],
+  "category": "file-management",
+  "platforms": [
+    "linux"
+  ],
+  "license": "GPL-3.0",
+  "licenseUrl": "https://github.com/ignotusbucius/open-quickshare/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "Rust"
+  ],
+  "features": [
+    "Complete Quick Share support for Linux",
+    "Send and receive files over local network",
+    "GPL-3.0 open-source privacy-first design"
+  ],
+  "tags": [
+    "quickshare",
+    "linux",
+    "transfer",
+    "android",
+    "file-sharing"
+  ],
+  "systemRequirements": [
+    "Modern Linux desktop with Wi-Fi / Bluetooth"
+  ],
+  "featured": false,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "logo": "/assets/logos/open-quickshare.png"
+}

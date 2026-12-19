@@ -70,6 +70,73 @@
     "featured": false
   },
   {
+    "id": "anthropic-sdk-rust",
+    "slug": "anthropic-sdk-rust",
+    "name": "Anthropic SDK for Rust",
+    "tagline": "Official Rust SDK for the Anthropic Claude API.",
+    "description": "Apache-2.0 licensed official Rust crate (anthropic) for integrating Claude models and Anthropic APIs into Rust applications.",
+    "category": "developer-tools",
+    "categoryName": "Developer Tools",
+    "platforms": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Official Rust SDK published on crates.io",
+      "Strongly typed Anthropic Claude API client",
+      "Apache-2.0 open-source license"
+    ],
+    "tags": [
+      "rust",
+      "sdk",
+      "anthropic",
+      "claude",
+      "api",
+      "developer"
+    ],
+    "owner": "anthropics",
+    "logo": "/assets/logos/anthropic-sdk-rust.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
+    "id": "apkstart",
+    "slug": "apkstart",
+    "name": "ApkStart",
+    "tagline": "Open-source multilingual Android APK utility.",
+    "description": "An MIT-licensed open-source project with full multilingual UI translations for launching and working with Android APK files.",
+    "category": "android-applications",
+    "categoryName": "Android Applications",
+    "platforms": [
+      "android",
+      "windows"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "Multilingual UI (8+ languages)",
+      "MIT-licensed open-source utility",
+      "Focused on Android APK workflows"
+    ],
+    "tags": [
+      "android",
+      "apk",
+      "launcher",
+      "utility"
+    ],
+    "owner": "RoutineMiku",
+    "logo": "/assets/logos/apkstart.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "artefact",
     "slug": "artefact",
     "name": "Artefact",
@@ -212,6 +279,70 @@
     "featured": true
   },
   {
+    "id": "deepseek-ocr-2",
+    "slug": "deepseek-ocr-2",
+    "name": "DeepSeek-OCR-2",
+    "tagline": "Open-source optical character recognition model from DeepSeek AI.",
+    "description": "Second-generation open-source OCR model and toolkit released by DeepSeek AI for high-accuracy document text extraction.",
+    "category": "productivity",
+    "categoryName": "Productivity",
+    "platforms": [
+      "linux",
+      "windows"
+    ],
+    "license": "Custom",
+    "distributionType": "open-source",
+    "features": [
+      "High-accuracy neural OCR from DeepSeek AI",
+      "Document and scanned image text extraction",
+      "Open-source inference scripts and documentation"
+    ],
+    "tags": [
+      "ocr",
+      "ai",
+      "deepseek",
+      "python",
+      "documents"
+    ],
+    "owner": "deepseek-ai",
+    "logo": "/assets/logos/deepseek-ocr-2.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
+    "id": "deskdive",
+    "slug": "deskdive",
+    "name": "DeskDive",
+    "tagline": "Open-source desktop productivity utility.",
+    "description": "Explore DeskDive’s desktop features, source code, and official releases on GitHub.",
+    "category": "productivity",
+    "categoryName": "Productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "Custom",
+    "distributionType": "open-source",
+    "features": [
+      "Open-source desktop utility",
+      "Source code and releases on GitHub"
+    ],
+    "tags": [
+      "desktop",
+      "productivity",
+      "workspace"
+    ],
+    "owner": "lymvista",
+    "logo": "/assets/logos/deskdive.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "drawio-desktop",
     "slug": "drawio-desktop",
     "name": "draw.io Desktop",
@@ -350,6 +481,37 @@
     "featured": false
   },
   {
+    "id": "freefall",
+    "slug": "freefall",
+    "name": "Freefall",
+    "tagline": "MIT-licensed open-source desktop application.",
+    "description": "Explore Freefall’s open-source features, documentation, and latest GitHub releases.",
+    "category": "system-utilities",
+    "categoryName": "System Utilities",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "MIT-licensed open-source application",
+      "Active development on GitHub"
+    ],
+    "tags": [
+      "open-source",
+      "utility",
+      "desktop"
+    ],
+    "owner": "walidboulanouar",
+    "logo": "/assets/logos/freefall.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "glint",
     "slug": "glint",
     "name": "Glint",
@@ -453,6 +615,38 @@
     "stars": 25438,
     "version": "1.11.2",
     "publishedAt": "2026-06-07T19:08:25Z",
+    "featured": false
+  },
+  {
+    "id": "heartleo-zlib",
+    "slug": "heartleo-zlib",
+    "name": "zlib (heartleo)",
+    "tagline": "Open-source MIT library and tooling repository by heartleo.",
+    "description": "A lightweight, MIT-licensed open-source project by heartleo on GitHub.",
+    "category": "developer-tools",
+    "categoryName": "Developer Tools",
+    "platforms": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "MIT-licensed open-source repository",
+      "Clean modular developer project"
+    ],
+    "tags": [
+      "developer",
+      "library",
+      "open-source",
+      "compression"
+    ],
+    "owner": "heartleo",
+    "logo": "/assets/logos/heartleo-zlib.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
     "featured": false
   },
   {
@@ -913,6 +1107,72 @@
     "featured": true
   },
   {
+    "id": "ontology-anything",
+    "slug": "ontology-anything",
+    "name": "Ontology Anything",
+    "tagline": "Turn text, images, audio, and video into structured ontologies.",
+    "description": "An Apache-2.0 open-source project that organizes multimodal files—text, images, audio, and video—into structured knowledge ontologies.",
+    "category": "developer-tools",
+    "categoryName": "Developer Tools",
+    "platforms": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Processes text, image, audio, and video files",
+      "Builds structured knowledge ontologies",
+      "Apache-2.0 open-source license"
+    ],
+    "tags": [
+      "ai",
+      "ontology",
+      "multimodal",
+      "knowledge",
+      "python"
+    ],
+    "owner": "gogoymh",
+    "logo": "/assets/logos/ontology-anything.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
+    "id": "open-quickshare",
+    "slug": "open-quickshare",
+    "name": "Open QuickShare",
+    "tagline": "Complete Quick Share client for Linux desktops.",
+    "description": "A GPL-3.0 open-source implementation bringing Android Quick Share file transfers cleanly to Linux.",
+    "category": "file-management",
+    "categoryName": "File Management",
+    "platforms": [
+      "linux"
+    ],
+    "license": "GPL-3.0",
+    "distributionType": "open-source",
+    "features": [
+      "Complete Quick Share support for Linux",
+      "Send and receive files over local network",
+      "GPL-3.0 open-source privacy-first design"
+    ],
+    "tags": [
+      "quickshare",
+      "linux",
+      "transfer",
+      "android",
+      "file-sharing"
+    ],
+    "owner": "ignotusbucius",
+    "logo": "/assets/logos/open-quickshare.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "openlauncher",
     "slug": "openlauncher",
     "name": "OpenLauncher",
@@ -943,6 +1203,39 @@
     "stars": 142,
     "version": "v1.5.0",
     "publishedAt": "2026-12-16T16:08:42Z",
+    "featured": false
+  },
+  {
+    "id": "opensky",
+    "slug": "opensky",
+    "name": "Opensky",
+    "tagline": "Control your computer by voice — open source.",
+    "description": "An MIT-licensed open-source voice control application that lets you operate your computer hands-free using natural speech.",
+    "category": "productivity",
+    "categoryName": "Productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "Control your computer by voice",
+      "Open-source and MIT licensed",
+      "Hands-free desktop productivity"
+    ],
+    "tags": [
+      "voice",
+      "accessibility",
+      "automation",
+      "productivity"
+    ],
+    "owner": "saadkamal",
+    "logo": "/assets/logos/opensky.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
     "featured": false
   },
   {
@@ -1254,6 +1547,39 @@
     "featured": true
   },
   {
+    "id": "sdmaid-se",
+    "slug": "sdmaid-se",
+    "name": "SD Maid 2/SE",
+    "tagline": "Open-source Android system cleaner and maintenance tool.",
+    "description": "The complete rewrite of SD Maid for modern Android—clean leftovers, manage apps, inspect storage, and automate maintenance under GPL-3.0.",
+    "category": "android-applications",
+    "categoryName": "Android Applications",
+    "platforms": [
+      "android"
+    ],
+    "license": "GPL-3.0",
+    "distributionType": "open-source",
+    "features": [
+      "Finds and cleans leftover app data safely",
+      "Storage analyzer and app cache cleaner",
+      "AppControl manager and scheduled cleanup",
+      "GPL-3.0 open-source Android utility"
+    ],
+    "tags": [
+      "android",
+      "cleaner",
+      "storage",
+      "maintenance",
+      "kotlin"
+    ],
+    "owner": "d4rken-org",
+    "logo": "/assets/logos/sdmaid-se.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": true
+  },
+  {
     "id": "sharex",
     "slug": "sharex",
     "name": "ShareX",
@@ -1288,6 +1614,38 @@
     "featured": true
   },
   {
+    "id": "sleepytoken",
+    "slug": "sleepytoken",
+    "name": "sleepytoken",
+    "tagline": "Open-source developer utility by erkamyaman.",
+    "description": "An MIT-licensed open-source token utility featuring a charming mascot logo and active GitHub development.",
+    "category": "developer-tools",
+    "categoryName": "Developer Tools",
+    "platforms": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "MIT-licensed open-source utility",
+      "Clean documentation and active repo"
+    ],
+    "tags": [
+      "developer",
+      "tokens",
+      "utility",
+      "open-source"
+    ],
+    "owner": "erkamyaman",
+    "logo": "/assets/logos/sleepytoken.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "soulshale",
     "slug": "soulshale",
     "name": "Soulshale",
@@ -1317,6 +1675,39 @@
     "owner": "hthoene",
     "logo": "/assets/logos/soulshale.svg",
     "stars": 261,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
+    "id": "sparkyfitness",
+    "slug": "sparkyfitness",
+    "name": "SparkyFitness",
+    "tagline": "Self-hosted open-source fitness, nutrition, and workout tracker.",
+    "description": "Track workouts, nutrition, calories, and health metrics privately with SparkyFitness—a clean self-hosted fitness platform.",
+    "category": "productivity",
+    "categoryName": "Productivity",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "license": "Custom",
+    "distributionType": "open-source",
+    "features": [
+      "Private self-hosted fitness and workout tracking",
+      "Multi-language README and interface support",
+      "Clean modern dashboards"
+    ],
+    "tags": [
+      "fitness",
+      "health",
+      "self-hosted",
+      "tracker"
+    ],
+    "owner": "CodeWithCJ",
+    "logo": "/assets/logos/sparkyfitness.svg",
+    "stars": 0,
     "version": null,
     "publishedAt": null,
     "featured": false

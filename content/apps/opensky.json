@@ -1,0 +1,51 @@
+{
+  "id": "opensky",
+  "slug": "opensky",
+  "name": "Opensky",
+  "tagline": "Control your computer by voice — open source.",
+  "description": "An MIT-licensed open-source voice control application that lets you operate your computer hands-free using natural speech.",
+  "longDescription": "Opensky brings open-source voice commands and automation to the desktop, empowering faster hands-free workflows and accessibility.",
+  "repository": {
+    "owner": "saadkamal",
+    "name": "opensky",
+    "url": "https://github.com/saadkamal/opensky"
+  },
+  "website": "https://saadkamal.github.io/opensky/",
+  "screenshots": [],
+  "category": "productivity",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "license": "MIT",
+  "licenseUrl": "https://github.com/saadkamal/opensky/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "Python",
+    "TypeScript"
+  ],
+  "features": [
+    "Control your computer by voice",
+    "Open-source and MIT licensed",
+    "Hands-free desktop productivity"
+  ],
+  "tags": [
+    "voice",
+    "accessibility",
+    "automation",
+    "productivity"
+  ],
+  "systemRequirements": [
+    "Microphone and supported desktop OS"
+  ],
+  "featured": false,
+  "recommended": false,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "logo": "/assets/logos/opensky.svg"
+}

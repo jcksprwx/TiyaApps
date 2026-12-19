@@ -1,0 +1,49 @@
+{
+  "id": "heartleo-zlib",
+  "slug": "heartleo-zlib",
+  "name": "zlib (heartleo)",
+  "tagline": "Open-source MIT library and tooling repository by heartleo.",
+  "description": "A lightweight, MIT-licensed open-source project by heartleo on GitHub.",
+  "longDescription": "Explore the source code, documentation, and latest releases in heartleo/zlib on GitHub.",
+  "repository": {
+    "owner": "heartleo",
+    "name": "zlib",
+    "url": "https://github.com/heartleo/zlib"
+  },
+  "website": "",
+  "screenshots": [],
+  "category": "developer-tools",
+  "platforms": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "license": "MIT",
+  "licenseUrl": "https://github.com/heartleo/zlib/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "Rust"
+  ],
+  "features": [
+    "MIT-licensed open-source repository",
+    "Clean modular developer project"
+  ],
+  "tags": [
+    "developer",
+    "library",
+    "open-source",
+    "compression"
+  ],
+  "systemRequirements": [
+    "See repository README for build requirements"
+  ],
+  "featured": false,
+  "recommended": false,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "logo": "/assets/logos/heartleo-zlib.svg"
+}

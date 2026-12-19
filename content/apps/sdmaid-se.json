@@ -1,0 +1,50 @@
+{
+  "id": "sdmaid-se",
+  "slug": "sdmaid-se",
+  "name": "SD Maid 2/SE",
+  "tagline": "Open-source Android system cleaner and maintenance tool.",
+  "description": "The complete rewrite of SD Maid for modern Android—clean leftovers, manage apps, inspect storage, and automate maintenance under GPL-3.0.",
+  "longDescription": "SD Maid 2/SE is a deeply respected, GPL-3.0 open-source Android cleaner built by d4rken. It removes orphaned app corpses, clears caches, analyzes storage usage, and keeps Android devices tidy with full transparency.",
+  "repository": {
+    "owner": "d4rken-org",
+    "name": "sdmaid-se",
+    "url": "https://github.com/d4rken-org/sdmaid-se"
+  },
+  "website": "",
+  "screenshots": [],
+  "category": "android-applications",
+  "platforms": [
+    "android"
+  ],
+  "license": "GPL-3.0",
+  "licenseUrl": "https://github.com/d4rken-org/sdmaid-se/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "Kotlin"
+  ],
+  "features": [
+    "Finds and cleans leftover app data safely",
+    "Storage analyzer and app cache cleaner",
+    "AppControl manager and scheduled cleanup",
+    "GPL-3.0 open-source Android utility"
+  ],
+  "tags": [
+    "android",
+    "cleaner",
+    "storage",
+    "maintenance",
+    "kotlin"
+  ],
+  "systemRequirements": [
+    "Android smartphone or tablet"
+  ],
+  "featured": true,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "logo": "/assets/logos/sdmaid-se.png"
+}

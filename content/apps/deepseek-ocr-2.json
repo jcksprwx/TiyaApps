@@ -1,0 +1,50 @@
+{
+  "id": "deepseek-ocr-2",
+  "slug": "deepseek-ocr-2",
+  "name": "DeepSeek-OCR-2",
+  "tagline": "Open-source optical character recognition model from DeepSeek AI.",
+  "description": "Second-generation open-source OCR model and toolkit released by DeepSeek AI for high-accuracy document text extraction.",
+  "longDescription": "DeepSeek-OCR-2 provides model weights, inference scripts, and documentation from DeepSeek AI for extracting structured text from scanned documents, PDFs, and images.",
+  "repository": {
+    "owner": "deepseek-ai",
+    "name": "DeepSeek-OCR-2",
+    "url": "https://github.com/deepseek-ai/DeepSeek-OCR-2"
+  },
+  "website": "",
+  "screenshots": [],
+  "category": "productivity",
+  "platforms": [
+    "linux",
+    "windows"
+  ],
+  "license": "Custom",
+  "distributionType": "open-source",
+  "languages": [
+    "Python"
+  ],
+  "features": [
+    "High-accuracy neural OCR from DeepSeek AI",
+    "Document and scanned image text extraction",
+    "Open-source inference scripts and documentation"
+  ],
+  "tags": [
+    "ocr",
+    "ai",
+    "deepseek",
+    "python",
+    "documents"
+  ],
+  "systemRequirements": [
+    "Python environment",
+    "Compatible GPU recommended for inference"
+  ],
+  "featured": false,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "logo": "/assets/logos/deepseek-ocr-2.svg"
+}
