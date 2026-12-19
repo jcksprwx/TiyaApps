@@ -382,6 +382,43 @@
     "featured": true
   },
   {
+    "id": "autochart",
+    "slug": "autochart",
+    "name": "AutoChart",
+    "tagline": "Local guitar, drums, and vocals chart generation for YARG and Clone Hero.",
+    "description": "An open-source, AGPL-3.0 local chart generator for rhythm games like YARG and Clone Hero—turn audio tracks into playable charts right on your computer.",
+    "category": "gaming",
+    "categoryName": "Gaming",
+    "platforms": [
+      "windows",
+      "linux",
+      "macos"
+    ],
+    "license": "AGPL-3.0",
+    "distributionType": "open-source",
+    "features": [
+      "Local chart generation for YARG and Clone Hero",
+      "Supports guitar, drums, and vocals charting",
+      "Batch queue management with dark and light themes",
+      "Runs locally with zero cloud dependency",
+      "AGPL-3.0 open-source license"
+    ],
+    "tags": [
+      "gaming",
+      "clone-hero",
+      "yarg",
+      "music",
+      "rhythm-game",
+      "charting"
+    ],
+    "owner": "dvar0",
+    "logo": "/assets/logos/autochart.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "awesome-selfhosted-ai",
     "slug": "awesome-selfhosted-ai",
     "name": "Awesome Self-Hosted AI",
