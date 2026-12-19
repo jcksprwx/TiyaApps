@@ -511,7 +511,7 @@
         "label": "Windows x64 Archive"
       }
     ],
-    "lastSyncedAt": "2026-12-19T06:13:01.197Z",
+    "lastSyncedAt": "2026-12-19T06:16:59.378Z",
     "error": null
   },
   "tiyamusic": {
@@ -729,7 +729,7 @@
         "label": "Linux ARM64 DEB"
       }
     ],
-    "lastSyncedAt": "2026-12-19T06:13:01.197Z",
+    "lastSyncedAt": "2026-12-19T06:16:59.378Z",
     "error": null
   },
   "tiyatube": {
@@ -911,7 +911,7 @@
         "label": "Linux ARM64 DEB"
       }
     ],
-    "lastSyncedAt": "2026-12-19T06:13:01.197Z",
+    "lastSyncedAt": "2026-12-19T06:16:59.378Z",
     "error": null
   },
   "tiyaphotos": {
@@ -949,7 +949,7 @@
         "label": "Windows x64 Installer"
       }
     ],
-    "lastSyncedAt": "2026-12-19T06:13:01.197Z",
+    "lastSyncedAt": "2026-12-19T06:16:59.378Z",
     "error": null
   }
 }
