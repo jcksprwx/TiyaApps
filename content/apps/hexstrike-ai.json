@@ -1,0 +1,52 @@
+{
+  "id": "hexstrike-ai",
+  "slug": "hexstrike-ai",
+  "name": "HexStrike AI",
+  "tagline": "AI-powered MCP cybersecurity agent framework.",
+  "description": "An MIT-licensed open-source collection of AI-powered Model Context Protocol (MCP) agents designed for authorized cybersecurity research and testing.",
+  "longDescription": "HexStrike AI MCP Agents connects AI assistants with structured security workflows via the Model Context Protocol. Intended strictly for authorized security testing, research, and education.",
+  "repository": {
+    "owner": "0x4m4",
+    "name": "hexstrike-ai",
+    "url": "https://github.com/0x4m4/hexstrike-ai"
+  },
+  "website": "",
+  "screenshots": [],
+  "category": "security-privacy",
+  "platforms": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "license": "MIT",
+  "licenseUrl": "https://github.com/0x4m4/hexstrike-ai/blob/master/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "Python"
+  ],
+  "features": [
+    "Model Context Protocol (MCP) security agent server",
+    "Automated workflows for authorized security research",
+    "MIT-licensed open-source framework"
+  ],
+  "tags": [
+    "security",
+    "ai",
+    "mcp",
+    "cybersecurity",
+    "python"
+  ],
+  "systemRequirements": [
+    "Python environment",
+    "Authorized testing environments only"
+  ],
+  "featured": false,
+  "recommended": false,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "logo": "/assets/logos/hexstrike-ai.png"
+}

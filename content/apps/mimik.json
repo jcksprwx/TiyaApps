@@ -1,0 +1,50 @@
+{
+  "id": "mimik",
+  "slug": "mimik",
+  "name": "Mimik",
+  "tagline": "Open-source companion and browser extension toolkit.",
+  "description": "An MIT-licensed open-source project featuring a modern browser extension and modular architecture from westpoint-io.",
+  "longDescription": "Mimik is an open-source application and browser extension published under the MIT license by westpoint-io. Check the official repository for current documentation and setup instructions.",
+  "repository": {
+    "owner": "westpoint-io",
+    "name": "mimik",
+    "url": "https://github.com/westpoint-io/mimik"
+  },
+  "website": "",
+  "screenshots": [],
+  "category": "productivity",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "license": "MIT",
+  "licenseUrl": "https://github.com/westpoint-io/mimik/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "TypeScript"
+  ],
+  "features": [
+    "Open-source browser extension toolkit",
+    "Multi-language documentation support",
+    "MIT-licensed codebase"
+  ],
+  "tags": [
+    "productivity",
+    "browser-extension",
+    "typescript",
+    "open-source"
+  ],
+  "systemRequirements": [
+    "Modern desktop web browser"
+  ],
+  "featured": false,
+  "recommended": false,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "logo": "/assets/logos/mimik.svg"
+}

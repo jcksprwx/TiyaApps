@@ -1,0 +1,51 @@
+{
+  "id": "blip",
+  "slug": "blip",
+  "name": "blip",
+  "tagline": "Lightweight open-source internet speed test utility.",
+  "description": "A clean, lightweight MIT-licensed utility by picogeeks for quickly measuring your internet connection speed.",
+  "longDescription": "blip strips away cluttered web speed tests into a fast, minimal, open-source speed test tool designed for quick diagnostics.",
+  "repository": {
+    "owner": "picogeeks",
+    "name": "blip",
+    "url": "https://github.com/picogeeks/blip"
+  },
+  "website": "",
+  "screenshots": [],
+  "category": "system-utilities",
+  "platforms": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "license": "MIT",
+  "licenseUrl": "https://github.com/picogeeks/blip/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "Go"
+  ],
+  "features": [
+    "Fast, lightweight internet speed test utility",
+    "Minimal clutter-free output",
+    "MIT-licensed open-source tool"
+  ],
+  "tags": [
+    "speedtest",
+    "network",
+    "cli",
+    "utility",
+    "lightweight"
+  ],
+  "systemRequirements": [
+    "Active internet connection"
+  ],
+  "featured": false,
+  "recommended": false,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "logo": "/assets/logos/blip.svg"
+}

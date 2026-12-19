@@ -141,6 +141,40 @@
     "featured": true
   },
   {
+    "id": "blip",
+    "slug": "blip",
+    "name": "blip",
+    "tagline": "Lightweight open-source internet speed test utility.",
+    "description": "A clean, lightweight MIT-licensed utility by picogeeks for quickly measuring your internet connection speed.",
+    "category": "system-utilities",
+    "categoryName": "System Utilities",
+    "platforms": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "Fast, lightweight internet speed test utility",
+      "Minimal clutter-free output",
+      "MIT-licensed open-source tool"
+    ],
+    "tags": [
+      "speedtest",
+      "network",
+      "cli",
+      "utility",
+      "lightweight"
+    ],
+    "owner": "picogeeks",
+    "logo": "/assets/logos/blip.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "codex",
     "slug": "codex",
     "name": "Codex CLI",
@@ -316,6 +350,39 @@
     "featured": false
   },
   {
+    "id": "glint",
+    "slug": "glint",
+    "name": "Glint",
+    "tagline": "Blazing-fast file explorer for Windows written in Rust.",
+    "description": "A fast, native Windows file explorer built in Rust designed so folders open instantly without making you wait.",
+    "category": "file-management",
+    "categoryName": "File Management",
+    "platforms": [
+      "windows"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "Instant folder browsing on Windows",
+      "Lightweight native Rust architecture",
+      "MIT-licensed open-source codebase",
+      "Focused on speed and responsiveness"
+    ],
+    "tags": [
+      "file-manager",
+      "explorer",
+      "windows",
+      "rust",
+      "fast"
+    ],
+    "owner": "shadijhade",
+    "logo": "/assets/logos/glint.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "godot",
     "slug": "godot",
     "name": "Godot Engine",
@@ -386,6 +453,75 @@
     "stars": 25438,
     "version": "1.11.2",
     "publishedAt": "2026-06-07T19:08:25Z",
+    "featured": false
+  },
+  {
+    "id": "hexstrike-ai",
+    "slug": "hexstrike-ai",
+    "name": "HexStrike AI",
+    "tagline": "AI-powered MCP cybersecurity agent framework.",
+    "description": "An MIT-licensed open-source collection of AI-powered Model Context Protocol (MCP) agents designed for authorized cybersecurity research and testing.",
+    "category": "security-privacy",
+    "categoryName": "Security & Privacy",
+    "platforms": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "Model Context Protocol (MCP) security agent server",
+      "Automated workflows for authorized security research",
+      "MIT-licensed open-source framework"
+    ],
+    "tags": [
+      "security",
+      "ai",
+      "mcp",
+      "cybersecurity",
+      "python"
+    ],
+    "owner": "0x4m4",
+    "logo": "/assets/logos/hexstrike-ai.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
+    "id": "hypermouse",
+    "slug": "hypermouse",
+    "name": "Hypermouse",
+    "tagline": "Remap mouse buttons per game and per app on Linux, Windows, and macOS.",
+    "description": "An open-source cross-platform mouse button remapping utility letting you assign custom actions per game or per program on Linux, Windows, and macOS.",
+    "category": "customization",
+    "categoryName": "Customization",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "license": "GPL-3.0",
+    "distributionType": "open-source",
+    "features": [
+      "Per-game and per-program mouse button profiles",
+      "Cross-platform: Linux, Windows, and macOS",
+      "GPL-3.0 open-source utility"
+    ],
+    "tags": [
+      "mouse",
+      "remapping",
+      "customization",
+      "gaming",
+      "linux",
+      "windows"
+    ],
+    "owner": "Dazfasta",
+    "logo": "/assets/logos/hypermouse.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
     "featured": false
   },
   {
@@ -568,6 +704,39 @@
     "featured": true
   },
   {
+    "id": "mimik",
+    "slug": "mimik",
+    "name": "Mimik",
+    "tagline": "Open-source companion and browser extension toolkit.",
+    "description": "An MIT-licensed open-source project featuring a modern browser extension and modular architecture from westpoint-io.",
+    "category": "productivity",
+    "categoryName": "Productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "Open-source browser extension toolkit",
+      "Multi-language documentation support",
+      "MIT-licensed codebase"
+    ],
+    "tags": [
+      "productivity",
+      "browser-extension",
+      "typescript",
+      "open-source"
+    ],
+    "owner": "westpoint-io",
+    "logo": "/assets/logos/mimik.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "misterdownloadmanager",
     "slug": "misterdownloadmanager",
     "name": "Mister Download Manager",
@@ -744,6 +913,39 @@
     "featured": true
   },
   {
+    "id": "openlauncher",
+    "slug": "openlauncher",
+    "name": "OpenLauncher",
+    "tagline": "Minimalist, fast Niagara-style Android home screen launcher.",
+    "description": "A lightweight, open-source, minimalist Android launcher inspired by Niagara Launcher with quick alphabet access and clean aesthetics.",
+    "category": "android-applications",
+    "categoryName": "Android Applications",
+    "platforms": [
+      "android"
+    ],
+    "license": "GPL-3.0",
+    "distributionType": "open-source",
+    "features": [
+      "Minimalist Niagara-style vertical app list",
+      "Fast one-handed Android navigation",
+      "GPL-3.0 open-source privacy-friendly launcher",
+      "Lightweight battery and memory footprint"
+    ],
+    "tags": [
+      "android",
+      "launcher",
+      "minimalist",
+      "customization",
+      "kotlin"
+    ],
+    "owner": "bonfiglioalessio",
+    "logo": "/assets/logos/openlauncher.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "opentune",
     "slug": "opentune",
     "name": "OpenTune",
@@ -808,6 +1010,38 @@
     "stars": 14507,
     "version": "v2.30.0",
     "publishedAt": "2026-12-05T14:23:39Z",
+    "featured": false
+  },
+  {
+    "id": "origami-oss",
+    "slug": "origami-oss",
+    "name": "Origami Studio",
+    "tagline": "Design and build interactive product prototypes on macOS.",
+    "description": "Meta’s open-source macOS tool for designing and building rich, interactive UI and product prototypes with visual patching.",
+    "category": "photography-graphics",
+    "categoryName": "Photography & Graphics",
+    "platforms": [
+      "macos"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Rich interactive UI prototyping for macOS",
+      "Visual patch editor for animations and logic",
+      "Apache-2.0 open-source release by Meta"
+    ],
+    "tags": [
+      "design",
+      "prototyping",
+      "macos",
+      "ui",
+      "meta"
+    ],
+    "owner": "facebookincubator",
+    "logo": "/assets/logos/origami-oss.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
     "featured": false
   },
   {
@@ -951,6 +1185,38 @@
     "featured": false
   },
   {
+    "id": "rattle",
+    "slug": "rattle",
+    "name": "Rattle",
+    "tagline": "Research preview project from Anthropic (unmaintained).",
+    "description": "An open-source research preview released by Anthropic under Apache-2.0. Note: upstream marks this repository as not maintained and not security audited.",
+    "category": "developer-tools",
+    "categoryName": "Developer Tools",
+    "platforms": [
+      "linux",
+      "macos"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Open-source research preview from Anthropic",
+      "Apache-2.0 licensed source code",
+      "Reference implementation for developers"
+    ],
+    "tags": [
+      "research",
+      "anthropic",
+      "developer",
+      "preview"
+    ],
+    "owner": "anthropics",
+    "logo": "/assets/logos/rattle.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "rustdesk",
     "slug": "rustdesk",
     "name": "RustDesk",
@@ -1020,6 +1286,40 @@
     "version": "v22.5.0",
     "publishedAt": "2026-11-26T18:27:47Z",
     "featured": true
+  },
+  {
+    "id": "soulshale",
+    "slug": "soulshale",
+    "name": "Soulshale",
+    "tagline": "Vanilla Minecraft client/engine written in Rust.",
+    "description": "An open-source, Apache-2.0 implementation of vanilla Minecraft written in Rust for high performance and low overhead.",
+    "category": "gaming",
+    "categoryName": "Gaming",
+    "platforms": [
+      "windows",
+      "linux",
+      "macos"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Vanilla Minecraft reimplemented in Rust",
+      "Low-overhead native performance",
+      "Apache-2.0 open-source license"
+    ],
+    "tags": [
+      "minecraft",
+      "gaming",
+      "rust",
+      "engine",
+      "open-source"
+    ],
+    "owner": "hthoene",
+    "logo": "/assets/logos/soulshale.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
   },
   {
     "id": "stream-tube-desktop",
@@ -1448,6 +1748,39 @@
     "version": "v0.0.1",
     "publishedAt": "2026-12-11T07:41:43Z",
     "featured": false
+  },
+  {
+    "id": "win11debloat",
+    "slug": "win11debloat",
+    "name": "Win11Debloat",
+    "tagline": "Simple PowerShell script to declutter and streamline Windows.",
+    "description": "A popular, lightweight PowerShell script that removes pre-installed bloatware apps, disables telemetry, and cleans up Windows 10 and Windows 11.",
+    "category": "system-utilities",
+    "categoryName": "System Utilities",
+    "platforms": [
+      "windows"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "Remove pre-installed Windows bloatware safely",
+      "Disable telemetry, tracking, and Bing suggestions",
+      "Customizable Explorer and taskbar cleanup",
+      "Transparent, MIT-licensed PowerShell script"
+    ],
+    "tags": [
+      "windows",
+      "debloat",
+      "privacy",
+      "powershell",
+      "utilities"
+    ],
+    "owner": "Raphire",
+    "logo": "/assets/logos/win11debloat.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": true
   },
   {
     "id": "ytm-rs",

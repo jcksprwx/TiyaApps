@@ -1,0 +1,50 @@
+{
+  "id": "rattle",
+  "slug": "rattle",
+  "name": "Rattle",
+  "tagline": "Research preview project from Anthropic (unmaintained).",
+  "description": "An open-source research preview released by Anthropic under Apache-2.0. Note: upstream marks this repository as not maintained and not security audited.",
+  "longDescription": "Rattle is a research preview repository published by Anthropic. Per the upstream README, it is not actively maintained, not accepting contributions, and not security audited—provided here for reference and exploration.",
+  "repository": {
+    "owner": "anthropics",
+    "name": "rattle",
+    "url": "https://github.com/anthropics/rattle"
+  },
+  "website": "",
+  "screenshots": [],
+  "category": "developer-tools",
+  "platforms": [
+    "linux",
+    "macos"
+  ],
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/anthropics/rattle/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "Rust"
+  ],
+  "features": [
+    "Open-source research preview from Anthropic",
+    "Apache-2.0 licensed source code",
+    "Reference implementation for developers"
+  ],
+  "tags": [
+    "research",
+    "anthropic",
+    "developer",
+    "preview"
+  ],
+  "systemRequirements": [
+    "See official repository README"
+  ],
+  "installationNotes": "Upstream states this project is a research preview, not maintained, and not security audited.",
+  "featured": false,
+  "recommended": false,
+  "addedAt": "2026-12-19",
+  "status": "archived",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "logo": "/assets/logos/rattle.svg"
+}
