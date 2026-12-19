@@ -3,6 +3,9 @@ name: Build Check
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - 'data/**'
+      - 'public/data/**'
   pull_request:
     branches: [main]
 
