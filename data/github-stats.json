@@ -391,7 +391,7 @@
     "htmlUrl": "https://github.com/jcksprwx/Tiya-Download-Manager",
     "pushedAt": "2026-12-18T09:46:07Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T06:16:59.378Z",
+    "lastSyncedAt": "2026-12-19T06:17:16.953Z",
     "etag": "\"9e4d6b5124128d0db66a526d4040654e948e4812f378b17ba2eabd6f7641409b\"",
     "error": null
   },
@@ -409,7 +409,7 @@
     "htmlUrl": "https://github.com/jcksprwx/TiyaMusic",
     "pushedAt": "2026-12-18T09:44:27Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T06:16:59.378Z",
+    "lastSyncedAt": "2026-12-19T06:17:16.953Z",
     "etag": "\"e0a652b62b126e79621ba248de83c3f1c7657078848f3269ba8d8a1d295e1fbc\"",
     "error": null
   },
@@ -427,8 +427,8 @@
     "htmlUrl": "https://github.com/jcksprwx/TiyaTube",
     "pushedAt": "2026-12-18T09:45:21Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T06:16:59.378Z",
-    "etag": "W/\"c9c4f7f36877e5540406fb2b0e4a09096b9641fb2542ec6defc8d2a163c68f46\"",
+    "lastSyncedAt": "2026-12-19T06:17:16.953Z",
+    "etag": "\"c9c4f7f36877e5540406fb2b0e4a09096b9641fb2542ec6defc8d2a163c68f46\"",
     "error": null
   },
   "tiyaphotos": {
@@ -445,8 +445,8 @@
     "htmlUrl": "https://github.com/jcksprwx/TiyaPhotos",
     "pushedAt": "2026-12-09T07:50:59Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T06:16:59.378Z",
-    "etag": "W/\"ae99fc59d6958933e08e0ecf7ef0c4b75c0a3065da934234f321b26b5028d265\"",
+    "lastSyncedAt": "2026-12-19T06:17:16.953Z",
+    "etag": "\"ae99fc59d6958933e08e0ecf7ef0c4b75c0a3065da934234f321b26b5028d265\"",
     "error": null
   }
 }
