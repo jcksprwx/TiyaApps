@@ -64,7 +64,7 @@
     ],
     "owner": "ankidroid",
     "logo": "/assets/logos/ankidroid.png",
-    "stars": 12501,
+    "stars": 12502,
     "version": "v2.25.3",
     "publishedAt": "2026-10-17T15:34:13Z",
     "featured": false
@@ -172,9 +172,9 @@
     ],
     "owner": "openai",
     "logo": "/assets/logos/codex.svg",
-    "stars": 0,
-    "version": null,
-    "publishedAt": null,
+    "stars": 139110,
+    "version": "rust-v0.179.0",
+    "publishedAt": "2026-12-17T22:51:58Z",
     "featured": true
   },
   {
@@ -208,7 +208,7 @@
     ],
     "owner": "jgraph",
     "logo": "/assets/logos/drawio-desktop.png",
-    "stars": 64516,
+    "stars": 64517,
     "version": "v32.8.8",
     "publishedAt": "2026-12-15T08:25:32Z",
     "featured": false
@@ -242,7 +242,7 @@
     ],
     "owner": "storytold",
     "logo": "/assets/logos/filmcraft.png",
-    "stars": 20090,
+    "stars": 20089,
     "version": "v0.21.1",
     "publishedAt": "2026-12-07T05:12:12Z",
     "featured": false
@@ -312,7 +312,7 @@
     ],
     "owner": "godotengine",
     "logo": "/assets/logos/godot.png",
-    "stars": 122455,
+    "stars": 122458,
     "version": "4.8-stable",
     "publishedAt": "2026-12-10T19:16:23Z",
     "featured": true
@@ -527,7 +527,7 @@
     ],
     "owner": "localsend",
     "logo": "/assets/logos/localsend.png",
-    "stars": 104784,
+    "stars": 104787,
     "version": "v1.19.1",
     "publishedAt": "2026-12-12T13:22:09Z",
     "featured": true
@@ -563,7 +563,7 @@
     ],
     "owner": "anefzaoui",
     "logo": "/assets/logos/misterdownloadmanager.png",
-    "stars": 25734,
+    "stars": 25737,
     "version": "v0.6.0",
     "publishedAt": "2026-12-14T12:22:46Z",
     "featured": true
@@ -599,7 +599,7 @@
     ],
     "owner": "neovim",
     "logo": "/assets/logos/neovim.png",
-    "stars": 104446,
+    "stars": 104447,
     "version": "v0.13.0",
     "publishedAt": "2026-12-09T17:42:01Z",
     "featured": false
@@ -633,7 +633,7 @@
     ],
     "owner": "net-merge",
     "logo": "/assets/logos/net-merge.png",
-    "stars": 4962,
+    "stars": 4963,
     "version": "v0.4.6",
     "publishedAt": "2026-12-15T07:36:03Z",
     "featured": false
@@ -703,7 +703,7 @@
     ],
     "owner": "obsproject",
     "logo": "/assets/logos/obs-studio.png",
-    "stars": 81202,
+    "stars": 81203,
     "version": "33.0.3",
     "publishedAt": "2026-11-22T02:06:35Z",
     "featured": true
@@ -841,7 +841,7 @@
     ],
     "owner": "FortoGraphy",
     "logo": "/assets/logos/prism-download-manager.png",
-    "stars": 5734,
+    "stars": 5735,
     "version": "v1.4.1",
     "publishedAt": "2026-12-18T16:40:08Z",
     "featured": false
@@ -914,7 +914,7 @@
     ],
     "owner": "rustdesk",
     "logo": "/assets/logos/rustdesk.png",
-    "stars": 136292,
+    "stars": 136294,
     "version": "1.5.5",
     "publishedAt": "2026-12-08T11:40:02Z",
     "featured": true
@@ -948,7 +948,7 @@
     ],
     "owner": "ShareX",
     "logo": "/assets/logos/sharex.png",
-    "stars": 42405,
+    "stars": 42404,
     "version": "v22.5.0",
     "publishedAt": "2026-11-26T18:27:47Z",
     "featured": true
@@ -985,7 +985,7 @@
     ],
     "owner": "Avaneesh-Inamdar",
     "logo": "/assets/logos/stream-tube-desktop.png",
-    "stars": 3002,
+    "stars": 3003,
     "version": "v1.0.7",
     "publishedAt": "2026-12-13T19:50:23Z",
     "featured": false
@@ -1056,7 +1056,7 @@
     ],
     "owner": "LewisOrton",
     "logo": "/assets/logos/tailremote.png",
-    "stars": 11278,
+    "stars": 11282,
     "version": "v2.3.1",
     "publishedAt": "2026-12-19T05:47:03Z",
     "featured": false
@@ -1342,7 +1342,7 @@
     ],
     "owner": "VSCodium",
     "logo": "/assets/logos/vscodium.png",
-    "stars": 34556,
+    "stars": 34555,
     "version": "1.143.17232",
     "publishedAt": "2026-10-28T08:54:31Z",
     "featured": true
