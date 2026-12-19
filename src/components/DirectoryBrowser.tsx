@@ -22,6 +22,7 @@ export function DirectoryBrowser({
   const [query, setQuery] = useState('');
   const [category, setCategory] = useState(initialCategory);
   const [platform, setPlatform] = useState<PlatformId | ''>('');
+  const [language, setLanguage] = useState('');
   const [license, setLicense] = useState('');
   const [featuredOnly, setFeaturedOnly] = useState(false);
   const [recentlyUpdatedOnly, setRecentlyUpdatedOnly] = useState(false);
@@ -34,12 +35,25 @@ export function DirectoryBrowser({
     [apps]
   );
 
+  const languages = useMemo(() => {
+    const counts = new Map<string, number>();
+    for (const app of apps) {
+      for (const lang of app.languages) {
+        counts.set(lang, (counts.get(lang) ?? 0) + 1);
+      }
+    }
+    return Array.from(counts.entries())
+      .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+      .map(([name]) => name);
+  }, [apps]);
+
   // Sync initial filters from URL query string
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
     if (params.get('q')) setQuery(params.get('q') ?? '');
     if (!initialCategory && params.get('category')) setCategory(params.get('category') ?? '');
     if (params.get('platform')) setPlatform((params.get('platform') ?? '') as PlatformId | '');
+    if (params.get('language')) setLanguage(params.get('language') ?? '');
     if (params.get('license')) setLicense(params.get('license') ?? '');
     if (params.get('featured') === '1') setFeaturedOnly(true);
     if (params.get('updated') === '1') setRecentlyUpdatedOnly(true);
@@ -52,6 +66,7 @@ export function DirectoryBrowser({
     if (query.trim()) params.set('q', query.trim());
     if (!initialCategory && category) params.set('category', category);
     if (platform) params.set('platform', platform);
+    if (language) params.set('language', language);
     if (license) params.set('license', license);
     if (featuredOnly) params.set('featured', '1');
     if (recentlyUpdatedOnly) params.set('updated', '1');
@@ -59,7 +74,17 @@ export function DirectoryBrowser({
     const qs = params.toString();
     const nextUrl = `${window.location.pathname}${qs ? `?${qs}` : ''}`;
     window.history.replaceState({}, '', nextUrl);
-  }, [query, category, platform, license, featuredOnly, recentlyUpdatedOnly, sort, initialCategory]);
+  }, [
+    query,
+    category,
+    platform,
+    language,
+    license,
+    featuredOnly,
+    recentlyUpdatedOnly,
+    sort,
+    initialCategory,
+  ]);
 
   const filtered = useMemo(
     () =>
@@ -67,12 +92,13 @@ export function DirectoryBrowser({
         query,
         category,
         platform,
+        language,
         license,
         featuredOnly,
         recentlyUpdatedOnly,
         sort,
       }),
-    [apps, query, category, platform, license, featuredOnly, recentlyUpdatedOnly, sort]
+    [apps, query, category, platform, language, license, featuredOnly, recentlyUpdatedOnly, sort]
   );
 
   const visibleApps = filtered.slice(0, visibleCount);
@@ -80,6 +106,7 @@ export function DirectoryBrowser({
     query.trim() ||
       (!initialCategory && category) ||
       platform ||
+      language ||
       license ||
       featuredOnly ||
       recentlyUpdatedOnly
@@ -89,6 +116,7 @@ export function DirectoryBrowser({
     setQuery('');
     if (!initialCategory) setCategory('');
     setPlatform('');
+    setLanguage('');
     setLicense('');
     setFeaturedOnly(false);
     setRecentlyUpdatedOnly(false);
@@ -157,7 +185,7 @@ export function DirectoryBrowser({
       {/* Inline filters on desktop / collapsible on mobile */}
       <div
         className={[
-          'grid grid-cols-1 gap-3 rounded-2xl border border-[var(--border)] bg-[var(--bg-elevated)] p-4 sm:grid-cols-2 lg:grid lg:grid-cols-5',
+          'grid grid-cols-1 gap-3 rounded-2xl border border-[var(--border)] bg-[var(--bg-elevated)] p-4 sm:grid-cols-2 lg:grid lg:grid-cols-6',
           drawerOpen ? 'block' : 'hidden lg:grid',
         ].join(' ')}
       >
@@ -196,6 +224,25 @@ export function DirectoryBrowser({
             {platforms.map((p) => (
               <option key={p.id} value={p.id}>
                 {p.name}
+              </option>
+            ))}
+          </select>
+        </label>
+
+        <label className="flex flex-col gap-1 text-xs font-medium text-[var(--text-muted)]">
+          <span>Language</span>
+          <select
+            value={language}
+            onChange={(e) => {
+              setLanguage(e.target.value);
+              setVisibleCount(PAGE_SIZE);
+            }}
+            className="h-9 rounded-lg border border-[var(--border)] bg-[var(--bg)] px-2.5 text-sm font-normal text-[var(--text)]"
+          >
+            <option value="">All Languages</option>
+            {languages.map((lang) => (
+              <option key={lang} value={lang}>
+                {lang}
               </option>
             ))}
           </select>

@@ -12,6 +12,7 @@ export interface FilterState {
   query?: string;
   category?: string;
   platform?: PlatformId | '';
+  language?: string;
   license?: string;
   distribution?: string;
   featuredOnly?: boolean;
@@ -54,6 +55,13 @@ export function filterAndSortApps(apps: EnrichedApp[], state: FilterState): Enri
 
   if (state.platform) {
     result = result.filter((a) => a.platforms.includes(state.platform as PlatformId));
+  }
+
+  if (state.language) {
+    const langLower = state.language.toLowerCase();
+    result = result.filter((a) =>
+      a.languages.some((l) => l.toLowerCase() === langLower)
+    );
   }
 
   if (state.license) {
