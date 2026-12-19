@@ -63,7 +63,7 @@
       "memory"
     ],
     "owner": "ankidroid",
-    "logo": "/assets/logos/ankidroid.svg",
+    "logo": "/assets/logos/ankidroid.png",
     "stars": 12501,
     "version": "v2.25.3",
     "publishedAt": "2026-10-17T15:34:13Z",
@@ -99,7 +99,7 @@
       "sound"
     ],
     "owner": "audacity",
-    "logo": "/assets/logos/audacity.svg",
+    "logo": "/assets/logos/audacity.png",
     "stars": 19374,
     "version": "Audacity-4.0.2",
     "publishedAt": "2026-11-02T10:01:34Z",
@@ -135,7 +135,7 @@
       "productivity"
     ],
     "owner": "jgraph",
-    "logo": "/assets/logos/drawio-desktop.svg",
+    "logo": "/assets/logos/drawio-desktop.png",
     "stars": 64516,
     "version": "v32.8.8",
     "publishedAt": "2026-12-15T08:25:32Z",
@@ -172,7 +172,7 @@
       "gaming"
     ],
     "owner": "godotengine",
-    "logo": "/assets/logos/godot.svg",
+    "logo": "/assets/logos/godot.png",
     "stars": 122455,
     "version": "4.8-stable",
     "publishedAt": "2026-12-10T19:16:23Z",
@@ -208,7 +208,7 @@
       "encoding"
     ],
     "owner": "HandBrake",
-    "logo": "/assets/logos/handbrake.svg",
+    "logo": "/assets/logos/handbrake.png",
     "stars": 25438,
     "version": "1.11.2",
     "publishedAt": "2026-06-07T19:08:25Z",
@@ -244,7 +244,7 @@
       "offline"
     ],
     "owner": "keepassxreboot",
-    "logo": "/assets/logos/keepassxc.svg",
+    "logo": "/assets/logos/keepassxc.png",
     "stars": 30709,
     "version": "2.8.0",
     "publishedAt": "2026-10-21T21:57:23Z",
@@ -353,7 +353,7 @@
       "cross-platform"
     ],
     "owner": "localsend",
-    "logo": "/assets/logos/localsend.svg",
+    "logo": "/assets/logos/localsend.png",
     "stars": 104777,
     "version": "v1.19.1",
     "publishedAt": "2026-12-12T13:22:09Z",
@@ -389,7 +389,7 @@
       "developer"
     ],
     "owner": "neovim",
-    "logo": "/assets/logos/neovim.svg",
+    "logo": "/assets/logos/neovim.png",
     "stars": 104446,
     "version": "v0.13.0",
     "publishedAt": "2026-12-09T17:42:01Z",
@@ -459,7 +459,7 @@
       "screencast"
     ],
     "owner": "obsproject",
-    "logo": "/assets/logos/obs-studio.svg",
+    "logo": "/assets/logos/obs-studio.png",
     "stars": 81200,
     "version": "33.0.3",
     "publishedAt": "2026-11-22T02:06:35Z",
@@ -493,7 +493,7 @@
       "player"
     ],
     "owner": "justshivv",
-    "logo": "/assets/logos/opentune.svg",
+    "logo": "/assets/logos/opentune.png",
     "stars": 1485,
     "version": "v1.2.0",
     "publishedAt": "2026-12-09T06:16:10Z",
@@ -600,7 +600,7 @@
       "cross-platform"
     ],
     "owner": "rustdesk",
-    "logo": "/assets/logos/rustdesk.svg",
+    "logo": "/assets/logos/rustdesk.png",
     "stars": 136284,
     "version": "1.5.5",
     "publishedAt": "2026-12-08T11:40:02Z",
@@ -634,7 +634,7 @@
       "recording"
     ],
     "owner": "ShareX",
-    "logo": "/assets/logos/sharex.svg",
+    "logo": "/assets/logos/sharex.png",
     "stars": 42404,
     "version": "v22.5.0",
     "publishedAt": "2026-11-26T18:27:47Z",
@@ -707,7 +707,7 @@
       "portable"
     ],
     "owner": "jcksprwx",
-    "logo": "/assets/logos/tiya-download-manager.svg",
+    "logo": "/assets/logos/tiya-download-manager.png",
     "stars": 0,
     "version": "v1.2.0",
     "publishedAt": "2026-12-18T10:53:02Z",
@@ -744,7 +744,7 @@
       "karaoke"
     ],
     "owner": "jcksprwx",
-    "logo": "/assets/logos/tiyamusic.svg",
+    "logo": "/assets/logos/tiyamusic.png",
     "stars": 0,
     "version": "v1.3.4",
     "publishedAt": "2026-12-18T10:52:16Z",
@@ -779,7 +779,7 @@
       "gallery"
     ],
     "owner": "jcksprwx",
-    "logo": "/assets/logos/tiyaphotos.svg",
+    "logo": "/assets/logos/tiyaphotos.png",
     "stars": 0,
     "version": "v0.1.5",
     "publishedAt": "2026-12-09T06:07:50Z",
@@ -816,7 +816,7 @@
       "client"
     ],
     "owner": "jcksprwx",
-    "logo": "/assets/logos/tiyatube.svg",
+    "logo": "/assets/logos/tiyatube.png",
     "stars": 0,
     "version": "v1.0.6",
     "publishedAt": "2026-12-18T10:34:48Z",
@@ -853,7 +853,7 @@
       "streaming"
     ],
     "owner": "videolan",
-    "logo": "/assets/logos/vlc.svg",
+    "logo": "/assets/logos/vlc.png",
     "stars": 20861,
     "version": null,
     "publishedAt": null,
@@ -889,7 +889,7 @@
       "developer"
     ],
     "owner": "VSCodium",
-    "logo": "/assets/logos/vscodium.svg",
+    "logo": "/assets/logos/vscodium.png",
     "stars": 34557,
     "version": "1.143.17232",
     "publishedAt": "2026-10-28T08:54:31Z",

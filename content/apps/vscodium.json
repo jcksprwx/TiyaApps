@@ -11,7 +11,7 @@
     "url": "https://github.com/VSCodium/vscodium"
   },
   "website": "https://vscodium.com",
-  "logo": "/assets/logos/vscodium.svg",
+  "logo": "/assets/logos/vscodium.png",
   "screenshots": [],
   "category": "developer-tools",
   "platforms": [

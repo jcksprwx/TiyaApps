@@ -11,7 +11,7 @@
     "url": "https://github.com/videolan/vlc"
   },
   "website": "https://www.videolan.org/vlc/",
-  "logo": "/assets/logos/vlc.svg",
+  "logo": "/assets/logos/vlc.png",
   "screenshots": [],
   "category": "video-media",
   "platforms": [

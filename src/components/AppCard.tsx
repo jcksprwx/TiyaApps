@@ -92,7 +92,7 @@ export function AppCard({ app, className = '' }: AppCardProps) {
                 width={48}
                 height={48}
                 loading="lazy"
-                className="h-full w-full object-cover"
+                className="h-full w-full object-contain p-1"
               />
             </motion.div>
             <div className="min-w-0 flex-1">

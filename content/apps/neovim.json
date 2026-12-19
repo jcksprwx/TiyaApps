@@ -11,7 +11,7 @@
     "url": "https://github.com/neovim/neovim"
   },
   "website": "https://neovim.io",
-  "logo": "/assets/logos/neovim.svg",
+  "logo": "/assets/logos/neovim.png",
   "screenshots": [],
   "category": "developer-tools",
   "platforms": [

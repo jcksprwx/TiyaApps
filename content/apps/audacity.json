@@ -11,7 +11,7 @@
     "url": "https://github.com/audacity/audacity"
   },
   "website": "https://www.audacityteam.org",
-  "logo": "/assets/logos/audacity.svg",
+  "logo": "/assets/logos/audacity.png",
   "screenshots": [],
   "category": "audio-music",
   "platforms": [
