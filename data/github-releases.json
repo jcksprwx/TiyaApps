@@ -406,7 +406,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:23.569Z",
+    "lastSyncedAt": "2026-12-19T07:29:38.135Z",
     "error": null
   },
   "vlc": {
@@ -419,7 +419,7 @@
     "htmlUrl": "https://github.com/videolan/vlc/releases",
     "body": "",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T07:28:34.770Z",
+    "lastSyncedAt": "2026-12-19T07:29:50.337Z",
     "error": null
   },
   "obs-studio": {
@@ -577,7 +577,7 @@
         "label": "Windows x64 Portable (ZIP)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:20.913Z",
+    "lastSyncedAt": "2026-12-19T07:29:35.274Z",
     "error": null
   },
   "sharex": {
@@ -615,7 +615,7 @@
         "label": "Windows x64 Installer"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:29.009Z",
+    "lastSyncedAt": "2026-12-19T07:29:44.587Z",
     "error": null
   },
   "7zip": {
@@ -833,7 +833,7 @@
         "label": "Archive (7Z)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:27:58.406Z",
+    "lastSyncedAt": "2026-12-19T07:29:11.126Z",
     "error": null
   },
   "powertoys": {
@@ -931,7 +931,7 @@
         "label": "Archive (ZIP)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:25.381Z",
+    "lastSyncedAt": "2026-12-19T07:29:40.383Z",
     "error": null
   },
   "krita": {
@@ -944,7 +944,7 @@
     "htmlUrl": "https://github.com/KDE/krita/releases",
     "body": "",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T07:28:16.693Z",
+    "lastSyncedAt": "2026-12-19T07:29:30.476Z",
     "error": null
   },
   "audacity": {
@@ -1090,7 +1090,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:02.129Z",
+    "lastSyncedAt": "2026-12-19T07:29:15.272Z",
     "error": null
   },
   "qbittorrent": {
@@ -1224,7 +1224,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:26.244Z",
+    "lastSyncedAt": "2026-12-19T07:29:41.358Z",
     "error": null
   },
   "localsend": {
@@ -1495,7 +1495,7 @@
         "sizeFormatted": "8 MB",
         "contentType": "application/vnd.microsoft.portable-executable",
         "downloadUrl": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-CLI-1.19.1-windows-arm-64.exe",
-        "downloadCount": 801,
+        "downloadCount": 803,
         "platform": "windows",
         "arch": "Any",
         "format": "EXE",
@@ -1514,7 +1514,7 @@
         "label": "Windows x86 Installer"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:17.761Z",
+    "lastSyncedAt": "2026-12-19T07:29:31.455Z",
     "error": null
   },
   "handbrake": {
@@ -1701,7 +1701,7 @@
         "sizeFormatted": "13 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake.Plugin.IntelMediaSDK-1.11.2-x86_64.flatpak",
-        "downloadCount": 11380,
+        "downloadCount": 11381,
         "platform": "linux",
         "arch": "x64",
         "format": "Flatpak",
@@ -1773,7 +1773,7 @@
         "sizeFormatted": "36 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrakeCLI-1.11.2.dmg",
-        "downloadCount": 19894,
+        "downloadCount": 19895,
         "platform": "macos",
         "arch": "Any",
         "format": "DMG",
@@ -1840,7 +1840,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:13.994Z",
+    "lastSyncedAt": "2026-12-19T07:29:27.145Z",
     "error": null
   },
   "keepassxc": {
@@ -2219,7 +2219,7 @@
         "sizeFormatted": "57 MB",
         "contentType": "application/x-zip-compressed",
         "downloadUrl": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-ARM64.zip",
-        "downloadCount": 6160,
+        "downloadCount": 6161,
         "platform": "other",
         "arch": "ARM64",
         "format": "ZIP",
@@ -2466,7 +2466,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:15.781Z",
+    "lastSyncedAt": "2026-12-19T07:29:29.511Z",
     "error": null
   },
   "notepad-plus-plus": {
@@ -2816,7 +2816,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:20.457Z",
+    "lastSyncedAt": "2026-12-19T07:29:34.816Z",
     "error": null
   },
   "godot": {
@@ -3238,7 +3238,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:13.611Z",
+    "lastSyncedAt": "2026-12-19T07:29:26.693Z",
     "error": null
   },
   "rustdesk": {
@@ -3612,7 +3612,7 @@
         "label": "rustdesk.sbom.json"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:27.648Z",
+    "lastSyncedAt": "2026-12-19T07:29:42.724Z",
     "error": null
   },
   "neovim": {
@@ -3782,7 +3782,7 @@
         "label": "Windows x64 Portable (ZIP)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:19.600Z",
+    "lastSyncedAt": "2026-12-19T07:29:33.836Z",
     "error": null
   },
   "drawio-desktop": {
@@ -4144,7 +4144,7 @@
         "label": "latest.yml"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:05.129Z",
+    "lastSyncedAt": "2026-12-19T07:29:18.486Z",
     "error": null
   },
   "vscodium": {
@@ -6318,7 +6318,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:35.189Z",
+    "lastSyncedAt": "2026-12-19T07:29:50.751Z",
     "error": null
   },
   "syncthing": {
@@ -6752,7 +6752,7 @@
         "label": "Linux DEB"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:31.212Z",
+    "lastSyncedAt": "2026-12-19T07:29:46.705Z",
     "error": null
   },
   "koreader": {
@@ -7042,7 +7042,7 @@
         "label": "Linux DEB"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:16.234Z",
+    "lastSyncedAt": "2026-12-19T07:29:29.990Z",
     "error": null
   },
   "ankidroid": {
@@ -7200,7 +7200,7 @@
         "label": "Archive (TAR.GZ)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:27:59.801Z",
+    "lastSyncedAt": "2026-12-19T07:29:12.863Z",
     "error": null
   },
   "tiya-download-manager": {
@@ -7442,7 +7442,7 @@
         "label": "Windows x64 Archive"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:33.005Z",
+    "lastSyncedAt": "2026-12-19T07:29:48.527Z",
     "error": null
   },
   "tiyamusic": {
@@ -7660,7 +7660,7 @@
         "label": "Linux ARM64 DEB"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:33.445Z",
+    "lastSyncedAt": "2026-12-19T07:29:49.031Z",
     "error": null
   },
   "tiyatube": {
@@ -7842,7 +7842,7 @@
         "label": "Linux ARM64 DEB"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:34.361Z",
+    "lastSyncedAt": "2026-12-19T07:29:49.871Z",
     "error": null
   },
   "tiyaphotos": {
@@ -7880,7 +7880,7 @@
         "label": "Windows x64 Installer"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:33.921Z",
+    "lastSyncedAt": "2026-12-19T07:29:49.471Z",
     "error": null
   },
   "artefact": {
@@ -7954,7 +7954,7 @@
         "label": "Android x64 APK"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:01.646Z",
+    "lastSyncedAt": "2026-12-19T07:29:14.793Z",
     "error": null
   },
   "filmcraft": {
@@ -8568,7 +8568,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:06.106Z",
+    "lastSyncedAt": "2026-12-19T07:29:19.328Z",
     "error": null
   },
   "flyphotos": {
@@ -8630,7 +8630,7 @@
         "label": "Archive (ZIP)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:07.035Z",
+    "lastSyncedAt": "2026-12-19T07:29:20.194Z",
     "error": null
   },
   "lightcraft": {
@@ -9268,7 +9268,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:17.199Z",
+    "lastSyncedAt": "2026-12-19T07:29:30.889Z",
     "error": null
   },
   "misterdownloadmanager": {
@@ -10014,7 +10014,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:18.629Z",
+    "lastSyncedAt": "2026-12-19T07:29:32.912Z",
     "error": null
   },
   "net-merge": {
@@ -10729,14 +10729,14 @@
         "sizeFormatted": "6.2 MB",
         "contentType": "application/vnd.android.package-archive",
         "downloadUrl": "https://github.com/net-merge/net-merge/releases/download/v0.4.6/net-merge_0.4.6_x86_64.apk",
-        "downloadCount": 118,
+        "downloadCount": 119,
         "platform": "android",
         "arch": "x64",
         "format": "APK",
         "label": "Android x64 APK"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:20.045Z",
+    "lastSyncedAt": "2026-12-19T07:29:34.310Z",
     "error": null
   },
   "photocraft": {
@@ -10875,7 +10875,7 @@
         "sizeFormatted": "127 MB",
         "contentType": "application/vnd.flatpak",
         "downloadUrl": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-aarch64.flatpak",
-        "downloadCount": 871,
+        "downloadCount": 873,
         "platform": "linux",
         "arch": "ARM64",
         "format": "Flatpak",
@@ -11398,7 +11398,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:24.869Z",
+    "lastSyncedAt": "2026-12-19T07:29:39.940Z",
     "error": null
   },
   "prism-download-manager": {
@@ -11465,7 +11465,7 @@
         "sizeFormatted": "93 KB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.4.1/prism-firefox.zip",
-        "downloadCount": 83,
+        "downloadCount": 84,
         "platform": "other",
         "arch": "Any",
         "format": "ZIP",
@@ -11580,7 +11580,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:25.832Z",
+    "lastSyncedAt": "2026-12-19T07:29:40.800Z",
     "error": null
   },
   "stream-tube-desktop": {
@@ -11690,7 +11690,7 @@
         "label": "Linux x64 DEB"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:30.756Z",
+    "lastSyncedAt": "2026-12-19T07:29:46.286Z",
     "error": null
   },
   "tailremote": {
@@ -11908,7 +11908,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:31.682Z",
+    "lastSyncedAt": "2026-12-19T07:29:47.171Z",
     "error": null
   },
   "tele2drive": {
@@ -11946,7 +11946,7 @@
         "label": "Windows Installer"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:32.124Z",
+    "lastSyncedAt": "2026-12-19T07:29:47.614Z",
     "error": null
   },
   "texturecraft": {
@@ -12584,7 +12584,7 @@
         "label": "Archive (ZIP)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:32.588Z",
+    "lastSyncedAt": "2026-12-19T07:29:48.017Z",
     "error": null
   },
   "wasmdroid": {
@@ -12723,14 +12723,14 @@
         "sizeFormatted": "14 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/Aditya1404Sal/wasmdroid/releases/download/v0.0.1/wasmdroid-page.zip",
-        "downloadCount": 1816,
+        "downloadCount": 1817,
         "platform": "other",
         "arch": "Any",
         "format": "ZIP",
         "label": "Archive (ZIP)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:36.462Z",
+    "lastSyncedAt": "2026-12-19T07:29:52.084Z",
     "error": null
   },
   "ytm-rs": {
@@ -12912,7 +12912,7 @@
         "label": "Linux x64 DEB"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:38.033Z",
+    "lastSyncedAt": "2026-12-19T07:29:53.737Z",
     "error": null
   },
   "codex": {
@@ -13075,7 +13075,7 @@
         "sizeFormatted": "3.6 KB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex",
-        "downloadCount": 152,
+        "downloadCount": 153,
         "platform": "other",
         "arch": "Any",
         "format": "CODEX",
@@ -13495,7 +13495,7 @@
         "sizeFormatted": "295 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-app-server-x86_64-pc-windows-msvc.exe",
-        "downloadCount": 317,
+        "downloadCount": 319,
         "platform": "windows",
         "arch": "x64",
         "format": "EXE",
@@ -15254,7 +15254,7 @@
         "label": "openai_codex_cli_bin-0.179.0-py3-none-win_arm64.whl"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:03.688Z",
+    "lastSyncedAt": "2026-12-19T07:29:17.011Z",
     "error": null
   },
   "flame": {
@@ -15267,7 +15267,7 @@
     "htmlUrl": "https://github.com/marcoarment/flame/releases",
     "body": "",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T07:28:06.615Z",
+    "lastSyncedAt": "2026-12-19T07:29:19.806Z",
     "error": null
   },
   "optimizerduck": {
@@ -15305,7 +15305,7 @@
         "label": "Windows x64 Installer"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:23.995Z",
+    "lastSyncedAt": "2026-12-19T07:29:38.558Z",
     "error": null
   },
   "blip": {
@@ -15403,7 +15403,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:03.207Z",
+    "lastSyncedAt": "2026-12-19T07:29:16.156Z",
     "error": null
   },
   "glint": {
@@ -15465,7 +15465,7 @@
         "label": "latest.json"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:13.159Z",
+    "lastSyncedAt": "2026-12-19T07:29:26.257Z",
     "error": null
   },
   "hexstrike-ai": {
@@ -15478,7 +15478,7 @@
     "htmlUrl": "https://github.com/0x4m4/hexstrike-ai/releases",
     "body": "",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T07:28:14.905Z",
+    "lastSyncedAt": "2026-12-19T07:29:28.057Z",
     "error": null
   },
   "hypermouse": {
@@ -15552,7 +15552,7 @@
         "label": "Linux x64 DEB"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:15.305Z",
+    "lastSyncedAt": "2026-12-19T07:29:28.423Z",
     "error": null
   },
   "mimik": {
@@ -15650,7 +15650,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:18.227Z",
+    "lastSyncedAt": "2026-12-19T07:29:32.385Z",
     "error": null
   },
   "openlauncher": {
@@ -15712,7 +15712,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:22.693Z",
+    "lastSyncedAt": "2026-12-19T07:29:37.228Z",
     "error": null
   },
   "origami-oss": {
@@ -15725,7 +15725,7 @@
     "htmlUrl": "https://github.com/facebookincubator/origami-oss/releases",
     "body": "",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T07:28:24.429Z",
+    "lastSyncedAt": "2026-12-19T07:29:38.995Z",
     "error": null
   },
   "rattle": {
@@ -15738,7 +15738,7 @@
     "htmlUrl": "https://github.com/anthropics/rattle/releases",
     "body": "",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T07:28:26.689Z",
+    "lastSyncedAt": "2026-12-19T07:29:41.824Z",
     "error": null
   },
   "soulshale": {
@@ -15751,7 +15751,7 @@
     "htmlUrl": "https://github.com/hthoene/soulshale/releases",
     "body": "",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T07:28:29.965Z",
+    "lastSyncedAt": "2026-12-19T07:29:45.492Z",
     "error": null
   },
   "win11debloat": {
@@ -15801,7 +15801,7 @@
         "label": "Windows Portable (ZIP)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:36.870Z",
+    "lastSyncedAt": "2026-12-19T07:29:52.490Z",
     "error": null
   },
   "anthropic-sdk-rust": {
@@ -15814,7 +15814,7 @@
     "htmlUrl": "https://github.com/anthropics/anthropic-sdk-rust/releases/tag/v0.3.0",
     "body": "### Features\n\n* **api:** add Claude Science to the product filter of the usage and cost reports\n* **api:** add connector file upload and download counts to user analytics\n* **api:** add images in MCP tool results\n\n  Send `mcp-client-2026-11-21` in place of earlier MCP beta headers. In the beta types, the items of `mcp_tool_result` content are now text or image blocks, so code that assumes text needs to check each item's type.\n\n* **api:** add none to Workspace safeguards_storage for zero data retention\n* **api:** add resource-named ID fields to Claude Tag delete responses and deprecate `id`\n* **api:** add the schema_compilation_rate_limit_exceeded error code\n* **api:** remove five webhook events that are never sent\n* **client:** remove field() and extra_fields() from the types\n\n  To read a field that the SDK doesn't know, use `serde_json::to_value(&value)?[\"name\"]`, or call `unvalidated()` on the call. Your program then needs the `serde_json` crate. Unknown fields are still kept, and sent back with the value.\n\n  `Unvalidated` has no `field()`, `header()`, `request_id()` and `request_workspace_id()` of its own any more. For headers and the request id, call `with_response()` or `raw()`. Its getters whose names ended in an underscore are now `field()`, `header()`, `request_id()`, `fallback_from()` and `drag_from()`.\n\n\n### Bug Fixes\n\n* **api:** declare organization_mcp_servers_disabled and organization_media_urls_disabled as 403 errors\n* **client:** accept url versions from 2.5.4\n* **client:** nest the futures of calls less deeply, so that large programs compile\n* **client:** return the kind Conflict for memory conflicts reported in a stream\n\n  `kind()` is now `ApiErrorKind::Conflict`, and `is_client_error()` is `true`, for a `memory_path_conflict_error` or a `memory_precondition_failed_error` inside a successful response, such as an error event in a stream. Neither becomes retryable.\n\n* **client:** say why the JSON of an Unvalidated value could not be parsed\n* **client:** stop waiting for a credential function after two minutes\n* **helpers:** keep the request ID on a streamed message that is still in progress\n\n  `message_so_far()` on a message stream now returns a message with its `request_id()` and `request_workspace_id()`, also after the stream broke off. Before, only the message from `final_message()` had them. `OutputError::Incomplete` now has a `request_id` too. Its message shows the ID, and `Error::request_id()` returns it.\n\n* **helpers:** leave the calls of a model that refused out of tool_uses()\n\n  `tool_uses()` now returns only the calls after the last `fallback` block. The result is the same as before for messages without one.\n\n\n### Chores\n\n* **internal:** remove unreleased code\n* **internal:** use newer TLS and SSH settings in the dev container\n* **tests:** test invalid, unvalidated and cut-off replies\n* **tests:** test more conversions between types\n\n\n### Documentation\n\n* **api:** attaching safeguards storage turns retention on with zero data retention\n* change a field in the examples of update methods",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T07:28:00.270Z",
+    "lastSyncedAt": "2026-12-19T07:29:13.342Z",
     "error": null
   },
   "apkstart": {
@@ -15888,7 +15888,7 @@
         "label": "Windows x64 Portable (ZIP)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:00.759Z",
+    "lastSyncedAt": "2026-12-19T07:29:13.811Z",
     "error": null
   },
   "deepseek-ocr-2": {
@@ -15901,7 +15901,7 @@
     "htmlUrl": "https://github.com/deepseek-ai/DeepSeek-OCR-2/releases",
     "body": "",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T07:28:04.248Z",
+    "lastSyncedAt": "2026-12-19T07:29:17.541Z",
     "error": null
   },
   "deskdive": {
@@ -15987,7 +15987,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:04.670Z",
+    "lastSyncedAt": "2026-12-19T07:29:17.992Z",
     "error": null
   },
   "freefall": {
@@ -16073,7 +16073,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:12.762Z",
+    "lastSyncedAt": "2026-12-19T07:29:25.827Z",
     "error": null
   },
   "heartleo-zlib": {
@@ -16243,7 +16243,7 @@
         "label": "Windows x64 Portable (ZIP)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:14.459Z",
+    "lastSyncedAt": "2026-12-19T07:29:27.603Z",
     "error": null
   },
   "ontology-anything": {
@@ -16329,7 +16329,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:21.379Z",
+    "lastSyncedAt": "2026-12-19T07:29:35.769Z",
     "error": null
   },
   "open-quickshare": {
@@ -16439,7 +16439,7 @@
         "label": "Linux Flatpak"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:21.789Z",
+    "lastSyncedAt": "2026-12-19T07:29:36.288Z",
     "error": null
   },
   "opensky": {
@@ -16585,7 +16585,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:23.177Z",
+    "lastSyncedAt": "2026-12-19T07:29:37.685Z",
     "error": null
   },
   "sdmaid-se": {
@@ -16611,7 +16611,7 @@
         "label": "Android Universal APK"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:28.487Z",
+    "lastSyncedAt": "2026-12-19T07:29:44.119Z",
     "error": null
   },
   "sleepytoken": {
@@ -16709,7 +16709,7 @@
         "label": "sleepytoken.rb"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:29.461Z",
+    "lastSyncedAt": "2026-12-19T07:29:45.036Z",
     "error": null
   },
   "sparkyfitness": {
@@ -16807,7 +16807,7 @@
         "label": "Android Universal APK"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:30.359Z",
+    "lastSyncedAt": "2026-12-19T07:29:45.861Z",
     "error": null
   },
   "agx": {
@@ -16820,7 +16820,7 @@
     "htmlUrl": "https://github.com/xsser/agx/releases",
     "body": "",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T07:27:59.398Z",
+    "lastSyncedAt": "2026-12-19T07:29:12.315Z",
     "error": null
   },
   "argus": {
@@ -17110,7 +17110,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:01.241Z",
+    "lastSyncedAt": "2026-12-19T07:29:14.277Z",
     "error": null
   },
   "awesome-selfhosted-ai": {
@@ -17123,7 +17123,7 @@
     "htmlUrl": "https://github.com/glincker/awesome-selfhosted-ai/releases/tag/v1.0.0",
     "body": "First stable release of Awesome Self-Hosted AI.\n\n**What is in it**\n- 303 self-hostable open-source AI projects in 16 categories: LLM runtimes, chat interfaces, agents, MCP servers, RAG and vector databases, speech, image and video, document OCR, voice agents, home AI and more.\n- A Rising section for new projects (100 to 499 stars, under a year old). They move to their category at 500 stars.\n- A Source-Available section for popular tools whose license adds terms beyond a standard open-source one.\n- LIVE.md: a table with stars, last push, license and a colored status for every project.\n\n**How it stays current**\n- A weekly GitHub Action checks every repo through the GitHub API and opens a refresh PR.\n- Archived, deleted or year-silent projects move to UNMAINTAINED.md and return on their own if they become active.\n- CI validates every pull request (schema, duplicates, star floor, archived check).\n\n**Contribute**\nAdd one object to data/projects.json. Rules are in CONTRIBUTING.md.",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T07:28:02.757Z",
+    "lastSyncedAt": "2026-12-19T07:29:15.689Z",
     "error": null
   },
   "explainer-video": {
@@ -17136,7 +17136,7 @@
     "htmlUrl": "https://github.com/doorlessai/explainer-video/releases",
     "body": "",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T07:28:05.634Z",
+    "lastSyncedAt": "2026-12-19T07:29:18.952Z",
     "error": null
   },
   "myna": {
@@ -17162,7 +17162,7 @@
         "label": "Archive (ZIP)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:19.190Z",
+    "lastSyncedAt": "2026-12-19T07:29:33.377Z",
     "error": null
   },
   "rust-skills": {
@@ -17175,7 +17175,7 @@
     "htmlUrl": "https://github.com/actionbook/rust-skills/releases",
     "body": "",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T07:28:27.133Z",
+    "lastSyncedAt": "2026-12-19T07:29:42.268Z",
     "error": null
   },
   "rusty-teams": {
@@ -17369,7 +17369,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:28.065Z",
+    "lastSyncedAt": "2026-12-19T07:29:43.676Z",
     "error": null
   },
   "vsrustium": {
@@ -17640,7 +17640,7 @@
         "sizeFormatted": "153 MB",
         "contentType": "application/x-gtar",
         "downloadUrl": "https://github.com/rokartur/rscode/releases/download/v1.151.0.4/RSCode-1.151.0.4-linux-x64.tar.gz",
-        "downloadCount": 329,
+        "downloadCount": 330,
         "platform": "linux",
         "arch": "x64",
         "format": "TAR.GZ",
@@ -17695,7 +17695,7 @@
         "label": "win32-x64.json"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:35.726Z",
+    "lastSyncedAt": "2026-12-19T07:29:51.322Z",
     "error": null
   },
   "winfour": {
@@ -17721,7 +17721,7 @@
         "label": "Windows Portable (TAR.XZ)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:37.226Z",
+    "lastSyncedAt": "2026-12-19T07:29:52.949Z",
     "error": null
   },
   "wrappli": {
@@ -17747,7 +17747,7 @@
         "label": "Android Universal APK"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:37.643Z",
+    "lastSyncedAt": "2026-12-19T07:29:53.317Z",
     "error": null
   },
   "form-md": {
@@ -18037,7 +18037,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:07.424Z",
+    "lastSyncedAt": "2026-12-19T07:29:20.581Z",
     "error": null
   },
   "formcel": {
@@ -18183,7 +18183,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:07.884Z",
+    "lastSyncedAt": "2026-12-19T07:29:21.043Z",
     "error": null
   },
   "formcut": {
@@ -18401,7 +18401,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:08.340Z",
+    "lastSyncedAt": "2026-12-19T07:29:21.503Z",
     "error": null
   },
   "formdesign": {
@@ -18727,7 +18727,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:08.753Z",
+    "lastSyncedAt": "2026-12-19T07:29:21.933Z",
     "error": null
   },
   "formlit": {
@@ -19005,7 +19005,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:09.186Z",
+    "lastSyncedAt": "2026-12-19T07:29:22.436Z",
     "error": null
   },
   "formpath": {
@@ -19283,7 +19283,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:09.641Z",
+    "lastSyncedAt": "2026-12-19T07:29:22.850Z",
     "error": null
   },
   "formpdf": {
@@ -19561,7 +19561,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:10.140Z",
+    "lastSyncedAt": "2026-12-19T07:29:23.316Z",
     "error": null
   },
   "formportal": {
@@ -19827,7 +19827,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:10.606Z",
+    "lastSyncedAt": "2026-12-19T07:29:23.713Z",
     "error": null
   },
   "formtxt": {
@@ -19973,7 +19973,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:11.025Z",
+    "lastSyncedAt": "2026-12-19T07:29:24.172Z",
     "error": null
   },
   "formvfx": {
@@ -20251,7 +20251,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:11.416Z",
+    "lastSyncedAt": "2026-12-19T07:29:24.592Z",
     "error": null
   },
   "formvis": {
@@ -20721,7 +20721,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:11.820Z",
+    "lastSyncedAt": "2026-12-19T07:29:24.993Z",
     "error": null
   },
   "formwav": {
@@ -20927,7 +20927,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:12.277Z",
+    "lastSyncedAt": "2026-12-19T07:29:25.443Z",
     "error": null
   },
   "ace-music-v1-flash": {
@@ -21457,7 +21457,7 @@
         "label": "latest.json"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:27:58.887Z",
+    "lastSyncedAt": "2026-12-19T07:29:11.774Z",
     "error": null
   },
   "openface": {
@@ -21867,7 +21867,242 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:28:22.160Z",
+    "lastSyncedAt": "2026-12-19T07:29:36.738Z",
+    "error": null
+  },
+  "bookorbit": {
+    "appId": "bookorbit",
+    "repo": "bookorbit/bookorbit",
+    "tagName": "v3.13.0",
+    "name": "v3.13.0",
+    "publishedAt": "2026-12-16T16:17:49Z",
+    "prerelease": false,
+    "htmlUrl": "https://github.com/bookorbit/bookorbit/releases/tag/v3.13.0",
+    "body": "## Highlights\r\n\r\n<div align=\"center\">\r\n\r\n<h1>📱 BookOrbit for Android is here!</h1>\r\n\r\n<p><strong>The official app is now on Google Play.</strong><br>Your ebooks, audiobooks, comics and PDFs, from your own server to your pocket.</p>\r\n\r\n<a href=\"https://play.google.com/store/apps/details?id=app.bookorbit.reader\"><img width=\"280\" alt=\"Get BookOrbit on Google Play\" src=\"https://github.com/user-attachments/assets/dd82b0f3-fa5a-4c0b-82e2-d26b8fa84bb9\" /></a>\r\n\r\n</div>\r\n\r\n<hr>\r\n\r\n- **BookOrbit for Android is on Google Play**: Read ebooks, PDFs and comics, listen to audiobooks and follow read-alongs from your own server. Download for offline use, and your place stays in step with the web, Kobo and KOReader. Get it on Google Play https://play.google.com/store/apps/details?id=app.bookorbit.reader\r\n\r\n<img width=\"900\" alt=\"The Android app: home, library, reader themes and audiobook player\" src=\"https://github.com/user-attachments/assets/6846178f-7519-43d3-abc4-9c57389c5729\" />\r\n<img width=\"900\" alt=\"The Android app: Constellations, achievements, reading activity and book requests\" src=\"https://github.com/user-attachments/assets/58951538-ffa7-47c3-b59a-13a308548774\" />\r\n\r\n<hr>\r\n\r\n- **Magazines get a place of their own**: Issues are ordered by issue date, and each magazine has its own page with a row for every year. Turn on \"Files are magazine issues\" for a library, and BookOrbit reads the magazine, date and number from folder and file names. <!-- icon: Newspaper -->\r\n\r\n<img width=\"600\" alt=\"The Magazines page with a card for each title\" src=\"https://github.com/user-attachments/assets/fb6090c0-b08a-42b5-827f-c2f37af1428c\" />\r\n<img width=\"600\" alt=\"One magazine with its issues grouped by year\" src=\"https://github.com/user-attachments/assets/03482994-3012-4662-bc60-f7a08111a6cc\" />\r\n<img width=\"600\" alt=\"The library setting that treats files as magazine issues\" src=\"https://github.com/user-attachments/assets/38de0934-f2e2-4420-8ad2-0fe95e644901\" />\r\n\r\n<hr>\r\n\r\n- **A new wordmark and galaxy sign-in pages**: BookOrbit has a mark of its own, with a galaxy for the O. Every sign-in page shows a galaxy drawn in the colours of the current theme, light or dark. The same galaxy is now the browser tab and app icon. <!-- icon: Sparkles -->\r\n\r\n<img width=\"340\" alt=\"The new BookOrbit wordmark with a galaxy for the O\" src=\"https://github.com/user-attachments/assets/29ba1567-4227-4ce3-9316-cc2e26d93655\" />\r\n<img width=\"340\" alt=\"The new wordmark on the light theme\" src=\"https://github.com/user-attachments/assets/6adbf882-ff43-4c20-91d8-9d9b07aa968a\" />\r\n<img width=\"600\" alt=\"The sign-in page with a galaxy beside the form\" src=\"https://github.com/user-attachments/assets/914ef0e3-634a-4ba6-91ae-d4ac37feae48\" />\r\n\r\n<hr>\r\n\r\n- **Rate books with CAWPILE**: Score characters, atmosphere, writing, plot, intrigue, logic and enjoyment, and BookOrbit sets the stars from the average. Filter, sort and build Smart Scopes from the scores. Turn it on in Settings, under Library Behavior. <!-- icon: Star -->\r\n\r\n<img width=\"600\" alt=\"The seven CAWPILE scores on a book page\" src=\"https://github.com/user-attachments/assets/28e4310a-3d97-49c1-93e6-1df63311643d\" />\r\n<img width=\"500\" alt=\"The CAWPILE score shown beside the star rating\" src=\"https://github.com/user-attachments/assets/b5a6016a-8f09-4720-8b05-dfd1b6281aac\" />\r\n<br>\r\n<img width=\"284\" alt=\"The CAWPILE fields in the filter list\" src=\"https://github.com/user-attachments/assets/6efb0740-862e-44f0-ad11-4323f2ffd9ba\" />\r\n<img width=\"500\" alt=\"A Smart Scope built on CAWPILE scores\" src=\"https://github.com/user-attachments/assets/4c849485-d92f-4e2a-9383-8c1319b0b2b1\" />\r\n\r\n<hr>\r\n\r\n- **A rebuilt dashboard**: New cards cover current reading, the yearly goal, streak, authors, series and more, each appearing as soon as it is ready. Arrange cards and shelves right on the page, with the spare ones waiting in a tray. <!-- icon: LayoutDashboard -->\r\n\r\n<img width=\"600\" alt=\"The new dashboard with reading, goal, streak, author and series cards\" src=\"https://github.com/user-attachments/assets/0f877a44-4090-453b-a096-d95d0e0ab06e\" />\r\n<img width=\"900\" alt=\"The tray of cards that can be added while editing the dashboard\" src=\"https://github.com/user-attachments/assets/cc56c848-ead8-4a78-974c-10fe41cdee2b\" />\r\n\r\n<hr>\r\n\r\n- **A new My Reading page**: Eleven cards each answer one question, from the reading calendar and books finished to the hours spent reading, where books tend to be put down and which devices are used. Each card states its takeaway under the title. <!-- icon: CalendarDays -->\r\n\r\n<img width=\"600\" alt=\"The reading calendar, books finished and reading rhythm\" src=\"https://github.com/user-attachments/assets/fbf82147-e61e-4983-93c5-512a20c36baf\" />\r\n<img width=\"600\" alt=\"Books in progress, hours by genre and the finished shelf\" src=\"https://github.com/user-attachments/assets/2fd7df7f-fe99-444f-a4e8-4729e4115a07\" />\r\n<img width=\"600\" alt=\"Time to finish, session length and reading by device\" src=\"https://github.com/user-attachments/assets/40e45aac-3f0d-466f-9b27-3d3a77770f36\" />\r\n\r\n<hr>\r\n\r\n- **A new Library Stats page**: See metadata gaps, formats, storage, genres, series, publication years, languages, narrators and more. Click a count to open the books behind it, which makes the ones that need work easy to find. <!-- icon: ChartPie -->\r\n\r\n<img width=\"600\" alt=\"Library totals and metadata health\" src=\"https://github.com/user-attachments/assets/c92eafa0-3b3f-41c8-82e8-eb0b437259be\" />\r\n<img width=\"600\" alt=\"Formats, storage, genres and series\" src=\"https://github.com/user-attachments/assets/61f8be6e-f48f-492e-88af-95a2f643f041\" />\r\n<img width=\"600\" alt=\"Publication years, book lengths, languages and narrators\" src=\"https://github.com/user-attachments/assets/d618754c-d2f3-4812-a3f6-bd8157e65574\" />\r\n<img width=\"600\" alt=\"Reading progress, authors and publishers\" src=\"https://github.com/user-attachments/assets/4b21c84c-4516-4763-a7ef-887ed8a591f0\" />\r\n\r\n<hr>\r\n\r\n- **Notifications that put problems first**: Anything waiting on a decision sits at the top with a button to act on it, and the rest is grouped by day. The panel opens beside the sidebar, or as a sheet on phones. Clearing can be undone, and every notification type is now translated. <!-- icon: Bell -->\r\n\r\n<img width=\"300\" alt=\"The notification panel with items that need attention at the top\" src=\"https://github.com/user-attachments/assets/f75bf018-286e-4b77-b26e-08dafc340a48\" />\r\n\r\n<hr>\r\n\r\n- **Bookmark PDF pages**: Mark a page from the toolbar or with the B key, add a title and a note, and find every bookmark in the new Marks tab of the web reader. <!-- icon: Bookmark -->\r\n\r\n<img width=\"600\" alt=\"Six page bookmarks listed beside a magazine in the PDF reader\" src=\"https://github.com/user-attachments/assets/893885c8-76f8-4ae4-bcc9-ddd3326e0cbc\" />\r\n\r\n<hr>\r\n\r\n- **See what a story guide holds**: The book page now shows whether a guide is ready and how many people, places, terms, ties and summaries it has, without revealing any of them. An optional cover badge, off by default, marks the books that have a guide. <!-- icon: Info -->\r\n\r\n<img width=\"600\" alt=\"A book page with its story guide card\" src=\"https://github.com/user-attachments/assets/0d669469-1068-46b5-b08c-dae64eb445f7\" />\r\n<img width=\"300\" alt=\"The story guide card with its counts\" src=\"https://github.com/user-attachments/assets/cf55e5e4-023f-491e-b16d-e8f7f759fdd3\" />\r\n\r\n<hr>\r\n\r\n\r\n\r\n## Before updating an existing installation\r\n\r\n> [!IMPORTANT]\r\n> **BookOrbit v3.13.0 does not require a PostgreSQL upgrade.** Keep your current database image when updating the app. A fresh installation with an empty database needs no repair.\r\n\r\n### Updating with Docker Compose\r\n\r\nWith the bundled Compose file and PostgreSQL already running, back up your database first. If you pin the app version, set `APP_IMAGE=ghcr.io/bookorbit/bookorbit:3.13.0` in `.env`. Run these commands from your Compose directory to update only BookOrbit.\r\n\r\n```bash\r\ndocker compose pull app\r\ndocker compose up -d --no-deps app\r\n```\r\n\r\nPulling the whole stack can also replace PostgreSQL. The `pgvector/pgvector:pg18` tag moved from Debian Bookworm to Trixie, changing how PostgreSQL sorts text even though it stayed on version 18. The new Compose file pins `pg18-trixie`. **Check [which image is running](https://github.com/bookorbit/bookorbit/blob/v3.13.0/docs/POSTGRES_COLLATION.md#before-changing-the-image) before switching an existing database to Trixie.** Switching can itself trigger the warning.\r\n\r\n### Already seeing “PostgreSQL reports a collation version mismatch”?\r\n\r\nv3.13.0 adds this warning for administrators, so it can reveal an earlier database image change. The warning alone does not mean your books are lost. Searches and sorting may give incorrect results until the affected indexes are rebuilt.\r\n\r\n1. [Check the database versions](https://github.com/bookorbit/bookorbit/blob/v3.13.0/docs/POSTGRES_COLLATION.md#check-the-database). If they match, skip the repair.\r\n2. If they differ, follow the [step-by-step repair guide](https://github.com/bookorbit/bookorbit/blob/v3.13.0/docs/POSTGRES_COLLATION.md#repair-a-confirmed-mismatch). Stop BookOrbit and anything else writing to the database, leave PostgreSQL running, and verify a backup before rebuilding the indexes.\r\n3. **Only refresh the recorded version after the rebuild succeeds.** Stop on any error. Changing the image tag alone cannot repair the indexes.\r\n\r\n---\r\n\r\n### Features\r\n\r\n* **annotations:** add page bookmarks to the PDF reader ([a8958c2](https://github.com/bookorbit/bookorbit/commit/a8958c2e8b26658284410a20d02333f592b6a1a8)) by @neonsolstice, closes [bookorbit/bookorbit-ios-support#190](https://github.com/bookorbit/bookorbit/issues/190)\r\n* **books:** add CAWPILE ratings with Smart Scope rules and sorts ([0f1eb32](https://github.com/bookorbit/bookorbit/commit/0f1eb327acc02c89f54a0a87eb0648c6ca1f5e5a)) by @neonsolstice\r\n* **books:** build story guides for Hungarian books ([#2365](https://github.com/bookorbit/bookorbit/issues/2365)) ([ca81dc6](https://github.com/bookorbit/bookorbit/commit/ca81dc67b71613ecfba5d5497b0ac95d65c86276)) by @FlyinPancake, closes [#2281](https://github.com/bookorbit/bookorbit/issues/2281)\r\n* **books:** show story guide info on the web without exposing guide content ([5caf66c](https://github.com/bookorbit/bookorbit/commit/5caf66c1f4109f44bc4914ef6f6ab82226806e94)) by @neonsolstice\r\n* **client:** add android app download links ([998a736](https://github.com/bookorbit/bookorbit/commit/998a736dda1f07f7760e3669fe8a12af3c04775d)) by @neonsolstice\r\n* **client:** add the galaxy wordmark and galaxy sign-in pages ([f588236](https://github.com/bookorbit/bookorbit/commit/f58823650d252364ce94749ed85fca429fb01262)) by @neonsolstice\r\n* **client:** rebuild the dashboard with streamed cards and on-page editing ([f159074](https://github.com/bookorbit/bookorbit/commit/f1590741a50cfe04a04e7e5ea6e906f7979466aa)) by @neonsolstice\r\n* **metadata:** add BnF to the bundled provider directory ([bfef15d](https://github.com/bookorbit/bookorbit/commit/bfef15df95e40903b417f1cdaeaf2b32b953041c)) by @neonsolstice\r\n* **notifications:** rebuild the panel and translate every notification type ([40756c2](https://github.com/bookorbit/bookorbit/commit/40756c27c38106469294be33785c5eb29c9090bd)) by @neonsolstice\r\n* **obsidian-sync:** add Obsidian vault sync tool ([#2482](https://github.com/bookorbit/bookorbit/issues/2482)) ([8c5e575](https://github.com/bookorbit/bookorbit/commit/8c5e5750f99334d129dbd523dd0f036cd6ee1a35)) by @Dukko\r\n* **read-aloud:** send the emissions stage to a remote ghost-story server ([#2353](https://github.com/bookorbit/bookorbit/issues/2353)) ([d20998f](https://github.com/bookorbit/bookorbit/commit/d20998febfa71b411c2b26be34fc54c7898d0bb3)) by @camerontaylor\r\n* **read-aloud:** use MMS for languages without a QuartzNet model ([#2497](https://github.com/bookorbit/bookorbit/issues/2497)) ([cff6c35](https://github.com/bookorbit/bookorbit/commit/cff6c35d2",
+    "assets": [],
+    "lastSyncedAt": "2026-12-19T07:29:16.589Z",
+    "error": null
+  },
+  "icon-design": {
+    "appId": "icon-design",
+    "repo": "Jaksenc/icon-design",
+    "tagName": "v0.2.0",
+    "name": "v0.2.0",
+    "publishedAt": "2026-12-09T23:07:58Z",
+    "prerelease": false,
+    "htmlUrl": "https://github.com/Jaksenc/icon-design/releases/tag/v0.2.0",
+    "body": "One icon skill for Claude Code, Codex, and Cursor.\n\n### What's included\n- **One skill (`icon-design`)**: triggers automatically and opens only the reference needed for the task.\n- **Starts with your codebase**: checks your existing icon library (Lucide, Heroicons, Radix, Material Symbols, SF Symbols, Phosphor, or custom SVGs) first, matches rendered stroke width for custom gaps, and fixes live toolbar alignment.\n- **Clean greenfield default**: when starting from scratch, defaults to `1.25 px` at 16 px and `1.5 px` at 24 px with transparent cutouts and balanced optical weight across siblings.\n- **Local SVG audit and gallery**: zero-dependency Python tool to scan standalone `.svg` and inline `<svg>` components, or compare icons beside neighbors on light and dark with a Squint blur toggle.\n\n### Install\n```bash\nnpx skills add Jaksenc/icon-design -g\n```\n\nOr paste `https://github.com/Jaksenc/icon-design` into **Cursor → Settings → Plugins**.",
+    "assets": [],
+    "lastSyncedAt": "2026-12-19T07:29:29.013Z",
+    "error": null
+  },
+  "macamp": {
+    "appId": "macamp",
+    "repo": "alexrel/macamp",
+    "tagName": "v0.19",
+    "name": "v0.19",
+    "publishedAt": "2026-12-19T02:08:09Z",
+    "prerelease": false,
+    "htmlUrl": "https://github.com/alexrel/macamp/releases/tag/v0.19",
+    "body": "Core Audio output laid out as Winamp's DirectSound output, Play from Finder as in Winamp, a mouse wheel option, and three new plug-ins: Auto-Tag, Signal Processing Studio and Listening Stats.\n\n**Download** `MacAmp.dmg` below (Apple Silicon and Intel, macOS 14 or later). The app isn't signed with a\nDeveloper ID: on the first launch use System Settings ▸ Privacy & Security ▸ Open Anyway (details in the README).\n\n### Output\n- Core Audio output ▸ Configure is laid out as Winamp 2.95's DirectSound output 2.2.6: Device, Fading (on start, first start, end of song, pause/stop and seek, each with its own length, and crossfade between tracks), Other with the removal of silence at the beginning and end of tracks, and Status\n\n### Files\n- Play from Finder replaces the playlist and plays, as in Winamp; a folder opens from the Dock icon and Open With too\n\n### Mouse wheel\n- An option in Preferences ▸ Display ▸ MacAmp makes the wheel follow the macOS scroll direction (#23, thanks @ZoeB); without it, the wheel goes Winamp's way in the Library and plug-in windows as well\n\n### Plug-in Developer Kit\n- `track.resolve` gives a plug-in's playlist entry its stream right before it plays, so it goes through the equalizer, visualizer and DSP (#17, thanks @tyten)\n- `library.source` gives a plug-in its own section in the Media Library, its folders, playlists and search drawn as a media server's, so a music service or server (Plex, Jellyfin...) can come as a plug-in (#16); `plugins/gen_library_example` is one to start from\n- `tags.reread` reads a file's tags again after a plug-in writes them\n- A `button` setting puts a push button in Configure, with a warning first when it deletes something (`settings.button`)\n- A skinned window can move, hide, turn off, fill and give tooltips to its controls in one line (`skin_set`), and have level bars, pictures and keys of the plug-in's own (`skin_click`); its size follows the playlist's steps, so docked windows line up\n\n### Security\n- Answers from Subsonic, radio directories, Last.fm, UPnP media servers, MusicBrainz, HLS radio and the update check are read up to a size limit, so a broken or hostile server can't fill memory\n- Saved passwords are not stored at all if macOS doesn't give this Mac's hardware ID, instead of under a key such Macs would share\n\n### Fixes\n- On macOS 14 FLAC and Ogg tags are read and Ogg plays through the FFmpeg plug-in\n- The playlist no longer stays blank after Clear All\n\nMacAmp 0.9, 0.9.1, 0.9.2, 0.9.3, 0.10, 0.11, 0.12, 0.12.1, 0.12.2, 0.13, 0.14, 0.15, 0.16, 0.17 and 0.18 offer this version by themselves at the next startup, or at once from Preferences ▸ Setup ▸ Check now.\n\n### Plug-ins for 0.19\nThe plug-in set of this version: https://github.com/alexrel/macamp/releases/tag/plugins-0.19\n- New: `MacAmp-Auto-Tag-1.0.zip`, Auto-Tag: fixes the playlist files' artist, title, album, year and track number from MusicBrainz and shows what it found before anything is written; off by default, needs MacAmp 0.19 ([guide](https://github.com/alexrel/macamp/blob/main/guide/plugins/auto-tag.md))\n- New: `MacAmp-Signal-Processing-Studio-1.0.zip`, Signal Processing Studio: Winamp's SPS back, seven presets of its own (vocal remover, echo, stereo width, tremolo, overdrive, lo-fi, stutter) and Winamp's `.sps` files, in a window with only the sliders and keys a preset uses; needs MacAmp 0.19 ([guide](https://github.com/alexrel/macamp/blob/main/guide/plugins/signal-processing-studio.md))\n- New: `MacAmp-Listening-Stats-1.0.zip`, Listening Stats: counts what you play, on this Mac only, and shows your Top 10 songs, artists or stations of 3 days, a week or a month, a chart of listening time, covers and a key to play each again; off by default, needs MacAmp 0.19 ([guide](https://github.com/alexrel/macamp/blob/main/guide/plugins/listening-stats.md))\n- Updated: Lyrics 1.1 reads at most 2 MB from LRCLIB; Sleep Timer 1.3 has a window as high as Radio Recorder's, so plug-in windows line up with the playlist when docked; ReplayGain 1.1 reads FLAC tags on macOS 14\n",
+    "assets": [
+      {
+        "name": "MacAmp-0.19.zip",
+        "size": 11203782,
+        "sizeFormatted": "11 MB",
+        "contentType": "application/zip",
+        "downloadUrl": "https://github.com/alexrel/macamp/releases/download/v0.19/MacAmp-0.19.zip",
+        "downloadCount": 7,
+        "platform": "macos",
+        "arch": "Any",
+        "format": "ZIP",
+        "label": "macOS Archive (ZIP)"
+      },
+      {
+        "name": "MacAmp.dmg",
+        "size": 11238495,
+        "sizeFormatted": "11 MB",
+        "contentType": "application/x-apple-diskimage",
+        "downloadUrl": "https://github.com/alexrel/macamp/releases/download/v0.19/MacAmp.dmg",
+        "downloadCount": 14,
+        "platform": "macos",
+        "arch": "Any",
+        "format": "DMG",
+        "label": "macOS DMG"
+      }
+    ],
+    "lastSyncedAt": "2026-12-19T07:29:31.904Z",
+    "error": null
+  },
+  "phonebox": {
+    "appId": "phonebox",
+    "repo": "ersinkoc/phonebox",
+    "tagName": "v0.11.7",
+    "name": "PhoneBox 0.11.7",
+    "publishedAt": "2026-12-17T22:16:21Z",
+    "prerelease": false,
+    "htmlUrl": "https://github.com/ersinkoc/phonebox/releases/tag/v0.11.7",
+    "body": "\n**New widget:** Games, in the Computer category: the game in front on the computer with live FPS, frame times, play time and the computer's hardware, from the PhoneBox Games Tab collector.\n\n- **Display: three quiet themes and a font choice (#1897)**: Settings › Display has three more themes, **Umber** (a warm dark), **Slate** (a blue-grey dark) and **Paper** (a soft light), with flat surfaces, small corners and no glow behind the pages; with the accent left at the default teal each takes a muted accent of its own, and a colour you chose is kept. A new **Font** choice offers System (the default), Rounded, Serif or Mono from the fonts the phone already has; where one is missing the next in the list is used (Rounded needs `sans-serif-rounded`, which many phones do not have). The existing themes, an uploaded font and a widget's own font look as before. Translated into all 25 languages. Thanks @sammyyakk.\n- **Album art tint: Vivid and Immersive levels, and a level per page (#1802)**: Settings › Display › *Tint the background with the album art* is now a level: Off, Subtle (the glow as before, still the default), Vivid and Immersive. Vivid and Immersive colour the page with the cover's main colours instead of a faint glow of their average, keep the text readable, and fade from one song to the next. A page can have its own level under **Page appearance**, for example Immersive on a Music page only; saved settings read and write as before. Translated into all 25 languages. Thanks @Fenriuz.\n- **Resize cards on the phone (#1831)**: Settings › Display has a new switch, **Resize cards on the phone**, off by default. With it on, a long press on a card of the landscape panel starts an edit mode with **Done**: drag a card's corner to resize it on the 12 × 6 grid; a card stops at its widget's smallest size, and a size that reaches another card turns red and is not saved. The new size is saved on the computer, so every phone shows it; while editing, a widget that hides itself keeps its own place so the outline starts where the card is. Moving a card is not included, and the upright layout stays automatic. Translated into all 25 languages. Thanks @sammyyakk.\n- **Display: Swipe to turn the page (#1875)**: Settings › Display, next to *Pages in a ring*, has a **Swipe to turn the page** select: Normal (the default, as before), Short, Long or Off. Short and Long need a longer sideways slide before the page starts to turn, so a tap whose finger slips a little stays a tap; Off never turns the page by swiping, while the dots, the page bar and the volume keys still do. Lists, sliders, dials and text fields keep their own moves. Translated into all 25 languages. Thanks @M7MD-4e.\n- **Widgets that hide when they have nothing to show (#1830)**: Synced lyrics, Notifications, Agenda, Next up and AI sessions get **Hide when there is nothing to show** (off by default) and **When hidden, give its space to** (above or below, as the Discord bar does, left or right). With it on, the widget hides while there are no lyrics, notifications, events or sessions, a neighbour takes its cells, and it comes back by itself; a Now playing card beside a Lyrics card fills the pair while nothing with words plays. The option does nothing inside a Smart Stack, and the settings preview always shows the widget. Translated into all 25 languages. Thanks @sammyyakk.\n- **Games widget (#1790)**: a native widget for the game in front on the computer: live FPS, frame time, 1% and 0.1% lows, a 2-minute chart, the session timer, today's play time, a play-time board (tap a game for its sessions), a picker when several games are drawing, and the computer's GPU, CPU and memory. It needs the PhoneBox Games Tab collector by lucasaz running on the computer, which counts the frames and pushes them; the widget only draws what it pushes. Cover art is loaded by the phone from the Steam, Microsoft and Epic image servers and can be turned off (PRIVACY.md has the row). Translated into all 25 languages. Thanks @tznOG.\n- **Notifications widget: swipe one away, tap to read it (#1901)**: drag a row sideways and that notification slides away while the others stay; a dismiss button shows on hover or focus, and always on a touch screen. A row with a message shows two lines and opens to the whole text when tapped; a title-only row looks as before. With a keyboard, Enter opens a row and Delete removes it. Nothing new is stored or sent. Thanks @sammyyakk.\n- **Now playing: the sung lyric line (#1741)**: a new **Look up lyrics on LRCLIB** option on the Now playing widget, off by default, shows the line being sung under the title. It uses the Synced lyrics widget's lookup, so the track's title, artist, album and length go to LRCLIB as described in PRIVACY.md; plain lyrics show one line, and a phone song or a track without lyrics shows nothing. The Synced lyrics widget is unchanged. Thanks @tznOG.\n- **Disk used on the Metric tile, Gauge and Chart (#1884)**: the three widgets can show **Disk used**, the drive's used percentage with used and total GB below it, like RAM. A new **Drive** option picks the drive: the system drive by default, or any disk the agent reports; a drive other than `/` is named in the label (`DISK · D:`), and a picked drive that is unplugged shows no data instead of another drive. Translated into all 25 languages. Thanks @clever-ro-oliveira.\n- **Page templates: Weather, and a Home that gives its space back (#1899, #1894)**: the New page list has a **Weather** page with the current weather, the sun times and the air quality on the left and the daily and hourly forecasts on the right. A new Home page now puts Now playing beside Synced lyrics and Memory & disks beside Notifications, with Lyrics and Notifications hiding when empty so their neighbours take the space; the lyrics lookup stays off. Pages you already have are not touched. Translated into all 25 languages. Thanks @sammyyakk.\n- **Windows: one key turns the screens off and back on (`builtin:screens`)**: a new built-in command for a shortcut key, under the Built-in presets in Settings › Shortcuts. A tap turns every monitor off and the next tap, or the computer's own keyboard or mouse, turns them back on; the key is lit while the screens are on. Each monitor that answers DDC/CI is switched off at the monitor (VCP 0xD6), so it stays connected: Windows' display off can make a DisplayPort monitor drop off the computer until its power button is pressed. A monitor without DDC/CI (a laptop panel, many TVs) is covered by a black window while the others are off, and when no monitor answers the key falls back to Windows' display off, as `builtin:monitor-off` does. Works with one monitor or any number of them. `builtin:monitor-off` is unchanged.\n- **Rules: someone joins or leaves a Discord voice channel (#1895)**: Settings › Rules has two new triggers, `discord-joined` and `discord-left`, for the voice channel the connected Discord user is in. Filter by display name or exact member id, with `|` between alternatives, and a notification can name the members with `{detail}`. Changes that happen entirely between two reads can be missed, and the first read after a reconnect or a channel change only sets the starting point. No new connection or Discord permission. Translated into all 25 languages. Thanks @Jemilazzy.\n- **Rules: low quota left, a quota error and stale quota data (#1717)**: three new rule conditions: an AI quota is left at or below N%, an AI quota has an error (a refused key, a provider error or an account without a key), and an AI quota has not been updated for N minutes (1 to 10080). The **match** field picks providers and accounts as it does for the existing trigger, and stale data counts only providers that an enabled page shows. Translated into all 25 languages. Thanks @GooDAnDReaDY.\n- **Shortcut keys: an Icon style (#1838)**: Settings › Shortcuts has a per-key **Icon style**, Plain (the default, as before) or Tile. Tile draws the key's emoji as its built-in line icon on a rounded tile in the key's colour, white or near black for contrast, and *Icon size* sizes the tile, so keys look even without uploading a picture for each. It applies to a single emoji that has a built-in line icon; text, other emoji, uploaded pictures and a program's own icon show as before. Translated into all 25 languages. Thanks @sammyyakk.\n- **Kiro in AI sessions and AI quotas (#1811)**: Kiro (IDE and CLI) is a new source, read only and local, and off by default. The AI sessions widget shows its sessions from `~/.kiro/sessions` (working, waiting for an approval or idle, model, credits, context and last tool), and a `kiro` provider on the quota widgets reads the plan, the credits used of the monthly limit and the reset date from the log the Kiro IDE writes, with no network request. Session titles and the conversation on the phone have their own switches, off by default. Translated into all 25 languages. Thanks @lan-kontua.\n- **Codex: other Codex profiles (#633)**: Settings › General › AI quotas & CodexBar can list other Codex profiles, each a label and the folder used as `CODEX_HOME`; the list is empty by default. Each profile gets its own `codex@<label>` quota card, read from its own folder and never through CodexBar, and its sessions end in `· <label>`. Folder paths never reach the phone. Translated into all 25 languages. Thanks @Gorapower.\n- **Claude Code on other machines: one named key per machine (#1366)**: Settings › General, under the Claude Code options, has *Also take permission prompts and replies from Claude Code on other machines*, off by default and needing Wi-Fi & Tailscale. Each machine (a server, a NAS or a VM with Linux or macOS and `curl`) gets a name and its own key with **Copy key**, **New key**, **Set up** and **Remove**, so one machine can be revoked without touching the others; the key opens only Claude Code's three hook endpoints. Its prompts and replies show as **Claude Code · name** with a **Remote** badge, and when this computer cannot be reached Claude Code asks on that machine as usual. Translated into all 25 languages. Thanks @bryan1993-HA.\n- **AI quotas: Kimi for Coding (#1718)**: a new `kimi` provider for the quota widgets, read from `api.kimi.com` with an API key set in Settings or in the environment. Off by default; checks run only while a shown page uses it and a key is set, and a refused key pauses them. Translated into all 25 languages. Thanks @GooDAnDReaDY.\n- **AI quotas: OpenCode Go (#1712)**: a new provider shows the OpenCode Go plan's five-hour, weekly and monthly usage with their reset times. The key is set in Settings (write-only) or as `OPENCODE_GO_API_KEY`; off by default, and checks run only while a shown page uses it. Translated into all 25 languages. Thanks @GooDAnDReaDY.\n- **AI quotas: the other accounts of API-key plans (#1711)**: Settings › AI quotas can hold several accounts per plan read with an API key (Z.ai, Ollama, MiniMax), each shown as its own quota. Keys are write-only, never move to another provider and never fall back to the environment for an extra account.\n- **AI quotas and CodexBar: a List layout (#1716)**: a `layout` option on the existing widgets, Cards (default) or List, for many accounts in a small space.\n- **Development servers: each server's state and only Start or Stop (#1807)**: every server in the widget shows its state with a coloured dot (not started, starting, running, stopping, stopped with its exit code, failed to start), and the only action offered is the one that state allows. A new **Layout** option picks Cards (the default, so saved widgets keep their look) or List, and cards can take custom running and stopped colours.\n- **Metric tile: Show the model and more sensors (#1736)**: a new option on the CPU and GPU Metric tiles, off by default, so saved dashboards look as before. With it on, the label names the processor or the graphics card (\"CPU · Ryzen 9 7950X\", \"GPU · RTX 4080\"); the CPU tile's line shows the temperature and power,",
+    "assets": [
+      {
+        "name": "PhoneBox-0.11.7-osx-arm64.dmg",
+        "size": 54963298,
+        "sizeFormatted": "52 MB",
+        "contentType": "application/x-apple-diskimage",
+        "downloadUrl": "https://github.com/ersinkoc/phonebox/releases/download/v0.11.7/PhoneBox-0.11.7-osx-arm64.dmg",
+        "downloadCount": 1253,
+        "platform": "macos",
+        "arch": "ARM64",
+        "format": "DMG",
+        "label": "macOS ARM64 DMG"
+      },
+      {
+        "name": "PhoneBox-0.11.7-osx-x64.dmg",
+        "size": 57608357,
+        "sizeFormatted": "55 MB",
+        "contentType": "application/x-apple-diskimage",
+        "downloadUrl": "https://github.com/ersinkoc/phonebox/releases/download/v0.11.7/PhoneBox-0.11.7-osx-x64.dmg",
+        "downloadCount": 194,
+        "platform": "macos",
+        "arch": "x64",
+        "format": "DMG",
+        "label": "macOS x64 DMG"
+      },
+      {
+        "name": "PhoneBox-0.11.7-win-x64-setup.exe",
+        "size": 52466911,
+        "sizeFormatted": "50 MB",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/ersinkoc/phonebox/releases/download/v0.11.7/PhoneBox-0.11.7-win-x64-setup.exe",
+        "downloadCount": 2294,
+        "platform": "windows",
+        "arch": "x64",
+        "format": "EXE",
+        "label": "Windows x64 Installer"
+      },
+      {
+        "name": "PhoneBox-0.11.7.apk",
+        "size": 4873467,
+        "sizeFormatted": "4.6 MB",
+        "contentType": "application/vnd.android.package-archive",
+        "downloadUrl": "https://github.com/ersinkoc/phonebox/releases/download/v0.11.7/PhoneBox-0.11.7.apk",
+        "downloadCount": 27841,
+        "platform": "android",
+        "arch": "Universal",
+        "format": "APK",
+        "label": "Android Universal APK"
+      },
+      {
+        "name": "PhoneBox-0.11.7.intoto.jsonl",
+        "size": 11967,
+        "sizeFormatted": "12 KB",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/ersinkoc/phonebox/releases/download/v0.11.7/PhoneBox-0.11.7.intoto.jsonl",
+        "downloadCount": 49,
+        "platform": "other",
+        "arch": "Any",
+        "format": "JSONL",
+        "label": "PhoneBox-0.11.7.intoto.jsonl"
+      },
+      {
+        "name": "PhoneBoxAgent-0.11.7-linux-arm64.zip",
+        "size": 51134211,
+        "sizeFormatted": "49 MB",
+        "contentType": "application/zip",
+        "downloadUrl": "https://github.com/ersinkoc/phonebox/releases/download/v0.11.7/PhoneBoxAgent-0.11.7-linux-arm64.zip",
+        "downloadCount": 178,
+        "platform": "linux",
+        "arch": "ARM64",
+        "format": "ZIP",
+        "label": "Linux ARM64 Archive (ZIP)"
+      },
+      {
+        "name": "PhoneBoxAgent-0.11.7-linux-x64.zip",
+        "size": 53496354,
+        "sizeFormatted": "51 MB",
+        "contentType": "application/zip",
+        "downloadUrl": "https://github.com/ersinkoc/phonebox/releases/download/v0.11.7/PhoneBoxAgent-0.11.7-linux-x64.zip",
+        "downloadCount": 5867,
+        "platform": "linux",
+        "arch": "x64",
+        "format": "ZIP",
+        "label": "Linux x64 Archive (ZIP)"
+      },
+      {
+        "name": "PhoneBoxAgent-0.11.7-osx-arm64.zip",
+        "size": 50873499,
+        "sizeFormatted": "49 MB",
+        "contentType": "application/zip",
+        "downloadUrl": "https://github.com/ersinkoc/phonebox/releases/download/v0.11.7/PhoneBoxAgent-0.11.7-osx-arm64.zip",
+        "downloadCount": 6109,
+        "platform": "macos",
+        "arch": "ARM64",
+        "format": "ZIP",
+        "label": "macOS ARM64 Archive (ZIP)"
+      },
+      {
+        "name": "PhoneBoxAgent-0.11.7-osx-x64.zip",
+        "size": 54190312,
+        "sizeFormatted": "52 MB",
+        "contentType": "application/zip",
+        "downloadUrl": "https://github.com/ersinkoc/phonebox/releases/download/v0.11.7/PhoneBoxAgent-0.11.7-osx-x64.zip",
+        "downloadCount": 428,
+        "platform": "macos",
+        "arch": "x64",
+        "format": "ZIP",
+        "label": "macOS x64 Archive (ZIP)"
+      },
+      {
+        "name": "PhoneBoxAgent-0.11.7-win-arm64.zip",
+        "size": 72188107,
+        "sizeFormatted": "69 MB",
+        "contentType": "application/zip",
+        "downloadUrl": "https://github.com/ersinkoc/phonebox/releases/download/v0.11.7/PhoneBoxAgent-0.11.7-win-arm64.zip",
+        "downloadCount": 133,
+        "platform": "windows",
+        "arch": "ARM64",
+        "format": "ZIP",
+        "label": "Windows ARM64 Portable (ZIP)"
+      },
+      {
+        "name": "PhoneBoxAgent-0.11.7-win-x64.zip",
+        "size": 74894490,
+        "sizeFormatted": "71 MB",
+        "contentType": "application/zip",
+        "downloadUrl": "https://github.com/ersinkoc/phonebox/releases/download/v0.11.7/PhoneBoxAgent-0.11.7-win-x64.zip",
+        "downloadCount": 38373,
+        "platform": "windows",
+        "arch": "x64",
+        "format": "ZIP",
+        "label": "Windows x64 Portable (ZIP)"
+      },
+      {
+        "name": "SHA256SUMS-0.11.7.txt",
+        "size": 1075,
+        "sizeFormatted": "1 KB",
+        "contentType": "text/plain; charset=utf-8",
+        "downloadUrl": "https://github.com/ersinkoc/phonebox/releases/download/v0.11.7/SHA256SUMS-0.11.7.txt",
+        "downloadCount": 42021,
+        "platform": "other",
+        "arch": "Any",
+        "format": "CHECKSUM",
+        "label": "Checksum / Verification"
+      }
+    ],
+    "lastSyncedAt": "2026-12-19T07:29:39.425Z",
+    "error": null
+  },
+  "rustjx": {
+    "appId": "rustjx",
+    "repo": "RustJX/rustjx",
+    "tagName": "v0.3.1",
+    "name": "RustJX v0.3.1",
+    "publishedAt": "2026-12-18T23:50:15Z",
+    "prerelease": false,
+    "htmlUrl": "https://github.com/RustJX/rustjx/releases/tag/v0.3.1",
+    "body": "## Language and hydration per page\n\nA loader can choose the document language with `page.lang(\"fr\")`. RustJX applies the language to the first HTML response and updates it on client navigation. [#88](https://github.com/RustJX/rustjx/pull/88)\n\nFor a read-only page, use `page.server_only()` to keep the HTML, metadata and stylesheet while omitting the hydration script and embedded props JSON. The setting applies to one response. Links to the page load a full document. [#91](https://github.com/RustJX/rustjx/pull/91)\n\n```rust\npage.lang(\"fr\")\n    .server_only()\n    .render(entries, Metadata::title(\"Actualités\"))\n    .await\n```\n\nThanks to @YNDmitry for proposing and implementing both options.\n\n## CLI and documentation\n\n- Run `cargo rustjx server-bundle --help` to see the available runtimes. Help also works for `new`, `build`, `check` and `dev`.\n- The CLI suggests a command when a typo has one clear match. File errors from `server-bundle` now include the input path.\n- See the [configuration reference](https://github.com/RustJX/rustjx/blob/v0.3.1/docs/configuration.md) and [hybrid example](https://github.com/RustJX/rustjx/tree/v0.3.1/examples/hybrid).\n\n## Upgrade\n\n```sh\ncargo install cargo-rustjx --version 0.3.1 --locked\n```\n\nFor an existing app, set `rustjx = \"0.3.1\"` in `Cargo.toml`, replacing any exact release candidate pin. New apps use this stable version requirement automatically.\n\n[Changelog](https://rustjx.com/changelog#v0.3.1) · [Server-only benchmark](https://rustjx.com/benchmarks/server-only) · [Engine](https://crates.io/crates/rustjx/0.3.1) · [CLI](https://crates.io/crates/cargo-rustjx/0.3.1) · [All changes since 0.3.0](https://github.com/RustJX/rustjx/compare/v0.3.0...v0.3.1)\n",
+    "assets": [],
+    "lastSyncedAt": "2026-12-19T07:29:43.166Z",
     "error": null
   }
 }
