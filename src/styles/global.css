@@ -213,6 +213,57 @@ h1, h2, h3 {
   transform: scaleX(1);
 }
 
+/* Stylish Categories Mega-Menu reveal */
+.nav-mega-panel {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translate3d(-50%, 10px, 0) scale(0.985);
+  transition:
+    opacity 200ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    visibility 200ms;
+}
+
+.nav-mega-trigger:hover .nav-mega-panel,
+.nav-mega-trigger:focus-within .nav-mega-panel {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translate3d(-50%, 0, 0) scale(1);
+}
+
+.nav-mega-item {
+  position: relative;
+  overflow: hidden;
+  transition:
+    background-color 160ms ease,
+    border-color 160ms ease,
+    transform 180ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.nav-mega-item::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 2px;
+  width: 100%;
+  background: var(--cat-color, var(--accent));
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.nav-mega-item:hover::after,
+.nav-mega-item:focus-visible::after {
+  transform: scaleX(1);
+}
+
+.nav-mega-item:hover {
+  transform: translateY(-1px);
+}
+
 /* Infinite scrolling tag marquee */
 @keyframes marquee-scroll {
   from {

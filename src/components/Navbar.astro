@@ -1,5 +1,6 @@
 ---
 import type { EnrichedApp } from '../utils/schema';
+import { getCategories } from '../utils/catalog';
 import { ThemeToggle } from './ThemeToggle';
 import { SearchCommand } from './SearchCommand';
 
@@ -9,10 +10,18 @@ interface Props {
 
 const { apps } = Astro.props;
 const pathname = Astro.url.pathname;
+const categories = getCategories();
+
+const categoryCounts = new Map<string, number>();
+for (const app of apps) {
+  categoryCounts.set(app.category, (categoryCounts.get(app.category) ?? 0) + 1);
+}
+
+const quickLanguages = ['Rust', 'C++', 'TypeScript', 'Python', 'Kotlin', 'Go'];
 
 const navLinks = [
   { href: '/apps', label: 'Apps' },
-  { href: '/categories', label: 'Categories' },
+  { href: '/categories', label: 'Categories', mega: true },
   { href: '/releases', label: 'Releases' },
   { href: '/compare', label: 'Compare' },
   { href: '/about', label: 'About' },
@@ -44,6 +53,111 @@ const navLinks = [
       {navLinks.map((link) => {
         const active =
           pathname === link.href || (link.href !== '/' && pathname.startsWith(link.href));
+
+        if (link.mega) {
+          return (
+            <div class="nav-mega-trigger group relative flex h-14 items-center">
+              <a
+                href={link.href}
+                aria-haspopup="true"
+                class:list={[
+                  'inline-flex items-center gap-1.5 px-3 py-1.5 font-mono text-[11px] font-medium uppercase tracking-[0.12em] transition-colors',
+                  active
+                    ? 'bg-[var(--invert-bg)] text-[var(--invert-fg)]'
+                    : 'text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)] hover:text-[var(--text-strong)]',
+                ]}
+              >
+                {link.label}
+                <svg
+                  class="h-3 w-3 opacity-70 transition-transform duration-200 group-hover:rotate-180 group-focus-within:rotate-180"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </a>
+
+              <!-- Stylish Hairline Mega-Menu Dropdown -->
+              <div
+                class="nav-mega-panel absolute left-1/2 top-full z-50 w-[min(860px,calc(100vw-32px))] border border-[var(--line-strong)] bg-[var(--bg-elevated)]/95 shadow-2xl backdrop-blur-xl"
+                role="region"
+                aria-label="Browse categories"
+              >
+                <!-- Header strip -->
+                <div class="flex items-center justify-between border-b border-[var(--line)] bg-[var(--bg)]/80 px-5 py-2.5">
+                  <span class="hud-label">BROWSE {categories.length} SUB-CATEGORIES</span>
+                  <a
+                    href="/categories"
+                    class="inline-flex items-center gap-1 font-mono text-[10px] font-semibold uppercase tracking-[0.12em] text-[var(--accent-ink)] hover:underline"
+                  >
+                    VIEW ALL ↗
+                  </a>
+                </div>
+
+                <!-- 3-Column Category Grid -->
+                <div class="grid grid-cols-3 gap-px bg-[var(--line)]">
+                  {categories.map((cat, idx) => {
+                    const count = categoryCounts.get(cat.id) ?? 0;
+                    return (
+                      <a
+                        href={`/categories/${cat.slug}`}
+                        class="nav-mega-item group/item flex flex-col justify-between bg-[var(--bg-elevated)] px-4 py-3.5 hover:bg-[var(--bg-subtle)]/70"
+                        style={`--cat-color: ${cat.color};`}
+                      >
+                        <div class="flex items-start justify-between gap-2">
+                          <div class="flex items-center gap-2.5 min-w-0">
+                            <span
+                              class="inline-flex h-6 w-7 shrink-0 items-center justify-center font-mono text-[10px] font-bold text-[#0b0b0c] transition-transform duration-200 group-hover/item:scale-110"
+                              style={`background-color: ${cat.color};`}
+                            >
+                              {String(idx + 1).padStart(2, '0')}
+                            </span>
+                            <span class="truncate text-xs font-semibold tracking-[-0.01em] text-[var(--text-strong)] transition-colors group-hover/item:text-[var(--accent-ink)]">
+                              {cat.name}
+                            </span>
+                          </div>
+                          <span class="shrink-0 font-mono text-[9px] font-medium tabular-nums text-[var(--text-muted)] transition-colors group-hover/item:text-[var(--text-strong)]">
+                            {count}
+                          </span>
+                        </div>
+                        <p class="mt-1.5 line-clamp-1 pl-9 text-[11px] leading-snug text-[var(--text-secondary)]">
+                          {cat.description}
+                        </p>
+                      </a>
+                    );
+                  })}
+                </div>
+
+                <!-- Footer quick filter strip -->
+                <div class="flex flex-wrap items-center justify-between gap-3 border-t border-[var(--line)] bg-[var(--bg)]/80 px-5 py-2.5">
+                  <div class="flex flex-wrap items-center gap-1.5">
+                    <span class="hud-label mr-1">LANGUAGES:</span>
+                    {quickLanguages.map((lang) => (
+                      <a
+                        href={`/apps?language=${encodeURIComponent(lang)}`}
+                        class="border border-[var(--line)] bg-[var(--bg-elevated)] px-2 py-0.5 font-mono text-[10px] font-medium text-[var(--text-secondary)] transition-colors hover:border-[var(--accent)] hover:bg-[var(--accent)] hover:text-[#0b0b0c]"
+                      >
+                        {lang}
+                      </a>
+                    ))}
+                  </div>
+                  <a
+                    href="/apps"
+                    class="font-mono text-[10px] font-semibold uppercase tracking-[0.12em] text-[var(--text-secondary)] transition-colors hover:text-[var(--text-strong)]"
+                  >
+                    ALL {apps.length} APPS →
+                  </a>
+                </div>
+              </div>
+            </div>
+          );
+        }
+
         return (
           <a
             href={link.href}
@@ -83,16 +197,57 @@ const navLinks = [
         </summary>
         <nav
           aria-label="Mobile navigation"
-          class="absolute right-0 mt-2 w-56 border border-[var(--line)] bg-[var(--bg-elevated)] p-2"
+          class="absolute right-0 mt-2 max-h-[80vh] w-64 overflow-y-auto border border-[var(--line)] bg-[var(--bg-elevated)] p-2"
         >
-          {navLinks.map((link) => (
-            <a
-              href={link.href}
-              class="block px-3 py-2 font-mono text-xs uppercase tracking-[0.1em] text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)] hover:text-[var(--text-strong)]"
-            >
-              {link.label}
-            </a>
-          ))}
+          <a
+            href="/apps"
+            class="block px-3 py-2 font-mono text-xs uppercase tracking-[0.1em] text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)] hover:text-[var(--text-strong)]"
+          >
+            Apps
+          </a>
+
+          <details class="my-0.5">
+            <summary class="flex cursor-pointer list-none items-center justify-between px-3 py-2 font-mono text-xs uppercase tracking-[0.1em] text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)] hover:text-[var(--text-strong)]">
+              <span>Categories</span>
+              <span class="text-[10px] text-[var(--text-muted)]">+</span>
+            </summary>
+            <div class="ml-2 border-l border-[var(--line)] pl-2">
+              <a
+                href="/categories"
+                class="block px-2 py-1.5 font-mono text-[10px] font-semibold uppercase tracking-[0.1em] text-[var(--accent-ink)]"
+              >
+                All Categories ↗
+              </a>
+              {categories.map((cat) => (
+                <a
+                  href={`/categories/${cat.slug}`}
+                  class="flex items-center justify-between px-2 py-1.5 text-xs text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)] hover:text-[var(--text-strong)]"
+                >
+                  <span class="flex items-center gap-2 truncate">
+                    <span
+                      class="h-2 w-2 shrink-0"
+                      style={`background-color: ${cat.color};`}
+                    />
+                    <span class="truncate">{cat.name}</span>
+                  </span>
+                  <span class="font-mono text-[10px] text-[var(--text-muted)]">
+                    {categoryCounts.get(cat.id) ?? 0}
+                  </span>
+                </a>
+              ))}
+            </div>
+          </details>
+
+          {navLinks
+            .filter((l) => !l.mega && l.href !== '/apps')
+            .map((link) => (
+              <a
+                href={link.href}
+                class="block px-3 py-2 font-mono text-xs uppercase tracking-[0.1em] text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)] hover:text-[var(--text-strong)]"
+              >
+                {link.label}
+              </a>
+            ))}
           <a
             href="/recently-updated"
             class="block px-3 py-2 font-mono text-xs uppercase tracking-[0.1em] text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)] hover:text-[var(--text-strong)]"
