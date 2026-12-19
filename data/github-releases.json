@@ -15,7 +15,7 @@
         "sizeFormatted": "96 MB",
         "contentType": "application/x-debian-package",
         "downloadUrl": "https://github.com/justshivv/Opentune/releases/download/v1.2.0/NepTune-1.2.0-linux-amd64.deb",
-        "downloadCount": 1308,
+        "downloadCount": 1311,
         "platform": "linux",
         "arch": "x64",
         "format": "DEB",
@@ -75,7 +75,7 @@
         "sizeFormatted": "108 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/justshivv/Opentune/releases/download/v1.2.0/NepTune-1.2.0-win-x64.exe",
-        "downloadCount": 1799,
+        "downloadCount": 1800,
         "platform": "windows",
         "arch": "x64",
         "format": "EXE",
@@ -327,7 +327,7 @@
         "sizeFormatted": "18 MB",
         "contentType": "application/vnd.android.package-archive",
         "downloadUrl": "https://github.com/justshivv/Opentune/releases/download/v1.2.0/NepTune-TV-v1.2.0.apk",
-        "downloadCount": 1643,
+        "downloadCount": 1644,
         "platform": "android",
         "arch": "Universal",
         "format": "APK",
@@ -339,7 +339,7 @@
         "sizeFormatted": "37 MB",
         "contentType": "application/vnd.android.package-archive",
         "downloadUrl": "https://github.com/justshivv/Opentune/releases/download/v1.2.0/NepTune-v1.2.0-arm64-v8a.apk",
-        "downloadCount": 15980,
+        "downloadCount": 15986,
         "platform": "android",
         "arch": "arm64-v8a",
         "format": "APK",
@@ -387,7 +387,7 @@
         "sizeFormatted": "27 MB",
         "contentType": "application/vnd.android.package-archive",
         "downloadUrl": "https://github.com/justshivv/Opentune/releases/download/v1.2.0/NepTune-Wear-v1.2.0.apk",
-        "downloadCount": 281,
+        "downloadCount": 282,
         "platform": "android",
         "arch": "Universal",
         "format": "APK",
@@ -399,14 +399,14 @@
         "sizeFormatted": "557 B",
         "contentType": "text/plain; charset=utf-8",
         "downloadUrl": "https://github.com/justshivv/Opentune/releases/download/v1.2.0/SHA256SUMS.txt",
-        "downloadCount": 10879,
+        "downloadCount": 10884,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:29.985Z",
+    "lastSyncedAt": "2026-12-19T08:14:16.499Z",
     "error": null
   },
   "vlc": {
@@ -419,7 +419,7 @@
     "htmlUrl": "https://github.com/videolan/vlc/releases",
     "body": "",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T08:11:43.888Z",
+    "lastSyncedAt": "2026-12-19T08:14:29.892Z",
     "error": null
   },
   "obs-studio": {
@@ -510,7 +510,7 @@
         "sizeFormatted": "152 MB",
         "contentType": "application/x-debian-package",
         "downloadUrl": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Ubuntu-26.04-x86_64.deb",
-        "downloadCount": 4484,
+        "downloadCount": 4486,
         "platform": "linux",
         "arch": "x64",
         "format": "DEB",
@@ -577,7 +577,7 @@
         "label": "Windows x64 Portable (ZIP)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:27.225Z",
+    "lastSyncedAt": "2026-12-19T08:14:13.876Z",
     "error": null
   },
   "sharex": {
@@ -615,7 +615,7 @@
         "label": "Windows x64 Installer"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:37.050Z",
+    "lastSyncedAt": "2026-12-19T08:14:23.155Z",
     "error": null
   },
   "7zip": {
@@ -682,7 +682,7 @@
         "sizeFormatted": "1.3 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-linux-arm64.tar.xz",
-        "downloadCount": 46344,
+        "downloadCount": 46349,
         "platform": "linux",
         "arch": "ARM64",
         "format": "TAR.XZ",
@@ -833,7 +833,7 @@
         "label": "Archive (7Z)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:10:56.942Z",
+    "lastSyncedAt": "2026-12-19T08:13:43.925Z",
     "error": null
   },
   "powertoys": {
@@ -931,7 +931,7 @@
         "label": "Archive (ZIP)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:32.910Z",
+    "lastSyncedAt": "2026-12-19T08:14:19.425Z",
     "error": null
   },
   "krita": {
@@ -944,7 +944,7 @@
     "htmlUrl": "https://github.com/KDE/krita/releases",
     "body": "",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T08:11:21.924Z",
+    "lastSyncedAt": "2026-12-19T08:14:08.428Z",
     "error": null
   },
   "audacity": {
@@ -1035,7 +1035,7 @@
         "sizeFormatted": "31 MB",
         "contentType": "application/x-7z-compressed",
         "downloadUrl": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-win-4.0.2-arm64.7z",
-        "downloadCount": 12954,
+        "downloadCount": 12955,
         "platform": "windows",
         "arch": "ARM64",
         "format": "7Z",
@@ -1047,7 +1047,7 @@
         "sizeFormatted": "36 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-win-4.0.2-arm64.msi",
-        "downloadCount": 40243,
+        "downloadCount": 40245,
         "platform": "windows",
         "arch": "ARM64",
         "format": "MSI",
@@ -1090,7 +1090,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:01.781Z",
+    "lastSyncedAt": "2026-12-19T08:13:48.483Z",
     "error": null
   },
   "qbittorrent": {
@@ -1133,7 +1133,7 @@
         "sizeFormatted": "104 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/qbittorrent/qBittorrent/releases/download/release-5.3.1/qbittorrent-5.3.1_lt12_x86_64.AppImage",
-        "downloadCount": 1288,
+        "downloadCount": 1290,
         "platform": "linux",
         "arch": "x64",
         "format": "AppImage",
@@ -1157,7 +1157,7 @@
         "sizeFormatted": "105 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/qbittorrent/qBittorrent/releases/download/release-5.3.1/qbittorrent-5.3.1_x86_64.AppImage",
-        "downloadCount": 2316,
+        "downloadCount": 2317,
         "platform": "linux",
         "arch": "x64",
         "format": "AppImage",
@@ -1224,7 +1224,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:33.796Z",
+    "lastSyncedAt": "2026-12-19T08:14:20.266Z",
     "error": null
   },
   "localsend": {
@@ -1279,7 +1279,7 @@
         "sizeFormatted": "47 MB",
         "contentType": "application/vnd.android.package-archive",
         "downloadUrl": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-x64.apk",
-        "downloadCount": 2141,
+        "downloadCount": 2145,
         "platform": "android",
         "arch": "x64",
         "format": "APK",
@@ -1315,7 +1315,7 @@
         "sizeFormatted": "59 MB",
         "contentType": "application/x-appimage",
         "downloadUrl": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-linux-x86-64.AppImage",
-        "downloadCount": 2316,
+        "downloadCount": 2319,
         "platform": "linux",
         "arch": "x86",
         "format": "AppImage",
@@ -1351,7 +1351,7 @@
         "sizeFormatted": "17 MB",
         "contentType": "application/x-rpm",
         "downloadUrl": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-linux-x86-64.rpm",
-        "downloadCount": 614,
+        "downloadCount": 616,
         "platform": "linux",
         "arch": "x86",
         "format": "RPM",
@@ -1375,7 +1375,7 @@
         "sizeFormatted": "23 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-windows-arm-64.zip",
-        "downloadCount": 1293,
+        "downloadCount": 1295,
         "platform": "windows",
         "arch": "Any",
         "format": "ZIP",
@@ -1507,14 +1507,14 @@
         "sizeFormatted": "9.4 MB",
         "contentType": "application/vnd.microsoft.portable-executable",
         "downloadUrl": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-CLI-1.19.1-windows-x86-64.exe",
-        "downloadCount": 3056,
+        "downloadCount": 3058,
         "platform": "windows",
         "arch": "x86",
         "format": "EXE",
         "label": "Windows x86 Installer"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:22.919Z",
+    "lastSyncedAt": "2026-12-19T08:14:09.418Z",
     "error": null
   },
   "handbrake": {
@@ -1533,7 +1533,7 @@
         "sizeFormatted": "18 MB",
         "contentType": "application/x-msdownload",
         "downloadUrl": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-arm64-Win_GUI.exe",
-        "downloadCount": 93777,
+        "downloadCount": 93781,
         "platform": "windows",
         "arch": "ARM64",
         "format": "EXE",
@@ -1557,7 +1557,7 @@
         "sizeFormatted": "26 MB",
         "contentType": "application/x-zip-compressed",
         "downloadUrl": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-arm64-Win_GUI.zip",
-        "downloadCount": 26046,
+        "downloadCount": 26047,
         "platform": "windows",
         "arch": "ARM64",
         "format": "ZIP",
@@ -1629,7 +1629,7 @@
         "sizeFormatted": "33 MB",
         "contentType": "application/x-zip-compressed",
         "downloadUrl": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-x86_64-Win_GUI.zip",
-        "downloadCount": 226590,
+        "downloadCount": 226597,
         "platform": "windows",
         "arch": "x64",
         "format": "ZIP",
@@ -1749,7 +1749,7 @@
         "sizeFormatted": "25 MB",
         "contentType": "application/x-zip-compressed",
         "downloadUrl": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrakeCLI-1.11.2-win-x86_64.zip",
-        "downloadCount": 54117,
+        "downloadCount": 54123,
         "platform": "windows",
         "arch": "x64",
         "format": "ZIP",
@@ -1840,7 +1840,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:18.829Z",
+    "lastSyncedAt": "2026-12-19T08:14:05.173Z",
     "error": null
   },
   "keepassxc": {
@@ -1943,7 +1943,7 @@
         "sizeFormatted": "94 B",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-arm64.dmg.DIGEST",
-        "downloadCount": 11332,
+        "downloadCount": 11336,
         "platform": "other",
         "arch": "ARM64",
         "format": "DIGEST",
@@ -1967,7 +1967,7 @@
         "sizeFormatted": "50 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-x86_64.AppImage",
-        "downloadCount": 22791,
+        "downloadCount": 22794,
         "platform": "linux",
         "arch": "x64",
         "format": "AppImage",
@@ -2051,7 +2051,7 @@
         "sizeFormatted": "95 B",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-x86_64.dmg.DIGEST",
-        "downloadCount": 6725,
+        "downloadCount": 6726,
         "platform": "other",
         "arch": "x64",
         "format": "DIGEST",
@@ -2363,7 +2363,7 @@
         "sizeFormatted": "50 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-x86_64.AppImage",
-        "downloadCount": 14075,
+        "downloadCount": 14076,
         "platform": "linux",
         "arch": "x64",
         "format": "AppImage",
@@ -2466,7 +2466,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:21.110Z",
+    "lastSyncedAt": "2026-12-19T08:14:07.440Z",
     "error": null
   },
   "notepad-plus-plus": {
@@ -2816,7 +2816,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:26.802Z",
+    "lastSyncedAt": "2026-12-19T08:14:13.446Z",
     "error": null
   },
   "godot": {
@@ -3051,7 +3051,7 @@
         "sizeFormatted": "70 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_macos.x86_64.zip",
-        "downloadCount": 2005,
+        "downloadCount": 2009,
         "platform": "macos",
         "arch": "x64",
         "format": "ZIP",
@@ -3159,7 +3159,7 @@
         "sizeFormatted": "97 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_mono_win64.zip",
-        "downloadCount": 7327,
+        "downloadCount": 7336,
         "platform": "windows",
         "arch": "x64",
         "format": "ZIP",
@@ -3183,7 +3183,7 @@
         "sizeFormatted": "37 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_web_editor.zip",
-        "downloadCount": 299,
+        "downloadCount": 300,
         "platform": "other",
         "arch": "Any",
         "format": "ZIP",
@@ -3238,7 +3238,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:17.832Z",
+    "lastSyncedAt": "2026-12-19T08:14:04.317Z",
     "error": null
   },
   "rustdesk": {
@@ -3365,7 +3365,7 @@
         "sizeFormatted": "23 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.exe",
-        "downloadCount": 18146,
+        "downloadCount": 18154,
         "platform": "windows",
         "arch": "ARM64",
         "format": "EXE",
@@ -3413,7 +3413,7 @@
         "sizeFormatted": "26 MB",
         "contentType": "application/vnd.android.package-archive",
         "downloadUrl": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-armv7-signed.apk",
-        "downloadCount": 16677,
+        "downloadCount": 16683,
         "platform": "android",
         "arch": "Universal",
         "format": "APK",
@@ -3557,7 +3557,7 @@
         "sizeFormatted": "24 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.flatpak",
-        "downloadCount": 10227,
+        "downloadCount": 10230,
         "platform": "linux",
         "arch": "x64",
         "format": "Flatpak",
@@ -3612,7 +3612,7 @@
         "label": "rustdesk.sbom.json"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:35.261Z",
+    "lastSyncedAt": "2026-12-19T08:14:21.501Z",
     "error": null
   },
   "neovim": {
@@ -3655,7 +3655,7 @@
         "sizeFormatted": "11 MB",
         "contentType": "application/x-gtar",
         "downloadUrl": "https://github.com/neovim/neovim/releases/download/v0.13.0/nvim-linux-arm64.tar.gz",
-        "downloadCount": 6929,
+        "downloadCount": 6934,
         "platform": "linux",
         "arch": "ARM64",
         "format": "TAR.GZ",
@@ -3667,7 +3667,7 @@
         "sizeFormatted": "11 MB",
         "contentType": "application/vnd.appimage",
         "downloadUrl": "https://github.com/neovim/neovim/releases/download/v0.13.0/nvim-linux-x86_64.appimage",
-        "downloadCount": 4401,
+        "downloadCount": 4404,
         "platform": "linux",
         "arch": "x64",
         "format": "AppImage",
@@ -3715,7 +3715,7 @@
         "sizeFormatted": "9.8 MB",
         "contentType": "application/x-gtar",
         "downloadUrl": "https://github.com/neovim/neovim/releases/download/v0.13.0/nvim-macos-x86_64.tar.gz",
-        "downloadCount": 2047,
+        "downloadCount": 2050,
         "platform": "macos",
         "arch": "x64",
         "format": "TAR.GZ",
@@ -3763,7 +3763,7 @@
         "sizeFormatted": "12 MB",
         "contentType": "application/x-msi",
         "downloadUrl": "https://github.com/neovim/neovim/releases/download/v0.13.0/nvim-win64.msi",
-        "downloadCount": 22764,
+        "downloadCount": 22775,
         "platform": "windows",
         "arch": "x64",
         "format": "MSI",
@@ -3782,7 +3782,7 @@
         "label": "Windows x64 Portable (ZIP)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:25.904Z",
+    "lastSyncedAt": "2026-12-19T08:14:12.504Z",
     "error": null
   },
   "drawio-desktop": {
@@ -3981,7 +3981,7 @@
         "sizeFormatted": "151 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/draw.io-x64-32.8.8.zip",
-        "downloadCount": 3081,
+        "downloadCount": 3085,
         "platform": "other",
         "arch": "x64",
         "format": "ZIP",
@@ -3993,7 +3993,7 @@
         "sizeFormatted": "162 KB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/draw.io-x64-32.8.8.zip.blockmap",
-        "downloadCount": 1322,
+        "downloadCount": 1324,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -4053,7 +4053,7 @@
         "sizeFormatted": "150 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/drawio-x86_64-32.8.8.AppImage",
-        "downloadCount": 3089,
+        "downloadCount": 3096,
         "platform": "linux",
         "arch": "x64",
         "format": "AppImage",
@@ -4065,7 +4065,7 @@
         "sizeFormatted": "109 MB",
         "contentType": "application/x-redhat-package-manager",
         "downloadUrl": "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/drawio-x86_64-32.8.8.rpm",
-        "downloadCount": 1074,
+        "downloadCount": 1075,
         "platform": "linux",
         "arch": "x64",
         "format": "RPM",
@@ -4113,7 +4113,7 @@
         "sizeFormatted": "690 B",
         "contentType": "text/yaml",
         "downloadUrl": "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/latest-linux.yml",
-        "downloadCount": 8247,
+        "downloadCount": 8255,
         "platform": "other",
         "arch": "Any",
         "format": "YML",
@@ -4144,7 +4144,7 @@
         "label": "latest.yml"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:07.703Z",
+    "lastSyncedAt": "2026-12-19T08:13:54.342Z",
     "error": null
   },
   "vscodium": {
@@ -5063,7 +5063,7 @@
         "sizeFormatted": "205 MB",
         "contentType": "application/x-gtar",
         "downloadUrl": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-linux-x64-1.143.17232.tar.gz",
-        "downloadCount": 70370,
+        "downloadCount": 70376,
         "platform": "linux",
         "arch": "x64",
         "format": "TAR.GZ",
@@ -5459,7 +5459,7 @@
         "sizeFormatted": "86 MB",
         "contentType": "application/x-gtar",
         "downloadUrl": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-linux-x64-1.143.17232.tar.gz",
-        "downloadCount": 25171,
+        "downloadCount": 25172,
         "platform": "linux",
         "arch": "x64",
         "format": "TAR.GZ",
@@ -5855,7 +5855,7 @@
         "sizeFormatted": "98 MB",
         "contentType": "application/x-gtar",
         "downloadUrl": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/vscodium-reh-web-linux-x64-1.143.17232.tar.gz",
-        "downloadCount": 3958,
+        "downloadCount": 3960,
         "platform": "linux",
         "arch": "x64",
         "format": "TAR.GZ",
@@ -6035,7 +6035,7 @@
         "sizeFormatted": "177 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-x64-1.143.17232.msi",
-        "downloadCount": 33634,
+        "downloadCount": 33638,
         "platform": "windows",
         "arch": "x64",
         "format": "MSI",
@@ -6287,7 +6287,7 @@
         "sizeFormatted": "157 MB",
         "contentType": "application/x-msdownload",
         "downloadUrl": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodiumUserSetup-x64-1.143.17232.exe",
-        "downloadCount": 137233,
+        "downloadCount": 137240,
         "platform": "windows",
         "arch": "x64",
         "format": "EXE",
@@ -6318,7 +6318,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:44.344Z",
+    "lastSyncedAt": "2026-12-19T08:14:30.233Z",
     "error": null
   },
   "syncthing": {
@@ -6361,7 +6361,7 @@
         "sizeFormatted": "11 KB",
         "contentType": "text/plain; charset=utf-8",
         "downloadUrl": "https://github.com/syncthing/syncthing/releases/download/v2.2.0/sha256sum.txt.asc",
-        "downloadCount": 6526,
+        "downloadCount": 6531,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -6445,7 +6445,7 @@
         "sizeFormatted": "14 MB",
         "contentType": "application/x-gtar",
         "downloadUrl": "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-linux-amd64-v2.2.0.tar.gz",
-        "downloadCount": 8919,
+        "downloadCount": 8921,
         "platform": "linux",
         "arch": "x64",
         "format": "TAR.GZ",
@@ -6577,7 +6577,7 @@
         "sizeFormatted": "15 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-macos-amd64-v2.2.0.zip",
-        "downloadCount": 950,
+        "downloadCount": 952,
         "platform": "macos",
         "arch": "x64",
         "format": "ZIP",
@@ -6709,7 +6709,7 @@
         "sizeFormatted": "14 MB",
         "contentType": "application/x-debian-package",
         "downloadUrl": "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing_2.2.0_amd64.deb",
-        "downloadCount": 554,
+        "downloadCount": 555,
         "platform": "linux",
         "arch": "x64",
         "format": "DEB",
@@ -6752,7 +6752,7 @@
         "label": "Linux DEB"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:39.733Z",
+    "lastSyncedAt": "2026-12-19T08:14:25.831Z",
     "error": null
   },
   "koreader": {
@@ -6783,7 +6783,7 @@
         "sizeFormatted": "29 MB",
         "contentType": "application/vnd.android.package-archive",
         "downloadUrl": "https://github.com/koreader/koreader/releases/download/v2026.07.1/koreader-android-arm64-v2026.07.1.apk",
-        "downloadCount": 99810,
+        "downloadCount": 99817,
         "platform": "android",
         "arch": "ARM64",
         "format": "APK",
@@ -6867,7 +6867,7 @@
         "sizeFormatted": "40 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/koreader/koreader/releases/download/v2026.07.1/koreader-kobo-v2026.07.1.zip",
-        "downloadCount": 34792,
+        "downloadCount": 34794,
         "platform": "other",
         "arch": "Any",
         "format": "ZIP",
@@ -6927,7 +6927,7 @@
         "sizeFormatted": "39 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/koreader/koreader/releases/download/v2026.07.1/koreader-pocketbook-v2026.07.1.zip",
-        "downloadCount": 13721,
+        "downloadCount": 13722,
         "platform": "other",
         "arch": "Any",
         "format": "ZIP",
@@ -6999,7 +6999,7 @@
         "sizeFormatted": "39 MB",
         "contentType": "application/vnd.appimage",
         "downloadUrl": "https://github.com/koreader/koreader/releases/download/v2026.07.1/koreader-v2026.07.1-x86_64.AppImage",
-        "downloadCount": 7344,
+        "downloadCount": 7346,
         "platform": "linux",
         "arch": "x64",
         "format": "AppImage",
@@ -7042,7 +7042,7 @@
         "label": "Linux DEB"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:21.510Z",
+    "lastSyncedAt": "2026-12-19T08:14:07.923Z",
     "error": null
   },
   "ankidroid": {
@@ -7061,7 +7061,7 @@
         "sizeFormatted": "39 MB",
         "contentType": "application/vnd.android.package-archive",
         "downloadUrl": "https://github.com/ankidroid/Anki-Android/releases/download/v2.25.3/AnkiDroid-2.25.3-arm64-v8a.apk",
-        "downloadCount": 31837,
+        "downloadCount": 31838,
         "platform": "android",
         "arch": "arm64-v8a",
         "format": "APK",
@@ -7073,7 +7073,7 @@
         "sizeFormatted": "107 MB",
         "contentType": "application/vnd.android.package-archive",
         "downloadUrl": "https://github.com/ankidroid/Anki-Android/releases/download/v2.25.3/AnkiDroid-2.25.3-full-universal.apk",
-        "downloadCount": 7228,
+        "downloadCount": 7230,
         "platform": "android",
         "arch": "Universal",
         "format": "APK",
@@ -7200,7 +7200,7 @@
         "label": "Archive (TAR.GZ)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:10:58.972Z",
+    "lastSyncedAt": "2026-12-19T08:13:45.891Z",
     "error": null
   },
   "tiya-download-manager": {
@@ -7442,7 +7442,7 @@
         "label": "Windows x64 Archive"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:41.553Z",
+    "lastSyncedAt": "2026-12-19T08:14:27.605Z",
     "error": null
   },
   "tiyamusic": {
@@ -7660,7 +7660,7 @@
         "label": "Linux ARM64 DEB"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:42.014Z",
+    "lastSyncedAt": "2026-12-19T08:14:28.029Z",
     "error": null
   },
   "tiyatube": {
@@ -7842,7 +7842,7 @@
         "label": "Linux ARM64 DEB"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:42.971Z",
+    "lastSyncedAt": "2026-12-19T08:14:28.957Z",
     "error": null
   },
   "tiyaphotos": {
@@ -7880,7 +7880,7 @@
         "label": "Windows x64 Installer"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:42.503Z",
+    "lastSyncedAt": "2026-12-19T08:14:28.533Z",
     "error": null
   },
   "artefact": {
@@ -7899,7 +7899,7 @@
         "sizeFormatted": "100 MB",
         "contentType": "application/vnd.android.package-archive",
         "downloadUrl": "https://github.com/ArtefactApp/Artefact/releases/download/v3.0.0-beta.13/Artefact-v3.0.0-beta.13-arm64-v8a.apk",
-        "downloadCount": 983,
+        "downloadCount": 988,
         "platform": "android",
         "arch": "arm64-v8a",
         "format": "APK",
@@ -7954,7 +7954,7 @@
         "label": "Android x64 APK"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:01.312Z",
+    "lastSyncedAt": "2026-12-19T08:13:47.994Z",
     "error": null
   },
   "filmcraft": {
@@ -8285,7 +8285,7 @@
         "sizeFormatted": "192 KB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-linux-x86_64.AppImage.zsync",
-        "downloadCount": 8228,
+        "downloadCount": 8232,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -8333,7 +8333,7 @@
         "sizeFormatted": "84 MB",
         "contentType": "application/vnd.flatpak",
         "downloadUrl": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-linux-x86_64.flatpak",
-        "downloadCount": 14607,
+        "downloadCount": 14611,
         "platform": "linux",
         "arch": "x64",
         "format": "Flatpak",
@@ -8381,7 +8381,7 @@
         "sizeFormatted": "91 MB",
         "contentType": "application/zstd",
         "downloadUrl": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-linux-x86_64.pkg.tar.zst",
-        "downloadCount": 5082,
+        "downloadCount": 5083,
         "platform": "other",
         "arch": "x64",
         "format": "ZST",
@@ -8393,7 +8393,7 @@
         "sizeFormatted": "119 B",
         "contentType": "application/pgp-signature",
         "downloadUrl": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-linux-x86_64.pkg.tar.zst.sig",
-        "downloadCount": 926,
+        "downloadCount": 927,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -8489,7 +8489,7 @@
         "sizeFormatted": "117 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-windows-x64-portable.zip",
-        "downloadCount": 18257,
+        "downloadCount": 18262,
         "platform": "windows",
         "arch": "x64",
         "format": "ZIP",
@@ -8561,14 +8561,14 @@
         "sizeFormatted": "228 B",
         "contentType": "text/plain; charset=utf-8",
         "downloadUrl": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/SHA256SUMS.txt.asc",
-        "downloadCount": 1227,
+        "downloadCount": 1228,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:09.661Z",
+    "lastSyncedAt": "2026-12-19T08:13:56.150Z",
     "error": null
   },
   "flyphotos": {
@@ -8599,7 +8599,7 @@
         "sizeFormatted": "44 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/riyasy/FlyPhotos/releases/download/v2.10.1/FlyPhotosInstaller_2.10.1_x64.msi",
-        "downloadCount": 182,
+        "downloadCount": 185,
         "platform": "windows",
         "arch": "x64",
         "format": "MSI",
@@ -8630,7 +8630,7 @@
         "label": "Archive (ZIP)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:11.075Z",
+    "lastSyncedAt": "2026-12-19T08:13:57.495Z",
     "error": null
   },
   "lightcraft": {
@@ -8985,7 +8985,7 @@
         "sizeFormatted": "251 KB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-linux-x86_64.AppImage.zsync",
-        "downloadCount": 3156,
+        "downloadCount": 3161,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -9081,7 +9081,7 @@
         "sizeFormatted": "115 MB",
         "contentType": "application/zstd",
         "downloadUrl": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-linux-x86_64.pkg.tar.zst",
-        "downloadCount": 2092,
+        "downloadCount": 2093,
         "platform": "other",
         "arch": "x64",
         "format": "ZST",
@@ -9177,7 +9177,7 @@
         "sizeFormatted": "116 MB",
         "contentType": "application/x-msi",
         "downloadUrl": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-windows-arm64.msi",
-        "downloadCount": 1020,
+        "downloadCount": 1021,
         "platform": "windows",
         "arch": "ARM64",
         "format": "MSI",
@@ -9268,7 +9268,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:22.360Z",
+    "lastSyncedAt": "2026-12-19T08:14:08.871Z",
     "error": null
   },
   "misterdownloadmanager": {
@@ -9419,7 +9419,7 @@
         "sizeFormatted": "36 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.0/MisterDownloadManager-0.6.0-arm64.zip",
-        "downloadCount": 1477,
+        "downloadCount": 1478,
         "platform": "other",
         "arch": "ARM64",
         "format": "ZIP",
@@ -9623,7 +9623,7 @@
         "sizeFormatted": "30 MB",
         "contentType": "application/vnd.appimage",
         "downloadUrl": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.0/MisterDownloadManager-0.6.0-linux-x86_64.AppImage",
-        "downloadCount": 4065,
+        "downloadCount": 4070,
         "platform": "linux",
         "arch": "x64",
         "format": "AppImage",
@@ -9647,7 +9647,7 @@
         "sizeFormatted": "26 MB",
         "contentType": "application/x-debian-package",
         "downloadUrl": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.0/MisterDownloadManager-0.6.0-linux-x86_64.deb",
-        "downloadCount": 5126,
+        "downloadCount": 5135,
         "platform": "linux",
         "arch": "x64",
         "format": "DEB",
@@ -9671,7 +9671,7 @@
         "sizeFormatted": "32 MB",
         "contentType": "application/x-gtar",
         "downloadUrl": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.0/MisterDownloadManager-0.6.0-linux-x86_64.tar.gz",
-        "downloadCount": 1595,
+        "downloadCount": 1598,
         "platform": "linux",
         "arch": "x64",
         "format": "TAR.GZ",
@@ -9695,7 +9695,7 @@
         "sizeFormatted": "27 MB",
         "contentType": "application/x-apple-diskimage",
         "downloadUrl": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.0/MisterDownloadManager-0.6.0-macos-x86_64.dmg",
-        "downloadCount": 1977,
+        "downloadCount": 1978,
         "platform": "macos",
         "arch": "x64",
         "format": "DMG",
@@ -9803,7 +9803,7 @@
         "sizeFormatted": "31 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.0/MisterDownloadManager-0.6.0-setup-x86.exe",
-        "downloadCount": 2536,
+        "downloadCount": 2538,
         "platform": "windows",
         "arch": "x86",
         "format": "EXE",
@@ -10014,7 +10014,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:25.072Z",
+    "lastSyncedAt": "2026-12-19T08:14:11.711Z",
     "error": null
   },
   "net-merge": {
@@ -10513,7 +10513,7 @@
         "sizeFormatted": "9.2 MB",
         "contentType": "application/x-msdownload",
         "downloadUrl": "https://github.com/net-merge/net-merge/releases/download/v0.4.6/net-merge-setup-0.4.6.exe",
-        "downloadCount": 1053,
+        "downloadCount": 1055,
         "platform": "windows",
         "arch": "Any",
         "format": "EXE",
@@ -10736,7 +10736,7 @@
         "label": "Android x64 APK"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:26.305Z",
+    "lastSyncedAt": "2026-12-19T08:14:12.959Z",
     "error": null
   },
   "photocraft": {
@@ -11211,7 +11211,7 @@
         "sizeFormatted": "201 MB",
         "contentType": "application/x-rpm",
         "downloadUrl": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-x86_64.rpm",
-        "downloadCount": 5986,
+        "downloadCount": 5988,
         "platform": "linux",
         "arch": "x64",
         "format": "RPM",
@@ -11295,7 +11295,7 @@
         "sizeFormatted": "153 MB",
         "contentType": "application/x-msi",
         "downloadUrl": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-windows-arm64.msi",
-        "downloadCount": 3445,
+        "downloadCount": 3448,
         "platform": "windows",
         "arch": "ARM64",
         "format": "MSI",
@@ -11398,7 +11398,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:32.395Z",
+    "lastSyncedAt": "2026-12-19T08:14:18.928Z",
     "error": null
   },
   "prism-download-manager": {
@@ -11429,7 +11429,7 @@
         "sizeFormatted": "22 MB",
         "contentType": "application/x-redhat-package-manager",
         "downloadUrl": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.4.1/Prism-1.4.1-1.x86_64.rpm",
-        "downloadCount": 169,
+        "downloadCount": 171,
         "platform": "linux",
         "arch": "x64",
         "format": "RPM",
@@ -11453,7 +11453,7 @@
         "sizeFormatted": "94 KB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.4.1/prism-chromium.zip",
-        "downloadCount": 112,
+        "downloadCount": 113,
         "platform": "other",
         "arch": "Any",
         "format": "ZIP",
@@ -11465,7 +11465,7 @@
         "sizeFormatted": "93 KB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.4.1/prism-firefox.zip",
-        "downloadCount": 87,
+        "downloadCount": 88,
         "platform": "other",
         "arch": "Any",
         "format": "ZIP",
@@ -11561,7 +11561,7 @@
         "sizeFormatted": "20 MB",
         "contentType": "application/x-msdownload",
         "downloadUrl": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.4.1/Prism_1.4.1_x64_en-US.msi",
-        "downloadCount": 162,
+        "downloadCount": 164,
         "platform": "windows",
         "arch": "Any",
         "format": "MSI",
@@ -11580,7 +11580,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:33.336Z",
+    "lastSyncedAt": "2026-12-19T08:14:19.839Z",
     "error": null
   },
   "stream-tube-desktop": {
@@ -11623,7 +11623,7 @@
         "sizeFormatted": "44 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/releases/download/v1.0.7/StreamTube-1.0.7-setup.exe",
-        "downloadCount": 5244,
+        "downloadCount": 5250,
         "platform": "windows",
         "arch": "Any",
         "format": "EXE",
@@ -11690,7 +11690,7 @@
         "label": "Linux x64 DEB"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:39.293Z",
+    "lastSyncedAt": "2026-12-19T08:14:25.390Z",
     "error": null
   },
   "tailremote": {
@@ -11709,7 +11709,7 @@
         "sizeFormatted": "578 B",
         "contentType": "text/plain; charset=utf-8",
         "downloadUrl": "https://github.com/LewisOrton/tailremote/releases/download/v2.3.1/SHA256SUMS.txt",
-        "downloadCount": 70,
+        "downloadCount": 77,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -11721,7 +11721,7 @@
         "sizeFormatted": "266 KB",
         "contentType": "application/zstd",
         "downloadUrl": "https://github.com/LewisOrton/tailremote/releases/download/v2.3.1/tailremote-2.3.1-1-x86_64.pkg.tar.zst",
-        "downloadCount": 18,
+        "downloadCount": 19,
         "platform": "other",
         "arch": "x64",
         "format": "ZST",
@@ -11865,7 +11865,7 @@
         "sizeFormatted": "659 KB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/LewisOrton/tailremote/releases/download/v2.3.1/TailRemote-windows-x64.zip",
-        "downloadCount": 96,
+        "downloadCount": 101,
         "platform": "windows",
         "arch": "x64",
         "format": "ZIP",
@@ -11908,7 +11908,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:40.164Z",
+    "lastSyncedAt": "2026-12-19T08:14:26.255Z",
     "error": null
   },
   "tele2drive": {
@@ -11927,7 +11927,7 @@
         "sizeFormatted": "127 MB",
         "contentType": "application/x-msdownload",
         "downloadUrl": "https://github.com/dimzfrantic/Tele2Drive/releases/download/v0.11.1/Tele2Drive-Public-Portable.exe",
-        "downloadCount": 2072,
+        "downloadCount": 2073,
         "platform": "windows",
         "arch": "Any",
         "format": "EXE",
@@ -11939,14 +11939,14 @@
         "sizeFormatted": "139 MB",
         "contentType": "application/x-msdownload",
         "downloadUrl": "https://github.com/dimzfrantic/Tele2Drive/releases/download/v0.11.1/Tele2Drive-Public-Setup.exe",
-        "downloadCount": 9067,
+        "downloadCount": 9074,
         "platform": "windows",
         "arch": "Any",
         "format": "EXE",
         "label": "Windows Installer"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:40.655Z",
+    "lastSyncedAt": "2026-12-19T08:14:26.707Z",
     "error": null
   },
   "texturecraft": {
@@ -12433,7 +12433,7 @@
         "sizeFormatted": "51 MB",
         "contentType": "application/zstd",
         "downloadUrl": "https://github.com/storytold/texturecraft/releases/download/v0.7.4/texturecraft-0.7.4-linux-x86_64.pkg.tar.zst",
-        "downloadCount": 513,
+        "downloadCount": 514,
         "platform": "other",
         "arch": "x64",
         "format": "ZST",
@@ -12445,7 +12445,7 @@
         "sizeFormatted": "119 B",
         "contentType": "application/pgp-signature",
         "downloadUrl": "https://github.com/storytold/texturecraft/releases/download/v0.7.4/texturecraft-0.7.4-linux-x86_64.pkg.tar.zst.sig",
-        "downloadCount": 154,
+        "downloadCount": 155,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -12541,7 +12541,7 @@
         "sizeFormatted": "71 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/storytold/texturecraft/releases/download/v0.7.4/texturecraft-0.7.4-windows-x64-portable.zip",
-        "downloadCount": 1281,
+        "downloadCount": 1286,
         "platform": "windows",
         "arch": "x64",
         "format": "ZIP",
@@ -12584,7 +12584,7 @@
         "label": "Archive (ZIP)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:41.045Z",
+    "lastSyncedAt": "2026-12-19T08:14:27.148Z",
     "error": null
   },
   "wasmdroid": {
@@ -12730,7 +12730,7 @@
         "label": "Archive (ZIP)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:45.652Z",
+    "lastSyncedAt": "2026-12-19T08:14:31.489Z",
     "error": null
   },
   "ytm-rs": {
@@ -12749,7 +12749,7 @@
         "sizeFormatted": "21 MB",
         "contentType": "application/zstd",
         "downloadUrl": "https://github.com/grapedjuice/ytm-rs/releases/download/v0.4.2/ytm-rs-0.4.2-1-x86_64.pkg.tar.zst",
-        "downloadCount": 1770,
+        "downloadCount": 1774,
         "platform": "other",
         "arch": "x64",
         "format": "ZST",
@@ -12912,7 +12912,7 @@
         "label": "Linux x64 DEB"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:47.856Z",
+    "lastSyncedAt": "2026-12-19T08:14:34.210Z",
     "error": null
   },
   "codex": {
@@ -13087,7 +13087,7 @@
         "sizeFormatted": "235 MB",
         "contentType": "application/x-apple-diskimage",
         "downloadUrl": "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-aarch64-apple-darwin.dmg",
-        "downloadCount": 746,
+        "downloadCount": 748,
         "platform": "macos",
         "arch": "ARM64",
         "format": "DMG",
@@ -13123,7 +13123,7 @@
         "sizeFormatted": "328 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-aarch64-pc-windows-msvc.exe",
-        "downloadCount": 260,
+        "downloadCount": 263,
         "platform": "windows",
         "arch": "ARM64",
         "format": "EXE",
@@ -13183,7 +13183,7 @@
         "sizeFormatted": "121 MB",
         "contentType": "application/x-gtar",
         "downloadUrl": "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-aarch64-unknown-linux-musl.tar.gz",
-        "downloadCount": 1587,
+        "downloadCount": 1592,
         "platform": "linux",
         "arch": "ARM64",
         "format": "TAR.GZ",
@@ -13771,7 +13771,7 @@
         "sizeFormatted": "22 MB",
         "contentType": "application/x-gtar",
         "downloadUrl": "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-code-mode-host-x86_64-unknown-linux-musl.tar.gz",
-        "downloadCount": 2068,
+        "downloadCount": 2074,
         "platform": "linux",
         "arch": "x64",
         "format": "TAR.GZ",
@@ -13867,7 +13867,7 @@
         "sizeFormatted": "1000 KB",
         "contentType": "application/x-gtar",
         "downloadUrl": "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-command-runner-x86_64-pc-windows-msvc.exe.tar.gz",
-        "downloadCount": 88,
+        "downloadCount": 89,
         "platform": "windows",
         "arch": "x64",
         "format": "TAR.GZ",
@@ -14131,7 +14131,7 @@
         "sizeFormatted": "139 MB",
         "contentType": "application/x-gtar",
         "downloadUrl": "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-npm-darwin-arm64-0.179.0.tgz",
-        "downloadCount": 353,
+        "downloadCount": 356,
         "platform": "windows",
         "arch": "ARM64",
         "format": "TGZ",
@@ -14143,7 +14143,7 @@
         "sizeFormatted": "150 MB",
         "contentType": "application/x-gtar",
         "downloadUrl": "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-npm-darwin-x64-0.179.0.tgz",
-        "downloadCount": 81,
+        "downloadCount": 82,
         "platform": "windows",
         "arch": "x64",
         "format": "TGZ",
@@ -14155,7 +14155,7 @@
         "sizeFormatted": "157 MB",
         "contentType": "application/x-gtar",
         "downloadUrl": "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-npm-linux-arm64-0.179.0.tgz",
-        "downloadCount": 241,
+        "downloadCount": 243,
         "platform": "linux",
         "arch": "ARM64",
         "format": "TGZ",
@@ -14167,7 +14167,7 @@
         "sizeFormatted": "154 MB",
         "contentType": "application/x-gtar",
         "downloadUrl": "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-npm-linux-x64-0.179.0.tgz",
-        "downloadCount": 2223,
+        "downloadCount": 2232,
         "platform": "linux",
         "arch": "x64",
         "format": "TGZ",
@@ -14215,7 +14215,7 @@
         "sizeFormatted": "122 MB",
         "contentType": "application/zstd",
         "downloadUrl": "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-package-aarch64-apple-darwin.tar.zst",
-        "downloadCount": 144,
+        "downloadCount": 145,
         "platform": "other",
         "arch": "ARM64",
         "format": "ZST",
@@ -14275,7 +14275,7 @@
         "sizeFormatted": "140 MB",
         "contentType": "application/zstd",
         "downloadUrl": "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-package-aarch64-unknown-linux-musl.tar.zst",
-        "downloadCount": 265,
+        "downloadCount": 268,
         "platform": "other",
         "arch": "ARM64",
         "format": "ZST",
@@ -14311,7 +14311,7 @@
         "sizeFormatted": "133 MB",
         "contentType": "application/zstd",
         "downloadUrl": "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-package-x86_64-apple-darwin.tar.zst",
-        "downloadCount": 37,
+        "downloadCount": 38,
         "platform": "other",
         "arch": "x64",
         "format": "ZST",
@@ -14371,7 +14371,7 @@
         "sizeFormatted": "140 MB",
         "contentType": "application/zstd",
         "downloadUrl": "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-package-x86_64-unknown-linux-musl.tar.zst",
-        "downloadCount": 922,
+        "downloadCount": 925,
         "platform": "other",
         "arch": "x64",
         "format": "ZST",
@@ -14995,7 +14995,7 @@
         "sizeFormatted": "3.4 MB",
         "contentType": "application/x-gtar",
         "downloadUrl": "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-windows-sandbox-setup-x86_64-pc-windows-msvc.exe.tar.gz",
-        "downloadCount": 87,
+        "downloadCount": 88,
         "platform": "windows",
         "arch": "x64",
         "format": "TAR.GZ",
@@ -15031,7 +15031,7 @@
         "sizeFormatted": "257 MB",
         "contentType": "application/x-apple-diskimage",
         "downloadUrl": "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-x86_64-apple-darwin.dmg",
-        "downloadCount": 343,
+        "downloadCount": 344,
         "platform": "macos",
         "arch": "x64",
         "format": "DMG",
@@ -15067,7 +15067,7 @@
         "sizeFormatted": "387 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-x86_64-pc-windows-msvc.exe",
-        "downloadCount": 4050,
+        "downloadCount": 4067,
         "platform": "windows",
         "arch": "x64",
         "format": "EXE",
@@ -15103,7 +15103,7 @@
         "sizeFormatted": "98 MB",
         "contentType": "application/zstd",
         "downloadUrl": "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-x86_64-pc-windows-msvc.exe.zst",
-        "downloadCount": 187,
+        "downloadCount": 191,
         "platform": "other",
         "arch": "x64",
         "format": "ZST",
@@ -15115,7 +15115,7 @@
         "sizeFormatted": "8.3 KB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-x86_64-unknown-linux-musl.sigstore",
-        "downloadCount": 490,
+        "downloadCount": 492,
         "platform": "other",
         "arch": "x64",
         "format": "SIGSTORE",
@@ -15254,7 +15254,7 @@
         "label": "openai_codex_cli_bin-0.179.0-py3-none-win_arm64.whl"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:04.107Z",
+    "lastSyncedAt": "2026-12-19T08:13:50.694Z",
     "error": null
   },
   "flame": {
@@ -15267,7 +15267,7 @@
     "htmlUrl": "https://github.com/marcoarment/flame/releases",
     "body": "",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T08:11:10.129Z",
+    "lastSyncedAt": "2026-12-19T08:13:56.636Z",
     "error": null
   },
   "optimizerduck": {
@@ -15305,7 +15305,7 @@
         "label": "Windows x64 Installer"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:30.400Z",
+    "lastSyncedAt": "2026-12-19T08:14:16.978Z",
     "error": null
   },
   "blip": {
@@ -15403,7 +15403,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:02.764Z",
+    "lastSyncedAt": "2026-12-19T08:13:49.345Z",
     "error": null
   },
   "glint": {
@@ -15434,7 +15434,7 @@
         "sizeFormatted": "21 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/shadijhade/glint/releases/download/v0.24.0/Glint_0.24.0_x64-setup.exe",
-        "downloadCount": 262,
+        "downloadCount": 267,
         "platform": "windows",
         "arch": "x64",
         "format": "EXE",
@@ -15465,7 +15465,7 @@
         "label": "latest.json"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:17.376Z",
+    "lastSyncedAt": "2026-12-19T08:14:03.839Z",
     "error": null
   },
   "hexstrike-ai": {
@@ -15478,7 +15478,7 @@
     "htmlUrl": "https://github.com/0x4m4/hexstrike-ai/releases",
     "body": "",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T08:11:19.816Z",
+    "lastSyncedAt": "2026-12-19T08:14:06.108Z",
     "error": null
   },
   "hypermouse": {
@@ -15552,7 +15552,7 @@
         "label": "Linux x64 DEB"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:20.191Z",
+    "lastSyncedAt": "2026-12-19T08:14:06.575Z",
     "error": null
   },
   "mimik": {
@@ -15607,7 +15607,7 @@
         "sizeFormatted": "136 MB",
         "contentType": "application/vnd.appimage",
         "downloadUrl": "https://github.com/westpoint-io/mimik/releases/download/desktop-v1.4.0/Mimik-1.4.0-x86_64.AppImage",
-        "downloadCount": 41,
+        "downloadCount": 42,
         "platform": "linux",
         "arch": "x64",
         "format": "AppImage",
@@ -15650,7 +15650,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:24.663Z",
+    "lastSyncedAt": "2026-12-19T08:14:11.186Z",
     "error": null
   },
   "openlauncher": {
@@ -15693,7 +15693,7 @@
         "sizeFormatted": "2.3 MB",
         "contentType": "application/vnd.android.package-archive",
         "downloadUrl": "https://github.com/bonfiglioalessio/openLauncher/releases/download/v1.5.0/OpenLauncher-v1.5.0.apk",
-        "downloadCount": 1268,
+        "downloadCount": 1277,
         "platform": "android",
         "arch": "Universal",
         "format": "APK",
@@ -15712,7 +15712,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:29.008Z",
+    "lastSyncedAt": "2026-12-19T08:14:15.620Z",
     "error": null
   },
   "origami-oss": {
@@ -15725,7 +15725,7 @@
     "htmlUrl": "https://github.com/facebookincubator/origami-oss/releases",
     "body": "",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T08:11:30.938Z",
+    "lastSyncedAt": "2026-12-19T08:14:17.400Z",
     "error": null
   },
   "rattle": {
@@ -15738,7 +15738,7 @@
     "htmlUrl": "https://github.com/anthropics/rattle/releases",
     "body": "",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T08:11:34.348Z",
+    "lastSyncedAt": "2026-12-19T08:14:20.656Z",
     "error": null
   },
   "soulshale": {
@@ -15751,7 +15751,7 @@
     "htmlUrl": "https://github.com/hthoene/soulshale/releases",
     "body": "",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T08:11:37.834Z",
+    "lastSyncedAt": "2026-12-19T08:14:24.001Z",
     "error": null
   },
   "win11debloat": {
@@ -15801,7 +15801,7 @@
         "label": "Windows Portable (ZIP)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:46.097Z",
+    "lastSyncedAt": "2026-12-19T08:14:31.983Z",
     "error": null
   },
   "anthropic-sdk-rust": {
@@ -15814,7 +15814,7 @@
     "htmlUrl": "https://github.com/anthropics/anthropic-sdk-rust/releases/tag/v0.3.0",
     "body": "### Features\n\n* **api:** add Claude Science to the product filter of the usage and cost reports\n* **api:** add connector file upload and download counts to user analytics\n* **api:** add images in MCP tool results\n\n  Send `mcp-client-2026-11-21` in place of earlier MCP beta headers. In the beta types, the items of `mcp_tool_result` content are now text or image blocks, so code that assumes text needs to check each item's type.\n\n* **api:** add none to Workspace safeguards_storage for zero data retention\n* **api:** add resource-named ID fields to Claude Tag delete responses and deprecate `id`\n* **api:** add the schema_compilation_rate_limit_exceeded error code\n* **api:** remove five webhook events that are never sent\n* **client:** remove field() and extra_fields() from the types\n\n  To read a field that the SDK doesn't know, use `serde_json::to_value(&value)?[\"name\"]`, or call `unvalidated()` on the call. Your program then needs the `serde_json` crate. Unknown fields are still kept, and sent back with the value.\n\n  `Unvalidated` has no `field()`, `header()`, `request_id()` and `request_workspace_id()` of its own any more. For headers and the request id, call `with_response()` or `raw()`. Its getters whose names ended in an underscore are now `field()`, `header()`, `request_id()`, `fallback_from()` and `drag_from()`.\n\n\n### Bug Fixes\n\n* **api:** declare organization_mcp_servers_disabled and organization_media_urls_disabled as 403 errors\n* **client:** accept url versions from 2.5.4\n* **client:** nest the futures of calls less deeply, so that large programs compile\n* **client:** return the kind Conflict for memory conflicts reported in a stream\n\n  `kind()` is now `ApiErrorKind::Conflict`, and `is_client_error()` is `true`, for a `memory_path_conflict_error` or a `memory_precondition_failed_error` inside a successful response, such as an error event in a stream. Neither becomes retryable.\n\n* **client:** say why the JSON of an Unvalidated value could not be parsed\n* **client:** stop waiting for a credential function after two minutes\n* **helpers:** keep the request ID on a streamed message that is still in progress\n\n  `message_so_far()` on a message stream now returns a message with its `request_id()` and `request_workspace_id()`, also after the stream broke off. Before, only the message from `final_message()` had them. `OutputError::Incomplete` now has a `request_id` too. Its message shows the ID, and `Error::request_id()` returns it.\n\n* **helpers:** leave the calls of a model that refused out of tool_uses()\n\n  `tool_uses()` now returns only the calls after the last `fallback` block. The result is the same as before for messages without one.\n\n\n### Chores\n\n* **internal:** remove unreleased code\n* **internal:** use newer TLS and SSH settings in the dev container\n* **tests:** test invalid, unvalidated and cut-off replies\n* **tests:** test more conversions between types\n\n\n### Documentation\n\n* **api:** attaching safeguards storage turns retention on with zero data retention\n* change a field in the examples of update methods",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T08:10:59.461Z",
+    "lastSyncedAt": "2026-12-19T08:13:46.367Z",
     "error": null
   },
   "apkstart": {
@@ -15857,7 +15857,7 @@
         "sizeFormatted": "3 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/RoutineMiku/apkstart/releases/download/v0.6.7/ApkStart-v0.6.7-app.zip",
-        "downloadCount": 1804,
+        "downloadCount": 1809,
         "platform": "other",
         "arch": "Any",
         "format": "ZIP",
@@ -15869,7 +15869,7 @@
         "sizeFormatted": "20 KB",
         "contentType": "application/json",
         "downloadUrl": "https://github.com/RoutineMiku/apkstart/releases/download/v0.6.7/ApkStart-v0.6.7-manifest.json",
-        "downloadCount": 2616,
+        "downloadCount": 2622,
         "platform": "other",
         "arch": "Any",
         "format": "JSON",
@@ -15888,7 +15888,7 @@
         "label": "Windows x64 Portable (ZIP)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:10:59.942Z",
+    "lastSyncedAt": "2026-12-19T08:13:46.782Z",
     "error": null
   },
   "deepseek-ocr-2": {
@@ -15901,7 +15901,7 @@
     "htmlUrl": "https://github.com/deepseek-ai/DeepSeek-OCR-2/releases",
     "body": "",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T08:11:06.258Z",
+    "lastSyncedAt": "2026-12-19T08:13:52.638Z",
     "error": null
   },
   "deskdive": {
@@ -15987,7 +15987,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:07.250Z",
+    "lastSyncedAt": "2026-12-19T08:13:53.534Z",
     "error": null
   },
   "freefall": {
@@ -16073,7 +16073,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:16.956Z",
+    "lastSyncedAt": "2026-12-19T08:14:03.376Z",
     "error": null
   },
   "heartleo-zlib": {
@@ -16243,7 +16243,7 @@
         "label": "Windows x64 Portable (ZIP)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:19.304Z",
+    "lastSyncedAt": "2026-12-19T08:14:05.636Z",
     "error": null
   },
   "ontology-anything": {
@@ -16329,7 +16329,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:27.690Z",
+    "lastSyncedAt": "2026-12-19T08:14:14.265Z",
     "error": null
   },
   "open-quickshare": {
@@ -16439,7 +16439,7 @@
         "label": "Linux Flatpak"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:28.134Z",
+    "lastSyncedAt": "2026-12-19T08:14:14.665Z",
     "error": null
   },
   "opensky": {
@@ -16482,7 +16482,7 @@
         "sizeFormatted": "359 B",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/saadkamal/opensky/releases/download/v0.9.2/latest.yml",
-        "downloadCount": 1468,
+        "downloadCount": 1476,
         "platform": "other",
         "arch": "Any",
         "format": "YML",
@@ -16585,7 +16585,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:29.486Z",
+    "lastSyncedAt": "2026-12-19T08:14:16.066Z",
     "error": null
   },
   "sdmaid-se": {
@@ -16611,7 +16611,7 @@
         "label": "Android Universal APK"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:36.647Z",
+    "lastSyncedAt": "2026-12-19T08:14:22.716Z",
     "error": null
   },
   "sleepytoken": {
@@ -16709,7 +16709,7 @@
         "label": "sleepytoken.rb"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:37.440Z",
+    "lastSyncedAt": "2026-12-19T08:14:23.575Z",
     "error": null
   },
   "sparkyfitness": {
@@ -16807,7 +16807,7 @@
         "label": "Android Universal APK"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:38.858Z",
+    "lastSyncedAt": "2026-12-19T08:14:24.892Z",
     "error": null
   },
   "agx": {
@@ -16820,7 +16820,7 @@
     "htmlUrl": "https://github.com/xsser/agx/releases",
     "body": "",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T08:10:58.013Z",
+    "lastSyncedAt": "2026-12-19T08:13:44.985Z",
     "error": null
   },
   "argus": {
@@ -16851,7 +16851,7 @@
         "sizeFormatted": "52 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/Ray-lea/Argus/releases/download/v0.9.1/Argus_0.9.1_arm64.exe",
-        "downloadCount": 816,
+        "downloadCount": 826,
         "platform": "windows",
         "arch": "ARM64",
         "format": "EXE",
@@ -16887,7 +16887,7 @@
         "sizeFormatted": "20 KB",
         "contentType": "application/json",
         "downloadUrl": "https://github.com/Ray-lea/Argus/releases/download/v0.9.1/beta-v2.json",
-        "downloadCount": 2684,
+        "downloadCount": 2693,
         "platform": "other",
         "arch": "Any",
         "format": "JSON",
@@ -16899,7 +16899,7 @@
         "sizeFormatted": "531 KB",
         "contentType": "application/json",
         "downloadUrl": "https://github.com/Ray-lea/Argus/releases/download/v0.9.1/beta.json",
-        "downloadCount": 1857,
+        "downloadCount": 1861,
         "platform": "other",
         "arch": "Any",
         "format": "JSON",
@@ -17110,7 +17110,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:00.405Z",
+    "lastSyncedAt": "2026-12-19T08:13:47.142Z",
     "error": null
   },
   "awesome-selfhosted-ai": {
@@ -17123,7 +17123,7 @@
     "htmlUrl": "https://github.com/glincker/awesome-selfhosted-ai/releases/tag/v1.0.0",
     "body": "First stable release of Awesome Self-Hosted AI.\n\n**What is in it**\n- 303 self-hostable open-source AI projects in 16 categories: LLM runtimes, chat interfaces, agents, MCP servers, RAG and vector databases, speech, image and video, document OCR, voice agents, home AI and more.\n- A Rising section for new projects (100 to 499 stars, under a year old). They move to their category at 500 stars.\n- A Source-Available section for popular tools whose license adds terms beyond a standard open-source one.\n- LIVE.md: a table with stars, last push, license and a colored status for every project.\n\n**How it stays current**\n- A weekly GitHub Action checks every repo through the GitHub API and opens a refresh PR.\n- Archived, deleted or year-silent projects move to UNMAINTAINED.md and return on their own if they become active.\n- CI validates every pull request (schema, duplicates, star floor, archived check).\n\n**Contribute**\nAdd one object to data/projects.json. Rules are in CONTRIBUTING.md.",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T08:11:02.326Z",
+    "lastSyncedAt": "2026-12-19T08:13:48.916Z",
     "error": null
   },
   "explainer-video": {
@@ -17136,7 +17136,7 @@
     "htmlUrl": "https://github.com/doorlessai/explainer-video/releases",
     "body": "",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T08:11:08.701Z",
+    "lastSyncedAt": "2026-12-19T08:13:55.273Z",
     "error": null
   },
   "myna": {
@@ -17162,7 +17162,7 @@
         "label": "Archive (ZIP)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:25.541Z",
+    "lastSyncedAt": "2026-12-19T08:14:12.116Z",
     "error": null
   },
   "rust-skills": {
@@ -17175,7 +17175,7 @@
     "htmlUrl": "https://github.com/actionbook/rust-skills/releases",
     "body": "",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T08:11:34.771Z",
+    "lastSyncedAt": "2026-12-19T08:14:21.123Z",
     "error": null
   },
   "rusty-teams": {
@@ -17230,7 +17230,7 @@
         "sizeFormatted": "89 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/danieldaeschle/rusty-teams/releases/download/v0.11.0/rusty-teams-0.11.0-linux-x86_64.AppImage",
-        "downloadCount": 18,
+        "downloadCount": 20,
         "platform": "linux",
         "arch": "x64",
         "format": "AppImage",
@@ -17314,7 +17314,7 @@
         "sizeFormatted": "185 MB",
         "contentType": "application/x-msdos-program",
         "downloadUrl": "https://github.com/danieldaeschle/rusty-teams/releases/download/v0.11.0/rusty-teams-0.11.0-windows-amd64.exe",
-        "downloadCount": 483,
+        "downloadCount": 488,
         "platform": "windows",
         "arch": "x64",
         "format": "EXE",
@@ -17369,7 +17369,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:36.164Z",
+    "lastSyncedAt": "2026-12-19T08:14:22.349Z",
     "error": null
   },
   "vsrustium": {
@@ -17592,7 +17592,7 @@
         "sizeFormatted": "110 MB",
         "contentType": "application/x-debian-package",
         "downloadUrl": "https://github.com/rokartur/rscode/releases/download/v1.151.0.4/RSCode-1.151.0.4-linux-x64.deb",
-        "downloadCount": 912,
+        "downloadCount": 918,
         "platform": "linux",
         "arch": "x64",
         "format": "DEB",
@@ -17652,7 +17652,7 @@
         "sizeFormatted": "165 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/rokartur/rscode/releases/download/v1.151.0.4/RSCode-1.151.0.4-win32-x64.zip",
-        "downloadCount": 1072,
+        "downloadCount": 1078,
         "platform": "windows",
         "arch": "x64",
         "format": "ZIP",
@@ -17688,14 +17688,14 @@
         "sizeFormatted": "343 B",
         "contentType": "application/json",
         "downloadUrl": "https://github.com/rokartur/rscode/releases/download/v1.151.0.4/win32-x64.json",
-        "downloadCount": 924,
+        "downloadCount": 928,
         "platform": "other",
         "arch": "x64",
         "format": "JSON",
         "label": "win32-x64.json"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:44.902Z",
+    "lastSyncedAt": "2026-12-19T08:14:30.744Z",
     "error": null
   },
   "winfour": {
@@ -17721,7 +17721,7 @@
         "label": "Windows Portable (TAR.XZ)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:46.524Z",
+    "lastSyncedAt": "2026-12-19T08:14:32.388Z",
     "error": null
   },
   "wrappli": {
@@ -17747,7 +17747,7 @@
         "label": "Android Universal APK"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:47.434Z",
+    "lastSyncedAt": "2026-12-19T08:14:33.305Z",
     "error": null
   },
   "form-md": {
@@ -17766,7 +17766,7 @@
         "sizeFormatted": "2.7 KB",
         "contentType": "application/json",
         "downloadUrl": "https://github.com/nodemode-dev/form.md/releases/download/v0.70.0/form-app.json",
-        "downloadCount": 230,
+        "downloadCount": 232,
         "platform": "other",
         "arch": "Any",
         "format": "JSON",
@@ -18030,14 +18030,14 @@
         "sizeFormatted": "2 KB",
         "contentType": "text/plain; charset=utf-8",
         "downloadUrl": "https://github.com/nodemode-dev/form.md/releases/download/v0.70.0/SHA256SUMS.txt",
-        "downloadCount": 236,
+        "downloadCount": 238,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:11.463Z",
+    "lastSyncedAt": "2026-12-19T08:13:57.930Z",
     "error": null
   },
   "formcel": {
@@ -18056,7 +18056,7 @@
         "sizeFormatted": "1.9 KB",
         "contentType": "application/json",
         "downloadUrl": "https://github.com/nodemode-dev/formcel/releases/download/v0.52.1/form-app.json",
-        "downloadCount": 532,
+        "downloadCount": 534,
         "platform": "other",
         "arch": "Any",
         "format": "JSON",
@@ -18176,14 +18176,14 @@
         "sizeFormatted": "965 B",
         "contentType": "text/plain; charset=utf-8",
         "downloadUrl": "https://github.com/nodemode-dev/formcel/releases/download/v0.52.1/SHA256SUMS.txt",
-        "downloadCount": 556,
+        "downloadCount": 558,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:11.894Z",
+    "lastSyncedAt": "2026-12-19T08:13:58.367Z",
     "error": null
   },
   "formcut": {
@@ -18238,7 +18238,7 @@
         "sizeFormatted": "2.7 KB",
         "contentType": "application/json",
         "downloadUrl": "https://github.com/nodemode-dev/formcut/releases/download/v2.37.1/form-app.json",
-        "downloadCount": 636,
+        "downloadCount": 638,
         "platform": "other",
         "arch": "Any",
         "format": "JSON",
@@ -18382,7 +18382,7 @@
         "sizeFormatted": "1.4 KB",
         "contentType": "text/plain; charset=utf-8",
         "downloadUrl": "https://github.com/nodemode-dev/formcut/releases/download/v2.37.1/SHA256SUMS.txt",
-        "downloadCount": 660,
+        "downloadCount": 661,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -18401,7 +18401,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:12.305Z",
+    "lastSyncedAt": "2026-12-19T08:13:58.816Z",
     "error": null
   },
   "formdesign": {
@@ -18420,7 +18420,7 @@
         "sizeFormatted": "3.2 KB",
         "contentType": "application/json",
         "downloadUrl": "https://github.com/nodemode-dev/formdesign/releases/download/v0.98.1/form-app.json",
-        "downloadCount": 234,
+        "downloadCount": 236,
         "platform": "other",
         "arch": "Any",
         "format": "JSON",
@@ -18720,14 +18720,14 @@
         "sizeFormatted": "2.5 KB",
         "contentType": "text/plain; charset=utf-8",
         "downloadUrl": "https://github.com/nodemode-dev/formdesign/releases/download/v0.98.1/SHA256SUMS.txt",
-        "downloadCount": 251,
+        "downloadCount": 253,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:12.803Z",
+    "lastSyncedAt": "2026-12-19T08:13:59.348Z",
     "error": null
   },
   "formlit": {
@@ -18746,7 +18746,7 @@
         "sizeFormatted": "2.4 KB",
         "contentType": "application/json",
         "downloadUrl": "https://github.com/nodemode-dev/formlit/releases/download/v0.62.0/form-app.json",
-        "downloadCount": 231,
+        "downloadCount": 233,
         "platform": "other",
         "arch": "Any",
         "format": "JSON",
@@ -18998,14 +18998,14 @@
         "sizeFormatted": "2 KB",
         "contentType": "text/plain; charset=utf-8",
         "downloadUrl": "https://github.com/nodemode-dev/formlit/releases/download/v0.62.0/SHA256SUMS.txt",
-        "downloadCount": 249,
+        "downloadCount": 251,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:13.274Z",
+    "lastSyncedAt": "2026-12-19T08:13:59.816Z",
     "error": null
   },
   "formpath": {
@@ -19024,7 +19024,7 @@
         "sizeFormatted": "2.2 KB",
         "contentType": "application/json",
         "downloadUrl": "https://github.com/nodemode-dev/formpath/releases/download/v0.73.0/form-app.json",
-        "downloadCount": 680,
+        "downloadCount": 682,
         "platform": "other",
         "arch": "Any",
         "format": "JSON",
@@ -19276,14 +19276,14 @@
         "sizeFormatted": "2 KB",
         "contentType": "text/plain; charset=utf-8",
         "downloadUrl": "https://github.com/nodemode-dev/formpath/releases/download/v0.73.0/SHA256SUMS.txt",
-        "downloadCount": 718,
+        "downloadCount": 719,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:13.727Z",
+    "lastSyncedAt": "2026-12-19T08:14:00.277Z",
     "error": null
   },
   "formpdf": {
@@ -19302,7 +19302,7 @@
         "sizeFormatted": "2.8 KB",
         "contentType": "application/json",
         "downloadUrl": "https://github.com/nodemode-dev/formPDF/releases/download/v0.73.1/form-app.json",
-        "downloadCount": 527,
+        "downloadCount": 529,
         "platform": "other",
         "arch": "Any",
         "format": "JSON",
@@ -19554,14 +19554,14 @@
         "sizeFormatted": "2 KB",
         "contentType": "text/plain; charset=utf-8",
         "downloadUrl": "https://github.com/nodemode-dev/formPDF/releases/download/v0.73.1/SHA256SUMS.txt",
-        "downloadCount": 553,
+        "downloadCount": 554,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:14.249Z",
+    "lastSyncedAt": "2026-12-19T08:14:00.747Z",
     "error": null
   },
   "formportal": {
@@ -19580,7 +19580,7 @@
         "sizeFormatted": "2.8 KB",
         "contentType": "application/json",
         "downloadUrl": "https://github.com/nodemode-dev/formportal/releases/download/v0.86.1/form-app.json",
-        "downloadCount": 34,
+        "downloadCount": 36,
         "platform": "other",
         "arch": "Any",
         "format": "JSON",
@@ -19820,14 +19820,14 @@
         "sizeFormatted": "1.9 KB",
         "contentType": "text/plain; charset=utf-8",
         "downloadUrl": "https://github.com/nodemode-dev/formportal/releases/download/v0.86.1/SHA256SUMS.txt",
-        "downloadCount": 36,
+        "downloadCount": 38,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:14.658Z",
+    "lastSyncedAt": "2026-12-19T08:14:01.120Z",
     "error": null
   },
   "formtxt": {
@@ -19846,7 +19846,7 @@
         "sizeFormatted": "1.9 KB",
         "contentType": "application/json",
         "downloadUrl": "https://github.com/nodemode-dev/formtxt/releases/download/v0.41.1/form-app.json",
-        "downloadCount": 528,
+        "downloadCount": 530,
         "platform": "other",
         "arch": "Any",
         "format": "JSON",
@@ -19966,14 +19966,14 @@
         "sizeFormatted": "965 B",
         "contentType": "text/plain; charset=utf-8",
         "downloadUrl": "https://github.com/nodemode-dev/formtxt/releases/download/v0.41.1/SHA256SUMS.txt",
-        "downloadCount": 556,
+        "downloadCount": 557,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:15.183Z",
+    "lastSyncedAt": "2026-12-19T08:14:01.604Z",
     "error": null
   },
   "formvfx": {
@@ -19992,7 +19992,7 @@
         "sizeFormatted": "3.8 KB",
         "contentType": "application/json",
         "downloadUrl": "https://github.com/nodemode-dev/formVFX/releases/download/v0.82.3/form-app.json",
-        "downloadCount": 232,
+        "downloadCount": 234,
         "platform": "other",
         "arch": "Any",
         "format": "JSON",
@@ -20244,14 +20244,14 @@
         "sizeFormatted": "2 KB",
         "contentType": "text/plain; charset=utf-8",
         "downloadUrl": "https://github.com/nodemode-dev/formVFX/releases/download/v0.82.3/SHA256SUMS.txt",
-        "downloadCount": 250,
+        "downloadCount": 252,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:15.647Z",
+    "lastSyncedAt": "2026-12-19T08:14:02.032Z",
     "error": null
   },
   "formvis": {
@@ -20270,7 +20270,7 @@
         "sizeFormatted": "3.5 KB",
         "contentType": "application/json",
         "downloadUrl": "https://github.com/nodemode-dev/formvis/releases/download/v2.16.1/form-app.json",
-        "downloadCount": 527,
+        "downloadCount": 529,
         "platform": "other",
         "arch": "Any",
         "format": "JSON",
@@ -20714,14 +20714,14 @@
         "sizeFormatted": "3.4 KB",
         "contentType": "text/plain; charset=utf-8",
         "downloadUrl": "https://github.com/nodemode-dev/formvis/releases/download/v2.16.1/SHA256SUMS.txt",
-        "downloadCount": 530,
+        "downloadCount": 532,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:16.104Z",
+    "lastSyncedAt": "2026-12-19T08:14:02.451Z",
     "error": null
   },
   "formwav": {
@@ -20740,7 +20740,7 @@
         "sizeFormatted": "1.7 KB",
         "contentType": "application/json",
         "downloadUrl": "https://github.com/nodemode-dev/formwav/releases/download/v2.48.4/form-app.json",
-        "downloadCount": 79,
+        "downloadCount": 81,
         "platform": "other",
         "arch": "Any",
         "format": "JSON",
@@ -20920,14 +20920,14 @@
         "sizeFormatted": "1.4 KB",
         "contentType": "text/plain; charset=utf-8",
         "downloadUrl": "https://github.com/nodemode-dev/formwav/releases/download/v2.48.4/SHA256SUMS.txt",
-        "downloadCount": 86,
+        "downloadCount": 87,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:16.494Z",
+    "lastSyncedAt": "2026-12-19T08:14:02.903Z",
     "error": null
   },
   "ace-music-v1-flash": {
@@ -20982,7 +20982,7 @@
         "sizeFormatted": "13 MB",
         "contentType": "application/x-apple-diskimage",
         "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/ACE-Music-macOS-arm64.dmg",
-        "downloadCount": 800,
+        "downloadCount": 802,
         "platform": "macos",
         "arch": "ARM64",
         "format": "DMG",
@@ -20994,7 +20994,7 @@
         "sizeFormatted": "294 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/ACE-Music-Windows-x64-setup.exe",
-        "downloadCount": 2103,
+        "downloadCount": 2112,
         "platform": "windows",
         "arch": "x64",
         "format": "EXE",
@@ -21042,7 +21042,7 @@
         "sizeFormatted": "13 MB",
         "contentType": "application/x-gtar",
         "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/ACE.Music.app.tar.gz",
-        "downloadCount": 272,
+        "downloadCount": 273,
         "platform": "other",
         "arch": "Any",
         "format": "TAR.GZ",
@@ -21126,7 +21126,7 @@
         "sizeFormatted": "294 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/ACE.Music_0.3.2_x64-setup.exe",
-        "downloadCount": 1209,
+        "downloadCount": 1214,
         "platform": "windows",
         "arch": "x64",
         "format": "EXE",
@@ -21270,7 +21270,7 @@
         "sizeFormatted": "5.3 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/acemusic-cpp-windows-x64-cpu.zip",
-        "downloadCount": 79,
+        "downloadCount": 85,
         "platform": "windows",
         "arch": "x64",
         "format": "ZIP",
@@ -21366,7 +21366,7 @@
         "sizeFormatted": "4.5 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/acemusic-windows-amd64.zip",
-        "downloadCount": 1345,
+        "downloadCount": 1355,
         "platform": "windows",
         "arch": "x64",
         "format": "ZIP",
@@ -21378,7 +21378,7 @@
         "sizeFormatted": "94 B",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/acemusic-windows-amd64.zip.sha256",
-        "downloadCount": 917,
+        "downloadCount": 924,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -21402,7 +21402,7 @@
         "sizeFormatted": "19 MB",
         "contentType": "application/gzip",
         "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/audio-cpu-windows-x64-20cef242d44bc502c1ab534b8bc3d81667e3df77061bc5f75eb37843b2c8afbc.gz",
-        "downloadCount": 693,
+        "downloadCount": 698,
         "platform": "other",
         "arch": "x64",
         "format": "GZ",
@@ -21426,7 +21426,7 @@
         "sizeFormatted": "11 KB",
         "contentType": "application/x-powershell",
         "downloadUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.2/install.ps1",
-        "downloadCount": 987,
+        "downloadCount": 992,
         "platform": "other",
         "arch": "Any",
         "format": "PS1",
@@ -21457,7 +21457,7 @@
         "label": "latest.json"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:10:57.560Z",
+    "lastSyncedAt": "2026-12-19T08:13:44.469Z",
     "error": null
   },
   "openface": {
@@ -21867,7 +21867,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:28.538Z",
+    "lastSyncedAt": "2026-12-19T08:14:15.175Z",
     "error": null
   },
   "bookorbit": {
@@ -21880,7 +21880,7 @@
     "htmlUrl": "https://github.com/bookorbit/bookorbit/releases/tag/v3.13.0",
     "body": "## Highlights\r\n\r\n<div align=\"center\">\r\n\r\n<h1>📱 BookOrbit for Android is here!</h1>\r\n\r\n<p><strong>The official app is now on Google Play.</strong><br>Your ebooks, audiobooks, comics and PDFs, from your own server to your pocket.</p>\r\n\r\n<a href=\"https://play.google.com/store/apps/details?id=app.bookorbit.reader\"><img width=\"280\" alt=\"Get BookOrbit on Google Play\" src=\"https://github.com/user-attachments/assets/dd82b0f3-fa5a-4c0b-82e2-d26b8fa84bb9\" /></a>\r\n\r\n</div>\r\n\r\n<hr>\r\n\r\n- **BookOrbit for Android is on Google Play**: Read ebooks, PDFs and comics, listen to audiobooks and follow read-alongs from your own server. Download for offline use, and your place stays in step with the web, Kobo and KOReader. Get it on Google Play https://play.google.com/store/apps/details?id=app.bookorbit.reader\r\n\r\n<img width=\"900\" alt=\"The Android app: home, library, reader themes and audiobook player\" src=\"https://github.com/user-attachments/assets/6846178f-7519-43d3-abc4-9c57389c5729\" />\r\n<img width=\"900\" alt=\"The Android app: Constellations, achievements, reading activity and book requests\" src=\"https://github.com/user-attachments/assets/58951538-ffa7-47c3-b59a-13a308548774\" />\r\n\r\n<hr>\r\n\r\n- **Magazines get a place of their own**: Issues are ordered by issue date, and each magazine has its own page with a row for every year. Turn on \"Files are magazine issues\" for a library, and BookOrbit reads the magazine, date and number from folder and file names. <!-- icon: Newspaper -->\r\n\r\n<img width=\"600\" alt=\"The Magazines page with a card for each title\" src=\"https://github.com/user-attachments/assets/fb6090c0-b08a-42b5-827f-c2f37af1428c\" />\r\n<img width=\"600\" alt=\"One magazine with its issues grouped by year\" src=\"https://github.com/user-attachments/assets/03482994-3012-4662-bc60-f7a08111a6cc\" />\r\n<img width=\"600\" alt=\"The library setting that treats files as magazine issues\" src=\"https://github.com/user-attachments/assets/38de0934-f2e2-4420-8ad2-0fe95e644901\" />\r\n\r\n<hr>\r\n\r\n- **A new wordmark and galaxy sign-in pages**: BookOrbit has a mark of its own, with a galaxy for the O. Every sign-in page shows a galaxy drawn in the colours of the current theme, light or dark. The same galaxy is now the browser tab and app icon. <!-- icon: Sparkles -->\r\n\r\n<img width=\"340\" alt=\"The new BookOrbit wordmark with a galaxy for the O\" src=\"https://github.com/user-attachments/assets/29ba1567-4227-4ce3-9316-cc2e26d93655\" />\r\n<img width=\"340\" alt=\"The new wordmark on the light theme\" src=\"https://github.com/user-attachments/assets/6adbf882-ff43-4c20-91d8-9d9b07aa968a\" />\r\n<img width=\"600\" alt=\"The sign-in page with a galaxy beside the form\" src=\"https://github.com/user-attachments/assets/914ef0e3-634a-4ba6-91ae-d4ac37feae48\" />\r\n\r\n<hr>\r\n\r\n- **Rate books with CAWPILE**: Score characters, atmosphere, writing, plot, intrigue, logic and enjoyment, and BookOrbit sets the stars from the average. Filter, sort and build Smart Scopes from the scores. Turn it on in Settings, under Library Behavior. <!-- icon: Star -->\r\n\r\n<img width=\"600\" alt=\"The seven CAWPILE scores on a book page\" src=\"https://github.com/user-attachments/assets/28e4310a-3d97-49c1-93e6-1df63311643d\" />\r\n<img width=\"500\" alt=\"The CAWPILE score shown beside the star rating\" src=\"https://github.com/user-attachments/assets/b5a6016a-8f09-4720-8b05-dfd1b6281aac\" />\r\n<br>\r\n<img width=\"284\" alt=\"The CAWPILE fields in the filter list\" src=\"https://github.com/user-attachments/assets/6efb0740-862e-44f0-ad11-4323f2ffd9ba\" />\r\n<img width=\"500\" alt=\"A Smart Scope built on CAWPILE scores\" src=\"https://github.com/user-attachments/assets/4c849485-d92f-4e2a-9383-8c1319b0b2b1\" />\r\n\r\n<hr>\r\n\r\n- **A rebuilt dashboard**: New cards cover current reading, the yearly goal, streak, authors, series and more, each appearing as soon as it is ready. Arrange cards and shelves right on the page, with the spare ones waiting in a tray. <!-- icon: LayoutDashboard -->\r\n\r\n<img width=\"600\" alt=\"The new dashboard with reading, goal, streak, author and series cards\" src=\"https://github.com/user-attachments/assets/0f877a44-4090-453b-a096-d95d0e0ab06e\" />\r\n<img width=\"900\" alt=\"The tray of cards that can be added while editing the dashboard\" src=\"https://github.com/user-attachments/assets/cc56c848-ead8-4a78-974c-10fe41cdee2b\" />\r\n\r\n<hr>\r\n\r\n- **A new My Reading page**: Eleven cards each answer one question, from the reading calendar and books finished to the hours spent reading, where books tend to be put down and which devices are used. Each card states its takeaway under the title. <!-- icon: CalendarDays -->\r\n\r\n<img width=\"600\" alt=\"The reading calendar, books finished and reading rhythm\" src=\"https://github.com/user-attachments/assets/fbf82147-e61e-4983-93c5-512a20c36baf\" />\r\n<img width=\"600\" alt=\"Books in progress, hours by genre and the finished shelf\" src=\"https://github.com/user-attachments/assets/2fd7df7f-fe99-444f-a4e8-4729e4115a07\" />\r\n<img width=\"600\" alt=\"Time to finish, session length and reading by device\" src=\"https://github.com/user-attachments/assets/40e45aac-3f0d-466f-9b27-3d3a77770f36\" />\r\n\r\n<hr>\r\n\r\n- **A new Library Stats page**: See metadata gaps, formats, storage, genres, series, publication years, languages, narrators and more. Click a count to open the books behind it, which makes the ones that need work easy to find. <!-- icon: ChartPie -->\r\n\r\n<img width=\"600\" alt=\"Library totals and metadata health\" src=\"https://github.com/user-attachments/assets/c92eafa0-3b3f-41c8-82e8-eb0b437259be\" />\r\n<img width=\"600\" alt=\"Formats, storage, genres and series\" src=\"https://github.com/user-attachments/assets/61f8be6e-f48f-492e-88af-95a2f643f041\" />\r\n<img width=\"600\" alt=\"Publication years, book lengths, languages and narrators\" src=\"https://github.com/user-attachments/assets/d618754c-d2f3-4812-a3f6-bd8157e65574\" />\r\n<img width=\"600\" alt=\"Reading progress, authors and publishers\" src=\"https://github.com/user-attachments/assets/4b21c84c-4516-4763-a7ef-887ed8a591f0\" />\r\n\r\n<hr>\r\n\r\n- **Notifications that put problems first**: Anything waiting on a decision sits at the top with a button to act on it, and the rest is grouped by day. The panel opens beside the sidebar, or as a sheet on phones. Clearing can be undone, and every notification type is now translated. <!-- icon: Bell -->\r\n\r\n<img width=\"300\" alt=\"The notification panel with items that need attention at the top\" src=\"https://github.com/user-attachments/assets/f75bf018-286e-4b77-b26e-08dafc340a48\" />\r\n\r\n<hr>\r\n\r\n- **Bookmark PDF pages**: Mark a page from the toolbar or with the B key, add a title and a note, and find every bookmark in the new Marks tab of the web reader. <!-- icon: Bookmark -->\r\n\r\n<img width=\"600\" alt=\"Six page bookmarks listed beside a magazine in the PDF reader\" src=\"https://github.com/user-attachments/assets/893885c8-76f8-4ae4-bcc9-ddd3326e0cbc\" />\r\n\r\n<hr>\r\n\r\n- **See what a story guide holds**: The book page now shows whether a guide is ready and how many people, places, terms, ties and summaries it has, without revealing any of them. An optional cover badge, off by default, marks the books that have a guide. <!-- icon: Info -->\r\n\r\n<img width=\"600\" alt=\"A book page with its story guide card\" src=\"https://github.com/user-attachments/assets/0d669469-1068-46b5-b08c-dae64eb445f7\" />\r\n<img width=\"300\" alt=\"The story guide card with its counts\" src=\"https://github.com/user-attachments/assets/cf55e5e4-023f-491e-b16d-e8f7f759fdd3\" />\r\n\r\n<hr>\r\n\r\n\r\n\r\n## Before updating an existing installation\r\n\r\n> [!IMPORTANT]\r\n> **BookOrbit v3.13.0 does not require a PostgreSQL upgrade.** Keep your current database image when updating the app. A fresh installation with an empty database needs no repair.\r\n\r\n### Updating with Docker Compose\r\n\r\nWith the bundled Compose file and PostgreSQL already running, back up your database first. If you pin the app version, set `APP_IMAGE=ghcr.io/bookorbit/bookorbit:3.13.0` in `.env`. Run these commands from your Compose directory to update only BookOrbit.\r\n\r\n```bash\r\ndocker compose pull app\r\ndocker compose up -d --no-deps app\r\n```\r\n\r\nPulling the whole stack can also replace PostgreSQL. The `pgvector/pgvector:pg18` tag moved from Debian Bookworm to Trixie, changing how PostgreSQL sorts text even though it stayed on version 18. The new Compose file pins `pg18-trixie`. **Check [which image is running](https://github.com/bookorbit/bookorbit/blob/v3.13.0/docs/POSTGRES_COLLATION.md#before-changing-the-image) before switching an existing database to Trixie.** Switching can itself trigger the warning.\r\n\r\n### Already seeing “PostgreSQL reports a collation version mismatch”?\r\n\r\nv3.13.0 adds this warning for administrators, so it can reveal an earlier database image change. The warning alone does not mean your books are lost. Searches and sorting may give incorrect results until the affected indexes are rebuilt.\r\n\r\n1. [Check the database versions](https://github.com/bookorbit/bookorbit/blob/v3.13.0/docs/POSTGRES_COLLATION.md#check-the-database). If they match, skip the repair.\r\n2. If they differ, follow the [step-by-step repair guide](https://github.com/bookorbit/bookorbit/blob/v3.13.0/docs/POSTGRES_COLLATION.md#repair-a-confirmed-mismatch). Stop BookOrbit and anything else writing to the database, leave PostgreSQL running, and verify a backup before rebuilding the indexes.\r\n3. **Only refresh the recorded version after the rebuild succeeds.** Stop on any error. Changing the image tag alone cannot repair the indexes.\r\n\r\n---\r\n\r\n### Features\r\n\r\n* **annotations:** add page bookmarks to the PDF reader ([a8958c2](https://github.com/bookorbit/bookorbit/commit/a8958c2e8b26658284410a20d02333f592b6a1a8)) by @neonsolstice, closes [bookorbit/bookorbit-ios-support#190](https://github.com/bookorbit/bookorbit/issues/190)\r\n* **books:** add CAWPILE ratings with Smart Scope rules and sorts ([0f1eb32](https://github.com/bookorbit/bookorbit/commit/0f1eb327acc02c89f54a0a87eb0648c6ca1f5e5a)) by @neonsolstice\r\n* **books:** build story guides for Hungarian books ([#2365](https://github.com/bookorbit/bookorbit/issues/2365)) ([ca81dc6](https://github.com/bookorbit/bookorbit/commit/ca81dc67b71613ecfba5d5497b0ac95d65c86276)) by @FlyinPancake, closes [#2281](https://github.com/bookorbit/bookorbit/issues/2281)\r\n* **books:** show story guide info on the web without exposing guide content ([5caf66c](https://github.com/bookorbit/bookorbit/commit/5caf66c1f4109f44bc4914ef6f6ab82226806e94)) by @neonsolstice\r\n* **client:** add android app download links ([998a736](https://github.com/bookorbit/bookorbit/commit/998a736dda1f07f7760e3669fe8a12af3c04775d)) by @neonsolstice\r\n* **client:** add the galaxy wordmark and galaxy sign-in pages ([f588236](https://github.com/bookorbit/bookorbit/commit/f58823650d252364ce94749ed85fca429fb01262)) by @neonsolstice\r\n* **client:** rebuild the dashboard with streamed cards and on-page editing ([f159074](https://github.com/bookorbit/bookorbit/commit/f1590741a50cfe04a04e7e5ea6e906f7979466aa)) by @neonsolstice\r\n* **metadata:** add BnF to the bundled provider directory ([bfef15d](https://github.com/bookorbit/bookorbit/commit/bfef15df95e40903b417f1cdaeaf2b32b953041c)) by @neonsolstice\r\n* **notifications:** rebuild the panel and translate every notification type ([40756c2](https://github.com/bookorbit/bookorbit/commit/40756c27c38106469294be33785c5eb29c9090bd)) by @neonsolstice\r\n* **obsidian-sync:** add Obsidian vault sync tool ([#2482](https://github.com/bookorbit/bookorbit/issues/2482)) ([8c5e575](https://github.com/bookorbit/bookorbit/commit/8c5e5750f99334d129dbd523dd0f036cd6ee1a35)) by @Dukko\r\n* **read-aloud:** send the emissions stage to a remote ghost-story server ([#2353](https://github.com/bookorbit/bookorbit/issues/2353)) ([d20998f](https://github.com/bookorbit/bookorbit/commit/d20998febfa71b411c2b26be34fc54c7898d0bb3)) by @camerontaylor\r\n* **read-aloud:** use MMS for languages without a QuartzNet model ([#2497](https://github.com/bookorbit/bookorbit/issues/2497)) ([cff6c35](https://github.com/bookorbit/bookorbit/commit/cff6c35d2",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T08:11:03.156Z",
+    "lastSyncedAt": "2026-12-19T08:13:49.773Z",
     "error": null
   },
   "icon-design": {
@@ -21893,7 +21893,7 @@
     "htmlUrl": "https://github.com/Jaksenc/icon-design/releases/tag/v0.2.0",
     "body": "One icon skill for Claude Code, Codex, and Cursor.\n\n### What's included\n- **One skill (`icon-design`)**: triggers automatically and opens only the reference needed for the task.\n- **Starts with your codebase**: checks your existing icon library (Lucide, Heroicons, Radix, Material Symbols, SF Symbols, Phosphor, or custom SVGs) first, matches rendered stroke width for custom gaps, and fixes live toolbar alignment.\n- **Clean greenfield default**: when starting from scratch, defaults to `1.25 px` at 16 px and `1.5 px` at 24 px with transparent cutouts and balanced optical weight across siblings.\n- **Local SVG audit and gallery**: zero-dependency Python tool to scan standalone `.svg` and inline `<svg>` components, or compare icons beside neighbors on light and dark with a Squint blur toggle.\n\n### Install\n```bash\nnpx skills add Jaksenc/icon-design -g\n```\n\nOr paste `https://github.com/Jaksenc/icon-design` into **Cursor → Settings → Plugins**.",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T08:11:20.664Z",
+    "lastSyncedAt": "2026-12-19T08:14:07.026Z",
     "error": null
   },
   "macamp": {
@@ -21924,14 +21924,14 @@
         "sizeFormatted": "11 MB",
         "contentType": "application/x-apple-diskimage",
         "downloadUrl": "https://github.com/alexrel/macamp/releases/download/v0.19/MacAmp.dmg",
-        "downloadCount": 14,
+        "downloadCount": 15,
         "platform": "macos",
         "arch": "Any",
         "format": "DMG",
         "label": "macOS DMG"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:23.788Z",
+    "lastSyncedAt": "2026-12-19T08:14:10.293Z",
     "error": null
   },
   "phonebox": {
@@ -21998,7 +21998,7 @@
         "sizeFormatted": "12 KB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/ersinkoc/phonebox/releases/download/v0.11.7/PhoneBox-0.11.7.intoto.jsonl",
-        "downloadCount": 49,
+        "downloadCount": 51,
         "platform": "other",
         "arch": "Any",
         "format": "JSONL",
@@ -22089,7 +22089,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:31.967Z",
+    "lastSyncedAt": "2026-12-19T08:14:18.501Z",
     "error": null
   },
   "rustjx": {
@@ -22102,7 +22102,7 @@
     "htmlUrl": "https://github.com/RustJX/rustjx/releases/tag/v0.3.1",
     "body": "## Language and hydration per page\n\nA loader can choose the document language with `page.lang(\"fr\")`. RustJX applies the language to the first HTML response and updates it on client navigation. [#88](https://github.com/RustJX/rustjx/pull/88)\n\nFor a read-only page, use `page.server_only()` to keep the HTML, metadata and stylesheet while omitting the hydration script and embedded props JSON. The setting applies to one response. Links to the page load a full document. [#91](https://github.com/RustJX/rustjx/pull/91)\n\n```rust\npage.lang(\"fr\")\n    .server_only()\n    .render(entries, Metadata::title(\"Actualités\"))\n    .await\n```\n\nThanks to @YNDmitry for proposing and implementing both options.\n\n## CLI and documentation\n\n- Run `cargo rustjx server-bundle --help` to see the available runtimes. Help also works for `new`, `build`, `check` and `dev`.\n- The CLI suggests a command when a typo has one clear match. File errors from `server-bundle` now include the input path.\n- See the [configuration reference](https://github.com/RustJX/rustjx/blob/v0.3.1/docs/configuration.md) and [hybrid example](https://github.com/RustJX/rustjx/tree/v0.3.1/examples/hybrid).\n\n## Upgrade\n\n```sh\ncargo install cargo-rustjx --version 0.3.1 --locked\n```\n\nFor an existing app, set `rustjx = \"0.3.1\"` in `Cargo.toml`, replacing any exact release candidate pin. New apps use this stable version requirement automatically.\n\n[Changelog](https://rustjx.com/changelog#v0.3.1) · [Server-only benchmark](https://rustjx.com/benchmarks/server-only) · [Engine](https://crates.io/crates/rustjx/0.3.1) · [CLI](https://crates.io/crates/cargo-rustjx/0.3.1) · [All changes since 0.3.0](https://github.com/RustJX/rustjx/compare/v0.3.0...v0.3.1)\n",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T08:11:35.727Z",
+    "lastSyncedAt": "2026-12-19T08:14:21.910Z",
     "error": null
   },
   "anicraft": {
@@ -22481,7 +22481,7 @@
         "sizeFormatted": "25 MB",
         "contentType": "application/vnd.flatpak",
         "downloadUrl": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-x86_64.flatpak",
-        "downloadCount": 6416,
+        "downloadCount": 6419,
         "platform": "linux",
         "arch": "x64",
         "format": "Flatpak",
@@ -22529,7 +22529,7 @@
         "sizeFormatted": "26 MB",
         "contentType": "application/zstd",
         "downloadUrl": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-x86_64.pkg.tar.zst",
-        "downloadCount": 3801,
+        "downloadCount": 3803,
         "platform": "other",
         "arch": "x64",
         "format": "ZST",
@@ -22541,7 +22541,7 @@
         "sizeFormatted": "119 B",
         "contentType": "application/pgp-signature",
         "downloadUrl": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-x86_64.pkg.tar.zst.sig",
-        "downloadCount": 648,
+        "downloadCount": 649,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -22601,7 +22601,7 @@
         "sizeFormatted": "65 MB",
         "contentType": "application/x-apple-diskimage",
         "downloadUrl": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-macos-universal.dmg",
-        "downloadCount": 26083,
+        "downloadCount": 26088,
         "platform": "macos",
         "arch": "Universal",
         "format": "DMG",
@@ -22709,7 +22709,7 @@
         "sizeFormatted": "5 KB",
         "contentType": "text/plain; charset=utf-8",
         "downloadUrl": "https://github.com/storytold/anicraft/releases/download/v0.3.0/SHA256SUMS.txt",
-        "downloadCount": 28452,
+        "downloadCount": 28457,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -22728,7 +22728,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:10:58.428Z",
+    "lastSyncedAt": "2026-12-19T08:13:45.386Z",
     "error": null
   },
   "artcraft": {
@@ -23131,7 +23131,7 @@
         "sizeFormatted": "42 MB",
         "contentType": "application/zstd",
         "downloadUrl": "https://github.com/storytold/artcraft/releases/download/artcraft-v0.41.1/artcraft-0.41.1-linux-x86_64.pkg.tar.zst",
-        "downloadCount": 4954,
+        "downloadCount": 4956,
         "platform": "other",
         "arch": "x64",
         "format": "ZST",
@@ -23143,7 +23143,7 @@
         "sizeFormatted": "119 B",
         "contentType": "application/pgp-signature",
         "downloadUrl": "https://github.com/storytold/artcraft/releases/download/artcraft-v0.41.1/artcraft-0.41.1-linux-x86_64.pkg.tar.zst.sig",
-        "downloadCount": 1414,
+        "downloadCount": 1416,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -23227,7 +23227,7 @@
         "sizeFormatted": "45 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/storytold/artcraft/releases/download/artcraft-v0.41.1/ArtCraft_0.41.1_x64_en-US.msi",
-        "downloadCount": 31539,
+        "downloadCount": 31541,
         "platform": "windows",
         "arch": "Any",
         "format": "MSI",
@@ -23282,7 +23282,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:00.853Z",
+    "lastSyncedAt": "2026-12-19T08:13:47.539Z",
     "error": null
   },
   "cadcraft": {
@@ -23397,7 +23397,7 @@
         "sizeFormatted": "91 MB",
         "contentType": "application/x-debian-package",
         "downloadUrl": "https://github.com/storytold/cadcraft/releases/download/v0.22.1/cadcraft-0.22.1-linux-aarch64.deb",
-        "downloadCount": 671,
+        "downloadCount": 676,
         "platform": "linux",
         "arch": "ARM64",
         "format": "DEB",
@@ -23685,7 +23685,7 @@
         "sizeFormatted": "64 MB",
         "contentType": "application/vnd.flatpak",
         "downloadUrl": "https://github.com/storytold/cadcraft/releases/download/v0.22.1/cadcraft-0.22.1-linux-x86_64.flatpak",
-        "downloadCount": 3110,
+        "downloadCount": 3115,
         "platform": "linux",
         "arch": "x64",
         "format": "Flatpak",
@@ -23733,7 +23733,7 @@
         "sizeFormatted": "69 MB",
         "contentType": "application/zstd",
         "downloadUrl": "https://github.com/storytold/cadcraft/releases/download/v0.22.1/cadcraft-0.22.1-linux-x86_64.pkg.tar.zst",
-        "downloadCount": 999,
+        "downloadCount": 1001,
         "platform": "other",
         "arch": "x64",
         "format": "ZST",
@@ -23745,7 +23745,7 @@
         "sizeFormatted": "119 B",
         "contentType": "application/pgp-signature",
         "downloadUrl": "https://github.com/storytold/cadcraft/releases/download/v0.22.1/cadcraft-0.22.1-linux-x86_64.pkg.tar.zst.sig",
-        "downloadCount": 296,
+        "downloadCount": 297,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -23829,7 +23829,7 @@
         "sizeFormatted": "68 MB",
         "contentType": "application/x-msi",
         "downloadUrl": "https://github.com/storytold/cadcraft/releases/download/v0.22.1/cadcraft-0.22.1-windows-arm64.msi",
-        "downloadCount": 541,
+        "downloadCount": 546,
         "platform": "windows",
         "arch": "ARM64",
         "format": "MSI",
@@ -23920,7 +23920,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:03.620Z",
+    "lastSyncedAt": "2026-12-19T08:13:50.219Z",
     "error": null
   },
   "craft-anything": {
@@ -24299,7 +24299,7 @@
         "sizeFormatted": "52 MB",
         "contentType": "application/vnd.flatpak",
         "downloadUrl": "https://github.com/storytold/craft-anything/releases/download/v0.7.0/craft-anything-0.7.0-linux-x86_64.flatpak",
-        "downloadCount": 7234,
+        "downloadCount": 7236,
         "platform": "linux",
         "arch": "x64",
         "format": "Flatpak",
@@ -24347,7 +24347,7 @@
         "sizeFormatted": "55 MB",
         "contentType": "application/zstd",
         "downloadUrl": "https://github.com/storytold/craft-anything/releases/download/v0.7.0/craft-anything-0.7.0-linux-x86_64.pkg.tar.zst",
-        "downloadCount": 3617,
+        "downloadCount": 3618,
         "platform": "other",
         "arch": "x64",
         "format": "ZST",
@@ -24359,7 +24359,7 @@
         "sizeFormatted": "119 B",
         "contentType": "application/pgp-signature",
         "downloadUrl": "https://github.com/storytold/craft-anything/releases/download/v0.7.0/craft-anything-0.7.0-linux-x86_64.pkg.tar.zst.sig",
-        "downloadCount": 654,
+        "downloadCount": 655,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -24419,7 +24419,7 @@
         "sizeFormatted": "136 MB",
         "contentType": "application/x-apple-diskimage",
         "downloadUrl": "https://github.com/storytold/craft-anything/releases/download/v0.7.0/craft-anything-0.7.0-macos-universal.dmg",
-        "downloadCount": 39024,
+        "downloadCount": 39042,
         "platform": "macos",
         "arch": "Universal",
         "format": "DMG",
@@ -24479,7 +24479,7 @@
         "sizeFormatted": "29 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/storytold/craft-anything/releases/download/v0.7.0/craft-anything-cli-0.7.0-macos-universal.zip",
-        "downloadCount": 3703,
+        "downloadCount": 3706,
         "platform": "macos",
         "arch": "Universal",
         "format": "ZIP",
@@ -24534,7 +24534,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:04.632Z",
+    "lastSyncedAt": "2026-12-19T08:13:51.261Z",
     "error": null
   },
   "craft-launcher": {
@@ -24553,7 +24553,7 @@
         "sizeFormatted": "16 MB",
         "contentType": "application/x-xar",
         "downloadUrl": "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-freebsd-aarch64.pkg",
-        "downloadCount": 2021,
+        "downloadCount": 2024,
         "platform": "macos",
         "arch": "ARM64",
         "format": "PKG",
@@ -24937,7 +24937,7 @@
         "sizeFormatted": "15 MB",
         "contentType": "application/vnd.flatpak",
         "downloadUrl": "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-linux-x86_64.flatpak",
-        "downloadCount": 22252,
+        "downloadCount": 22277,
         "platform": "linux",
         "arch": "x64",
         "format": "Flatpak",
@@ -24985,7 +24985,7 @@
         "sizeFormatted": "16 MB",
         "contentType": "application/zstd",
         "downloadUrl": "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-linux-x86_64.pkg.tar.zst",
-        "downloadCount": 4208,
+        "downloadCount": 4212,
         "platform": "other",
         "arch": "x64",
         "format": "ZST",
@@ -24997,7 +24997,7 @@
         "sizeFormatted": "119 B",
         "contentType": "application/pgp-signature",
         "downloadUrl": "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-linux-x86_64.pkg.tar.zst.sig",
-        "downloadCount": 1016,
+        "downloadCount": 1017,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -25009,7 +25009,7 @@
         "sizeFormatted": "22 MB",
         "contentType": "application/x-rpm",
         "downloadUrl": "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-linux-x86_64.rpm",
-        "downloadCount": 4564,
+        "downloadCount": 4567,
         "platform": "linux",
         "arch": "x64",
         "format": "RPM",
@@ -25141,7 +25141,7 @@
         "sizeFormatted": "5.5 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-web-0.21.0.zip",
-        "downloadCount": 865,
+        "downloadCount": 866,
         "platform": "other",
         "arch": "Any",
         "format": "ZIP",
@@ -25184,7 +25184,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:05.140Z",
+    "lastSyncedAt": "2026-12-19T08:13:51.726Z",
     "error": null
   },
   "deckcraft": {
@@ -25515,7 +25515,7 @@
         "sizeFormatted": "175 KB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.AppImage.zsync",
-        "downloadCount": 11299,
+        "downloadCount": 11303,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -25539,7 +25539,7 @@
         "sizeFormatted": "108 MB",
         "contentType": "application/x-debian-package",
         "downloadUrl": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.deb",
-        "downloadCount": 29719,
+        "downloadCount": 29725,
         "platform": "linux",
         "arch": "x64",
         "format": "DEB",
@@ -25563,7 +25563,7 @@
         "sizeFormatted": "73 MB",
         "contentType": "application/vnd.flatpak",
         "downloadUrl": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.flatpak",
-        "downloadCount": 22130,
+        "downloadCount": 22133,
         "platform": "linux",
         "arch": "x64",
         "format": "Flatpak",
@@ -25611,7 +25611,7 @@
         "sizeFormatted": "79 MB",
         "contentType": "application/zstd",
         "downloadUrl": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.pkg.tar.zst",
-        "downloadCount": 7922,
+        "downloadCount": 7924,
         "platform": "other",
         "arch": "x64",
         "format": "ZST",
@@ -25623,7 +25623,7 @@
         "sizeFormatted": "119 B",
         "contentType": "application/pgp-signature",
         "downloadUrl": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.pkg.tar.zst.sig",
-        "downloadCount": 1123,
+        "downloadCount": 1124,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -25635,7 +25635,7 @@
         "sizeFormatted": "107 MB",
         "contentType": "application/x-rpm",
         "downloadUrl": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.rpm",
-        "downloadCount": 8073,
+        "downloadCount": 8074,
         "platform": "linux",
         "arch": "x64",
         "format": "RPM",
@@ -25683,7 +25683,7 @@
         "sizeFormatted": "119 MB",
         "contentType": "application/x-apple-diskimage",
         "downloadUrl": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-macos-universal.dmg",
-        "downloadCount": 64493,
+        "downloadCount": 64507,
         "platform": "macos",
         "arch": "Universal",
         "format": "DMG",
@@ -25719,7 +25719,7 @@
         "sizeFormatted": "106 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-windows-x64-portable.zip",
-        "downloadCount": 17795,
+        "downloadCount": 17797,
         "platform": "windows",
         "arch": "x64",
         "format": "ZIP",
@@ -25743,7 +25743,7 @@
         "sizeFormatted": "92 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-cli-0.20.0-macos-universal.zip",
-        "downloadCount": 3753,
+        "downloadCount": 3754,
         "platform": "macos",
         "arch": "Universal",
         "format": "ZIP",
@@ -25798,7 +25798,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:05.741Z",
+    "lastSyncedAt": "2026-12-19T08:13:52.184Z",
     "error": null
   },
   "designcraft": {
@@ -25817,7 +25817,7 @@
         "sizeFormatted": "127 MB",
         "contentType": "application/x-gtar",
         "downloadUrl": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-freebsd-aarch64.tar.gz",
-        "downloadCount": 569,
+        "downloadCount": 574,
         "platform": "other",
         "arch": "ARM64",
         "format": "TAR.GZ",
@@ -25829,7 +25829,7 @@
         "sizeFormatted": "132 MB",
         "contentType": "application/x-gtar",
         "downloadUrl": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-freebsd-x86_64.tar.gz",
-        "downloadCount": 655,
+        "downloadCount": 658,
         "platform": "other",
         "arch": "x64",
         "format": "TAR.GZ",
@@ -25889,7 +25889,7 @@
         "sizeFormatted": "131 MB",
         "contentType": "application/x-debian-package",
         "downloadUrl": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.deb",
-        "downloadCount": 3691,
+        "downloadCount": 3693,
         "platform": "linux",
         "arch": "ARM64",
         "format": "DEB",
@@ -25961,7 +25961,7 @@
         "sizeFormatted": "95 MB",
         "contentType": "application/zstd",
         "downloadUrl": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.pkg.tar.zst",
-        "downloadCount": 2269,
+        "downloadCount": 2271,
         "platform": "other",
         "arch": "ARM64",
         "format": "ZST",
@@ -26129,7 +26129,7 @@
         "sizeFormatted": "219 KB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.AppImage.zsync",
-        "downloadCount": 8925,
+        "downloadCount": 8928,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -26153,7 +26153,7 @@
         "sizeFormatted": "134 MB",
         "contentType": "application/x-debian-package",
         "downloadUrl": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.deb",
-        "downloadCount": 16207,
+        "downloadCount": 16217,
         "platform": "linux",
         "arch": "x64",
         "format": "DEB",
@@ -26177,7 +26177,7 @@
         "sizeFormatted": "91 MB",
         "contentType": "application/vnd.flatpak",
         "downloadUrl": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.flatpak",
-        "downloadCount": 12257,
+        "downloadCount": 12262,
         "platform": "linux",
         "arch": "x64",
         "format": "Flatpak",
@@ -26237,7 +26237,7 @@
         "sizeFormatted": "119 B",
         "contentType": "application/pgp-signature",
         "downloadUrl": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.pkg.tar.zst.sig",
-        "downloadCount": 967,
+        "downloadCount": 968,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -26249,7 +26249,7 @@
         "sizeFormatted": "134 MB",
         "contentType": "application/x-rpm",
         "downloadUrl": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.rpm",
-        "downloadCount": 5581,
+        "downloadCount": 5584,
         "platform": "linux",
         "arch": "x64",
         "format": "RPM",
@@ -26297,7 +26297,7 @@
         "sizeFormatted": "265 MB",
         "contentType": "application/x-apple-diskimage",
         "downloadUrl": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-macos-universal.dmg",
-        "downloadCount": 68367,
+        "downloadCount": 68379,
         "platform": "macos",
         "arch": "Universal",
         "format": "DMG",
@@ -26309,7 +26309,7 @@
         "sizeFormatted": "128 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-windows-arm64-portable.zip",
-        "downloadCount": 1021,
+        "downloadCount": 1023,
         "platform": "windows",
         "arch": "ARM64",
         "format": "ZIP",
@@ -26321,7 +26321,7 @@
         "sizeFormatted": "98 MB",
         "contentType": "application/x-msi",
         "downloadUrl": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-windows-arm64.msi",
-        "downloadCount": 1984,
+        "downloadCount": 1987,
         "platform": "windows",
         "arch": "ARM64",
         "format": "MSI",
@@ -26333,7 +26333,7 @@
         "sizeFormatted": "134 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-windows-x64-portable.zip",
-        "downloadCount": 12497,
+        "downloadCount": 12499,
         "platform": "windows",
         "arch": "x64",
         "format": "ZIP",
@@ -26357,7 +26357,7 @@
         "sizeFormatted": "119 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-cli-0.22.0-macos-universal.zip",
-        "downloadCount": 2527,
+        "downloadCount": 2531,
         "platform": "macos",
         "arch": "Universal",
         "format": "ZIP",
@@ -26412,7 +26412,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:06.698Z",
+    "lastSyncedAt": "2026-12-19T08:13:53.027Z",
     "error": null
   },
   "effectcraft": {
@@ -26743,7 +26743,7 @@
         "sizeFormatted": "312 KB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.AppImage.zsync",
-        "downloadCount": 7824,
+        "downloadCount": 7826,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -26791,7 +26791,7 @@
         "sizeFormatted": "62 MB",
         "contentType": "application/vnd.flatpak",
         "downloadUrl": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.flatpak",
-        "downloadCount": 11630,
+        "downloadCount": 11632,
         "platform": "linux",
         "arch": "x64",
         "format": "Flatpak",
@@ -26839,7 +26839,7 @@
         "sizeFormatted": "68 MB",
         "contentType": "application/zstd",
         "downloadUrl": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.pkg.tar.zst",
-        "downloadCount": 4753,
+        "downloadCount": 4755,
         "platform": "other",
         "arch": "x64",
         "format": "ZST",
@@ -26851,7 +26851,7 @@
         "sizeFormatted": "119 B",
         "contentType": "application/pgp-signature",
         "downloadUrl": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.pkg.tar.zst.sig",
-        "downloadCount": 976,
+        "downloadCount": 977,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -26911,7 +26911,7 @@
         "sizeFormatted": "98 MB",
         "contentType": "application/x-apple-diskimage",
         "downloadUrl": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-macos-universal.dmg",
-        "downloadCount": 57564,
+        "downloadCount": 57570,
         "platform": "macos",
         "arch": "Universal",
         "format": "DMG",
@@ -26947,7 +26947,7 @@
         "sizeFormatted": "101 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-windows-x64-portable.zip",
-        "downloadCount": 18360,
+        "downloadCount": 18363,
         "platform": "windows",
         "arch": "x64",
         "format": "ZIP",
@@ -27026,7 +27026,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:08.174Z",
+    "lastSyncedAt": "2026-12-19T08:13:54.773Z",
     "error": null
   },
   "figcraft": {
@@ -27045,7 +27045,7 @@
         "sizeFormatted": "99 MB",
         "contentType": "application/x-xar",
         "downloadUrl": "https://github.com/storytold/figcraft/releases/download/v0.21.0/figcraft-0.21.0-freebsd-aarch64.pkg",
-        "downloadCount": 325,
+        "downloadCount": 326,
         "platform": "macos",
         "arch": "ARM64",
         "format": "PKG",
@@ -27057,7 +27057,7 @@
         "sizeFormatted": "131 MB",
         "contentType": "application/x-gtar",
         "downloadUrl": "https://github.com/storytold/figcraft/releases/download/v0.21.0/figcraft-0.21.0-freebsd-aarch64.tar.gz",
-        "downloadCount": 173,
+        "downloadCount": 174,
         "platform": "other",
         "arch": "ARM64",
         "format": "TAR.GZ",
@@ -27381,7 +27381,7 @@
         "sizeFormatted": "225 KB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/storytold/figcraft/releases/download/v0.21.0/figcraft-0.21.0-linux-x86_64.AppImage.zsync",
-        "downloadCount": 1068,
+        "downloadCount": 1071,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -27489,7 +27489,7 @@
         "sizeFormatted": "119 B",
         "contentType": "application/pgp-signature",
         "downloadUrl": "https://github.com/storytold/figcraft/releases/download/v0.21.0/figcraft-0.21.0-linux-x86_64.pkg.tar.zst.sig",
-        "downloadCount": 334,
+        "downloadCount": 335,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -27585,7 +27585,7 @@
         "sizeFormatted": "140 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/storytold/figcraft/releases/download/v0.21.0/figcraft-0.21.0-windows-x64-portable.zip",
-        "downloadCount": 3225,
+        "downloadCount": 3233,
         "platform": "windows",
         "arch": "x64",
         "format": "ZIP",
@@ -27712,7 +27712,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:09.161Z",
+    "lastSyncedAt": "2026-12-19T08:13:55.659Z",
     "error": null
   },
   "gridcraft": {
@@ -28091,7 +28091,7 @@
         "sizeFormatted": "43 MB",
         "contentType": "application/vnd.flatpak",
         "downloadUrl": "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-linux-x86_64.flatpak",
-        "downloadCount": 29397,
+        "downloadCount": 29404,
         "platform": "linux",
         "arch": "x64",
         "format": "Flatpak",
@@ -28139,7 +28139,7 @@
         "sizeFormatted": "44 MB",
         "contentType": "application/zstd",
         "downloadUrl": "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-linux-x86_64.pkg.tar.zst",
-        "downloadCount": 9733,
+        "downloadCount": 9735,
         "platform": "other",
         "arch": "x64",
         "format": "ZST",
@@ -28151,7 +28151,7 @@
         "sizeFormatted": "119 B",
         "contentType": "application/pgp-signature",
         "downloadUrl": "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-linux-x86_64.pkg.tar.zst.sig",
-        "downloadCount": 1307,
+        "downloadCount": 1308,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -28163,7 +28163,7 @@
         "sizeFormatted": "61 MB",
         "contentType": "application/x-rpm",
         "downloadUrl": "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-linux-x86_64.rpm",
-        "downloadCount": 9690,
+        "downloadCount": 9691,
         "platform": "linux",
         "arch": "x64",
         "format": "RPM",
@@ -28247,7 +28247,7 @@
         "sizeFormatted": "60 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-windows-x64-portable.zip",
-        "downloadCount": 22031,
+        "downloadCount": 22034,
         "platform": "windows",
         "arch": "x64",
         "format": "ZIP",
@@ -28271,7 +28271,7 @@
         "sizeFormatted": "20 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-cli-0.20.0-macos-universal.zip",
-        "downloadCount": 3821,
+        "downloadCount": 3822,
         "platform": "macos",
         "arch": "Universal",
         "format": "ZIP",
@@ -28326,7 +28326,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:18.364Z",
+    "lastSyncedAt": "2026-12-19T08:14:04.757Z",
     "error": null
   },
   "loopcraft": {
@@ -28339,7 +28339,7 @@
     "htmlUrl": "https://github.com/storytold/loopcraft/releases",
     "body": "",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T08:11:23.402Z",
+    "lastSyncedAt": "2026-12-19T08:14:09.885Z",
     "error": null
   },
   "materialcraft": {
@@ -28766,7 +28766,7 @@
         "sizeFormatted": "69 MB",
         "contentType": "application/zstd",
         "downloadUrl": "https://github.com/storytold/materialcraft/releases/download/v0.5.0/materialcraft-0.5.0-linux-x86_64.pkg.tar.zst",
-        "downloadCount": 2532,
+        "downloadCount": 2533,
         "platform": "other",
         "arch": "x64",
         "format": "ZST",
@@ -28778,7 +28778,7 @@
         "sizeFormatted": "119 B",
         "contentType": "application/pgp-signature",
         "downloadUrl": "https://github.com/storytold/materialcraft/releases/download/v0.5.0/materialcraft-0.5.0-linux-x86_64.pkg.tar.zst.sig",
-        "downloadCount": 556,
+        "downloadCount": 557,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -28953,7 +28953,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:24.187Z",
+    "lastSyncedAt": "2026-12-19T08:14:10.728Z",
     "error": null
   },
   "pdfcraft": {
@@ -29464,7 +29464,7 @@
         "sizeFormatted": "150 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-windows-arm64-portable.zip",
-        "downloadCount": 2074,
+        "downloadCount": 2075,
         "platform": "windows",
         "arch": "ARM64",
         "format": "ZIP",
@@ -29615,7 +29615,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:31.384Z",
+    "lastSyncedAt": "2026-12-19T08:14:17.981Z",
     "error": null
   },
   "soundcraft": {
@@ -29982,7 +29982,7 @@
         "sizeFormatted": "93 KB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-linux-x86_64.AppImage.zsync",
-        "downloadCount": 7392,
+        "downloadCount": 7395,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -30078,7 +30078,7 @@
         "sizeFormatted": "18 MB",
         "contentType": "application/zstd",
         "downloadUrl": "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-linux-x86_64.pkg.tar.zst",
-        "downloadCount": 4802,
+        "downloadCount": 4803,
         "platform": "other",
         "arch": "x64",
         "format": "ZST",
@@ -30090,7 +30090,7 @@
         "sizeFormatted": "119 B",
         "contentType": "application/pgp-signature",
         "downloadUrl": "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-linux-x86_64.pkg.tar.zst.sig",
-        "downloadCount": 907,
+        "downloadCount": 908,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -30150,7 +30150,7 @@
         "sizeFormatted": "44 MB",
         "contentType": "application/x-apple-diskimage",
         "downloadUrl": "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-macos-universal.dmg",
-        "downloadCount": 48448,
+        "downloadCount": 48455,
         "platform": "macos",
         "arch": "Universal",
         "format": "DMG",
@@ -30229,7 +30229,7 @@
         "label": "Archive (ZIP)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:38.301Z",
+    "lastSyncedAt": "2026-12-19T08:14:24.439Z",
     "error": null
   },
   "vectorcraft": {
@@ -30668,7 +30668,7 @@
         "sizeFormatted": "177 MB",
         "contentType": "application/vnd.flatpak",
         "downloadUrl": "https://github.com/storytold/vectorcraft/releases/download/v0.26.0/vectorcraft-0.26.0-linux-x86_64.flatpak",
-        "downloadCount": 4873,
+        "downloadCount": 4880,
         "platform": "linux",
         "arch": "x64",
         "format": "Flatpak",
@@ -30824,7 +30824,7 @@
         "sizeFormatted": "279 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/storytold/vectorcraft/releases/download/v0.26.0/vectorcraft-0.26.0-windows-x64-portable.zip",
-        "downloadCount": 6328,
+        "downloadCount": 6334,
         "platform": "windows",
         "arch": "x64",
         "format": "ZIP",
@@ -30867,7 +30867,7 @@
         "label": "Archive (ZIP)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:43.416Z",
+    "lastSyncedAt": "2026-12-19T08:14:29.422Z",
     "error": null
   },
   "wordcraft": {
@@ -31505,7 +31505,7 @@
         "label": "Archive (ZIP)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:46.974Z",
+    "lastSyncedAt": "2026-12-19T08:14:32.824Z",
     "error": null
   },
   "fluentcleaner": {
@@ -31524,7 +31524,7 @@
         "sizeFormatted": "1 MB",
         "contentType": "application/x-zip-compressed",
         "downloadUrl": "https://github.com/builtbybel/FluentCleaner/releases/download/26.12.25/FluentCleaner-Classic-net48.zip",
-        "downloadCount": 849,
+        "downloadCount": 864,
         "platform": "other",
         "arch": "Any",
         "format": "ZIP",
@@ -31536,7 +31536,7 @@
         "sizeFormatted": "6.3 MB",
         "contentType": "application/x-zip-compressed",
         "downloadUrl": "https://github.com/builtbybel/FluentCleaner/releases/download/26.12.25/FluentCleaner-win-x64.zip",
-        "downloadCount": 1912,
+        "downloadCount": 1941,
         "platform": "windows",
         "arch": "x64",
         "format": "ZIP",
@@ -31555,7 +31555,227 @@
         "label": "Winsys2.ini"
       }
     ],
-    "lastSyncedAt": "2026-12-19T08:11:10.626Z",
+    "lastSyncedAt": "2026-12-19T08:13:57.016Z",
+    "error": null
+  },
+  "digup": {
+    "appId": "digup",
+    "repo": "ARahim3/DigUp",
+    "tagName": "v0.6.2",
+    "name": "DigUp 0.6.2",
+    "publishedAt": "2026-10-21T18:32:07Z",
+    "prerelease": false,
+    "htmlUrl": "https://github.com/ARahim3/DigUp/releases/tag/v0.6.2",
+    "body": "Fixes for the ten days since 0.6.1, with a lot of them from people who sent pull requests, and spreadsheets and presentations as a new kind of file.\n\nFixed:\n\n- Battery drain after the first pass. Two causes: a folder where something rewrites files all the time (a database, logs, a build) made DigUp re-scan every folder every few seconds, and iCloud Drive or Google Drive folders made every scan take minutes. Changes that couldn't matter are ignored now, and the crawl no longer asks the cloud about each file. (#68, #101 by @astelmach20; #106, #107 by @afalk42)\n- A folder you chose is read whole, whatever it holds. A home folder with its dotfiles in git, or a repo of notes and pictures, used to count as a code project and keep only its screenshots. (#105)\n- Settings → Folders says why files aren't searchable: \"N not read\" next to each folder opens the reasons (inside code projects, only in the cloud, types DigUp doesn't read, a Photos library). (#105, #43)\n- The progress bar no longer starts over when new files arrive mid-pass. (#52, from #53 by @dr0pd34d)\n- Resume right after Pause starts indexing again; it used to stay stopped until the next change. (#50, from #51 by @dr0pd34d)\n- The search panel opens over a fullscreen app while a DigUp window is open or minimized, instead of switching Spaces. (#73, #131 by @TLXyloph)\n- A PDF with broken metadata no longer crashes indexing. (#41, #42 by @dr0pd34d)\n- Copy-protected songs (.m4p) are skipped instead of failing one by one. (#108, #109 by @afalk42)\n- The \"Open code in\" picker follows what you choose. (#83, #74 by @maniksundar)\n- Keyword search is faster on big indexes: the database is memory-mapped, 18–20% on a 29,000-vector index here. (#93, #94 by @Hevarh1, with @Bondyboy2001's measurements)\n- Tiny stub files (`DEBUG=true`, a two-line .gitignore) no longer top generic searches like \"config\" or \"test\". (#139, diagnosed by @Irohoho)\n- Checking that a folder can be read no longer lists it, which took a while on cloud folders at every scan. (#124, @Arul-)\n- A .ts file that's only in the cloud is no longer downloaded to check whether it's a video. (#61)\n- Code search no longer runs a repository's own configured git programs (a security fix; details in the advisory). (#78 by @siraben)\n- Paired writes to the index happen in one transaction, and two crashes on odd inputs (an empty audio buffer, a zero-sized image) are guarded. (#45, @dowjames)\n\nNew:\n\n- Spreadsheets and presentations: xlsx, pptx, ods and odp are read for their text, each sheet's name and rows, each slide's text and speaker notes. (#75, #86 by @njeanselme)\n- Typst files (.typ) are indexed as documents. (#127, @martin0pl)\n- Skip a Folder… on the Code tab, as on the Folders tab. (#129, @cloudlesssmarthome)\n- Folders with a CACHEDIR.TAG (pip, cargo and ccache caches) stay out of both indexes. (#80 by @siraben)\n- The Welcome screen says what the folders step does before it runs, and its button says Start Indexing. (#128, @szpak and @cloudlesssmarthome)\n- Pictures in a folder named Screenshots count as screenshots, whatever they're called.\n- The menu bar icon is the logo.\n\nAlso: source builds verify the vendored downloads against pinned checksums (#81 by @siraben). The shared fixes above come to Windows and Linux with the next beta.\n\nThanks to @astelmach20, @afalk42, @dr0pd34d, @TLXyloph, @maniksundar, @Hevarh1, @siraben and @njeanselme for the fixes and additions that went in, and to @Bondyboy2001, @Irohoho, @Arul-, @martin0pl, @cloudlesssmarthome, @szpak, @dowjames, @Cyboghostginx, @drale2k and @jiaxu0715 for the measurements, diagnoses and reports behind them.\n\nTo update, use DigUp → Check for Updates…, or download `DigUp-0.6.2.dmg` below. DigUp needs an Apple Silicon Mac with macOS 14 or later.\n",
+    "assets": [
+      {
+        "name": "DigUp-0.6.2.dmg",
+        "size": 8910941,
+        "sizeFormatted": "8.5 MB",
+        "contentType": "application/x-apple-diskimage",
+        "downloadUrl": "https://github.com/ARahim3/DigUp/releases/download/v0.6.2/DigUp-0.6.2.dmg",
+        "downloadCount": 8110,
+        "platform": "macos",
+        "arch": "Any",
+        "format": "DMG",
+        "label": "macOS DMG"
+      }
+    ],
+    "lastSyncedAt": "2026-12-19T08:13:53.919Z",
+    "error": null
+  },
+  "xdm": {
+    "appId": "xdm",
+    "repo": "subhra74/xdm",
+    "tagName": "9.0.13",
+    "name": "XDM 9.0.13",
+    "publishedAt": "2026-12-16T06:35:41Z",
+    "prerelease": false,
+    "htmlUrl": "https://github.com/subhra74/xdm/releases/tag/9.0.13",
+    "body": "## Downloads\r\n\r\n| Installer | Notes |\r\n|---|---|\r\n| [xdm-9.0.13-x64.msi](https://github.com/subhra74/xdm/releases/download/9.0.13/xdm-9.0.13-x64.msi) | For Windows x64 (Windows 10/11) |\r\n| [xdm-9.0.13-arm64.msi](https://github.com/subhra74/xdm/releases/download/9.0.13/xdm-9.0.13-arm64.msi) | For Windows ARM (Windows 10/11) |\r\n| [xdmsetup-9.0.13.msi](https://github.com/subhra74/xdm/releases/download/9.0.13/xdmsetup-9.0.13.msi) | Same as the x64 MSI; for XDM 8 (Microsoft Store) update notices |\r\n| [xdm-app-9.0.13-linux-x64.flatpak](https://github.com/subhra74/xdm/releases/download/9.0.13/xdm-app-9.0.13-linux-x64.flatpak) | For any Linux x64 (Flatpak bundle; runtime installs from Flathub) |\r\n| [xdm-app-9.0.13-linux-arm64.flatpak](https://github.com/subhra74/xdm/releases/download/9.0.13/xdm-app-9.0.13-linux-arm64.flatpak) | For any Linux ARM (Flatpak bundle; runtime installs from Flathub) |\r\n| [xdm-app_9.0.13_amd64.deb](https://github.com/subhra74/xdm/releases/download/9.0.13/xdm-app_9.0.13_amd64.deb) | For Debian / Ubuntu / Linux Mint x64 |\r\n| [xdm-app_9.0.13_arm64.deb](https://github.com/subhra74/xdm/releases/download/9.0.13/xdm-app_9.0.13_arm64.deb) | For Debian / Ubuntu / Linux Mint ARM |\r\n| [xdm-app-9.0.13-1.x86_64.rpm](https://github.com/subhra74/xdm/releases/download/9.0.13/xdm-app-9.0.13-1.x86_64.rpm) | For Fedora / RHEL / openSUSE x64 |\r\n| [xdm-app-9.0.13-1.aarch64.rpm](https://github.com/subhra74/xdm/releases/download/9.0.13/xdm-app-9.0.13-1.aarch64.rpm) | For Fedora / RHEL / openSUSE ARM |\r\n| [xdm-app-9.0.13-1-x86_64.pkg.tar.zst](https://github.com/subhra74/xdm/releases/download/9.0.13/xdm-app-9.0.13-1-x86_64.pkg.tar.zst) | For Arch Linux / Manjaro x64 |\r\n| [xdm-app-9.0.13-1-aarch64.pkg.tar.zst](https://github.com/subhra74/xdm/releases/download/9.0.13/xdm-app-9.0.13-1-aarch64.pkg.tar.zst) | For Arch Linux / Manjaro ARM |\r\n| [xdm-app-9.0.13-linux-x64.tar.gz](https://github.com/subhra74/xdm/releases/download/9.0.13/xdm-app-9.0.13-linux-x64.tar.gz) | For any Linux x64 (portable, no install) |\r\n| [xdm-app-9.0.13-linux-arm64.tar.gz](https://github.com/subhra74/xdm/releases/download/9.0.13/xdm-app-9.0.13-linux-arm64.tar.gz) | For any Linux ARM (portable, no install) |\r\n| [xdm-app-9.0.13-arm64.dmg](https://github.com/subhra74/xdm/releases/download/9.0.13/xdm-app-9.0.13-arm64.dmg) | For Apple Silicon (M1 or later) mac |\r\n| [xdm-app-9.0.13-x64.dmg](https://github.com/subhra74/xdm/releases/download/9.0.13/xdm-app-9.0.13-x64.dmg) | For Intel mac |\r\n\r\n<details><summary>Build and signing</summary>\r\n\r\nBuilt by [GitHub Actions run 49723967700](https://github.com/subhra74/xdm/actions/runs/49723967700) from commit 38600fc30b34e05235edaecd102950ef9aec814d. The Windows launchers, torrent\r\nlibrary and Conscrypt are signed by Open Source Developer Subhra Das Gupta (Certum), and so are the MSIs,\r\nsigned after the build; this release's workflow checked that each signed MSI holds the same files as the\r\nMSI the run built. SHA-256 as built:\r\n\r\n| MSI | SHA-256 before signing |\r\n|---|---|\r\n| xdm-9.0.13-arm64.msi | `7ea9fe6a94e61f2aba3dd34103a8b8f4ecc936799d64f7cc2c4dcfe7a275505f` |\r\n| xdm-9.0.13-x64.msi | `b314cac3d8a7b3dbc77a082ac0fa295a3ac65e7e6648f2d3763c721f17abfc82` |\r\n\r\n</details>\r\n\r\n## What's Changed\r\n\r\n**New**\r\n- Video download: download whole playlists with a format choice per video, and a Subtitles tab to save subtitles\r\n- Speed limit per download, set from the progress window\r\n- Queue order: download next, move up, down or to the end\r\n- The scheduler remembers your last schedule\r\n- Drag finished downloads from the list into other apps\r\n- \"Clear folder history\" in the Save to list\r\n- Subtitles from the page's video player keep their labels, including subtitles the page builds itself\r\n- New downloads go to your system's Downloads folder by default (#1458)\r\n- First-run dialog shows both ways to download a video, with a tile for other browsers\r\n- \"Don't show this again\" on the auto-start banner\r\n\r\n**Fixes and changes**\r\n- Streaming downloads: segments are requested without a Range header when the whole segment is needed\r\n- Subtitle file types are matched correctly in the browser extension\r\n- Firefox fix; tray icon is monochrome on Linux and lighter on macOS\r\n- Translations now go through Weblate; Korean updated\r\n\r\n**Windows**\r\n- The installer and every program file in it are now code-signed (Open Source Developer Subhra Das Gupta, Certum; Java runtime signed by BellSoft), so Smart App Control and SmartScreen can verify XDM\r\n\r\n**Full Changelog**: https://github.com/subhra74/xdm/compare/9.0.12...9.0.13\r\n",
+    "assets": [
+      {
+        "name": "xdm-9.0.13-arm64.msi",
+        "size": 64856064,
+        "sizeFormatted": "62 MB",
+        "contentType": "application/x-msi",
+        "downloadUrl": "https://github.com/subhra74/xdm/releases/download/9.0.13/xdm-9.0.13-arm64.msi",
+        "downloadCount": 372,
+        "platform": "windows",
+        "arch": "ARM64",
+        "format": "MSI",
+        "label": "Windows ARM64 MSI Installer"
+      },
+      {
+        "name": "xdm-9.0.13-x64.msi",
+        "size": 67371008,
+        "sizeFormatted": "64 MB",
+        "contentType": "application/x-msi",
+        "downloadUrl": "https://github.com/subhra74/xdm/releases/download/9.0.13/xdm-9.0.13-x64.msi",
+        "downloadCount": 10178,
+        "platform": "windows",
+        "arch": "x64",
+        "format": "MSI",
+        "label": "Windows x64 MSI Installer"
+      },
+      {
+        "name": "xdm-app-9.0.13-1-aarch64.pkg.tar.zst",
+        "size": 72205068,
+        "sizeFormatted": "69 MB",
+        "contentType": "application/zstd",
+        "downloadUrl": "https://github.com/subhra74/xdm/releases/download/9.0.13/xdm-app-9.0.13-1-aarch64.pkg.tar.zst",
+        "downloadCount": 19,
+        "platform": "other",
+        "arch": "ARM64",
+        "format": "ZST",
+        "label": "xdm-app-9.0.13-1-aarch64.pkg.tar.zst"
+      },
+      {
+        "name": "xdm-app-9.0.13-1-x86_64.pkg.tar.zst",
+        "size": 72558525,
+        "sizeFormatted": "69 MB",
+        "contentType": "application/zstd",
+        "downloadUrl": "https://github.com/subhra74/xdm/releases/download/9.0.13/xdm-app-9.0.13-1-x86_64.pkg.tar.zst",
+        "downloadCount": 305,
+        "platform": "other",
+        "arch": "x64",
+        "format": "ZST",
+        "label": "xdm-app-9.0.13-1-x86_64.pkg.tar.zst"
+      },
+      {
+        "name": "xdm-app-9.0.13-1.aarch64.rpm",
+        "size": 74566814,
+        "sizeFormatted": "71 MB",
+        "contentType": "application/x-rpm",
+        "downloadUrl": "https://github.com/subhra74/xdm/releases/download/9.0.13/xdm-app-9.0.13-1.aarch64.rpm",
+        "downloadCount": 23,
+        "platform": "linux",
+        "arch": "ARM64",
+        "format": "RPM",
+        "label": "Linux ARM64 RPM"
+      },
+      {
+        "name": "xdm-app-9.0.13-1.x86_64.rpm",
+        "size": 74997634,
+        "sizeFormatted": "72 MB",
+        "contentType": "application/x-rpm",
+        "downloadUrl": "https://github.com/subhra74/xdm/releases/download/9.0.13/xdm-app-9.0.13-1.x86_64.rpm",
+        "downloadCount": 358,
+        "platform": "linux",
+        "arch": "x64",
+        "format": "RPM",
+        "label": "Linux x64 RPM"
+      },
+      {
+        "name": "xdm-app-9.0.13-arm64.dmg",
+        "size": 70831164,
+        "sizeFormatted": "68 MB",
+        "contentType": "application/x-apple-diskimage",
+        "downloadUrl": "https://github.com/subhra74/xdm/releases/download/9.0.13/xdm-app-9.0.13-arm64.dmg",
+        "downloadCount": 372,
+        "platform": "macos",
+        "arch": "ARM64",
+        "format": "DMG",
+        "label": "macOS ARM64 DMG"
+      },
+      {
+        "name": "xdm-app-9.0.13-linux-arm64.flatpak",
+        "size": 60860872,
+        "sizeFormatted": "58 MB",
+        "contentType": "application/vnd.flatpak",
+        "downloadUrl": "https://github.com/subhra74/xdm/releases/download/9.0.13/xdm-app-9.0.13-linux-arm64.flatpak",
+        "downloadCount": 17,
+        "platform": "linux",
+        "arch": "ARM64",
+        "format": "Flatpak",
+        "label": "Linux Flatpak"
+      },
+      {
+        "name": "xdm-app-9.0.13-linux-arm64.tar.gz",
+        "size": 73903339,
+        "sizeFormatted": "70 MB",
+        "contentType": "application/x-gtar",
+        "downloadUrl": "https://github.com/subhra74/xdm/releases/download/9.0.13/xdm-app-9.0.13-linux-arm64.tar.gz",
+        "downloadCount": 41,
+        "platform": "linux",
+        "arch": "ARM64",
+        "format": "TAR.GZ",
+        "label": "Linux ARM64 Archive (TAR.GZ)"
+      },
+      {
+        "name": "xdm-app-9.0.13-linux-x64.flatpak",
+        "size": 62041928,
+        "sizeFormatted": "59 MB",
+        "contentType": "application/vnd.flatpak",
+        "downloadUrl": "https://github.com/subhra74/xdm/releases/download/9.0.13/xdm-app-9.0.13-linux-x64.flatpak",
+        "downloadCount": 188,
+        "platform": "linux",
+        "arch": "x64",
+        "format": "Flatpak",
+        "label": "Linux Flatpak"
+      },
+      {
+        "name": "xdm-app-9.0.13-linux-x64.tar.gz",
+        "size": 74459827,
+        "sizeFormatted": "71 MB",
+        "contentType": "application/x-gtar",
+        "downloadUrl": "https://github.com/subhra74/xdm/releases/download/9.0.13/xdm-app-9.0.13-linux-x64.tar.gz",
+        "downloadCount": 235,
+        "platform": "linux",
+        "arch": "x64",
+        "format": "TAR.GZ",
+        "label": "Linux x64 Archive (TAR.GZ)"
+      },
+      {
+        "name": "xdm-app-9.0.13-x64.dmg",
+        "size": 73144594,
+        "sizeFormatted": "70 MB",
+        "contentType": "application/x-apple-diskimage",
+        "downloadUrl": "https://github.com/subhra74/xdm/releases/download/9.0.13/xdm-app-9.0.13-x64.dmg",
+        "downloadCount": 173,
+        "platform": "macos",
+        "arch": "x64",
+        "format": "DMG",
+        "label": "macOS x64 DMG"
+      },
+      {
+        "name": "xdm-app_9.0.13_amd64.deb",
+        "size": 74941376,
+        "sizeFormatted": "71 MB",
+        "contentType": "application/x-debian-package",
+        "downloadUrl": "https://github.com/subhra74/xdm/releases/download/9.0.13/xdm-app_9.0.13_amd64.deb",
+        "downloadCount": 1829,
+        "platform": "linux",
+        "arch": "x64",
+        "format": "DEB",
+        "label": "Linux x64 DEB"
+      },
+      {
+        "name": "xdm-app_9.0.13_arm64.deb",
+        "size": 74569048,
+        "sizeFormatted": "71 MB",
+        "contentType": "application/x-debian-package",
+        "downloadUrl": "https://github.com/subhra74/xdm/releases/download/9.0.13/xdm-app_9.0.13_arm64.deb",
+        "downloadCount": 57,
+        "platform": "linux",
+        "arch": "ARM64",
+        "format": "DEB",
+        "label": "Linux ARM64 DEB"
+      },
+      {
+        "name": "xdmsetup-9.0.13.msi",
+        "size": 67371008,
+        "sizeFormatted": "64 MB",
+        "contentType": "application/x-msi",
+        "downloadUrl": "https://github.com/subhra74/xdm/releases/download/9.0.13/xdmsetup-9.0.13.msi",
+        "downloadCount": 200,
+        "platform": "windows",
+        "arch": "Any",
+        "format": "MSI",
+        "label": "Windows MSI Installer"
+      }
+    ],
+    "lastSyncedAt": "2026-12-19T08:14:33.708Z",
     "error": null
   }
 }

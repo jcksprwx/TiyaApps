@@ -205,7 +205,7 @@
     ],
     "owner": "anthropics",
     "logo": "/assets/logos/anthropic-sdk-rust.svg",
-    "stars": 197,
+    "stars": 198,
     "version": "v0.3.0",
     "publishedAt": "2026-12-18T18:45:02Z",
     "featured": false
@@ -269,7 +269,7 @@
     ],
     "owner": "Ray-lea",
     "logo": "/assets/logos/argus.svg",
-    "stars": 26598,
+    "stars": 26601,
     "version": "v0.9.1",
     "publishedAt": "2026-12-17T20:01:33Z",
     "featured": false
@@ -761,7 +761,7 @@
     ],
     "owner": "lymvista",
     "logo": "/assets/logos/deskdive.png",
-    "stars": 3593,
+    "stars": 3597,
     "version": "v0.4.0",
     "publishedAt": "2026-12-19T00:18:50Z",
     "featured": false
@@ -798,9 +798,9 @@
     ],
     "owner": "ARahim3",
     "logo": "/assets/logos/digup.svg",
-    "stars": 0,
-    "version": null,
-    "publishedAt": null,
+    "stars": 7059,
+    "version": "v0.6.2",
+    "publishedAt": "2026-10-21T18:32:07Z",
     "featured": true
   },
   {
@@ -1528,7 +1528,7 @@
     ],
     "owner": "walidboulanouar",
     "logo": "/assets/logos/freefall.png",
-    "stars": 31659,
+    "stars": 31664,
     "version": "v0.3.0",
     "publishedAt": "2026-12-17T06:43:31Z",
     "featured": false
@@ -1561,7 +1561,7 @@
     ],
     "owner": "shadijhade",
     "logo": "/assets/logos/glint.svg",
-    "stars": 221,
+    "stars": 222,
     "version": "v0.24.0",
     "publishedAt": "2026-12-19T00:52:15Z",
     "featured": false
@@ -2841,7 +2841,7 @@
     ],
     "owner": "anthropics",
     "logo": "/assets/logos/rattle.svg",
-    "stars": 13230,
+    "stars": 13257,
     "version": null,
     "publishedAt": null,
     "featured": false
@@ -3287,7 +3287,7 @@
     ],
     "owner": "LewisOrton",
     "logo": "/assets/logos/tailremote.png",
-    "stars": 11315,
+    "stars": 11316,
     "version": "v2.3.1",
     "publishedAt": "2026-12-19T05:47:03Z",
     "featured": false
@@ -3710,7 +3710,7 @@
     ],
     "owner": "Raphire",
     "logo": "/assets/logos/win11debloat.svg",
-    "stars": 66110,
+    "stars": 66111,
     "version": "2026.12.09",
     "publishedAt": "2026-12-09T20:09:09Z",
     "featured": true
@@ -3775,7 +3775,7 @@
     ],
     "owner": "storytold",
     "logo": "/assets/logos/wordcraft.png",
-    "stars": 19471,
+    "stars": 19472,
     "version": "v0.21.0",
     "publishedAt": "2026-12-09T14:37:43Z",
     "featured": true
@@ -3843,9 +3843,9 @@
     ],
     "owner": "subhra74",
     "logo": "/assets/logos/xdm.png",
-    "stars": 0,
-    "version": null,
-    "publishedAt": null,
+    "stars": 9313,
+    "version": "9.0.13",
+    "publishedAt": "2026-12-16T06:35:41Z",
     "featured": true
   },
   {
