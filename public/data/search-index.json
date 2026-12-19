@@ -1641,6 +1641,41 @@
     "featured": true
   },
   {
+    "id": "goose",
+    "slug": "goose",
+    "name": "goose",
+    "tagline": "Open-source extensible AI agent that installs, executes, edits, and tests.",
+    "description": "An open-source, extensible AI agent written in Rust that goes beyond code suggestions—installing dependencies, executing commands, editing files, and testing with any LLM.",
+    "category": "developer-tools",
+    "categoryName": "Developer Tools",
+    "platforms": [
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Autonomous AI agent: install, execute, edit, and test",
+      "Extensible via Model Context Protocol (MCP)",
+      "Works with any LLM provider",
+      "Fast native Rust desktop and CLI builds"
+    ],
+    "tags": [
+      "ai-agents",
+      "mcp",
+      "rust",
+      "developer",
+      "llm"
+    ],
+    "owner": "aaif-goose",
+    "logo": "/assets/logos/goose.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": true
+  },
+  {
     "id": "gridcraft",
     "slug": "gridcraft",
     "name": "GridCraft",
@@ -1743,6 +1778,42 @@
     "version": "v0.0.17",
     "publishedAt": "2026-12-13T03:32:49Z",
     "featured": false
+  },
+  {
+    "id": "helix",
+    "slug": "helix",
+    "name": "Helix",
+    "tagline": "A post-modern modal text editor written in Rust.",
+    "description": "A blazing-fast modal text editor inspired by Kakoune and Neovim with built-in Tree-sitter syntax highlighting, LSP support, and multiple selections out of the box.",
+    "category": "developer-tools",
+    "categoryName": "Developer Tools",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "MPL-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Selection-first modal editing with multiple cursors",
+      "Built-in LSP client and diagnostics",
+      "Tree-sitter syntax highlighting and text objects",
+      "Zero-config terminal editor in pure Rust"
+    ],
+    "tags": [
+      "editor",
+      "rust",
+      "terminal",
+      "modal",
+      "vim",
+      "developer"
+    ],
+    "owner": "helix-editor",
+    "logo": "/assets/logos/helix.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": true
   },
   {
     "id": "hexstrike-ai",
@@ -2197,6 +2268,40 @@
     "version": "v0.6.0",
     "publishedAt": "2026-12-14T12:22:46Z",
     "featured": true
+  },
+  {
+    "id": "mornye",
+    "slug": "mornye",
+    "name": "Mornye",
+    "tagline": "Open-source mobile music library utility built with Flutter and Rust.",
+    "description": "High-quality mobile audio management for your personal music library built with Flutter and Rust. Open source, lossless-friendly, with zero ads or subscriptions.",
+    "category": "audio-music",
+    "categoryName": "Audio & Music",
+    "platforms": [
+      "android"
+    ],
+    "license": "LGPL-3.0",
+    "distributionType": "open-source",
+    "features": [
+      "High-quality personal music library management",
+      "Lossless and FLAC audio support",
+      "Flutter + Rust cross-platform architecture",
+      "Open source with zero ads or subscriptions"
+    ],
+    "tags": [
+      "music",
+      "audio",
+      "android",
+      "flutter",
+      "rust",
+      "flac"
+    ],
+    "owner": "mornyeapp",
+    "logo": "/assets/logos/mornye.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
   },
   {
     "id": "myna",
@@ -3055,6 +3160,41 @@
     "featured": false
   },
   {
+    "id": "rustyfiles",
+    "slug": "rustyfiles",
+    "name": "RustyFiles",
+    "tagline": "Fast File Explorer & Finder alternative in Rust that never freezes.",
+    "description": "A blazing-fast file manager for Windows and macOS written in Rust featuring tabs, dual panes, browsing archives as folders, and Quick Look-style previews.",
+    "category": "file-management",
+    "categoryName": "File Management",
+    "platforms": [
+      "windows",
+      "macos"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "Tabs and dual-pane file management",
+      "Browse archives directly as folders",
+      "Quick Look-style instant previews",
+      "Responsive Rust UI that never freezes"
+    ],
+    "tags": [
+      "file-manager",
+      "explorer-alternative",
+      "rust",
+      "dual-pane",
+      "windows",
+      "macos"
+    ],
+    "owner": "gelenmedya",
+    "logo": "/assets/logos/rustyfiles.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": true
+  },
+  {
     "id": "sdmaid-se",
     "slug": "sdmaid-se",
     "name": "SD Maid 2/SE",
@@ -3611,6 +3751,42 @@
     "version": "v1.0.6",
     "publishedAt": "2026-12-18T10:34:48Z",
     "featured": true
+  },
+  {
+    "id": "turso",
+    "slug": "turso",
+    "name": "Turso",
+    "tagline": "SQLite-compatible SQL database rewritten from scratch in Rust.",
+    "description": "A modern embedded SQL database written in Rust that is SQLite-compatible with experimental Postgres protocol support.",
+    "category": "developer-tools",
+    "categoryName": "Developer Tools",
+    "platforms": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "SQLite-compatible embedded SQL engine in Rust",
+      "Experimental Postgres wire-protocol support",
+      "WebAssembly and cross-platform builds",
+      "MIT-licensed open-source database"
+    ],
+    "tags": [
+      "database",
+      "sql",
+      "sqlite",
+      "rust",
+      "wasm",
+      "developer"
+    ],
+    "owner": "tursodatabase",
+    "logo": "/assets/logos/turso.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
   },
   {
     "id": "vectorcraft",

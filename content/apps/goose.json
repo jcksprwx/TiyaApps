@@ -1,0 +1,56 @@
+{
+  "id": "goose",
+  "slug": "goose",
+  "name": "goose",
+  "tagline": "Open-source extensible AI agent that installs, executes, edits, and tests.",
+  "description": "An open-source, extensible AI agent written in Rust that goes beyond code suggestions—installing dependencies, executing commands, editing files, and testing with any LLM.",
+  "longDescription": "goose is an Apache-2.0 open-source AI agent built in Rust, TypeScript, Python, and JavaScript. It integrates MCP extensions and works with any LLM provider to automate end-to-end engineering workflows across desktop and CLI.",
+  "repository": {
+    "owner": "aaif-goose",
+    "name": "goose",
+    "url": "https://github.com/aaif-goose/goose"
+  },
+  "website": "https://goose-docs.ai/",
+  "screenshots": [],
+  "category": "developer-tools",
+  "platforms": [
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/aaif-goose/goose/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "Rust",
+    "TypeScript",
+    "Python",
+    "JavaScript"
+  ],
+  "features": [
+    "Autonomous AI agent: install, execute, edit, and test",
+    "Extensible via Model Context Protocol (MCP)",
+    "Works with any LLM provider",
+    "Fast native Rust desktop and CLI builds"
+  ],
+  "tags": [
+    "ai-agents",
+    "mcp",
+    "rust",
+    "developer",
+    "llm"
+  ],
+  "systemRequirements": [
+    "macOS, Windows, or Linux desktop",
+    "LLM API key or local model"
+  ],
+  "featured": true,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "logo": "/assets/logos/goose.png"
+}

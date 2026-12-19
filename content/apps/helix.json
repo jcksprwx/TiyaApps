@@ -1,0 +1,54 @@
+{
+  "id": "helix",
+  "slug": "helix",
+  "name": "Helix",
+  "tagline": "A post-modern modal text editor written in Rust.",
+  "description": "A blazing-fast modal text editor inspired by Kakoune and Neovim with built-in Tree-sitter syntax highlighting, LSP support, and multiple selections out of the box.",
+  "longDescription": "Helix is an MPL-2.0 open-source modal text editor built in pure Rust. Unlike Vim/Neovim, Helix ships with built-in Language Server Protocol (LSP), Tree-sitter parsing, fuzzy finding, and multi-cursor editing ready with zero plugin setup.",
+  "repository": {
+    "owner": "helix-editor",
+    "name": "helix",
+    "url": "https://github.com/helix-editor/helix"
+  },
+  "website": "https://helix-editor.com",
+  "screenshots": [],
+  "category": "developer-tools",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "license": "MPL-2.0",
+  "licenseUrl": "https://github.com/helix-editor/helix/blob/master/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "Rust"
+  ],
+  "features": [
+    "Selection-first modal editing with multiple cursors",
+    "Built-in LSP client and diagnostics",
+    "Tree-sitter syntax highlighting and text objects",
+    "Zero-config terminal editor in pure Rust"
+  ],
+  "tags": [
+    "editor",
+    "rust",
+    "terminal",
+    "modal",
+    "vim",
+    "developer"
+  ],
+  "systemRequirements": [
+    "Modern terminal emulator",
+    "Windows, macOS, or Linux"
+  ],
+  "featured": true,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "logo": "/assets/logos/helix.png"
+}

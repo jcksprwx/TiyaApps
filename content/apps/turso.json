@@ -1,0 +1,54 @@
+{
+  "id": "turso",
+  "slug": "turso",
+  "name": "Turso",
+  "tagline": "SQLite-compatible SQL database rewritten from scratch in Rust.",
+  "description": "A modern embedded SQL database written in Rust that is SQLite-compatible with experimental Postgres protocol support.",
+  "longDescription": "Turso (The LLVM of databases) is an MIT-licensed open-source SQL database engineered in Rust for reliability, speed, and embeddability across servers, desktop apps, and WebAssembly.",
+  "repository": {
+    "owner": "tursodatabase",
+    "name": "turso",
+    "url": "https://github.com/tursodatabase/turso"
+  },
+  "website": "",
+  "screenshots": [],
+  "category": "developer-tools",
+  "platforms": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "license": "MIT",
+  "licenseUrl": "https://github.com/tursodatabase/turso/blob/main/LICENSE.md",
+  "distributionType": "open-source",
+  "languages": [
+    "Rust",
+    "C"
+  ],
+  "features": [
+    "SQLite-compatible embedded SQL engine in Rust",
+    "Experimental Postgres wire-protocol support",
+    "WebAssembly and cross-platform builds",
+    "MIT-licensed open-source database"
+  ],
+  "tags": [
+    "database",
+    "sql",
+    "sqlite",
+    "rust",
+    "wasm",
+    "developer"
+  ],
+  "systemRequirements": [
+    "Linux, macOS, or Windows"
+  ],
+  "featured": false,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "logo": "/assets/logos/turso.svg"
+}

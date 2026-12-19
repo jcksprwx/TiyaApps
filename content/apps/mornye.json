@@ -1,0 +1,54 @@
+{
+  "id": "mornye",
+  "slug": "mornye",
+  "name": "Mornye",
+  "tagline": "Open-source mobile music library utility built with Flutter and Rust.",
+  "description": "High-quality mobile audio management for your personal music library built with Flutter and Rust. Open source, lossless-friendly, with zero ads or subscriptions.",
+  "longDescription": "Mornye combines a smooth Flutter UI with a fast Rust core under LGPL-3.0 to help you organize, manage, and enjoy your personal lossless/FLAC music library on Android with complete privacy.",
+  "repository": {
+    "owner": "mornyeapp",
+    "name": "Mornye",
+    "url": "https://github.com/mornyeapp/Mornye"
+  },
+  "website": "https://mornye.com",
+  "screenshots": [],
+  "category": "audio-music",
+  "platforms": [
+    "android"
+  ],
+  "license": "LGPL-3.0",
+  "licenseUrl": "https://github.com/mornyeapp/Mornye/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "Dart",
+    "Rust",
+    "Kotlin",
+    "Swift"
+  ],
+  "features": [
+    "High-quality personal music library management",
+    "Lossless and FLAC audio support",
+    "Flutter + Rust cross-platform architecture",
+    "Open source with zero ads or subscriptions"
+  ],
+  "tags": [
+    "music",
+    "audio",
+    "android",
+    "flutter",
+    "rust",
+    "flac"
+  ],
+  "systemRequirements": [
+    "Android smartphone or tablet"
+  ],
+  "featured": false,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "logo": "/assets/logos/mornye.png"
+}
