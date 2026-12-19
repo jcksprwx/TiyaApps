@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import Navbar from '../components/Navbar.astro';
 import Footer from '../components/Footer.astro';
+import LoadingScreen from '../components/LoadingScreen.astro';
 import { CustomCursor } from '../components/CustomCursor';
 import { ScrollRuler } from '../components/ScrollRuler';
 import { getAllApps, getSiteConfig } from '../utils/catalog';
@@ -113,6 +114,7 @@ const schemas = jsonLd
     ))}
   </head>
   <body class="flex min-h-screen flex-col">
+    <LoadingScreen />
     <a
       href="#main-content"
       class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-xl focus:bg-indigo-600 focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white"

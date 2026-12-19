@@ -1,0 +1,343 @@
+---
+import { getSiteConfig } from '../utils/catalog';
+
+const site = getSiteConfig();
+---
+
+<!-- Prevent loader flash on repeat navigations within the same session -->
+<script is:inline>
+  (() => {
+    try {
+      const seen = sessionStorage.getItem('tiya-apps:loaded') === '1';
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (seen || reduced) {
+        document.documentElement.classList.add('loader-skip');
+      }
+    } catch {
+      // Ignore storage errors
+    }
+  })();
+</script>
+
+<div
+  id="tiya-loader"
+  role="status"
+  aria-live="polite"
+  aria-label="Loading Tiya Apps"
+  class="tiya-loader"
+>
+  <!-- Subtle architectural grid glow -->
+  <div class="tiya-loader-grid" aria-hidden="true"></div>
+
+  <!-- Ambient soft gradient orb matched to mascot colors -->
+  <div class="tiya-loader-orb" aria-hidden="true"></div>
+
+  <div class="tiya-loader-inner">
+    <!-- Mascot with animated rings -->
+    <div class="tiya-loader-emblem">
+      <span class="tiya-loader-ring tiya-loader-ring-outer" aria-hidden="true"></span>
+      <span class="tiya-loader-ring tiya-loader-ring-inner" aria-hidden="true"></span>
+      <img
+        src="/assets/branding/tiya-apps-logo.png"
+        alt=""
+        width="96"
+        height="96"
+        class="tiya-loader-logo"
+        loading="eager"
+        decoding="sync"
+      />
+    </div>
+
+    <!-- Brand wordmark -->
+    <div class="tiya-loader-brand">
+      <span class="text-gradient tiya-loader-title">{site.name}</span>
+      <span class="tiya-loader-tagline">{site.tagline}</span>
+    </div>
+
+    <!-- Crisp progress bar + live percentage -->
+    <div class="tiya-loader-progress-wrap" aria-hidden="true">
+      <div class="tiya-loader-track">
+        <div id="tiya-loader-bar" class="tiya-loader-bar"></div>
+      </div>
+      <div class="tiya-loader-meta">
+        <span class="tiya-loader-status">INITIALIZING DIRECTORY</span>
+        <span id="tiya-loader-pct" class="tiya-loader-pct">000%</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  :global(html.loader-skip) .tiya-loader {
+    display: none !important;
+  }
+
+  .tiya-loader {
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--bg);
+    color: var(--text);
+    overflow: hidden;
+    clip-path: inset(0 0 0 0);
+    transition:
+      clip-path 620ms cubic-bezier(0.76, 0, 0.24, 1),
+      opacity 420ms ease;
+  }
+
+  .tiya-loader.is-done {
+    clip-path: inset(0 0 100% 0);
+    pointer-events: none;
+  }
+
+  .tiya-loader-grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(to right, var(--line) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--line) 1px, transparent 1px);
+    background-size: 64px 64px;
+    opacity: 0.28;
+    mask-image: radial-gradient(ellipse at center, black 18%, transparent 72%);
+    -webkit-mask-image: radial-gradient(ellipse at center, black 18%, transparent 72%);
+  }
+
+  .tiya-loader-orb {
+    position: absolute;
+    width: 420px;
+    height: 420px;
+    border-radius: 9999px;
+    background: radial-gradient(
+      circle,
+      rgba(56, 189, 248, 0.22) 0%,
+      rgba(74, 222, 128, 0.14) 42%,
+      rgba(124, 58, 237, 0.08) 68%,
+      transparent 78%
+    );
+    filter: blur(42px);
+    animation: tiya-orb-pulse 2.6s ease-in-out infinite;
+    pointer-events: none;
+  }
+
+  .tiya-loader-inner {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 2rem;
+    transition: transform 520ms cubic-bezier(0.76, 0, 0.24, 1), opacity 320ms ease;
+  }
+
+  .tiya-loader.is-done .tiya-loader-inner {
+    transform: translateY(-28px) scale(0.96);
+    opacity: 0;
+  }
+
+  .tiya-loader-emblem {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 128px;
+    height: 128px;
+  }
+
+  .tiya-loader-ring {
+    position: absolute;
+    border-radius: 9999px;
+    pointer-events: none;
+  }
+
+  .tiya-loader-ring-outer {
+    inset: 0;
+    border: 1.5px solid transparent;
+    border-top-color: #38bdf8;
+    border-right-color: #4ade80;
+    animation: tiya-spin 1.6s linear infinite;
+  }
+
+  .tiya-loader-ring-inner {
+    inset: 10px;
+    border: 1px dashed var(--line-strong);
+    border-bottom-color: #facc15;
+    animation: tiya-spin-reverse 2.4s linear infinite;
+  }
+
+  .tiya-loader-logo {
+    width: 82px;
+    height: 82px;
+    object-fit: contain;
+    filter: drop-shadow(0 8px 20px rgba(14, 165, 233, 0.22));
+    animation: tiya-logo-float 1.8s ease-in-out infinite;
+  }
+
+  .tiya-loader-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.35rem;
+    animation: tiya-rise 520ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  .tiya-loader-title {
+    font-family: var(--font-display);
+    font-size: clamp(1.85rem, 4vw, 2.5rem);
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    line-height: 1;
+  }
+
+  .tiya-loader-tagline {
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+
+  .tiya-loader-progress-wrap {
+    width: min(280px, 72vw);
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-top: 0.25rem;
+  }
+
+  .tiya-loader-track {
+    position: relative;
+    height: 2px;
+    width: 100%;
+    background-color: var(--line);
+    overflow: hidden;
+  }
+
+  .tiya-loader-bar {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #16a34a 0%, #0284c7 50%, #7c3aed 100%);
+    transition: width 60ms linear;
+  }
+
+  :global(.dark) .tiya-loader-bar {
+    background: linear-gradient(90deg, #4ade80 0%, #38bdf8 50%, #facc15 100%);
+  }
+
+  .tiya-loader-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: var(--font-mono);
+    font-size: 0.625rem;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    color: var(--text-muted);
+  }
+
+  .tiya-loader-pct {
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+    color: var(--text-strong);
+  }
+
+  @keyframes tiya-spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  @keyframes tiya-spin-reverse {
+    to {
+      transform: rotate(-360deg);
+    }
+  }
+
+  @keyframes tiya-logo-float {
+    0%,
+    100% {
+      transform: translateY(0) scale(1);
+    }
+    50% {
+      transform: translateY(-6px) scale(1.035);
+    }
+  }
+
+  @keyframes tiya-orb-pulse {
+    0%,
+    100% {
+      transform: scale(0.95);
+      opacity: 0.85;
+    }
+    50% {
+      transform: scale(1.08);
+      opacity: 1;
+    }
+  }
+
+  @keyframes tiya-rise {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+</style>
+
+<script is:inline>
+  (() => {
+    const loader = document.getElementById('tiya-loader');
+    const bar = document.getElementById('tiya-loader-bar');
+    const pct = document.getElementById('tiya-loader-pct');
+    if (!loader || document.documentElement.classList.contains('loader-skip')) {
+      return;
+    }
+
+    const duration = 950;
+    const start = performance.now();
+    let dismissed = false;
+
+    const finish = () => {
+      if (dismissed) return;
+      dismissed = true;
+      if (bar) bar.style.width = '100%';
+      if (pct) pct.textContent = '100%';
+      try {
+        sessionStorage.setItem('tiya-apps:loaded', '1');
+      } catch {
+        // Ignore storage errors
+      }
+      requestAnimationFrame(() => {
+        loader.classList.add('is-done');
+        setTimeout(() => {
+          loader.remove();
+        }, 680);
+      });
+    };
+
+    const tick = (now) => {
+      const t = Math.min(1, (now - start) / duration);
+      // Smooth ease-out-cubic progression
+      const eased = 1 - Math.pow(1 - t, 3);
+      const val = Math.round(eased * 100);
+      if (bar) bar.style.width = `${eased * 100}%`;
+      if (pct) pct.textContent = `${String(val).padStart(3, '0')}%`;
+      if (t < 1) {
+        requestAnimationFrame(tick);
+      } else {
+        setTimeout(finish, 90);
+      }
+    };
+
+    requestAnimationFrame(tick);
+    // Hard safety fallback so the loader can never hang
+    setTimeout(finish, 1800);
+  })();
+</script>
