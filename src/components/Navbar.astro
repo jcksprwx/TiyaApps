@@ -3,6 +3,32 @@ import type { EnrichedApp } from '../utils/schema';
 import { getCategories } from '../utils/catalog';
 import { ThemeToggle } from './ThemeToggle';
 import { SearchCommand } from './SearchCommand';
+import {
+  LayoutGrid,
+  Shapes,
+  Tag,
+  GitCompareArrows,
+  Info,
+  Music,
+  Video,
+  Sparkles,
+  Code2,
+  FolderOpen,
+  Globe,
+  Palette,
+  ShieldCheck,
+  Smartphone,
+  Cpu,
+  Gamepad2,
+  GraduationCap,
+  MessageSquare,
+  HardDrive,
+  SlidersHorizontal,
+  ChevronDown,
+  Clock,
+  Search,
+  type LucideIcon,
+} from 'lucide-react';
 
 interface Props {
   apps: EnrichedApp[];
@@ -17,14 +43,32 @@ for (const app of apps) {
   categoryCounts.set(app.category, (categoryCounts.get(app.category) ?? 0) + 1);
 }
 
+const categoryIconMap: Record<string, LucideIcon> = {
+  Music,
+  Video,
+  Sparkles,
+  Code2,
+  FolderOpen,
+  Globe,
+  Palette,
+  ShieldCheck,
+  Smartphone,
+  Cpu,
+  Gamepad2,
+  GraduationCap,
+  MessageSquare,
+  HardDrive,
+  SlidersHorizontal,
+};
+
 const quickLanguages = ['Rust', 'C++', 'TypeScript', 'Python', 'Kotlin', 'Go'];
 
-const navLinks = [
-  { href: '/apps', label: 'Apps' },
-  { href: '/categories', label: 'Categories', mega: true },
-  { href: '/releases', label: 'Releases' },
-  { href: '/compare', label: 'Compare' },
-  { href: '/about', label: 'About' },
+const navLinks: Array<{ href: string; label: string; icon: LucideIcon; mega?: boolean }> = [
+  { href: '/apps', label: 'Apps', icon: LayoutGrid },
+  { href: '/categories', label: 'Categories', icon: Shapes, mega: true },
+  { href: '/releases', label: 'Releases', icon: Tag },
+  { href: '/compare', label: 'Compare', icon: GitCompareArrows },
+  { href: '/about', label: 'About', icon: Info },
 ];
 ---
 
@@ -53,6 +97,7 @@ const navLinks = [
       {navLinks.map((link) => {
         const active =
           pathname === link.href || (link.href !== '/' && pathname.startsWith(link.href));
+        const NavIcon = link.icon;
 
         if (link.mega) {
           return (
@@ -67,19 +112,13 @@ const navLinks = [
                     : 'text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)] hover:text-[var(--text-strong)]',
                 ]}
               >
+                <NavIcon className="h-3.5 w-3.5 shrink-0 opacity-85" strokeWidth={1.9} aria-hidden="true" />
                 {link.label}
-                <svg
-                  class="h-3 w-3 opacity-70 transition-transform duration-200 group-hover:rotate-180 group-focus-within:rotate-180"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
+                <ChevronDown
+                  className="h-3 w-3 opacity-70 transition-transform duration-200 group-hover:rotate-180 group-focus-within:rotate-180"
+                  strokeWidth={2}
                   aria-hidden="true"
-                >
-                  <path d="m6 9 6 6 6-6" />
-                </svg>
+                />
               </a>
 
               <!-- Stylish Hairline Mega-Menu Dropdown -->
@@ -101,21 +140,22 @@ const navLinks = [
 
                 <!-- 3-Column Category Grid -->
                 <div class="grid grid-cols-3 gap-px bg-[var(--line)]">
-                  {categories.map((cat, idx) => {
+                  {categories.map((cat) => {
                     const count = categoryCounts.get(cat.id) ?? 0;
+                    const CatIcon = categoryIconMap[cat.icon] ?? Shapes;
                     return (
                       <a
                         href={`/categories/${cat.slug}`}
                         class="nav-mega-item group/item flex flex-col justify-between bg-[var(--bg-elevated)] px-4 py-3.5 hover:bg-[var(--bg-subtle)]/70"
                         style={`--cat-color: ${cat.color};`}
                       >
-                        <div class="flex items-start justify-between gap-2">
-                          <div class="flex items-center gap-2.5 min-w-0">
+                        <div class="flex items-center justify-between gap-2">
+                          <div class="flex min-w-0 items-center gap-2.5">
                             <span
-                              class="inline-flex h-6 w-7 shrink-0 items-center justify-center font-mono text-[10px] font-bold text-[#0b0b0c] transition-transform duration-200 group-hover/item:scale-110"
+                              class="inline-flex h-7 w-7 shrink-0 items-center justify-center text-[#0b0b0c] transition-transform duration-200 group-hover/item:scale-110"
                               style={`background-color: ${cat.color};`}
                             >
-                              {String(idx + 1).padStart(2, '0')}
+                              <CatIcon className="h-3.5 w-3.5" strokeWidth={2.2} aria-hidden="true" />
                             </span>
                             <span class="truncate text-xs font-semibold tracking-[-0.01em] text-[var(--text-strong)] transition-colors group-hover/item:text-[var(--accent-ink)]">
                               {cat.name}
@@ -162,12 +202,17 @@ const navLinks = [
           <a
             href={link.href}
             class:list={[
-              'px-3 py-1.5 font-mono text-[11px] font-medium uppercase tracking-[0.12em] transition-colors',
+              'group inline-flex items-center gap-1.5 px-3 py-1.5 font-mono text-[11px] font-medium uppercase tracking-[0.12em] transition-colors',
               active
                 ? 'bg-[var(--invert-bg)] text-[var(--invert-fg)]'
                 : 'text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)] hover:text-[var(--text-strong)]',
             ]}
           >
+            <NavIcon
+              className="h-3.5 w-3.5 shrink-0 opacity-80 transition-transform duration-200 group-hover:scale-110"
+              strokeWidth={1.9}
+              aria-hidden="true"
+            />
             {link.label}
           </a>
         );
@@ -201,14 +246,18 @@ const navLinks = [
         >
           <a
             href="/apps"
-            class="block px-3 py-2 font-mono text-xs uppercase tracking-[0.1em] text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)] hover:text-[var(--text-strong)]"
+            class="flex items-center gap-2 px-3 py-2 font-mono text-xs uppercase tracking-[0.1em] text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)] hover:text-[var(--text-strong)]"
           >
+            <LayoutGrid className="h-3.5 w-3.5" strokeWidth={1.9} aria-hidden="true" />
             Apps
           </a>
 
           <details class="my-0.5">
             <summary class="flex cursor-pointer list-none items-center justify-between px-3 py-2 font-mono text-xs uppercase tracking-[0.1em] text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)] hover:text-[var(--text-strong)]">
-              <span>Categories</span>
+              <span class="flex items-center gap-2">
+                <Shapes className="h-3.5 w-3.5" strokeWidth={1.9} aria-hidden="true" />
+                Categories
+              </span>
               <span class="text-[10px] text-[var(--text-muted)]">+</span>
             </summary>
             <div class="ml-2 border-l border-[var(--line)] pl-2">
@@ -218,46 +267,57 @@ const navLinks = [
               >
                 All Categories ↗
               </a>
-              {categories.map((cat) => (
-                <a
-                  href={`/categories/${cat.slug}`}
-                  class="flex items-center justify-between px-2 py-1.5 text-xs text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)] hover:text-[var(--text-strong)]"
-                >
-                  <span class="flex items-center gap-2 truncate">
-                    <span
-                      class="h-2 w-2 shrink-0"
-                      style={`background-color: ${cat.color};`}
-                    />
-                    <span class="truncate">{cat.name}</span>
-                  </span>
-                  <span class="font-mono text-[10px] text-[var(--text-muted)]">
-                    {categoryCounts.get(cat.id) ?? 0}
-                  </span>
-                </a>
-              ))}
+              {categories.map((cat) => {
+                const CatIcon = categoryIconMap[cat.icon] ?? Shapes;
+                return (
+                  <a
+                    href={`/categories/${cat.slug}`}
+                    class="flex items-center justify-between px-2 py-1.5 text-xs text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)] hover:text-[var(--text-strong)]"
+                  >
+                    <span class="flex min-w-0 items-center gap-2">
+                      <span
+                        class="inline-flex h-4 w-4 shrink-0 items-center justify-center text-[#0b0b0c]"
+                        style={`background-color: ${cat.color};`}
+                      >
+                        <CatIcon className="h-2.5 w-2.5" strokeWidth={2.3} aria-hidden="true" />
+                      </span>
+                      <span class="truncate">{cat.name}</span>
+                    </span>
+                    <span class="font-mono text-[10px] text-[var(--text-muted)]">
+                      {categoryCounts.get(cat.id) ?? 0}
+                    </span>
+                  </a>
+                );
+              })}
             </div>
           </details>
 
           {navLinks
             .filter((l) => !l.mega && l.href !== '/apps')
-            .map((link) => (
-              <a
-                href={link.href}
-                class="block px-3 py-2 font-mono text-xs uppercase tracking-[0.1em] text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)] hover:text-[var(--text-strong)]"
-              >
-                {link.label}
-              </a>
-            ))}
+            .map((link) => {
+              const NavIcon = link.icon;
+              return (
+                <a
+                  href={link.href}
+                  class="flex items-center gap-2 px-3 py-2 font-mono text-xs uppercase tracking-[0.1em] text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)] hover:text-[var(--text-strong)]"
+                >
+                  <NavIcon className="h-3.5 w-3.5" strokeWidth={1.9} aria-hidden="true" />
+                  {link.label}
+                </a>
+              );
+            })}
           <a
             href="/recently-updated"
-            class="block px-3 py-2 font-mono text-xs uppercase tracking-[0.1em] text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)] hover:text-[var(--text-strong)]"
+            class="flex items-center gap-2 px-3 py-2 font-mono text-xs uppercase tracking-[0.1em] text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)] hover:text-[var(--text-strong)]"
           >
+            <Clock className="h-3.5 w-3.5" strokeWidth={1.9} aria-hidden="true" />
             Recently Updated
           </a>
           <a
             href="/search"
-            class="block px-3 py-2 font-mono text-xs uppercase tracking-[0.1em] text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)] hover:text-[var(--text-strong)]"
+            class="flex items-center gap-2 px-3 py-2 font-mono text-xs uppercase tracking-[0.1em] text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)] hover:text-[var(--text-strong)]"
           >
+            <Search className="h-3.5 w-3.5" strokeWidth={1.9} aria-hidden="true" />
             Search
           </a>
         </nav>
