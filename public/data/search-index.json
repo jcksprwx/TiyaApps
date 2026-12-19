@@ -164,7 +164,7 @@
     ],
     "owner": "RoutineMiku",
     "logo": "/assets/logos/apkstart.svg",
-    "stars": 13084,
+    "stars": 13085,
     "version": "v0.6.7",
     "publishedAt": "2026-12-15T13:58:51Z",
     "featured": false
@@ -196,7 +196,7 @@
     ],
     "owner": "Ray-lea",
     "logo": "/assets/logos/argus.svg",
-    "stars": 26549,
+    "stars": 26550,
     "version": "v0.9.1",
     "publishedAt": "2026-12-17T20:01:33Z",
     "featured": false
@@ -643,9 +643,9 @@
     ],
     "owner": "nodemode-dev",
     "logo": "/assets/logos/form-md.svg",
-    "stars": 0,
-    "version": null,
-    "publishedAt": null,
+    "stars": 40,
+    "version": "v0.70.0",
+    "publishedAt": "2026-12-18T09:03:52Z",
     "featured": false
   },
   {
@@ -678,9 +678,9 @@
     ],
     "owner": "nodemode-dev",
     "logo": "/assets/logos/formcel.svg",
-    "stars": 0,
-    "version": null,
-    "publishedAt": null,
+    "stars": 10,
+    "version": "v0.52.1",
+    "publishedAt": "2026-12-17T05:44:43Z",
     "featured": false
   },
   {
@@ -713,9 +713,9 @@
     ],
     "owner": "nodemode-dev",
     "logo": "/assets/logos/formcut.svg",
-    "stars": 0,
-    "version": null,
-    "publishedAt": null,
+    "stars": 20,
+    "version": "v2.37.1",
+    "publishedAt": "2026-12-16T21:26:09Z",
     "featured": true
   },
   {
@@ -748,9 +748,9 @@
     ],
     "owner": "nodemode-dev",
     "logo": "/assets/logos/formdesign.svg",
-    "stars": 0,
-    "version": null,
-    "publishedAt": null,
+    "stars": 13,
+    "version": "v0.98.1",
+    "publishedAt": "2026-12-18T09:03:45Z",
     "featured": false
   },
   {
@@ -783,9 +783,9 @@
     ],
     "owner": "nodemode-dev",
     "logo": "/assets/logos/formlit.svg",
-    "stars": 0,
-    "version": null,
-    "publishedAt": null,
+    "stars": 11,
+    "version": "v0.62.0",
+    "publishedAt": "2026-12-18T09:03:48Z",
     "featured": false
   },
   {
@@ -818,9 +818,9 @@
     ],
     "owner": "nodemode-dev",
     "logo": "/assets/logos/formpath.svg",
-    "stars": 0,
-    "version": null,
-    "publishedAt": null,
+    "stars": 9,
+    "version": "v0.73.0",
+    "publishedAt": "2026-12-16T18:11:03Z",
     "featured": false
   },
   {
@@ -853,9 +853,9 @@
     ],
     "owner": "nodemode-dev",
     "logo": "/assets/logos/formpdf.svg",
-    "stars": 0,
-    "version": null,
-    "publishedAt": null,
+    "stars": 17,
+    "version": "v0.73.1",
+    "publishedAt": "2026-12-17T05:44:48Z",
     "featured": false
   },
   {
@@ -888,9 +888,9 @@
     ],
     "owner": "nodemode-dev",
     "logo": "/assets/logos/formportal.svg",
-    "stars": 0,
-    "version": null,
-    "publishedAt": null,
+    "stars": 58,
+    "version": "v0.86.1",
+    "publishedAt": "2026-12-19T04:29:59Z",
     "featured": true
   },
   {
@@ -923,9 +923,9 @@
     ],
     "owner": "nodemode-dev",
     "logo": "/assets/logos/formtxt.svg",
-    "stars": 0,
-    "version": null,
-    "publishedAt": null,
+    "stars": 12,
+    "version": "v0.41.1",
+    "publishedAt": "2026-12-17T05:44:47Z",
     "featured": false
   },
   {
@@ -958,9 +958,9 @@
     ],
     "owner": "nodemode-dev",
     "logo": "/assets/logos/formvfx.svg",
-    "stars": 0,
-    "version": null,
-    "publishedAt": null,
+    "stars": 12,
+    "version": "v0.82.3",
+    "publishedAt": "2026-12-18T09:03:41Z",
     "featured": false
   },
   {
@@ -993,9 +993,9 @@
     ],
     "owner": "nodemode-dev",
     "logo": "/assets/logos/formvis.svg",
-    "stars": 0,
-    "version": null,
-    "publishedAt": null,
+    "stars": 19,
+    "version": "v2.16.1",
+    "publishedAt": "2026-12-17T05:44:45Z",
     "featured": true
   },
   {
@@ -1028,9 +1028,9 @@
     ],
     "owner": "nodemode-dev",
     "logo": "/assets/logos/formwav.svg",
-    "stars": 0,
-    "version": null,
-    "publishedAt": null,
+    "stars": 11,
+    "version": "v2.48.4",
+    "publishedAt": "2026-12-19T00:45:59Z",
     "featured": false
   },
   {
@@ -1059,7 +1059,7 @@
     ],
     "owner": "walidboulanouar",
     "logo": "/assets/logos/freefall.png",
-    "stars": 31545,
+    "stars": 31550,
     "version": "v0.3.0",
     "publishedAt": "2026-12-17T06:43:31Z",
     "featured": false
@@ -1514,7 +1514,7 @@
     ],
     "owner": "anefzaoui",
     "logo": "/assets/logos/misterdownloadmanager.png",
-    "stars": 25746,
+    "stars": 25747,
     "version": "v0.6.0",
     "publishedAt": "2026-12-14T12:22:46Z",
     "featured": true
@@ -1686,7 +1686,7 @@
     ],
     "owner": "obsproject",
     "logo": "/assets/logos/obs-studio.png",
-    "stars": 81205,
+    "stars": 81206,
     "version": "33.0.3",
     "publishedAt": "2026-11-22T02:06:35Z",
     "featured": true
@@ -1785,7 +1785,7 @@
     ],
     "owner": "bonfiglioalessio",
     "logo": "/assets/logos/openlauncher.png",
-    "stars": 142,
+    "stars": 143,
     "version": "v1.5.0",
     "publishedAt": "2026-12-16T16:08:42Z",
     "featured": false
@@ -1818,7 +1818,7 @@
     ],
     "owner": "saadkamal",
     "logo": "/assets/logos/opensky.svg",
-    "stars": 5840,
+    "stars": 5841,
     "version": "v0.9.2",
     "publishedAt": "2026-12-18T13:23:09Z",
     "featured": false
@@ -1917,7 +1917,7 @@
     ],
     "owner": "facebookincubator",
     "logo": "/assets/logos/origami-oss.svg",
-    "stars": 563,
+    "stars": 564,
     "version": null,
     "publishedAt": null,
     "featured": false
@@ -2021,7 +2021,7 @@
     ],
     "owner": "FortoGraphy",
     "logo": "/assets/logos/prism-download-manager.png",
-    "stars": 5740,
+    "stars": 5741,
     "version": "v1.4.1",
     "publishedAt": "2026-12-18T16:40:08Z",
     "featured": false
@@ -2057,7 +2057,7 @@
     ],
     "owner": "qbittorrent",
     "logo": "/assets/logos/qbittorrent.svg",
-    "stars": 42845,
+    "stars": 42846,
     "version": "release-5.3.1",
     "publishedAt": "2026-11-24T08:51:57Z",
     "featured": false
@@ -2089,7 +2089,7 @@
     ],
     "owner": "anthropics",
     "logo": "/assets/logos/rattle.svg",
-    "stars": 12758,
+    "stars": 12775,
     "version": null,
     "publishedAt": null,
     "featured": false
@@ -2293,7 +2293,7 @@
     ],
     "owner": "erkamyaman",
     "logo": "/assets/logos/sleepytoken.png",
-    "stars": 2237,
+    "stars": 2238,
     "version": "v1.1.0",
     "publishedAt": "2026-12-14T09:00:26Z",
     "featured": false
@@ -2788,7 +2788,7 @@
     ],
     "owner": "rokartur",
     "logo": "/assets/logos/vsrustium.svg",
-    "stars": 13547,
+    "stars": 13548,
     "version": "v1.151.0.4",
     "publishedAt": "2026-12-18T08:44:59Z",
     "featured": true

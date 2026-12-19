@@ -13,8 +13,8 @@
     "htmlUrl": "https://github.com/justshivv/Opentune",
     "pushedAt": "2026-12-19T06:41:45Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:30.944Z",
-    "etag": "W/\"480d89245d2e569318ffd5767291ac7ac8af5a6dcc2e9a9bf706d8b428983f27\"",
+    "lastSyncedAt": "2026-12-19T07:24:54.915Z",
+    "etag": "W/\"65b6c253baa80e1f68cc48eaf39114fd0647e7b54393edd90cc17b7bdf5b96e2\"",
     "error": null
   },
   "vlc": {
@@ -31,14 +31,14 @@
     "htmlUrl": "https://github.com/videolan/vlc",
     "pushedAt": "2026-12-19T06:03:23Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:42.505Z",
-    "etag": "W/\"43de9abe5391b3ff8791f8de20d0c015f68ad1115ae0f013a62761882a74a670\"",
+    "lastSyncedAt": "2026-12-19T07:25:07.655Z",
+    "etag": "W/\"accc81dd71c630513caef8a1a63fdbc4e9d83978d6077153614b8cf03da9c6eb\"",
     "error": null
   },
   "obs-studio": {
     "appId": "obs-studio",
     "repo": "obsproject/obs-studio",
-    "stars": 81205,
+    "stars": 81206,
     "forks": 11628,
     "openIssues": 1216,
     "watchers": 1589,
@@ -49,8 +49,8 @@
     "htmlUrl": "https://github.com/obsproject/obs-studio",
     "pushedAt": "2026-12-19T00:38:49Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:28.826Z",
-    "etag": "W/\"588da762e60f6bc962994d0858641f58b69714320a7f5b44183080b4543d0dcc\"",
+    "lastSyncedAt": "2026-12-19T07:24:52.514Z",
+    "etag": "W/\"1836e0686d9a1943192acf850e589c3ffe58df2aa8e31155eed1c37f4a3ca1b6\"",
     "error": null
   },
   "sharex": {
@@ -67,8 +67,8 @@
     "htmlUrl": "https://github.com/ShareX/ShareX",
     "pushedAt": "2026-12-12T06:26:52Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:36.645Z",
-    "etag": "W/\"bfd3aa0d30fe996e505860f387e9436b199b9464b044c22ca30352f63ffab773\"",
+    "lastSyncedAt": "2026-12-19T07:25:00.689Z",
+    "etag": "W/\"6ad200e28a386a71b3debdfee77b62445d40d30cc2564dba5c4ab3041c0e40b4\"",
     "error": null
   },
   "7zip": {
@@ -85,8 +85,8 @@
     "htmlUrl": "https://github.com/ip7z/7zip",
     "pushedAt": "2026-11-07T11:22:53Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:12.038Z",
-    "etag": "W/\"187260c8d8a268f1d749d0e6a4ded2299a6fcf063ce7eba80512c521d4c5f219\"",
+    "lastSyncedAt": "2026-12-19T07:24:28.990Z",
+    "etag": "W/\"6e8830779c12761b2a3e1bc168d8c3929c1f7156045346bdc93f841471bbf20a\"",
     "error": null
   },
   "powertoys": {
@@ -103,8 +103,8 @@
     "htmlUrl": "https://github.com/microsoft/PowerToys",
     "pushedAt": "2026-12-18T16:41:07Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:32.914Z",
-    "etag": "W/\"288114896cd28415c1f5b3a927ad886363b0eb0218aca88aa494f2932ae3b289\"",
+    "lastSyncedAt": "2026-12-19T07:24:56.825Z",
+    "etag": "W/\"a562d07ced1495887b15a5d0140e855795976748c263ff014fa3b8c116234d66\"",
     "error": null
   },
   "krita": {
@@ -121,8 +121,8 @@
     "htmlUrl": "https://github.com/KDE/krita",
     "pushedAt": "2026-12-19T02:03:21Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:24.747Z",
-    "etag": "W/\"b7bdb0d6d3df7ac522caa600fd9b357a850c5abd233e505cfe7d7d4ccdee336b\"",
+    "lastSyncedAt": "2026-12-19T07:24:48.152Z",
+    "etag": "W/\"5e1dc2de8ba74e7f918d6ed36eac1e8b71f8d315ad85ecf52e5fc14ce2329f04\"",
     "error": null
   },
   "audacity": {
@@ -139,14 +139,14 @@
     "htmlUrl": "https://github.com/audacity/audacity",
     "pushedAt": "2026-12-18T13:36:40Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:15.363Z",
-    "etag": "W/\"46a9d83309b3d8df3c3189e4ba63f86afd11b407c2c81e14b2c89458177c0194\"",
+    "lastSyncedAt": "2026-12-19T07:24:32.593Z",
+    "etag": "W/\"3e0ae3e2a16b94dd2439f6f6d91c8d1267fa425047c50b72d8b370240a173723\"",
     "error": null
   },
   "qbittorrent": {
     "appId": "qbittorrent",
     "repo": "qbittorrent/qBittorrent",
-    "stars": 42845,
+    "stars": 42846,
     "forks": 5095,
     "openIssues": 2832,
     "watchers": 431,
@@ -157,8 +157,8 @@
     "htmlUrl": "https://github.com/qbittorrent/qBittorrent",
     "pushedAt": "2026-12-14T14:27:25Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:33.847Z",
-    "etag": "W/\"706367205f78c29afe87c1076f1197cc75e8c36806dff2ec9785205eb714ffc6\"",
+    "lastSyncedAt": "2026-12-19T07:24:57.764Z",
+    "etag": "W/\"23a95aefedc77b100c0186f5c0bda6b8dd3d9476e91fed00835170aff21a3821\"",
     "error": null
   },
   "localsend": {
@@ -175,8 +175,8 @@
     "htmlUrl": "https://github.com/localsend/localsend",
     "pushedAt": "2026-12-14T16:11:33Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:25.670Z",
-    "etag": "W/\"cfe0aa2ba64be8bbebeae3c9ee4372d9bf2bc641431631e1039fa5ca67566f6b\"",
+    "lastSyncedAt": "2026-12-19T07:24:49.325Z",
+    "etag": "W/\"c03183c464be9b248e559a617d5db39a450d8166fd605e9b646ac4fae32ac129\"",
     "error": null
   },
   "handbrake": {
@@ -193,8 +193,8 @@
     "htmlUrl": "https://github.com/HandBrake/HandBrake",
     "pushedAt": "2026-12-18T19:57:57Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:21.862Z",
-    "etag": "W/\"56440c4ec2aabc465f61a3541dd5d2e840d3d3302d2b0ad570544e8e7347fbda\"",
+    "lastSyncedAt": "2026-12-19T07:24:45.144Z",
+    "etag": "W/\"5cdc76a8555458017983e99ad6e554dba229c214fabffd842c7faddb81ed1d88\"",
     "error": null
   },
   "keepassxc": {
@@ -211,8 +211,8 @@
     "htmlUrl": "https://github.com/keepassxreboot/keepassxc",
     "pushedAt": "2026-12-15T23:25:27Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:23.859Z",
-    "etag": "W/\"c6b1c13214dff5e3cb7a5c1cb2ce96dbe01f54a1c32b1eac0e28f1214be9f951\"",
+    "lastSyncedAt": "2026-12-19T07:24:47.171Z",
+    "etag": "W/\"9bbafca32ca261f46e8a9e2a7df980ffa5766a8064ecb3204a5f09d2191cb040\"",
     "error": null
   },
   "notepad-plus-plus": {
@@ -229,8 +229,8 @@
     "htmlUrl": "https://github.com/notepad-plus-plus/notepad-plus-plus",
     "pushedAt": "2026-12-19T00:42:49Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:28.309Z",
-    "etag": "W/\"7b75e1b0d5b4f50cca6907b3798f90b69a5336d06c541f11256591d7e7677695\"",
+    "lastSyncedAt": "2026-12-19T07:24:52.030Z",
+    "etag": "W/\"3e38923c284dc9f8c4f2841714aad6c82afdd508a175680cefb40ebd22673184\"",
     "error": null
   },
   "godot": {
@@ -247,8 +247,8 @@
     "htmlUrl": "https://github.com/godotengine/godot",
     "pushedAt": "2026-12-18T21:57:18Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:21.423Z",
-    "etag": "W/\"0c3bf70dd0abbc700e003727080df4a747394f8ef6b5f7c21d4fff2cb7603a43\"",
+    "lastSyncedAt": "2026-12-19T07:24:44.686Z",
+    "etag": "W/\"c1f5ba6f2611570016863d039c94b3c3a9c7c512b6c8b7c1bb588e874d8f9498\"",
     "error": null
   },
   "rustdesk": {
@@ -265,8 +265,8 @@
     "htmlUrl": "https://github.com/rustdesk/rustdesk",
     "pushedAt": "2026-12-18T18:54:49Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:35.300Z",
-    "etag": "W/\"cea1a49e6b5b596c6b7cd2b4b0e57e6a0e14bcd6400f1122082361ace4a8d40a\"",
+    "lastSyncedAt": "2026-12-19T07:24:59.229Z",
+    "etag": "W/\"cb3e4e7363653ac1f3df7389a18a3b0439b0c9cb669517cdd0d90f1913e04b9c\"",
     "error": null
   },
   "neovim": {
@@ -283,8 +283,8 @@
     "htmlUrl": "https://github.com/neovim/neovim",
     "pushedAt": "2026-12-19T05:23:32Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:27.395Z",
-    "etag": "W/\"cf8951208722bdfc34610592a6f45edf90711f7be8fe3e5339e5e854a177e586\"",
+    "lastSyncedAt": "2026-12-19T07:24:51.095Z",
+    "etag": "W/\"815ba16a83557d6ba97394611321262e477bfbde1e5aee46e27b39a04a566f69\"",
     "error": null
   },
   "drawio-desktop": {
@@ -301,8 +301,8 @@
     "htmlUrl": "https://github.com/jgraph/drawio-desktop",
     "pushedAt": "2026-12-15T08:24:32Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:18.317Z",
-    "etag": "W/\"7f02b899072324de47ae4b74ff28916870ab82fd72acca8b674f6e4397b5d652\"",
+    "lastSyncedAt": "2026-12-19T07:24:35.578Z",
+    "etag": "W/\"a6398350ddfa2fe3d6ab088252d15f2d168905e8810e29ec0456c58dd1e39f55\"",
     "error": null
   },
   "vscodium": {
@@ -319,8 +319,8 @@
     "htmlUrl": "https://github.com/VSCodium/vscodium",
     "pushedAt": "2026-12-17T00:28:41Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:42.962Z",
-    "etag": "W/\"611fc6e8b06c47931cc9ba37e4cb5a74d450f8ec6751ab27968c0aad839a11a3\"",
+    "lastSyncedAt": "2026-12-19T07:25:08.115Z",
+    "etag": "W/\"2d0f133a6e4780a5e7fc06808ee85efce9b19ff185c36c9ba305f5cf010d4743\"",
     "error": null
   },
   "syncthing": {
@@ -337,8 +337,8 @@
     "htmlUrl": "https://github.com/syncthing/syncthing",
     "pushedAt": "2026-12-15T01:07:54Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:38.861Z",
-    "etag": "W/\"b01e5cf0e31ee1670ab620cf651f22fd7b8cf5e7685bb9bea456d84802539f62\"",
+    "lastSyncedAt": "2026-12-19T07:25:03.250Z",
+    "etag": "W/\"697afc3de204fb3690b919acbd71f6734acabc8b9b93b4362582ca8e6bac54d2\"",
     "error": null
   },
   "koreader": {
@@ -355,8 +355,8 @@
     "htmlUrl": "https://github.com/koreader/koreader",
     "pushedAt": "2026-12-19T05:18:57Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:24.321Z",
-    "etag": "W/\"97b947518febefcc0b4075d1a48954c4e51b2d959af9326f6507a82502bb0894\"",
+    "lastSyncedAt": "2026-12-19T07:24:47.653Z",
+    "etag": "W/\"05eade42017d9eaabf097dfa8bb77773d7eb635b458459b7ae1494112dc7231d\"",
     "error": null
   },
   "ankidroid": {
@@ -373,8 +373,8 @@
     "htmlUrl": "https://github.com/ankidroid/Anki-Android",
     "pushedAt": "2026-12-18T10:06:24Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:13.061Z",
-    "etag": "W/\"2b221c743018f1325531daa3d7188ba3aba4e64847a15af959819942544e8b84\"",
+    "lastSyncedAt": "2026-12-19T07:24:30.136Z",
+    "etag": "W/\"f6dfc110d1a343f9371b35405c4f3f17ca634c16b3462640a4b8b526ce11d42d\"",
     "error": null
   },
   "tiya-download-manager": {
@@ -391,8 +391,8 @@
     "htmlUrl": "https://github.com/jcksprwx/Tiya-Download-Manager",
     "pushedAt": "2026-12-18T09:46:07Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:40.689Z",
-    "etag": "W/\"0aa51b07c91f940f3952879536829ff87ee707d17790cb727f8d334e0c89f936\"",
+    "lastSyncedAt": "2026-12-19T07:25:05.508Z",
+    "etag": "W/\"d24150989dccf33e95264de180d44f2ad2f94893faccb5be9ff1b433061bc210\"",
     "error": null
   },
   "tiyamusic": {
@@ -409,8 +409,8 @@
     "htmlUrl": "https://github.com/jcksprwx/TiyaMusic",
     "pushedAt": "2026-12-18T09:44:27Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:41.152Z",
-    "etag": "W/\"df294fc7beae2afbdf43c1b3fa8de12376323a6dcbf7464fe4706c9a935f8d22\"",
+    "lastSyncedAt": "2026-12-19T07:25:06.146Z",
+    "etag": "W/\"7bc4d797812583188ee85db7b096694920cab763ad9dcbb24aa8ebf73ec7b467\"",
     "error": null
   },
   "tiyatube": {
@@ -427,8 +427,8 @@
     "htmlUrl": "https://github.com/jcksprwx/TiyaTube",
     "pushedAt": "2026-12-18T09:45:21Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:42.039Z",
-    "etag": "W/\"661c76186731cff84ec88e7ca5a2f5036ca1a73286838dc54d54fa96c365331f\"",
+    "lastSyncedAt": "2026-12-19T07:25:07.187Z",
+    "etag": "W/\"ce08f7351728f83c71af1a0f981337f0c882baca7af98dcbbc0d41de3e0cc534\"",
     "error": null
   },
   "tiyaphotos": {
@@ -445,8 +445,8 @@
     "htmlUrl": "https://github.com/jcksprwx/TiyaPhotos",
     "pushedAt": "2026-12-09T07:50:59Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:41.604Z",
-    "etag": "W/\"7e86ae317feb452d9875274e867e402efab01c6c4de2a3f32a94bda7db27e190\"",
+    "lastSyncedAt": "2026-12-19T07:25:06.664Z",
+    "etag": "W/\"3d1a434edf7dd62cc4b295e66aec2f3886e7201bf189b722e4d60543e80c51ab\"",
     "error": null
   },
   "artefact": {
@@ -463,8 +463,8 @@
     "htmlUrl": "https://github.com/ArtefactApp/Artefact",
     "pushedAt": "2026-12-18T11:18:20Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:14.881Z",
-    "etag": "W/\"ee3f6e2c85ae556c482c4d620190fc91e0a669e3905a34ec90d7cfb346694b47\"",
+    "lastSyncedAt": "2026-12-19T07:24:32.146Z",
+    "etag": "W/\"41842ce3323c52ba2133cef0c1c8ad17d77b0887f26ffad60a30f191df3f00d3\"",
     "error": null
   },
   "filmcraft": {
@@ -481,8 +481,8 @@
     "htmlUrl": "https://github.com/storytold/filmcraft",
     "pushedAt": "2026-12-19T06:19:02Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:19.254Z",
-    "etag": "W/\"de8e9b227d551544ef039bef1b33d54bdc6bf31c3898c0f3380383bd3d418cd0\"",
+    "lastSyncedAt": "2026-12-19T07:24:36.450Z",
+    "etag": "W/\"ce9cc9ac13a3001aa393c01bc9b337307f1bc6645be6e3a918dce47d64cc7a45\"",
     "error": null
   },
   "flyphotos": {
@@ -499,8 +499,8 @@
     "htmlUrl": "https://github.com/riyasy/FlyPhotos",
     "pushedAt": "2026-12-18T18:37:28Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:20.121Z",
-    "etag": "W/\"15639dfd674f06603f1dfda969c09aaf92605278eda35409ac6883bdde09c080\"",
+    "lastSyncedAt": "2026-12-19T07:24:37.492Z",
+    "etag": "W/\"fd6926e00bab464e4935a2986b0ce49cf749265e22e5b5aa9fbeed38fc8fd50b\"",
     "error": null
   },
   "lightcraft": {
@@ -515,16 +515,16 @@
     "primaryLanguage": "Rust",
     "defaultBranch": "main",
     "htmlUrl": "https://github.com/storytold/lightcraft",
-    "pushedAt": "2026-12-19T07:21:30Z",
+    "pushedAt": "2026-12-19T07:24:42Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:25.209Z",
-    "etag": "W/\"f50600b7b7198fdb1fe9647f4d0952b8c36e761e8d091a1010c54f67146e714a\"",
+    "lastSyncedAt": "2026-12-19T07:24:48.614Z",
+    "etag": "W/\"c1006e5cb3d87e8262a85568edd95e3c6afba0525c47f4e2936f855b026412bb\"",
     "error": null
   },
   "misterdownloadmanager": {
     "appId": "misterdownloadmanager",
     "repo": "anefzaoui/misterdownloadmanager",
-    "stars": 25746,
+    "stars": 25747,
     "forks": 2120,
     "openIssues": 76,
     "watchers": 93,
@@ -535,8 +535,8 @@
     "htmlUrl": "https://github.com/anefzaoui/misterdownloadmanager",
     "pushedAt": "2026-12-19T06:59:16Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:26.578Z",
-    "etag": "W/\"4730823ed488a83a2fdcfcff28bf5c9cb8f1c23b27e4cd1efa6fbe9f51bfd878\"",
+    "lastSyncedAt": "2026-12-19T07:24:50.228Z",
+    "etag": "W/\"70a35642a2f8a6258f75149163ed6624593e22da9b55b9c2b6b7b494de1f6309\"",
     "error": null
   },
   "net-merge": {
@@ -553,8 +553,8 @@
     "htmlUrl": "https://github.com/net-merge/net-merge",
     "pushedAt": "2026-12-15T07:33:27Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:27.870Z",
-    "etag": "W/\"868bfd83b2b88e0f812d4e4a2bef2a039313e7703ac49cc93627691e542d997e\"",
+    "lastSyncedAt": "2026-12-19T07:24:51.562Z",
+    "etag": "W/\"8bdf36416dc94d93eeabeb2db5d6954863bfff72da84b8425cfda4a069802beb\"",
     "error": null
   },
   "photocraft": {
@@ -571,14 +571,14 @@
     "htmlUrl": "https://github.com/storytold/photocraft",
     "pushedAt": "2026-12-19T07:00:47Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:32.365Z",
-    "etag": "W/\"b0e298e221787d1d8b8c720c0918e3188a828297452116460263955360f81178\"",
+    "lastSyncedAt": "2026-12-19T07:24:56.262Z",
+    "etag": "W/\"573b84d2af4eacf029d047755f9d7e95620bc48f1bfff866e88373c3e0953d6a\"",
     "error": null
   },
   "prism-download-manager": {
     "appId": "prism-download-manager",
     "repo": "FortoGraphy/prism-download-manager",
-    "stars": 5740,
+    "stars": 5741,
     "forks": 322,
     "openIssues": 38,
     "watchers": 20,
@@ -589,8 +589,8 @@
     "htmlUrl": "https://github.com/FortoGraphy/prism-download-manager",
     "pushedAt": "2026-12-18T16:41:41Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:33.375Z",
-    "etag": "W/\"5195fb0e7d8e42fbdc250b017f60afce380ac32d10dc60596b5bd491548f9915\"",
+    "lastSyncedAt": "2026-12-19T07:24:57.305Z",
+    "etag": "W/\"5246f4b2b34598360af6ce8de1201afb33a58ee77d7114e6c846134790209ae6\"",
     "error": null
   },
   "stream-tube-desktop": {
@@ -607,8 +607,8 @@
     "htmlUrl": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
     "pushedAt": "2026-12-13T19:30:42Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:38.412Z",
-    "etag": "W/\"ac6c94c53c5b014d57739d4945f524c59336d589a1c132f31fc4f54770ecb25a\"",
+    "lastSyncedAt": "2026-12-19T07:25:02.657Z",
+    "etag": "W/\"5be436cb56231534118d319bd1fca845c3dd60f60149aa7b202f12fdb3ca2ef9\"",
     "error": null
   },
   "tailremote": {
@@ -625,8 +625,8 @@
     "htmlUrl": "https://github.com/LewisOrton/tailremote",
     "pushedAt": "2026-12-19T05:47:02Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:39.380Z",
-    "etag": "W/\"613d473ba3cc58ed553977dc0790c8c8efb4c475fb7c90b0134907d7b33eddf2\"",
+    "lastSyncedAt": "2026-12-19T07:25:03.802Z",
+    "etag": "W/\"1054a6c3338d0d9ba2df4fafe793c65d5f73a9fdd153eda8274909fe24ed2cb6\"",
     "error": null
   },
   "tele2drive": {
@@ -643,8 +643,8 @@
     "htmlUrl": "https://github.com/dimzfrantic/Tele2Drive",
     "pushedAt": "2026-12-10T10:55:07Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:39.768Z",
-    "etag": "W/\"7c93c21d2d62061a38dc01b3ee413e48f64e45319a1cc960e8859bdf4ecf0bd6\"",
+    "lastSyncedAt": "2026-12-19T07:25:04.366Z",
+    "etag": "W/\"68842b9c2fae77399e2b1d244594db43cc70fa28abd226f0d5e90c7c5bbd7c08\"",
     "error": null
   },
   "texturecraft": {
@@ -661,8 +661,8 @@
     "htmlUrl": "https://github.com/storytold/texturecraft",
     "pushedAt": "2026-12-19T06:32:30Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:40.183Z",
-    "etag": "W/\"a7054f3d5ae08372df08986a17a8aa13be0fbea9f93759d8f9ac9cdac257eb25\"",
+    "lastSyncedAt": "2026-12-19T07:25:04.985Z",
+    "etag": "W/\"da3d1e039beb659675aa10ddce290f4577fa39883d1fc176bc20c5f47e35bfa9\"",
     "error": null
   },
   "wasmdroid": {
@@ -679,8 +679,8 @@
     "htmlUrl": "https://github.com/Aditya1404Sal/wasmdroid",
     "pushedAt": "2026-12-13T04:59:42Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:44.251Z",
-    "etag": "W/\"01ee95e8221b22ffcfc061012d057f789995c1e498a5191a815ed25d3b81d829\"",
+    "lastSyncedAt": "2026-12-19T07:25:09.488Z",
+    "etag": "W/\"8206d6718832eecb3cc4fab59ea700ccb6b1a5dffbe9ca69675e65e9e5b6e9ff\"",
     "error": null
   },
   "ytm-rs": {
@@ -697,8 +697,8 @@
     "htmlUrl": "https://github.com/grapedjuice/ytm-rs",
     "pushedAt": "2026-12-19T07:04:55Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:45.807Z",
-    "etag": "W/\"65923ea738bf40e1b7ad5f5f95550364e839905d1abcf4fa39880448b8253565\"",
+    "lastSyncedAt": "2026-12-19T07:25:11.453Z",
+    "etag": "W/\"22cb75b53fb140fa8dd65a52563d451698987f22ecae39cc9c6e412b02cae8a4\"",
     "error": null
   },
   "codex": {
@@ -715,8 +715,8 @@
     "htmlUrl": "https://github.com/openai/codex",
     "pushedAt": "2026-12-19T06:57:10Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:16.715Z",
-    "etag": "W/\"fd27ece5abeab50530957efc338459e60ca9c2e7a9b2f04bcf8c7c33f1c9897b\"",
+    "lastSyncedAt": "2026-12-19T07:24:33.972Z",
+    "etag": "W/\"5eac33c50a21a8d6eb48550e34f816eb9936a6886d694b7b98a4d11e5bbf57f1\"",
     "error": null
   },
   "flame": {
@@ -733,8 +733,8 @@
     "htmlUrl": "https://github.com/marcoarment/flame",
     "pushedAt": "2026-12-18T14:32:31Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:19.712Z",
-    "etag": "W/\"f5530513a28e8337ba3601844bfd6b19880e7f9c14fdcf33c1d811e96725bfb7\"",
+    "lastSyncedAt": "2026-12-19T07:24:37.005Z",
+    "etag": "W/\"3d2226ed78dfc1489ee17ac35d93b5c0aacf05938c378116000496f4087562e6\"",
     "error": null
   },
   "optimizerduck": {
@@ -751,8 +751,8 @@
     "htmlUrl": "https://github.com/itsfatduck/optimizerDuck",
     "pushedAt": "2026-12-14T02:10:01Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:31.439Z",
-    "etag": "W/\"82640eb5503b0373aab280b87a87575eee52b097953e1777c3978abb77582e73\"",
+    "lastSyncedAt": "2026-12-19T07:24:55.365Z",
+    "etag": "W/\"b31fd41c6929e82c488429ea6e4a1be2064cb9c052ad6ca426984fe067077bec\"",
     "error": null
   },
   "blip": {
@@ -769,8 +769,8 @@
     "htmlUrl": "https://github.com/picogeeks/blip",
     "pushedAt": "2026-12-19T07:14:33Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:16.227Z",
-    "etag": "W/\"249aa6aa3b271aee3a591d24aa1351e0620db97ff3c11183072f327c6febb704\"",
+    "lastSyncedAt": "2026-12-19T07:24:33.468Z",
+    "etag": "W/\"684c36f27cc44eb51ccec9c0f489f447b4b3f79e2baff202f2c33c15d0eb6be0\"",
     "error": null
   },
   "glint": {
@@ -787,8 +787,8 @@
     "htmlUrl": "https://github.com/shadijhade/glint",
     "pushedAt": "2026-12-19T00:52:14Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:20.946Z",
-    "etag": "W/\"50f877eaff8d8257d70614ebb5875d878e1530377313d1c5d33a369f273149c2\"",
+    "lastSyncedAt": "2026-12-19T07:24:44.237Z",
+    "etag": "W/\"d5edabb8d9ca67608d4c2c1a4a47a6ec3cca3d4a966ef079a9e1560086341938\"",
     "error": null
   },
   "hexstrike-ai": {
@@ -805,8 +805,8 @@
     "htmlUrl": "https://github.com/0x4m4/hexstrike-ai",
     "pushedAt": "2026-08-03T14:33:09Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:22.920Z",
-    "etag": "W/\"b2c91b93f766533758ea5dc3a524d96627047f6b7719c283fb3d92c381289114\"",
+    "lastSyncedAt": "2026-12-19T07:24:46.172Z",
+    "etag": "W/\"0f2a3992a18ac828d8833adb348748adef9c2742e2531252fa31e75ff0a777dd\"",
     "error": null
   },
   "hypermouse": {
@@ -823,8 +823,8 @@
     "htmlUrl": "https://github.com/Dazfasta/hypermouse",
     "pushedAt": "2026-12-19T04:43:33Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:23.356Z",
-    "etag": "W/\"8a06184f39a8a78a3bbcc1835247d986a9e6eedac096eab4f87468e5ffe97637\"",
+    "lastSyncedAt": "2026-12-19T07:24:46.621Z",
+    "etag": "W/\"80776f3c1f8aab8e8e1528cf58446869290ab7fd0bb4cfa126cc60bb0b7f39a5\"",
     "error": null
   },
   "mimik": {
@@ -841,14 +841,14 @@
     "htmlUrl": "https://github.com/westpoint-io/mimik",
     "pushedAt": "2026-12-18T20:12:04Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:26.171Z",
-    "etag": "W/\"4472820f63839b0c570c6972fe1ad03a3c58907236f6352589460487620f50b0\"",
+    "lastSyncedAt": "2026-12-19T07:24:49.756Z",
+    "etag": "W/\"18b3b60612b5528263d8991db4304ba7db429d98be0421f5c77506506c55a4d7\"",
     "error": null
   },
   "openlauncher": {
     "appId": "openlauncher",
     "repo": "bonfiglioalessio/openLauncher",
-    "stars": 142,
+    "stars": 143,
     "forks": 14,
     "openIssues": 9,
     "watchers": 1,
@@ -859,14 +859,14 @@
     "htmlUrl": "https://github.com/bonfiglioalessio/openLauncher",
     "pushedAt": "2026-12-18T09:17:43Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:30.090Z",
-    "etag": "W/\"3962277afd3f1774054b058e11db1b8e82752eddadc30b24a7e3f02961389cec\"",
+    "lastSyncedAt": "2026-12-19T07:24:54.038Z",
+    "etag": "W/\"b47a88f09e1c6faf9ada6187a54ec27aeeff9ee5d9f255f0778cac6bf9b93433\"",
     "error": null
   },
   "origami-oss": {
     "appId": "origami-oss",
     "repo": "facebookincubator/origami-oss",
-    "stars": 563,
+    "stars": 564,
     "forks": 44,
     "openIssues": 1,
     "watchers": 1,
@@ -877,16 +877,16 @@
     "htmlUrl": "https://github.com/facebookincubator/origami-oss",
     "pushedAt": "2026-12-18T19:53:11Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:31.892Z",
-    "etag": "W/\"d46da9ae110fac0d71123108cdc9fb9e952099ffba59c3f9d83b19c178514db9\"",
+    "lastSyncedAt": "2026-12-19T07:24:55.799Z",
+    "etag": "W/\"b6973581c0c3e2006cc9dd78b4eff173cda9343ac683aca84312c097b939b1c2\"",
     "error": null
   },
   "rattle": {
     "appId": "rattle",
     "repo": "anthropics/rattle",
-    "stars": 12758,
-    "forks": 742,
-    "openIssues": 101,
+    "stars": 12775,
+    "forks": 743,
+    "openIssues": 102,
     "watchers": 118,
     "description": null,
     "licenseSpdx": "Apache-2.0",
@@ -895,8 +895,8 @@
     "htmlUrl": "https://github.com/anthropics/rattle",
     "pushedAt": "2026-12-17T18:59:46Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:34.279Z",
-    "etag": "W/\"a33276c5312cd0b7fd6d7a3f2d180dc30cb5c0711d0b0059a5367c14388294fb\"",
+    "lastSyncedAt": "2026-12-19T07:24:58.244Z",
+    "etag": "W/\"0da91ecfe2bc6df4b492484ddf403de9af1d1da70031b9d86ec2fd49a8d535bc\"",
     "error": null
   },
   "soulshale": {
@@ -913,8 +913,8 @@
     "htmlUrl": "https://github.com/hthoene/soulshale",
     "pushedAt": "2026-12-19T07:15:21Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:37.564Z",
-    "etag": "W/\"6c13ea6ea8de2271fe24d69ddcd841e3ff227d8b247a6f61e50effba05627d34\"",
+    "lastSyncedAt": "2026-12-19T07:25:01.641Z",
+    "etag": "W/\"69ffd9dda775b48596bc4c642278a41cf431e7eb7748b1cfba406005e877b8f3\"",
     "error": null
   },
   "win11debloat": {
@@ -931,8 +931,8 @@
     "htmlUrl": "https://github.com/Raphire/Win11Debloat",
     "pushedAt": "2026-12-17T21:18:22Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:44.614Z",
-    "etag": "W/\"b9d3eef6743d888e89477cf0416544bc6901252b6c0664473da7345f634c0e66\"",
+    "lastSyncedAt": "2026-12-19T07:25:10.060Z",
+    "etag": "W/\"eb0623ceeab01328ace7c79c158c994171b7dd6ced9b058336844d73f23f4048\"",
     "error": null
   },
   "anthropic-sdk-rust": {
@@ -949,14 +949,14 @@
     "htmlUrl": "https://github.com/anthropics/anthropic-sdk-rust",
     "pushedAt": "2026-12-19T03:50:43Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:13.508Z",
-    "etag": "W/\"e79b2060583dfb49913028a515de6683897499a64c1bec5e3f9984c97ff4f7c1\"",
+    "lastSyncedAt": "2026-12-19T07:24:30.731Z",
+    "etag": "W/\"6ac84ca4ef14ae0a94fb35796176d682475882983c3969058d3ebfe5a7a84669\"",
     "error": null
   },
   "apkstart": {
     "appId": "apkstart",
     "repo": "RoutineMiku/apkstart",
-    "stars": 13084,
+    "stars": 13085,
     "forks": 1213,
     "openIssues": 181,
     "watchers": 42,
@@ -967,8 +967,8 @@
     "htmlUrl": "https://github.com/RoutineMiku/apkstart",
     "pushedAt": "2026-12-15T13:58:48Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:13.927Z",
-    "etag": "W/\"8cf118cce5a72b390a7d15496ca4192a524e88f3dfb11bea5ac08a84890156ef\"",
+    "lastSyncedAt": "2026-12-19T07:24:31.198Z",
+    "etag": "W/\"2e01a254a5dd4c8ad64012514fdaede9b29865f09e93ea85ece4cd4c31b18af8\"",
     "error": null
   },
   "deepseek-ocr-2": {
@@ -985,8 +985,8 @@
     "htmlUrl": "https://github.com/deepseek-ai/DeepSeek-OCR-2",
     "pushedAt": "2026-02-03T00:34:18Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:17.400Z",
-    "etag": "W/\"7145f314f5d202b124f7ce98e8d79f0c5e00a4347e0d01f7af9c7e025710d721\"",
+    "lastSyncedAt": "2026-12-19T07:24:34.660Z",
+    "etag": "W/\"96765ac4ca5c583be35b4e0f0f3430144f1e32172506134e25d9f6597cc73fe0\"",
     "error": null
   },
   "deskdive": {
@@ -1003,14 +1003,14 @@
     "htmlUrl": "https://github.com/lymvista/DeskDive",
     "pushedAt": "2026-12-19T06:52:09Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:17.836Z",
-    "etag": "W/\"b3cef2203512efafd312c26f6f1532f872e52475a143b1a5a67067d74e16a888\"",
+    "lastSyncedAt": "2026-12-19T07:24:35.167Z",
+    "etag": "W/\"5c44de10ae7eb0b8efa24ca8db4f8c9e893bcd5da4a846db8cca5fd692e059db\"",
     "error": null
   },
   "freefall": {
     "appId": "freefall",
     "repo": "walidboulanouar/freefall",
-    "stars": 31545,
+    "stars": 31550,
     "forks": 5462,
     "openIssues": 1947,
     "watchers": 119,
@@ -1021,8 +1021,8 @@
     "htmlUrl": "https://github.com/walidboulanouar/freefall",
     "pushedAt": "2026-12-18T07:10:27Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:20.509Z",
-    "etag": "W/\"94263e84e148a082bc488cc630e6297777d5030f8965ba1fd3417bb3f3d7a068\"",
+    "lastSyncedAt": "2026-12-19T07:24:43.821Z",
+    "etag": "W/\"b34f629bf2a40586c74d4c4baa71e1b0db13999f4ed3596fff1d42fe71aa459c\"",
     "error": null
   },
   "heartleo-zlib": {
@@ -1039,8 +1039,8 @@
     "htmlUrl": "https://github.com/heartleo/zlib",
     "pushedAt": "2026-12-18T06:13:40Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:22.328Z",
-    "etag": "W/\"7523fef692f3500c5d04977dd8291ff45904a4fdd0e88147bfa367ad98b3a74c\"",
+    "lastSyncedAt": "2026-12-19T07:24:45.638Z",
+    "etag": "W/\"1dcda25451d73c21c0a5ead76121d8ed5343d69999030e2c1c387ade54855604\"",
     "error": null
   },
   "ontology-anything": {
@@ -1057,8 +1057,8 @@
     "htmlUrl": "https://github.com/gogoymh/ontology-anything",
     "pushedAt": "2026-12-19T07:07:53Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:29.262Z",
-    "etag": "W/\"1847afc6250ca200547ab2ad1f6687308adb493fe8ec255f16614f7d9eeec383\"",
+    "lastSyncedAt": "2026-12-19T07:24:53.070Z",
+    "etag": "W/\"5d723e9e704da52aff86f644ec62174252e165687fec6cef8ae4552ed340ac59\"",
     "error": null
   },
   "open-quickshare": {
@@ -1075,14 +1075,14 @@
     "htmlUrl": "https://github.com/ignotusbucius/open-quickshare",
     "pushedAt": "2026-12-18T19:13:19Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:29.692Z",
-    "etag": "W/\"f24a940f2e35a96bbda0e0faa69394c0f7916844d0be5b1cf10acc769fe29ede\"",
+    "lastSyncedAt": "2026-12-19T07:24:53.549Z",
+    "etag": "W/\"fbd2c26c9aaf13313330df61b2d8211bb6e8988f4ccea27eb170daf2902ed1d8\"",
     "error": null
   },
   "opensky": {
     "appId": "opensky",
     "repo": "saadkamal/opensky",
-    "stars": 5840,
+    "stars": 5841,
     "forks": 817,
     "openIssues": 243,
     "watchers": 21,
@@ -1093,8 +1093,8 @@
     "htmlUrl": "https://github.com/saadkamal/opensky",
     "pushedAt": "2026-12-18T13:35:21Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:30.510Z",
-    "etag": "W/\"3739aa1dffba9aca5bb6838008baf6f3e0c3e670dcc18f2a50bebb59f7a1df66\"",
+    "lastSyncedAt": "2026-12-19T07:24:54.453Z",
+    "etag": "W/\"2b4a0dc7743c17523e7d3b83aced55987800a1d805a543ae1f71a9b4e3034fda\"",
     "error": null
   },
   "sdmaid-se": {
@@ -1111,14 +1111,14 @@
     "htmlUrl": "https://github.com/d4rken-org/sdmaid-se",
     "pushedAt": "2026-12-17T20:34:03Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:36.183Z",
-    "etag": "W/\"5e2e8feb49dfff8fe3650532346371c7def9f8188b6e88a84ba39f1c3cb7e51d\"",
+    "lastSyncedAt": "2026-12-19T07:25:00.221Z",
+    "etag": "W/\"a0bfce1ad8e318edc865f992e51724db2259f67d9c5c48f1962c482ad0488c63\"",
     "error": null
   },
   "sleepytoken": {
     "appId": "sleepytoken",
     "repo": "erkamyaman/sleepytoken",
-    "stars": 2237,
+    "stars": 2238,
     "forks": 216,
     "openIssues": 30,
     "watchers": 7,
@@ -1129,8 +1129,8 @@
     "htmlUrl": "https://github.com/erkamyaman/sleepytoken",
     "pushedAt": "2026-12-18T19:29:11Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:37.054Z",
-    "etag": "W/\"b6424bdc6cc525a47b65af97512aa67615b69d8bf67dfa074c86e046e825a10d\"",
+    "lastSyncedAt": "2026-12-19T07:25:01.153Z",
+    "etag": "W/\"42602944cc251f327e4ccfdff7bd1dc314a39282031543f971bd2aa89d10c813\"",
     "error": null
   },
   "sparkyfitness": {
@@ -1147,8 +1147,8 @@
     "htmlUrl": "https://github.com/CodeWithCJ/SparkyFitness",
     "pushedAt": "2026-12-19T03:52:17Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:37.998Z",
-    "etag": "W/\"f6c5c48a24da27cd9ccbb204f5e17d8a489c69c62ba1c54035bd9da94bf5aa42\"",
+    "lastSyncedAt": "2026-12-19T07:25:02.130Z",
+    "etag": "W/\"abf18028a39f5c7f3b4db847291061e103a4ba82e3daa96b67f8a75e087905df\"",
     "error": null
   },
   "agx": {
@@ -1165,14 +1165,14 @@
     "htmlUrl": "https://github.com/xsser/agx",
     "pushedAt": "2026-12-17T06:05:49Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:12.568Z",
-    "etag": "W/\"f1f26074f0a116ba91649846a8513a244694ffe60b7f392df440982db30f4b7f\"",
+    "lastSyncedAt": "2026-12-19T07:24:29.666Z",
+    "etag": "W/\"7f74215f74e7ba7d1a02c8b030a980f3299afc3f241608a18a452defd9c21f47\"",
     "error": null
   },
   "argus": {
     "appId": "argus",
     "repo": "Ray-lea/Argus",
-    "stars": 26549,
+    "stars": 26550,
     "forks": 901,
     "openIssues": 197,
     "watchers": 39,
@@ -1183,8 +1183,8 @@
     "htmlUrl": "https://github.com/Ray-lea/Argus",
     "pushedAt": "2026-12-19T06:22:17Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:14.335Z",
-    "etag": "W/\"955c4cf4ea309de67ceb3d9ce852e22ab36af466c94402f2dc01a73b5625a835\"",
+    "lastSyncedAt": "2026-12-19T07:24:31.659Z",
+    "etag": "W/\"7def3d4417a30d94fb6deba2f087af209eb8723a215564ea09a63c8f13b4a8e8\"",
     "error": null
   },
   "awesome-selfhosted-ai": {
@@ -1201,8 +1201,8 @@
     "htmlUrl": "https://github.com/glincker/awesome-selfhosted-ai",
     "pushedAt": "2026-12-16T18:49:46Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:15.819Z",
-    "etag": "W/\"7120d86d4d1007751bc595f5eb5394ad6b14f95993a5e8e2bacfcbc110bbe681\"",
+    "lastSyncedAt": "2026-12-19T07:24:33.048Z",
+    "etag": "W/\"35bd440eca1976e3cfd991584f0aeb9a19fe5e14dffcf9eeba44bfce78338f7b\"",
     "error": null
   },
   "explainer-video": {
@@ -1219,8 +1219,8 @@
     "htmlUrl": "https://github.com/doorlessai/explainer-video",
     "pushedAt": "2026-12-18T05:23:44Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:18.827Z",
-    "etag": "W/\"a73ef063ec1679a2fb50e83a5ab84b71d085fc19c81f1a1318afb61033b1c857\"",
+    "lastSyncedAt": "2026-12-19T07:24:36.040Z",
+    "etag": "W/\"d4455143bcc6201888a4636f21c183f6fec548f0497c195bec71ea534e940e58\"",
     "error": null
   },
   "myna": {
@@ -1237,8 +1237,8 @@
     "htmlUrl": "https://github.com/swole/myna",
     "pushedAt": "2026-12-09T00:46:43Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:26.992Z",
-    "etag": "W/\"118810800f57879f60f222f8a4690fb91cdbd4b8e3e0e16ad2346e2faa261cb4\"",
+    "lastSyncedAt": "2026-12-19T07:24:50.677Z",
+    "etag": "W/\"3aef7f6867e42f15c747678e4fb364496549af06afeb2b7deff1101adffc1775\"",
     "error": null
   },
   "rust-skills": {
@@ -1255,8 +1255,8 @@
     "htmlUrl": "https://github.com/actionbook/rust-skills",
     "pushedAt": "2026-08-23T11:09:39Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:34.777Z",
-    "etag": "W/\"0ac072c535436e6c924e8635edf612f292ab67d7bd98d0740d0c014766df82c2\"",
+    "lastSyncedAt": "2026-12-19T07:24:58.687Z",
+    "etag": "W/\"6a372ce2ce3cb6674ba5f240ed17c7e27b2413a4c4334ba96f17a4eceeca1080\"",
     "error": null
   },
   "rusty-teams": {
@@ -1273,14 +1273,14 @@
     "htmlUrl": "https://github.com/danieldaeschle/rusty-teams",
     "pushedAt": "2026-12-19T04:18:08Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:35.733Z",
-    "etag": "W/\"cf5b6ce5b95211f9c6580e117aa881d7a37da93f0b2ff7aea16ba3ff261ad31e\"",
+    "lastSyncedAt": "2026-12-19T07:24:59.750Z",
+    "etag": "W/\"62a685c38fb75a022c27c56d28ca0d40dc2111125486400604b48c47bf8853c2\"",
     "error": null
   },
   "vsrustium": {
     "appId": "vsrustium",
     "repo": "rokartur/rscode",
-    "stars": 13547,
+    "stars": 13548,
     "forks": 800,
     "openIssues": 383,
     "watchers": 44,
@@ -1291,8 +1291,8 @@
     "htmlUrl": "https://github.com/rokartur/rscode",
     "pushedAt": "2026-12-18T18:24:32Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:43.520Z",
-    "etag": "W/\"c925b48d995c1f2692c94cd7653b25b0d6c0f9209437fdf5d5f905467bac5402\"",
+    "lastSyncedAt": "2026-12-19T07:25:08.641Z",
+    "etag": "W/\"b69dd42456c81b7f9c9795ce8db36dc2e0f090df9aee389bd9084d0700c6dcd6\"",
     "error": null
   },
   "winfour": {
@@ -1309,8 +1309,8 @@
     "htmlUrl": "https://github.com/blue0x1/WinFour",
     "pushedAt": "2026-12-17T21:42:42Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:44.999Z",
-    "etag": "W/\"499f83db0b30dee75202d9cfd707fba403079486a7b1f035c8970b136c99ad20\"",
+    "lastSyncedAt": "2026-12-19T07:25:10.553Z",
+    "etag": "W/\"43f2b50ef072f969fc9bc90f59f7ee97c711975ea71ab42a18211910ad50a384\"",
     "error": null
   },
   "wrappli": {
@@ -1327,8 +1327,224 @@
     "htmlUrl": "https://github.com/arikw/wrappli",
     "pushedAt": "2026-12-19T01:11:06Z",
     "archived": false,
-    "lastSyncedAt": "2026-12-19T07:23:45.384Z",
-    "etag": "W/\"86a03e8f5bf5616fd015a4b2f23c7bdee7b12533d7331b34c123fc94dc2aaa36\"",
+    "lastSyncedAt": "2026-12-19T07:25:10.963Z",
+    "etag": "W/\"f98a179341bdeca04d0aab4be2fc56d14b0648c26ac0581ff454087df1a1ac3c\"",
+    "error": null
+  },
+  "form-md": {
+    "appId": "form-md",
+    "repo": "nodemode-dev/form.md",
+    "stars": 40,
+    "forks": 3,
+    "openIssues": 0,
+    "watchers": 1,
+    "description": "form.md - instead of Notion: a workspace for people & agents from the FormAI family of apps. Documents, databases & realtime editing in one Go binary w/ one SQLite file. Self-hosted, no account; agents work in it over MCP. Free & open-source under Apache-2.0.",
+    "licenseSpdx": "Apache-2.0",
+    "primaryLanguage": "Go",
+    "defaultBranch": "main",
+    "htmlUrl": "https://github.com/nodemode-dev/form.md",
+    "pushedAt": "2026-12-18T07:48:13Z",
+    "archived": false,
+    "lastSyncedAt": "2026-12-19T07:24:37.996Z",
+    "etag": "W/\"99eec468786c0804bc6c4a3647e612e1ba8dba05d0889784b6d73c4bacb4d2f5\"",
+    "error": null
+  },
+  "formcel": {
+    "appId": "formcel",
+    "repo": "nodemode-dev/formcel",
+    "stars": 10,
+    "forks": 0,
+    "openIssues": 0,
+    "watchers": 1,
+    "description": "FormCel - instead of Excel & Google Sheets: the spreadsheet app from the FormAI family of apps. One Rust calculation engine, Excel & CSV files, charts & PivotTables, plus an agent interface for Claude Code, Codex & Cursor. Runs locally, no account. Free & open-source under Apache-2.0.",
+    "licenseSpdx": "Apache-2.0",
+    "primaryLanguage": "TypeScript",
+    "defaultBranch": "main",
+    "htmlUrl": "https://github.com/nodemode-dev/formcel",
+    "pushedAt": "2026-12-17T21:36:53Z",
+    "archived": false,
+    "lastSyncedAt": "2026-12-19T07:24:38.506Z",
+    "etag": "W/\"a082211be9e2e5d83d0d54e829ea015048a4b4ffbc408e29e13c3fec15cea218\"",
+    "error": null
+  },
+  "formcut": {
+    "appId": "formcut",
+    "repo": "nodemode-dev/formcut",
+    "stars": 20,
+    "forks": 3,
+    "openIssues": 0,
+    "watchers": 1,
+    "description": "FormCut - instead of CapCut: the video editor from the FormAI family of apps. Multi-track timeline, one renderer for preview & export, grades, effects & transitions, local captions & cutout; agents edit over MCP. No account, no third-party uploading so you control where your media go. Free & open-source under Apache-2.0.",
+    "licenseSpdx": "Apache-2.0",
+    "primaryLanguage": "Python",
+    "defaultBranch": "main",
+    "htmlUrl": "https://github.com/nodemode-dev/formcut",
+    "pushedAt": "2026-12-18T01:56:42Z",
+    "archived": false,
+    "lastSyncedAt": "2026-12-19T07:24:39.027Z",
+    "etag": "W/\"ebe54cd7797075797ab97d5ce898813723753305db6badb5fcb5c18c5cc9740e\"",
+    "error": null
+  },
+  "formdesign": {
+    "appId": "formdesign",
+    "repo": "nodemode-dev/formdesign",
+    "stars": 13,
+    "forks": 1,
+    "openIssues": 0,
+    "watchers": 1,
+    "description": "FormDesign - instead of InDesign & Affinity: page layout & publishing from the FormAI family of apps. Magazines, books, reports, print & websites on its own Rust layout engine, w/ templates & an MCP server for agents. Runs locally, no account. Free & open-source under Apache-2.0.",
+    "licenseSpdx": "Apache-2.0",
+    "primaryLanguage": "Rust",
+    "defaultBranch": "main",
+    "htmlUrl": "https://github.com/nodemode-dev/formdesign",
+    "pushedAt": "2026-12-18T08:35:07Z",
+    "archived": false,
+    "lastSyncedAt": "2026-12-19T07:24:39.499Z",
+    "etag": "W/\"74bc58af3d3a960fc2d3fb4cbe898cd29483454015a174a430b18efd6a3cd3d8\"",
+    "error": null
+  },
+  "formlit": {
+    "appId": "formlit",
+    "repo": "nodemode-dev/formlit",
+    "stars": 11,
+    "forks": 0,
+    "openIssues": 0,
+    "watchers": 1,
+    "description": "FormLit - instead of Lightroom: the photo library & raw developer platform from the FormAI family of apps. Library, Develop, Map, Book, Slideshow, Print & Web modules, non-destructive; agents work in it over MCP. Runs locally, no account. Free & open-source under Apache-2.0.",
+    "licenseSpdx": "Apache-2.0",
+    "primaryLanguage": "Python",
+    "defaultBranch": "main",
+    "htmlUrl": "https://github.com/nodemode-dev/formlit",
+    "pushedAt": "2026-12-19T05:55:32Z",
+    "archived": false,
+    "lastSyncedAt": "2026-12-19T07:24:39.983Z",
+    "etag": "W/\"0e4922e717b5d9e9841132bc2d552063a8bb90b09ef658d04e68e1dd09f585d5\"",
+    "error": null
+  },
+  "formpath": {
+    "appId": "formpath",
+    "repo": "nodemode-dev/formpath",
+    "stars": 9,
+    "forks": 0,
+    "openIssues": 0,
+    "watchers": 1,
+    "description": "FormPath - instead of Illustrator: the vector illustration app from the FormAI family of apps. Artboards, Pen & Curvature tools, Pathfinder, live effects & type, w/ SVG, PDF, EPS & DXF; agents draw over MCP. Runs locally, no account. Free & open-source under Apache-2.0.",
+    "licenseSpdx": "Apache-2.0",
+    "primaryLanguage": "TypeScript",
+    "defaultBranch": "main",
+    "htmlUrl": "https://github.com/nodemode-dev/formpath",
+    "pushedAt": "2026-12-18T00:39:55Z",
+    "archived": false,
+    "lastSyncedAt": "2026-12-19T07:24:40.443Z",
+    "etag": "W/\"6feac5bf0e0d5c5baa73e551126498ab3374d72ef543d8fa55232c9f06e9f710\"",
+    "error": null
+  },
+  "formpdf": {
+    "appId": "formpdf",
+    "repo": "nodemode-dev/formPDF",
+    "stars": 17,
+    "forks": 1,
+    "openIssues": 0,
+    "watchers": 1,
+    "description": "FormPDF - instead of Acrobat: the PDF editor from the FormAI family of apps. In-place text editing, redaction, OCR, signing & forms, w/ an agent dock; your files never leave your computer. Runs locally, no account. Free & open-source under Apache-2.0.",
+    "licenseSpdx": "Apache-2.0",
+    "primaryLanguage": "TypeScript",
+    "defaultBranch": "main",
+    "htmlUrl": "https://github.com/nodemode-dev/formPDF",
+    "pushedAt": "2026-12-17T22:48:03Z",
+    "archived": false,
+    "lastSyncedAt": "2026-12-19T07:24:40.944Z",
+    "etag": "W/\"6fbb2ba6c9e5a8f076ea4e0a01276ba56cd88bdb61c198dd7fbd5a41772ffbaf\"",
+    "error": null
+  },
+  "formportal": {
+    "appId": "formportal",
+    "repo": "nodemode-dev/formportal",
+    "stars": 58,
+    "forks": 2,
+    "openIssues": 0,
+    "watchers": 1,
+    "description": "FormPortal - instead of Creative Cloud: one place to install, open, update & roll back every app from the FormAI family, from one signed catalogue. No account & no unauthorized background process. Free & open-source under GPL-3.0.",
+    "licenseSpdx": "GPL-3.0",
+    "primaryLanguage": "Rust",
+    "defaultBranch": "main",
+    "htmlUrl": "https://github.com/nodemode-dev/formportal",
+    "pushedAt": "2026-12-19T04:29:40Z",
+    "archived": false,
+    "lastSyncedAt": "2026-12-19T07:24:41.445Z",
+    "etag": "W/\"bcbe780e3477e23a557503700ddbfc8c26371129de7c4ae0408e3ddb117d01ad\"",
+    "error": null
+  },
+  "formtxt": {
+    "appId": "formtxt",
+    "repo": "nodemode-dev/formtxt",
+    "stars": 12,
+    "forks": 0,
+    "openIssues": 0,
+    "watchers": 1,
+    "description": "FormTxt - instead of Word & Google Docs: the word processor from the FormAI family of apps. Real pages or pageless, a ribbon, .docx & .odt round trips, & Claude Code, Codex or Cursor editing through the same commands. Runs locally, no account. Free & open-source under Apache-2.0.",
+    "licenseSpdx": "Apache-2.0",
+    "primaryLanguage": "TypeScript",
+    "defaultBranch": "main",
+    "htmlUrl": "https://github.com/nodemode-dev/formtxt",
+    "pushedAt": "2026-12-17T22:41:35Z",
+    "archived": false,
+    "lastSyncedAt": "2026-12-19T07:24:41.906Z",
+    "etag": "W/\"856431cf2406c660ba2d4c8ca17336060c2adf9dc676df323c6632f5d86f0714\"",
+    "error": null
+  },
+  "formvfx": {
+    "appId": "formvfx",
+    "repo": "nodemode-dev/formVFX",
+    "stars": 12,
+    "forks": 3,
+    "openIssues": 0,
+    "watchers": 1,
+    "description": "FormVFX - instead of After Effects: the motion graphics & VFX compositor from the FormAI family of apps. A Rust engine, OpenFX & WebAssembly plug-ins, tracking, roto & a Render Queue; agents composite over MCP. Runs locally, no account. Free & open-source under Apache-2.0.",
+    "licenseSpdx": "Apache-2.0",
+    "primaryLanguage": "Rust",
+    "defaultBranch": "main",
+    "htmlUrl": "https://github.com/nodemode-dev/formVFX",
+    "pushedAt": "2026-12-18T09:02:50Z",
+    "archived": false,
+    "lastSyncedAt": "2026-12-19T07:24:42.394Z",
+    "etag": "W/\"783990866c7d7c672583c8fa9a5d3cc867721805264404001b9127dda4a7224e\"",
+    "error": null
+  },
+  "formvis": {
+    "appId": "formvis",
+    "repo": "nodemode-dev/formvis",
+    "stars": 19,
+    "forks": 2,
+    "openIssues": 0,
+    "watchers": 1,
+    "description": "FormVis - instead of Photoshop: the layered image editor from the FormAI family of apps. Tools, blend modes, adjustment layers, layer styles, PSD files plus local & cloud/api generative suite of features; agents edit over MCP. Runs locally, no account. Free & open-source under Apache-2.0.",
+    "licenseSpdx": "Apache-2.0",
+    "primaryLanguage": "TypeScript",
+    "defaultBranch": "main",
+    "htmlUrl": "https://github.com/nodemode-dev/formvis",
+    "pushedAt": "2026-12-17T22:42:11Z",
+    "archived": false,
+    "lastSyncedAt": "2026-12-19T07:24:42.916Z",
+    "etag": "W/\"f7dad9c8647482fdf4c0a563a76fd3908f5ac8121b9ad434c5b0762ac55a151a\"",
+    "error": null
+  },
+  "formwav": {
+    "appId": "formwav",
+    "repo": "nodemode-dev/formwav",
+    "stars": 11,
+    "forks": 0,
+    "openIssues": 0,
+    "watchers": 1,
+    "description": "FormWav - instead of 13 different audio apps: the audio editor & music studio from the FormAI family of apps. Record, edit, repair, mix & export multitrack audio; Claude Code works inside it over MCP. Runs locally, no account. Free & open-source under Apache-2.0.",
+    "licenseSpdx": "Apache-2.0",
+    "primaryLanguage": "C",
+    "defaultBranch": "main",
+    "htmlUrl": "https://github.com/nodemode-dev/formwav",
+    "pushedAt": "2026-12-18T22:19:40Z",
+    "archived": false,
+    "lastSyncedAt": "2026-12-19T07:24:43.340Z",
+    "etag": "W/\"97f7f406b19eded6fdaa44b3f3abb96f1e2e8cde74616879839b8135782cfa41\"",
     "error": null
   }
 }
