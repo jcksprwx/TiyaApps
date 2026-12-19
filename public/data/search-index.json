@@ -614,6 +614,426 @@
     "featured": false
   },
   {
+    "id": "form-md",
+    "slug": "form-md",
+    "name": "form.md",
+    "tagline": "form.md - instead of Notion: a workspace for people & agents from the FormAI family of apps. Documents, databases & real",
+    "description": "form.md - instead of Notion: a workspace for people & agents from the FormAI family of apps. Documents, databases & realtime editing in one Go binary w/ one SQLite file. Self-hosted, no account; agents work in it over MCP. Free & open-source under Apache-2.0.",
+    "category": "productivity",
+    "categoryName": "Productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Part of the local-first open-source FormAI suite",
+      "No cloud round-trips or mandatory accounts",
+      "Install, update, and roll back via FormPortal",
+      "Apache-2.0 open-source license"
+    ],
+    "tags": [
+      "formai",
+      "open-source",
+      "local-first",
+      "desktop",
+      "go"
+    ],
+    "owner": "nodemode-dev",
+    "logo": "/assets/logos/form-md.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
+    "id": "formcel",
+    "slug": "formcel",
+    "name": "FormCel",
+    "tagline": "FormCel - instead of Excel & Google Sheets: the spreadsheet app from the FormAI family of apps. One Rust calculation eng",
+    "description": "FormCel - instead of Excel & Google Sheets: the spreadsheet app from the FormAI family of apps. One Rust calculation engine, Excel & CSV files, charts & PivotTables, plus an agent interface for Claude Code, Codex & Cursor. Runs locally, no account. Free & open-source under Apache-2.0.",
+    "category": "productivity",
+    "categoryName": "Productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Part of the local-first open-source FormAI suite",
+      "No cloud round-trips or mandatory accounts",
+      "Install, update, and roll back via FormPortal",
+      "Apache-2.0 open-source license"
+    ],
+    "tags": [
+      "formai",
+      "open-source",
+      "local-first",
+      "desktop",
+      "typescript"
+    ],
+    "owner": "nodemode-dev",
+    "logo": "/assets/logos/formcel.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
+    "id": "formcut",
+    "slug": "formcut",
+    "name": "FormCut",
+    "tagline": "FormCut - instead of CapCut: the video editor from the FormAI family of apps. Multi-track timeline, one renderer for pre",
+    "description": "FormCut - instead of CapCut: the video editor from the FormAI family of apps. Multi-track timeline, one renderer for preview & export, grades, effects & transitions, local captions & cutout; agents edit over MCP. No account, no third-party uploading so you control where your media go. Free & open-source under Apache-2.0.",
+    "category": "video-media",
+    "categoryName": "Video & Media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Part of the local-first open-source FormAI suite",
+      "No cloud round-trips or mandatory accounts",
+      "Install, update, and roll back via FormPortal",
+      "Apache-2.0 open-source license"
+    ],
+    "tags": [
+      "formai",
+      "open-source",
+      "local-first",
+      "desktop",
+      "python"
+    ],
+    "owner": "nodemode-dev",
+    "logo": "/assets/logos/formcut.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": true
+  },
+  {
+    "id": "formdesign",
+    "slug": "formdesign",
+    "name": "FormDesign",
+    "tagline": "FormDesign - instead of InDesign & Affinity: page layout & publishing from the FormAI family of apps. Magazines, books, ",
+    "description": "FormDesign - instead of InDesign & Affinity: page layout & publishing from the FormAI family of apps. Magazines, books, reports, print & websites on its own Rust layout engine, w/ templates & an MCP server for agents. Runs locally, no account. Free & open-source under Apache-2.0.",
+    "category": "photography-graphics",
+    "categoryName": "Photography & Graphics",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Part of the local-first open-source FormAI suite",
+      "No cloud round-trips or mandatory accounts",
+      "Install, update, and roll back via FormPortal",
+      "Apache-2.0 open-source license"
+    ],
+    "tags": [
+      "formai",
+      "open-source",
+      "local-first",
+      "desktop",
+      "rust"
+    ],
+    "owner": "nodemode-dev",
+    "logo": "/assets/logos/formdesign.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
+    "id": "formlit",
+    "slug": "formlit",
+    "name": "FormLit",
+    "tagline": "FormLit - instead of Lightroom: the photo library & raw developer platform from the FormAI family of apps. Library, Deve",
+    "description": "FormLit - instead of Lightroom: the photo library & raw developer platform from the FormAI family of apps. Library, Develop, Map, Book, Slideshow, Print & Web modules, non-destructive; agents work in it over MCP. Runs locally, no account. Free & open-source under Apache-2.0.",
+    "category": "photography-graphics",
+    "categoryName": "Photography & Graphics",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Part of the local-first open-source FormAI suite",
+      "No cloud round-trips or mandatory accounts",
+      "Install, update, and roll back via FormPortal",
+      "Apache-2.0 open-source license"
+    ],
+    "tags": [
+      "formai",
+      "open-source",
+      "local-first",
+      "desktop",
+      "python"
+    ],
+    "owner": "nodemode-dev",
+    "logo": "/assets/logos/formlit.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
+    "id": "formpath",
+    "slug": "formpath",
+    "name": "FormPath",
+    "tagline": "FormPath - instead of Illustrator: the vector illustration app from the FormAI family of apps. Artboards, Pen & Curvatur",
+    "description": "FormPath - instead of Illustrator: the vector illustration app from the FormAI family of apps. Artboards, Pen & Curvature tools, Pathfinder, live effects & type, w/ SVG, PDF, EPS & DXF; agents draw over MCP. Runs locally, no account. Free & open-source under Apache-2.0.",
+    "category": "photography-graphics",
+    "categoryName": "Photography & Graphics",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Part of the local-first open-source FormAI suite",
+      "No cloud round-trips or mandatory accounts",
+      "Install, update, and roll back via FormPortal",
+      "Apache-2.0 open-source license"
+    ],
+    "tags": [
+      "formai",
+      "open-source",
+      "local-first",
+      "desktop",
+      "typescript"
+    ],
+    "owner": "nodemode-dev",
+    "logo": "/assets/logos/formpath.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
+    "id": "formpdf",
+    "slug": "formpdf",
+    "name": "FormPDF",
+    "tagline": "FormPDF - instead of Acrobat: the PDF editor from the FormAI family of apps. In-place text editing, redaction, OCR, sign",
+    "description": "FormPDF - instead of Acrobat: the PDF editor from the FormAI family of apps. In-place text editing, redaction, OCR, signing & forms, w/ an agent dock; your files never leave your computer. Runs locally, no account. Free & open-source under Apache-2.0.",
+    "category": "productivity",
+    "categoryName": "Productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Part of the local-first open-source FormAI suite",
+      "No cloud round-trips or mandatory accounts",
+      "Install, update, and roll back via FormPortal",
+      "Apache-2.0 open-source license"
+    ],
+    "tags": [
+      "formai",
+      "open-source",
+      "local-first",
+      "desktop",
+      "typescript"
+    ],
+    "owner": "nodemode-dev",
+    "logo": "/assets/logos/formpdf.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
+    "id": "formportal",
+    "slug": "formportal",
+    "name": "FormPortal",
+    "tagline": "FormPortal - instead of Creative Cloud: one place to install, open, update & roll back every app from the FormAI family,",
+    "description": "FormPortal - instead of Creative Cloud: one place to install, open, update & roll back every app from the FormAI family, from one signed catalogue. No account & no unauthorized background process. Free & open-source under GPL-3.0.",
+    "category": "system-utilities",
+    "categoryName": "System Utilities",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "GPL-3.0",
+    "distributionType": "open-source",
+    "features": [
+      "Part of the local-first open-source FormAI suite",
+      "No cloud round-trips or mandatory accounts",
+      "Install, update, and roll back via FormPortal",
+      "GPL-3.0 open-source license"
+    ],
+    "tags": [
+      "formai",
+      "open-source",
+      "local-first",
+      "desktop",
+      "rust"
+    ],
+    "owner": "nodemode-dev",
+    "logo": "/assets/logos/formportal.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": true
+  },
+  {
+    "id": "formtxt",
+    "slug": "formtxt",
+    "name": "FormTxt",
+    "tagline": "FormTxt - instead of Word & Google Docs: the word processor from the FormAI family of apps. Real pages or pageless, a ri",
+    "description": "FormTxt - instead of Word & Google Docs: the word processor from the FormAI family of apps. Real pages or pageless, a ribbon, .docx & .odt round trips, & Claude Code, Codex or Cursor editing through the same commands. Runs locally, no account. Free & open-source under Apache-2.0.",
+    "category": "productivity",
+    "categoryName": "Productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Part of the local-first open-source FormAI suite",
+      "No cloud round-trips or mandatory accounts",
+      "Install, update, and roll back via FormPortal",
+      "Apache-2.0 open-source license"
+    ],
+    "tags": [
+      "formai",
+      "open-source",
+      "local-first",
+      "desktop",
+      "typescript"
+    ],
+    "owner": "nodemode-dev",
+    "logo": "/assets/logos/formtxt.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
+    "id": "formvfx",
+    "slug": "formvfx",
+    "name": "FormVFX",
+    "tagline": "FormVFX - instead of After Effects: the motion graphics & VFX compositor from the FormAI family of apps. A Rust engine, ",
+    "description": "FormVFX - instead of After Effects: the motion graphics & VFX compositor from the FormAI family of apps. A Rust engine, OpenFX & WebAssembly plug-ins, tracking, roto & a Render Queue; agents composite over MCP. Runs locally, no account. Free & open-source under Apache-2.0.",
+    "category": "video-media",
+    "categoryName": "Video & Media",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Part of the local-first open-source FormAI suite",
+      "No cloud round-trips or mandatory accounts",
+      "Install, update, and roll back via FormPortal",
+      "Apache-2.0 open-source license"
+    ],
+    "tags": [
+      "formai",
+      "open-source",
+      "local-first",
+      "desktop",
+      "rust"
+    ],
+    "owner": "nodemode-dev",
+    "logo": "/assets/logos/formvfx.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
+    "id": "formvis",
+    "slug": "formvis",
+    "name": "FormVis",
+    "tagline": "FormVis - instead of Photoshop: the layered image editor from the FormAI family of apps. Tools, blend modes, adjustment ",
+    "description": "FormVis - instead of Photoshop: the layered image editor from the FormAI family of apps. Tools, blend modes, adjustment layers, layer styles, PSD files plus local & cloud/api generative suite of features; agents edit over MCP. Runs locally, no account. Free & open-source under Apache-2.0.",
+    "category": "photography-graphics",
+    "categoryName": "Photography & Graphics",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Part of the local-first open-source FormAI suite",
+      "No cloud round-trips or mandatory accounts",
+      "Install, update, and roll back via FormPortal",
+      "Apache-2.0 open-source license"
+    ],
+    "tags": [
+      "formai",
+      "open-source",
+      "local-first",
+      "desktop",
+      "typescript"
+    ],
+    "owner": "nodemode-dev",
+    "logo": "/assets/logos/formvis.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": true
+  },
+  {
+    "id": "formwav",
+    "slug": "formwav",
+    "name": "FormWav",
+    "tagline": "FormWav - instead of 13 different audio apps: the audio editor & music studio from the FormAI family of apps. Record, ed",
+    "description": "FormWav - instead of 13 different audio apps: the audio editor & music studio from the FormAI family of apps. Record, edit, repair, mix & export multitrack audio; Claude Code works inside it over MCP. Runs locally, no account. Free & open-source under Apache-2.0.",
+    "category": "audio-music",
+    "categoryName": "Audio & Music",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Part of the local-first open-source FormAI suite",
+      "No cloud round-trips or mandatory accounts",
+      "Install, update, and roll back via FormPortal",
+      "Apache-2.0 open-source license"
+    ],
+    "tags": [
+      "formai",
+      "open-source",
+      "local-first",
+      "desktop",
+      "c"
+    ],
+    "owner": "nodemode-dev",
+    "logo": "/assets/logos/formwav.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "freefall",
     "slug": "freefall",
     "name": "Freefall",

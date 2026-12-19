@@ -1,0 +1,52 @@
+{
+  "id": "formcel",
+  "slug": "formcel",
+  "name": "FormCel",
+  "tagline": "FormCel - instead of Excel & Google Sheets: the spreadsheet app from the FormAI family of apps. One Rust calculation eng",
+  "description": "FormCel - instead of Excel & Google Sheets: the spreadsheet app from the FormAI family of apps. One Rust calculation engine, Excel & CSV files, charts & PivotTables, plus an agent interface for Claude Code, Codex & Cursor. Runs locally, no account. Free & open-source under Apache-2.0.",
+  "longDescription": "FormCel - instead of Excel & Google Sheets: the spreadsheet app from the FormAI family of apps. One Rust calculation engine, Excel & CSV files, charts & PivotTables, plus an agent interface for Claude Code, Codex & Cursor. Runs locally, no account. Free & open-source under Apache-2.0. Part of the local-first, open-source FormAI desktop suite (formai.tools) published under Apache-2.0. Managed effortlessly through FormPortal.",
+  "repository": {
+    "owner": "nodemode-dev",
+    "name": "formcel",
+    "url": "https://github.com/nodemode-dev/formcel"
+  },
+  "website": "https://formai.tools/download/?utm_source=github",
+  "logo": "/assets/logos/formcel.svg",
+  "screenshots": [],
+  "category": "productivity",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/nodemode-dev/formcel/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "TypeScript"
+  ],
+  "features": [
+    "Part of the local-first open-source FormAI suite",
+    "No cloud round-trips or mandatory accounts",
+    "Install, update, and roll back via FormPortal",
+    "Apache-2.0 open-source license"
+  ],
+  "tags": [
+    "formai",
+    "open-source",
+    "local-first",
+    "desktop",
+    "typescript"
+  ],
+  "systemRequirements": [
+    "macOS, Windows, or Linux desktop"
+  ],
+  "featured": false,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  }
+}

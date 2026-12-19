@@ -1,0 +1,52 @@
+{
+  "id": "formpdf",
+  "slug": "formpdf",
+  "name": "FormPDF",
+  "tagline": "FormPDF - instead of Acrobat: the PDF editor from the FormAI family of apps. In-place text editing, redaction, OCR, sign",
+  "description": "FormPDF - instead of Acrobat: the PDF editor from the FormAI family of apps. In-place text editing, redaction, OCR, signing & forms, w/ an agent dock; your files never leave your computer. Runs locally, no account. Free & open-source under Apache-2.0.",
+  "longDescription": "FormPDF - instead of Acrobat: the PDF editor from the FormAI family of apps. In-place text editing, redaction, OCR, signing & forms, w/ an agent dock; your files never leave your computer. Runs locally, no account. Free & open-source under Apache-2.0. Part of the local-first, open-source FormAI desktop suite (formai.tools) published under Apache-2.0. Managed effortlessly through FormPortal.",
+  "repository": {
+    "owner": "nodemode-dev",
+    "name": "formPDF",
+    "url": "https://github.com/nodemode-dev/formPDF"
+  },
+  "website": "https://formai.tools/download/?utm_source=github",
+  "logo": "/assets/logos/formpdf.svg",
+  "screenshots": [],
+  "category": "productivity",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/nodemode-dev/formPDF/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "TypeScript"
+  ],
+  "features": [
+    "Part of the local-first open-source FormAI suite",
+    "No cloud round-trips or mandatory accounts",
+    "Install, update, and roll back via FormPortal",
+    "Apache-2.0 open-source license"
+  ],
+  "tags": [
+    "formai",
+    "open-source",
+    "local-first",
+    "desktop",
+    "typescript"
+  ],
+  "systemRequirements": [
+    "macOS, Windows, or Linux desktop"
+  ],
+  "featured": false,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  }
+}

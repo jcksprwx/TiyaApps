@@ -1,0 +1,52 @@
+{
+  "id": "formdesign",
+  "slug": "formdesign",
+  "name": "FormDesign",
+  "tagline": "FormDesign - instead of InDesign & Affinity: page layout & publishing from the FormAI family of apps. Magazines, books, ",
+  "description": "FormDesign - instead of InDesign & Affinity: page layout & publishing from the FormAI family of apps. Magazines, books, reports, print & websites on its own Rust layout engine, w/ templates & an MCP server for agents. Runs locally, no account. Free & open-source under Apache-2.0.",
+  "longDescription": "FormDesign - instead of InDesign & Affinity: page layout & publishing from the FormAI family of apps. Magazines, books, reports, print & websites on its own Rust layout engine, w/ templates & an MCP server for agents. Runs locally, no account. Free & open-source under Apache-2.0. Part of the local-first, open-source FormAI desktop suite (formai.tools) published under Apache-2.0. Managed effortlessly through FormPortal.",
+  "repository": {
+    "owner": "nodemode-dev",
+    "name": "formdesign",
+    "url": "https://github.com/nodemode-dev/formdesign"
+  },
+  "website": "https://formai.tools/download/?utm_source=github",
+  "logo": "/assets/logos/formdesign.svg",
+  "screenshots": [],
+  "category": "photography-graphics",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/nodemode-dev/formdesign/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "Rust"
+  ],
+  "features": [
+    "Part of the local-first open-source FormAI suite",
+    "No cloud round-trips or mandatory accounts",
+    "Install, update, and roll back via FormPortal",
+    "Apache-2.0 open-source license"
+  ],
+  "tags": [
+    "formai",
+    "open-source",
+    "local-first",
+    "desktop",
+    "rust"
+  ],
+  "systemRequirements": [
+    "macOS, Windows, or Linux desktop"
+  ],
+  "featured": false,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  }
+}

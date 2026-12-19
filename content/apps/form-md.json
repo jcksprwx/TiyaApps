@@ -1,0 +1,52 @@
+{
+  "id": "form-md",
+  "slug": "form-md",
+  "name": "form.md",
+  "tagline": "form.md - instead of Notion: a workspace for people & agents from the FormAI family of apps. Documents, databases & real",
+  "description": "form.md - instead of Notion: a workspace for people & agents from the FormAI family of apps. Documents, databases & realtime editing in one Go binary w/ one SQLite file. Self-hosted, no account; agents work in it over MCP. Free & open-source under Apache-2.0.",
+  "longDescription": "form.md - instead of Notion: a workspace for people & agents from the FormAI family of apps. Documents, databases & realtime editing in one Go binary w/ one SQLite file. Self-hosted, no account; agents work in it over MCP. Free & open-source under Apache-2.0. Part of the local-first, open-source FormAI desktop suite (formai.tools) published under Apache-2.0. Managed effortlessly through FormPortal.",
+  "repository": {
+    "owner": "nodemode-dev",
+    "name": "form.md",
+    "url": "https://github.com/nodemode-dev/form.md"
+  },
+  "website": "https://formai.tools/download/?utm_source=github",
+  "logo": "/assets/logos/form-md.svg",
+  "screenshots": [],
+  "category": "productivity",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/nodemode-dev/form.md/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "Go"
+  ],
+  "features": [
+    "Part of the local-first open-source FormAI suite",
+    "No cloud round-trips or mandatory accounts",
+    "Install, update, and roll back via FormPortal",
+    "Apache-2.0 open-source license"
+  ],
+  "tags": [
+    "formai",
+    "open-source",
+    "local-first",
+    "desktop",
+    "go"
+  ],
+  "systemRequirements": [
+    "macOS, Windows, or Linux desktop"
+  ],
+  "featured": false,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  }
+}

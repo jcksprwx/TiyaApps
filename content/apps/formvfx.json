@@ -1,0 +1,52 @@
+{
+  "id": "formvfx",
+  "slug": "formvfx",
+  "name": "FormVFX",
+  "tagline": "FormVFX - instead of After Effects: the motion graphics & VFX compositor from the FormAI family of apps. A Rust engine, ",
+  "description": "FormVFX - instead of After Effects: the motion graphics & VFX compositor from the FormAI family of apps. A Rust engine, OpenFX & WebAssembly plug-ins, tracking, roto & a Render Queue; agents composite over MCP. Runs locally, no account. Free & open-source under Apache-2.0.",
+  "longDescription": "FormVFX - instead of After Effects: the motion graphics & VFX compositor from the FormAI family of apps. A Rust engine, OpenFX & WebAssembly plug-ins, tracking, roto & a Render Queue; agents composite over MCP. Runs locally, no account. Free & open-source under Apache-2.0. Part of the local-first, open-source FormAI desktop suite (formai.tools) published under Apache-2.0. Managed effortlessly through FormPortal.",
+  "repository": {
+    "owner": "nodemode-dev",
+    "name": "formVFX",
+    "url": "https://github.com/nodemode-dev/formVFX"
+  },
+  "website": "https://formai.tools/download/?utm_source=github",
+  "logo": "/assets/logos/formvfx.svg",
+  "screenshots": [],
+  "category": "video-media",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/nodemode-dev/formVFX/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "Rust"
+  ],
+  "features": [
+    "Part of the local-first open-source FormAI suite",
+    "No cloud round-trips or mandatory accounts",
+    "Install, update, and roll back via FormPortal",
+    "Apache-2.0 open-source license"
+  ],
+  "tags": [
+    "formai",
+    "open-source",
+    "local-first",
+    "desktop",
+    "rust"
+  ],
+  "systemRequirements": [
+    "macOS, Windows, or Linux desktop"
+  ],
+  "featured": false,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  }
+}
