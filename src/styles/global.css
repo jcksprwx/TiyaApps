@@ -88,30 +88,9 @@ h1, h2, h3 {
   border-right: 1px solid var(--line);
 }
 
-/* Subtle crosshair tick marks at section corners */
+/* Section corner marker removed for cleaner edges */
 .tick-corner {
   position: relative;
-}
-.tick-corner::before,
-.tick-corner::after {
-  content: "";
-  position: absolute;
-  width: 9px;
-  height: 9px;
-  pointer-events: none;
-  z-index: 2;
-}
-.tick-corner::before {
-  top: -5px;
-  left: -5px;
-  border-right: 1px solid var(--line-strong);
-  border-bottom: 1px solid var(--line-strong);
-}
-.tick-corner::after {
-  top: -5px;
-  right: -5px;
-  border-left: 1px solid var(--line-strong);
-  border-bottom: 1px solid var(--line-strong);
 }
 
 /* HUD Monospace Eyebrow Label */
