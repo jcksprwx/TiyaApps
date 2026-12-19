@@ -1,0 +1,52 @@
+{
+  "id": "explainer-video",
+  "slug": "explainer-video",
+  "name": "Explainer Video",
+  "tagline": "Open-source toolkit for generating crisp explainer videos.",
+  "description": "An MIT-licensed multilingual open-source toolkit for creating clean, structured explainer videos.",
+  "longDescription": "Explainer Video by doorlessai provides workflows and multilingual documentation (EN, ZH, JA, KO) for generating engaging explainer videos.",
+  "repository": {
+    "owner": "doorlessai",
+    "name": "explainer-video",
+    "url": "https://github.com/doorlessai/explainer-video"
+  },
+  "website": "",
+  "screenshots": [],
+  "category": "video-media",
+  "platforms": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "license": "MIT",
+  "licenseUrl": "https://github.com/doorlessai/explainer-video/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "TypeScript",
+    "Python"
+  ],
+  "features": [
+    "Automated explainer video workflows",
+    "Multilingual documentation (EN, ZH, JA, KO)",
+    "MIT-licensed open-source project"
+  ],
+  "tags": [
+    "video",
+    "explainer",
+    "ai",
+    "animation",
+    "media"
+  ],
+  "systemRequirements": [
+    "See repository README for setup requirements"
+  ],
+  "featured": false,
+  "recommended": false,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "logo": "/assets/logos/explainer-video.svg"
+}

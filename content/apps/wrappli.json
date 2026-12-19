@@ -1,0 +1,49 @@
+{
+  "id": "wrappli",
+  "slug": "wrappli",
+  "name": "Wrappli",
+  "tagline": "Turn any website into its own standalone Android app.",
+  "description": "A GPL-3.0 open-source Android app that wraps any website into an isolated, standalone Android web app.",
+  "longDescription": "Wrappli lets you convert web apps and sites into dedicated Android applications with clean isolation, fast loading, and GPL-3.0 transparency.",
+  "repository": {
+    "owner": "arikw",
+    "name": "wrappli",
+    "url": "https://github.com/arikw/wrappli"
+  },
+  "website": "",
+  "screenshots": [],
+  "category": "android-applications",
+  "platforms": [
+    "android"
+  ],
+  "license": "GPL-3.0",
+  "licenseUrl": "https://github.com/arikw/wrappli/blob/master/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "Kotlin"
+  ],
+  "features": [
+    "Turn any website into a standalone Android app",
+    "Clean isolated browsing per site",
+    "GPL-3.0 open-source Android utility"
+  ],
+  "tags": [
+    "android",
+    "webapp",
+    "wrapper",
+    "browser",
+    "kotlin"
+  ],
+  "systemRequirements": [
+    "Android smartphone or tablet"
+  ],
+  "featured": false,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "logo": "/assets/logos/wrappli.svg"
+}

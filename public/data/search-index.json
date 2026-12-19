@@ -36,6 +36,39 @@
     "featured": false
   },
   {
+    "id": "agx",
+    "slug": "agx",
+    "name": "agx",
+    "tagline": "Supercharge your Antigravity & AI coding workflows.",
+    "description": "An MIT-licensed developer productivity utility by xsser built to accelerate Antigravity and agentic coding workflows.",
+    "category": "developer-tools",
+    "categoryName": "Developer Tools",
+    "platforms": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "Accelerates Antigravity and AI coding workflows",
+      "Lightweight MIT-licensed developer tool"
+    ],
+    "tags": [
+      "antigravity",
+      "ai",
+      "cli",
+      "developer",
+      "productivity"
+    ],
+    "owner": "xsser",
+    "logo": "/assets/logos/agx.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "ankidroid",
     "slug": "ankidroid",
     "name": "AnkiDroid",
@@ -137,6 +170,38 @@
     "featured": false
   },
   {
+    "id": "argus",
+    "slug": "argus",
+    "name": "Argus",
+    "tagline": "Fast, modern, information-rich task manager for Windows.",
+    "description": "An AGPL-3.0 open-source Windows task manager focused on speed, modern UI design, and deep system telemetry.",
+    "category": "system-utilities",
+    "categoryName": "System Utilities",
+    "platforms": [
+      "windows"
+    ],
+    "license": "AGPL-3.0",
+    "distributionType": "open-source",
+    "features": [
+      "Fast modern Windows task manager",
+      "Rich real-time system metrics and telemetry",
+      "AGPL-3.0 open-source license"
+    ],
+    "tags": [
+      "windows",
+      "task-manager",
+      "monitor",
+      "utilities",
+      "system"
+    ],
+    "owner": "Ray-lea",
+    "logo": "/assets/logos/argus.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "artefact",
     "slug": "artefact",
     "name": "Artefact",
@@ -206,6 +271,40 @@
     "version": "Audacity-4.0.2",
     "publishedAt": "2026-11-02T10:01:34Z",
     "featured": true
+  },
+  {
+    "id": "awesome-selfhosted-ai",
+    "slug": "awesome-selfhosted-ai",
+    "name": "Awesome Self-Hosted AI",
+    "tagline": "Curated list of open-source AI tools you can run locally.",
+    "description": "A Creative Commons curated directory of self-hosted open-source AI apps, models, and servers you can run on your own hardware.",
+    "category": "education",
+    "categoryName": "Education",
+    "platforms": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "license": "CC0-1.0",
+    "distributionType": "open-source",
+    "features": [
+      "Curated directory of self-hosted open-source AI",
+      "Covers LLMs, agents, vision, and audio tools",
+      "Run entirely on your own hardware"
+    ],
+    "tags": [
+      "awesome-list",
+      "ai",
+      "self-hosted",
+      "local-llm",
+      "reference"
+    ],
+    "owner": "glincker",
+    "logo": "/assets/logos/awesome-selfhosted-ai.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
   },
   {
     "id": "blip",
@@ -376,6 +475,40 @@
     "stars": 64517,
     "version": "v32.8.8",
     "publishedAt": "2026-12-15T08:25:32Z",
+    "featured": false
+  },
+  {
+    "id": "explainer-video",
+    "slug": "explainer-video",
+    "name": "Explainer Video",
+    "tagline": "Open-source toolkit for generating crisp explainer videos.",
+    "description": "An MIT-licensed multilingual open-source toolkit for creating clean, structured explainer videos.",
+    "category": "video-media",
+    "categoryName": "Video & Media",
+    "platforms": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "Automated explainer video workflows",
+      "Multilingual documentation (EN, ZH, JA, KO)",
+      "MIT-licensed open-source project"
+    ],
+    "tags": [
+      "video",
+      "explainer",
+      "ai",
+      "animation",
+      "media"
+    ],
+    "owner": "doorlessai",
+    "logo": "/assets/logos/explainer-video.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
     "featured": false
   },
   {
@@ -967,6 +1100,38 @@
     "featured": true
   },
   {
+    "id": "myna",
+    "slug": "myna",
+    "name": "Myna",
+    "tagline": "Free, open-source voice typing for Windows.",
+    "description": "An MIT-licensed open-source voice typing and dictation app built specifically for Windows desktops.",
+    "category": "productivity",
+    "categoryName": "Productivity",
+    "platforms": [
+      "windows"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "Free open-source voice typing for Windows",
+      "Fast hands-free dictation workflows",
+      "MIT-licensed codebase"
+    ],
+    "tags": [
+      "voice-typing",
+      "dictation",
+      "windows",
+      "productivity",
+      "accessibility"
+    ],
+    "owner": "swole",
+    "logo": "/assets/logos/myna.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "neovim",
     "slug": "neovim",
     "name": "Neovim",
@@ -1510,6 +1675,40 @@
     "featured": false
   },
   {
+    "id": "rust-skills",
+    "slug": "rust-skills",
+    "name": "Rust Skills",
+    "tagline": "AI-powered Rust development assistant with meta-cognition framework.",
+    "description": "An open-source AI-powered Rust engineering assistant and skill pack structured around a meta-cognition framework.",
+    "category": "developer-tools",
+    "categoryName": "Developer Tools",
+    "platforms": [
+      "linux",
+      "macos",
+      "windows"
+    ],
+    "license": "Custom",
+    "distributionType": "open-source",
+    "features": [
+      "AI-powered Rust engineering workflows",
+      "Meta-cognition coding framework",
+      "Multilingual docs (EN, ZH, JA)"
+    ],
+    "tags": [
+      "rust",
+      "ai",
+      "skills",
+      "developer",
+      "assistant"
+    ],
+    "owner": "actionbook",
+    "logo": "/assets/logos/rust-skills.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "rustdesk",
     "slug": "rustdesk",
     "name": "RustDesk",
@@ -1545,6 +1744,40 @@
     "version": "1.5.5",
     "publishedAt": "2026-12-08T11:40:02Z",
     "featured": true
+  },
+  {
+    "id": "rusty-teams",
+    "slug": "rusty-teams",
+    "name": "Rusty Teams",
+    "tagline": "Fast, native Microsoft Teams client written in Rust.",
+    "description": "An MIT-licensed native Microsoft Teams desktop client built in Rust for dramatically lower memory use and faster startup.",
+    "category": "communication",
+    "categoryName": "Communication",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "Native Microsoft Teams desktop client in Rust",
+      "Much lower RAM footprint than Electron",
+      "MIT-licensed open-source project"
+    ],
+    "tags": [
+      "teams",
+      "chat",
+      "rust",
+      "communication",
+      "desktop"
+    ],
+    "owner": "danieldaeschle",
+    "logo": "/assets/logos/rusty-teams.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
   },
   {
     "id": "sdmaid-se",
@@ -2107,6 +2340,40 @@
     "featured": true
   },
   {
+    "id": "vsrustium",
+    "slug": "vsrustium",
+    "name": "RSCode (vsrustium)",
+    "tagline": "Visual Studio Code rebuilt in Rust.",
+    "description": "An ambitious open-source effort to rebuild Visual Studio Code natively in Rust for speed and low memory usage.",
+    "category": "developer-tools",
+    "categoryName": "Developer Tools",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "Custom",
+    "distributionType": "open-source",
+    "features": [
+      "Visual Studio Code rebuilt natively in Rust",
+      "Low memory overhead and rapid launch",
+      "Open-source development on GitHub"
+    ],
+    "tags": [
+      "editor",
+      "ide",
+      "vscode",
+      "rust",
+      "developer"
+    ],
+    "owner": "rokartur",
+    "logo": "/assets/logos/vsrustium.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": true
+  },
+  {
     "id": "wasmdroid",
     "slug": "wasmdroid",
     "name": "wasmdroid",
@@ -2172,6 +2439,67 @@
     "version": "2026.12.09",
     "publishedAt": "2026-12-09T20:09:09Z",
     "featured": true
+  },
+  {
+    "id": "winfour",
+    "slug": "winfour",
+    "name": "winFour",
+    "tagline": "Open-source Windows utility licensed under GPL-3.0.",
+    "description": "A GPL-3.0 open-source Windows desktop project by blue0x1 on GitHub.",
+    "category": "system-utilities",
+    "categoryName": "System Utilities",
+    "platforms": [
+      "windows"
+    ],
+    "license": "GPL-3.0",
+    "distributionType": "open-source",
+    "features": [
+      "Open-source Windows utility",
+      "GPL-3.0 license"
+    ],
+    "tags": [
+      "windows",
+      "utilities",
+      "open-source"
+    ],
+    "owner": "blue0x1",
+    "logo": "/assets/logos/winfour.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
+    "id": "wrappli",
+    "slug": "wrappli",
+    "name": "Wrappli",
+    "tagline": "Turn any website into its own standalone Android app.",
+    "description": "A GPL-3.0 open-source Android app that wraps any website into an isolated, standalone Android web app.",
+    "category": "android-applications",
+    "categoryName": "Android Applications",
+    "platforms": [
+      "android"
+    ],
+    "license": "GPL-3.0",
+    "distributionType": "open-source",
+    "features": [
+      "Turn any website into a standalone Android app",
+      "Clean isolated browsing per site",
+      "GPL-3.0 open-source Android utility"
+    ],
+    "tags": [
+      "android",
+      "webapp",
+      "wrapper",
+      "browser",
+      "kotlin"
+    ],
+    "owner": "arikw",
+    "logo": "/assets/logos/wrappli.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
   },
   {
     "id": "ytm-rs",

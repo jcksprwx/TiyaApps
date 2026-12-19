@@ -1,0 +1,50 @@
+{
+  "id": "vsrustium",
+  "slug": "vsrustium",
+  "name": "RSCode (vsrustium)",
+  "tagline": "Visual Studio Code rebuilt in Rust.",
+  "description": "An ambitious open-source effort to rebuild Visual Studio Code natively in Rust for speed and low memory usage.",
+  "longDescription": "RSCode (vsrustium) explores re-implementing the Visual Studio Code editor experience in native Rust, delivering rapid startup and responsive editing.",
+  "repository": {
+    "owner": "rokartur",
+    "name": "vsrustium",
+    "url": "https://github.com/rokartur/vsrustium"
+  },
+  "website": "",
+  "screenshots": [],
+  "category": "developer-tools",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "license": "Custom",
+  "distributionType": "open-source",
+  "languages": [
+    "Rust"
+  ],
+  "features": [
+    "Visual Studio Code rebuilt natively in Rust",
+    "Low memory overhead and rapid launch",
+    "Open-source development on GitHub"
+  ],
+  "tags": [
+    "editor",
+    "ide",
+    "vscode",
+    "rust",
+    "developer"
+  ],
+  "systemRequirements": [
+    "Windows, macOS, or Linux desktop"
+  ],
+  "featured": true,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "logo": "/assets/logos/vsrustium.svg"
+}

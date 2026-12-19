@@ -1,0 +1,51 @@
+{
+  "id": "awesome-selfhosted-ai",
+  "slug": "awesome-selfhosted-ai",
+  "name": "Awesome Self-Hosted AI",
+  "tagline": "Curated list of open-source AI tools you can run locally.",
+  "description": "A Creative Commons curated directory of self-hosted open-source AI apps, models, and servers you can run on your own hardware.",
+  "longDescription": "Awesome Self-Hosted AI compiles open-source AI tools covering local LLMs, speech, vision, agents, and inference servers for privacy-first self-hosting.",
+  "repository": {
+    "owner": "glincker",
+    "name": "awesome-selfhosted-ai",
+    "url": "https://github.com/glincker/awesome-selfhosted-ai"
+  },
+  "website": "",
+  "screenshots": [],
+  "category": "education",
+  "platforms": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "license": "CC0-1.0",
+  "licenseUrl": "https://github.com/glincker/awesome-selfhosted-ai/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "Markdown"
+  ],
+  "features": [
+    "Curated directory of self-hosted open-source AI",
+    "Covers LLMs, agents, vision, and audio tools",
+    "Run entirely on your own hardware"
+  ],
+  "tags": [
+    "awesome-list",
+    "ai",
+    "self-hosted",
+    "local-llm",
+    "reference"
+  ],
+  "systemRequirements": [
+    "Web browser or Markdown viewer"
+  ],
+  "featured": false,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "logo": "/assets/logos/awesome-selfhosted-ai.svg"
+}

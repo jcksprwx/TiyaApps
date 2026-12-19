@@ -1,0 +1,50 @@
+{
+  "id": "agx",
+  "slug": "agx",
+  "name": "agx",
+  "tagline": "Supercharge your Antigravity & AI coding workflows.",
+  "description": "An MIT-licensed developer productivity utility by xsser built to accelerate Antigravity and agentic coding workflows.",
+  "longDescription": "agx provides streamlined CLI and developer automation helpers to get more speed and leverage out of Antigravity and AI-assisted development.",
+  "repository": {
+    "owner": "xsser",
+    "name": "agx",
+    "url": "https://github.com/xsser/agx"
+  },
+  "website": "",
+  "screenshots": [],
+  "category": "developer-tools",
+  "platforms": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "license": "MIT",
+  "licenseUrl": "https://github.com/xsser/agx/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "TypeScript"
+  ],
+  "features": [
+    "Accelerates Antigravity and AI coding workflows",
+    "Lightweight MIT-licensed developer tool"
+  ],
+  "tags": [
+    "antigravity",
+    "ai",
+    "cli",
+    "developer",
+    "productivity"
+  ],
+  "systemRequirements": [
+    "Modern desktop developer environment"
+  ],
+  "featured": false,
+  "recommended": false,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "logo": "/assets/logos/agx.svg"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "argus",
+  "slug": "argus",
+  "name": "Argus",
+  "tagline": "Fast, modern, information-rich task manager for Windows.",
+  "description": "An AGPL-3.0 open-source Windows task manager focused on speed, modern UI design, and deep system telemetry.",
+  "longDescription": "Argus replaces the default Windows Task Manager with a responsive, visually crisp, information-rich monitoring dashboard licensed under AGPL-3.0.",
+  "repository": {
+    "owner": "Ray-lea",
+    "name": "Argus",
+    "url": "https://github.com/Ray-lea/Argus"
+  },
+  "website": "",
+  "screenshots": [],
+  "category": "system-utilities",
+  "platforms": [
+    "windows"
+  ],
+  "license": "AGPL-3.0",
+  "licenseUrl": "https://github.com/Ray-lea/Argus/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "Rust"
+  ],
+  "features": [
+    "Fast modern Windows task manager",
+    "Rich real-time system metrics and telemetry",
+    "AGPL-3.0 open-source license"
+  ],
+  "tags": [
+    "windows",
+    "task-manager",
+    "monitor",
+    "utilities",
+    "system"
+  ],
+  "systemRequirements": [
+    "Windows 10 or Windows 11"
+  ],
+  "featured": false,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "logo": "/assets/logos/argus.svg"
+}

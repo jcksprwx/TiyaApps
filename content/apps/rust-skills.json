@@ -1,0 +1,50 @@
+{
+  "id": "rust-skills",
+  "slug": "rust-skills",
+  "name": "Rust Skills",
+  "tagline": "AI-powered Rust development assistant with meta-cognition framework.",
+  "description": "An open-source AI-powered Rust engineering assistant and skill pack structured around a meta-cognition framework.",
+  "longDescription": "Rust Skills provides curated Rust engineering guidance and agent skills for idiomatic coding, diagnostics, and architectural reasoning.",
+  "repository": {
+    "owner": "actionbook",
+    "name": "rust-skills",
+    "url": "https://github.com/actionbook/rust-skills"
+  },
+  "website": "",
+  "screenshots": [],
+  "category": "developer-tools",
+  "platforms": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "license": "Custom",
+  "distributionType": "open-source",
+  "languages": [
+    "Rust"
+  ],
+  "features": [
+    "AI-powered Rust engineering workflows",
+    "Meta-cognition coding framework",
+    "Multilingual docs (EN, ZH, JA)"
+  ],
+  "tags": [
+    "rust",
+    "ai",
+    "skills",
+    "developer",
+    "assistant"
+  ],
+  "systemRequirements": [
+    "Rust developer environment"
+  ],
+  "featured": false,
+  "recommended": false,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "logo": "/assets/logos/rust-skills.svg"
+}

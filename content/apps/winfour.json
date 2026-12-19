@@ -1,0 +1,46 @@
+{
+  "id": "winfour",
+  "slug": "winfour",
+  "name": "winFour",
+  "tagline": "Open-source Windows utility licensed under GPL-3.0.",
+  "description": "A GPL-3.0 open-source Windows desktop project by blue0x1 on GitHub.",
+  "longDescription": "winFour is an open-source Windows tool hosted at blue0x1/winFour. Check the official repository for documentation, screenshots, and releases.",
+  "repository": {
+    "owner": "blue0x1",
+    "name": "winFour",
+    "url": "https://github.com/blue0x1/winFour"
+  },
+  "website": "",
+  "screenshots": [],
+  "category": "system-utilities",
+  "platforms": [
+    "windows"
+  ],
+  "license": "GPL-3.0",
+  "licenseUrl": "https://github.com/blue0x1/winFour/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "C#"
+  ],
+  "features": [
+    "Open-source Windows utility",
+    "GPL-3.0 license"
+  ],
+  "tags": [
+    "windows",
+    "utilities",
+    "open-source"
+  ],
+  "systemRequirements": [
+    "Windows 10 or Windows 11"
+  ],
+  "featured": false,
+  "recommended": false,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "logo": "/assets/logos/winfour.svg"
+}

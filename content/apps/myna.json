@@ -1,0 +1,51 @@
+{
+  "id": "myna",
+  "slug": "myna",
+  "name": "Myna",
+  "tagline": "Free, open-source voice typing for Windows.",
+  "description": "An MIT-licensed open-source voice typing and dictation app built specifically for Windows desktops.",
+  "longDescription": "Myna brings fast, accessible, free voice-to-text dictation to Windows with zero subscriptions or proprietary lock-in.",
+  "repository": {
+    "owner": "swole",
+    "name": "myna",
+    "url": "https://github.com/swole/myna"
+  },
+  "website": "",
+  "screenshots": [],
+  "category": "productivity",
+  "platforms": [
+    "windows"
+  ],
+  "license": "MIT",
+  "licenseUrl": "https://github.com/swole/myna/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "Rust",
+    "TypeScript"
+  ],
+  "features": [
+    "Free open-source voice typing for Windows",
+    "Fast hands-free dictation workflows",
+    "MIT-licensed codebase"
+  ],
+  "tags": [
+    "voice-typing",
+    "dictation",
+    "windows",
+    "productivity",
+    "accessibility"
+  ],
+  "systemRequirements": [
+    "Windows 10 or Windows 11",
+    "Microphone"
+  ],
+  "featured": false,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  },
+  "logo": "/assets/logos/myna.svg"
+}
