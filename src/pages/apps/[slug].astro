@@ -30,6 +30,10 @@ const relatedApps = getRelatedApps(app, 4);
 const groupedAssets = groupAssetsByPlatform(app.release?.assets ?? []);
 const hasAssets = Object.keys(groupedAssets).length > 0;
 const releaseNotesHtml = renderSafeMarkdown(app.release?.body);
+const isGitHubRepo = app.repository.url.toLowerCase().startsWith('https://github.com/');
+const releaseFallbackUrl = isGitHubRepo
+  ? (app.release?.htmlUrl ?? `${app.repository.url}/releases`)
+  : (app.website || app.repository.url);
 const reportUrl = buildReportIssueUrl(site.repository.url, app.name, app.slug);
 const screenshotSubmitUrl = buildScreenshotIssueUrl(site.repository.url, app.name, app.slug);
 
@@ -151,7 +155,7 @@ const jsonLd = [
             rel="noopener noreferrer"
             class="inline-flex h-10 items-center justify-center rounded-xl border border-[var(--border)] bg-[var(--bg-elevated)] px-4 text-sm font-medium text-[var(--text)] transition-colors hover:border-indigo-500/40 hover:bg-[var(--bg-subtle)]"
           >
-            GitHub Repo ↗
+            {isGitHubRepo ? 'GitHub Repo ↗' : 'Official Site ↗'}
           </a>
           <AppActions client:load slug={app.slug} name={app.name} />
         </div>
@@ -257,14 +261,14 @@ const jsonLd = [
               </p>
               <div class="mt-4 flex flex-wrap gap-2.5">
                 <a
-                  href={app.release?.htmlUrl ?? `${app.repository.url}/releases`}
+                  href={releaseFallbackUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   class="inline-flex h-9 items-center rounded-lg bg-indigo-600 px-4 text-xs font-semibold text-white hover:bg-indigo-500"
                 >
-                  Open Official GitHub Release ↗
+                  {isGitHubRepo ? 'Open Official GitHub Release ↗' : 'Download from Official Site ↗'}
                 </a>
-                {app.website && (
+                {isGitHubRepo && app.website && (
                   <a
                     href={app.website}
                     target="_blank"

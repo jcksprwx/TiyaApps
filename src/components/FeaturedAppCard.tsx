@@ -15,7 +15,9 @@ interface FeaturedAppCardProps {
 export function FeaturedAppCard({ app }: FeaturedAppCardProps) {
   const [hovered, setHovered] = useState(false);
   const downloadUrl =
-    app.release?.assets?.[0]?.downloadUrl ?? app.release?.htmlUrl ?? `${app.repository.url}/releases`;
+    app.release?.assets?.[0]?.downloadUrl ??
+    app.release?.htmlUrl ??
+    (app.releaseTracking.enabled ? `${app.repository.url}/releases` : app.website || app.repository.url);
 
   return (
     <motion.article

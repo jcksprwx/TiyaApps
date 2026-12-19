@@ -112,9 +112,11 @@ export function validateCatalog(): { ok: boolean; errors: string[]; appCount: nu
       }
     }
 
-    const expectedRepoUrl = `https://github.com/${app.repository.owner}/${app.repository.name}`;
-    if (app.repository.url.toLowerCase().replace(/\/$/, '') !== expectedRepoUrl.toLowerCase()) {
-      fail(`Repository URL mismatch in ${file}: expected ${expectedRepoUrl}, got ${app.repository.url}`, errors);
+    if (app.repository.url.toLowerCase().startsWith('https://github.com/')) {
+      const expectedRepoUrl = `https://github.com/${app.repository.owner}/${app.repository.name}`;
+      if (app.repository.url.toLowerCase().replace(/\/$/, '') !== expectedRepoUrl.toLowerCase()) {
+        fail(`Repository URL mismatch in ${file}: expected ${expectedRepoUrl}, got ${app.repository.url}`, errors);
+      }
     }
   }
 

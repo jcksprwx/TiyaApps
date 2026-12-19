@@ -2746,6 +2746,41 @@
     "featured": false
   },
   {
+    "id": "potplayer",
+    "slug": "potplayer",
+    "name": "PotPlayer",
+    "tagline": "Fast, customizable freeware multimedia player for Windows with built-in codecs.",
+    "description": "PotPlayer is a lightweight, proprietary freeware media player by Kakao Corp. for Windows featuring built-in internal codecs, hardware acceleration (DXVA, CUDA, QuickSync), extensive subtitle support, and 3D video playback.",
+    "category": "video-media",
+    "categoryName": "Video & Media",
+    "platforms": [
+      "windows"
+    ],
+    "license": "Proprietary Freeware",
+    "distributionType": "proprietary-freeware",
+    "features": [
+      "Built-in codecs — plays most formats without codec packs",
+      "Hardware acceleration (DXVA, CUDA, Intel QuickSync)",
+      "Extensive subtitle formats and sync controls",
+      "3D video output and snapshot/playback speed tools",
+      "Windows x86, x64, and ARM64 official installers"
+    ],
+    "tags": [
+      "media-player",
+      "video",
+      "audio",
+      "windows",
+      "freeware",
+      "subtitles"
+    ],
+    "owner": "Kakao Corp.",
+    "logo": "/assets/logos/potplayer.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "powertoys",
     "slug": "powertoys",
     "name": "PowerToys",

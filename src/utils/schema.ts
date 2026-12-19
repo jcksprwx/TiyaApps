@@ -35,10 +35,7 @@ export const appSchema = z.object({
   repository: z.object({
     owner: z.string().min(1),
     name: z.string().min(1),
-    url: z
-      .string()
-      .url()
-      .refine((v) => v.startsWith('https://github.com/'), 'Must be a https://github.com/ URL'),
+    url: z.string().url(),
   }),
   website: z
     .string()

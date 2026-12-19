@@ -23,7 +23,9 @@ export function AppCard({ app, className = '' }: AppCardProps) {
 
   const isPreviewOpen = hovered || expandedMobile;
   const downloadUrl =
-    app.release?.assets?.[0]?.downloadUrl ?? app.release?.htmlUrl ?? `${app.repository.url}/releases`;
+    app.release?.assets?.[0]?.downloadUrl ??
+    app.release?.htmlUrl ??
+    (app.releaseTracking.enabled ? `${app.repository.url}/releases` : app.website || app.repository.url);
 
   useEffect(() => {
     setIsFav(getFavorites().includes(app.slug));

@@ -1,0 +1,53 @@
+{
+  "id": "potplayer",
+  "slug": "potplayer",
+  "name": "PotPlayer",
+  "tagline": "Fast, customizable freeware multimedia player for Windows with built-in codecs.",
+  "description": "PotPlayer is a lightweight, proprietary freeware media player by Kakao Corp. for Windows featuring built-in internal codecs, hardware acceleration (DXVA, CUDA, QuickSync), extensive subtitle support, and 3D video playback.",
+  "longDescription": "Developed by Kakao Corp., PotPlayer is one of the most capable freeware video and audio players on Windows. It ships with comprehensive built-in codecs so virtually every format plays out of the box, alongside hardware-accelerated decoding, rich subtitle customization, and 32-bit, 64-bit, and ARM64 installers hosted directly on potplayer.tv.",
+  "repository": {
+    "owner": "Kakao Corp.",
+    "name": "PotPlayer",
+    "url": "https://potplayer.tv/"
+  },
+  "website": "https://potplayer.tv/",
+  "logo": "/assets/logos/potplayer.svg",
+  "screenshots": [],
+  "category": "video-media",
+  "platforms": [
+    "windows"
+  ],
+  "license": "Proprietary Freeware",
+  "licenseUrl": "https://potplayer.tv/",
+  "distributionType": "proprietary-freeware",
+  "languages": [
+    "C++"
+  ],
+  "features": [
+    "Built-in codecs — plays most formats without codec packs",
+    "Hardware acceleration (DXVA, CUDA, Intel QuickSync)",
+    "Extensive subtitle formats and sync controls",
+    "3D video output and snapshot/playback speed tools",
+    "Windows x86, x64, and ARM64 official installers"
+  ],
+  "tags": [
+    "media-player",
+    "video",
+    "audio",
+    "windows",
+    "freeware",
+    "subtitles"
+  ],
+  "systemRequirements": [
+    "Windows 7, 8, 8.1, 10, or 11 (x86, x64, or ARM64)"
+  ],
+  "installationNotes": "PotPlayer is proprietary freeware (not open source). Download installers directly from the official potplayer.tv website.",
+  "featured": false,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": false,
+    "includePrereleases": false
+  }
+}
