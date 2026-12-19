@@ -248,6 +248,41 @@
     "featured": false
   },
   {
+    "id": "flame",
+    "slug": "flame",
+    "name": "FLAME",
+    "tagline": "Podcast-optimized fork of the LAME MP3 encoder from Forecast.",
+    "description": "Forecast’s modifications to the LAME MP3 encoder tuned specifically for podcasts, delivering major audio quality improvements in the 64–128 kbit/s CBR range.",
+    "category": "audio-music",
+    "categoryName": "Audio & Music",
+    "platforms": [
+      "macos",
+      "linux"
+    ],
+    "license": "LGPL-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Podcast-tuned modifications to the LAME MP3 encoder",
+      "Significant quality gains at 64–128 kbit/s CBR",
+      "Standard MP3 output playable on every device",
+      "Provides libmp3lame.dylib source used by Forecast"
+    ],
+    "tags": [
+      "audio",
+      "mp3",
+      "encoder",
+      "podcast",
+      "lame",
+      "c"
+    ],
+    "owner": "marcoarment",
+    "logo": "/assets/logos/flame.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "flyphotos",
     "slug": "flyphotos",
     "name": "Fly Photos",
@@ -741,6 +776,39 @@
     "version": "v1.2.0",
     "publishedAt": "2026-12-09T06:16:10Z",
     "featured": true
+  },
+  {
+    "id": "optimizerduck",
+    "slug": "optimizerduck",
+    "name": "optimizerDuck",
+    "tagline": "Free, open-source Windows optimization tool for performance and privacy.",
+    "description": "A free, open-source Windows optimization utility focused on improving system performance, strengthening privacy, and keeping tweaking simple and transparent.",
+    "category": "system-utilities",
+    "categoryName": "System Utilities",
+    "platforms": [
+      "windows"
+    ],
+    "license": "GPL-3.0",
+    "distributionType": "open-source",
+    "features": [
+      "Windows performance optimization tweaks",
+      "Privacy-focused system configuration controls",
+      "Clean, simple, and transparent open-source UI",
+      "Free and GPL-3.0 licensed"
+    ],
+    "tags": [
+      "windows",
+      "optimization",
+      "privacy",
+      "performance",
+      "utilities"
+    ],
+    "owner": "itsfatduck",
+    "logo": "/assets/logos/optimizerduck.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
   },
   {
     "id": "photocraft",

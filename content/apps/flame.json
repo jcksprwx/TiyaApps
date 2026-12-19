@@ -1,0 +1,52 @@
+{
+  "id": "flame",
+  "slug": "flame",
+  "name": "FLAME",
+  "tagline": "Podcast-optimized fork of the LAME MP3 encoder from Forecast.",
+  "description": "Forecast’s modifications to the LAME MP3 encoder tuned specifically for podcasts, delivering major audio quality improvements in the 64–128 kbit/s CBR range.",
+  "longDescription": "FLAME is an open-source modification of the LAME MP3 encoder developed for Forecast by Marco Arment. It produces standard CBR MP3 files playable everywhere while achieving a significant leap in speech and podcast audio quality at lower bitrates (64–128 kbit/s).",
+  "repository": {
+    "owner": "marcoarment",
+    "name": "flame",
+    "url": "https://github.com/marcoarment/flame"
+  },
+  "website": "https://overcast.fm/forecast",
+  "logo": "/assets/logos/flame.svg",
+  "screenshots": [],
+  "category": "audio-music",
+  "platforms": [
+    "macos",
+    "linux"
+  ],
+  "license": "LGPL-2.0",
+  "licenseUrl": "https://github.com/marcoarment/flame",
+  "distributionType": "open-source",
+  "languages": [
+    "C"
+  ],
+  "features": [
+    "Podcast-tuned modifications to the LAME MP3 encoder",
+    "Significant quality gains at 64–128 kbit/s CBR",
+    "Standard MP3 output playable on every device",
+    "Provides libmp3lame.dylib source used by Forecast"
+  ],
+  "tags": [
+    "audio",
+    "mp3",
+    "encoder",
+    "podcast",
+    "lame",
+    "c"
+  ],
+  "systemRequirements": [
+    "macOS or Linux build environment"
+  ],
+  "featured": false,
+  "recommended": false,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "optimizerduck",
+  "slug": "optimizerduck",
+  "name": "optimizerDuck",
+  "tagline": "Free, open-source Windows optimization tool for performance and privacy.",
+  "description": "A free, open-source Windows optimization utility focused on improving system performance, strengthening privacy, and keeping tweaking simple and transparent.",
+  "longDescription": "optimizerDuck is a GPL-3.0 licensed Windows optimization tool designed for performance, privacy, and simplicity. It helps users streamline Windows settings, reduce unwanted background overhead, and apply practical tweaks cleanly through its open-source interface.",
+  "repository": {
+    "owner": "itsfatduck",
+    "name": "optimizerDuck",
+    "url": "https://github.com/itsfatduck/optimizerDuck"
+  },
+  "website": "https://optimizerduck.app/",
+  "logo": "/assets/logos/optimizerduck.png",
+  "screenshots": [],
+  "category": "system-utilities",
+  "platforms": [
+    "windows"
+  ],
+  "license": "GPL-3.0",
+  "licenseUrl": "https://github.com/itsfatduck/optimizerDuck/blob/master/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "C#"
+  ],
+  "features": [
+    "Windows performance optimization tweaks",
+    "Privacy-focused system configuration controls",
+    "Clean, simple, and transparent open-source UI",
+    "Free and GPL-3.0 licensed"
+  ],
+  "tags": [
+    "windows",
+    "optimization",
+    "privacy",
+    "performance",
+    "utilities"
+  ],
+  "systemRequirements": [
+    "Windows 10 or Windows 11"
+  ],
+  "featured": false,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  }
+}
