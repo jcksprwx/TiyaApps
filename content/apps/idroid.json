@@ -1,0 +1,58 @@
+{
+  "id": "idroid",
+  "slug": "idroid",
+  "name": "iDroid",
+  "tagline": "Run unmodified iOS natively on Android inside an ordinary app.",
+  "description": "iDroid runs an unmodified iOS system natively on ARM64 Android phones inside an ordinary app—no flashing, no root, and no CPU emulation.",
+  "longDescription": "Created by tiann, iDroid is a GPL-3.0 open-source Android application that boots and runs unmodified iOS natively on ARM64 Android hardware—up to the Home Screen and apps—without requiring root access, bootloader flashing, or CPU emulation.",
+  "repository": {
+    "owner": "tiann",
+    "name": "iDroid",
+    "url": "https://github.com/tiann/iDroid"
+  },
+  "website": "https://idroid.run/",
+  "logo": "/assets/logos/idroid.svg",
+  "screenshots": [
+    "/assets/screenshots/idroid-1.jpg"
+  ],
+  "videoPreview": "https://youtube.com/shorts/Af5EwiU-crM",
+  "category": "android-applications",
+  "platforms": [
+    "android"
+  ],
+  "license": "GPL-3.0",
+  "licenseUrl": "https://github.com/tiann/iDroid/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "C",
+    "Kotlin",
+    "Rust"
+  ],
+  "features": [
+    "Runs unmodified iOS natively on ARM64 Android",
+    "No root access, flashing, or CPU emulation required",
+    "Boots to the Home Screen and runs apps inside an Android app",
+    "Direct APK releases published on GitHub",
+    "GPL-3.0 open-source project"
+  ],
+  "tags": [
+    "android",
+    "ios",
+    "arm64",
+    "virtualization",
+    "native",
+    "open-source"
+  ],
+  "systemRequirements": [
+    "ARM64 Android smartphone or tablet"
+  ],
+  "installationNotes": "Download the official APK from GitHub Releases and check KNOWN-ISSUES.md in the repository for device compatibility.",
+  "featured": true,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  }
+}

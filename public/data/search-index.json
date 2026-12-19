@@ -1959,6 +1959,41 @@
     "featured": false
   },
   {
+    "id": "idroid",
+    "slug": "idroid",
+    "name": "iDroid",
+    "tagline": "Run unmodified iOS natively on Android inside an ordinary app.",
+    "description": "iDroid runs an unmodified iOS system natively on ARM64 Android phones inside an ordinary app—no flashing, no root, and no CPU emulation.",
+    "category": "android-applications",
+    "categoryName": "Android Applications",
+    "platforms": [
+      "android"
+    ],
+    "license": "GPL-3.0",
+    "distributionType": "open-source",
+    "features": [
+      "Runs unmodified iOS natively on ARM64 Android",
+      "No root access, flashing, or CPU emulation required",
+      "Boots to the Home Screen and runs apps inside an Android app",
+      "Direct APK releases published on GitHub",
+      "GPL-3.0 open-source project"
+    ],
+    "tags": [
+      "android",
+      "ios",
+      "arm64",
+      "virtualization",
+      "native",
+      "open-source"
+    ],
+    "owner": "tiann",
+    "logo": "/assets/logos/idroid.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": true
+  },
+  {
     "id": "impossible-os",
     "slug": "impossible-os",
     "name": "Impossible OS",
