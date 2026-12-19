@@ -1,0 +1,56 @@
+{
+  "id": "ace-music-v1-flash",
+  "slug": "ace-music-v1-flash",
+  "name": "ACE Music V1 Flash",
+  "tagline": "Local-first text-to-song AI model that streams full 48 kHz stereo tracks.",
+  "description": "An open-source text-to-song AI model that generates full 48 kHz stereo songs (vocals or instrumentals, up to 10 minutes) on consumer hardware, streaming faster than playback.",
+  "longDescription": "ACE Music V1 Flash combines a modified Qwen3.5 2B looped transformer backbone with a diffusion transformer (DiT) and audio decoder to create complete songs locally on NVIDIA, AMD, Apple Silicon, or CPU hardware. Source code is Apache-2.0 licensed, while model weights are distributed on Hugging Face under the ACE Music v1 Flash Community License.",
+  "repository": {
+    "owner": "ACE-Music",
+    "name": "ACE-Music-V1-Flash",
+    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+  },
+  "website": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+  "logo": "/assets/logos/ace-music-v1-flash.svg",
+  "screenshots": [],
+  "category": "audio-music",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "Python"
+  ],
+  "features": [
+    "Generates full 48 kHz stereo songs up to 10 minutes",
+    "Supports vocals and instrumental tracks from text",
+    "Streams audio faster than real-time playback",
+    "Runs locally starting at 8 GB VRAM (NVIDIA/AMD/Apple Silicon/CPU)",
+    "Apache-2.0 source code with Hugging Face weights"
+  ],
+  "tags": [
+    "ai",
+    "music-generation",
+    "text-to-song",
+    "audio",
+    "python",
+    "local-ai"
+  ],
+  "systemRequirements": [
+    "8 GB VRAM recommended (NVIDIA, AMD, Apple Silicon, or CPU)",
+    "~13 GB disk space for weights"
+  ],
+  "installationNotes": "Source code is Apache-2.0; model weights on Hugging Face use the ACE Music v1 Flash Community License.",
+  "featured": true,
+  "recommended": true,
+  "addedAt": "2026-12-19",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  }
+}

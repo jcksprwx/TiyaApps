@@ -36,6 +36,43 @@
     "featured": false
   },
   {
+    "id": "ace-music-v1-flash",
+    "slug": "ace-music-v1-flash",
+    "name": "ACE Music V1 Flash",
+    "tagline": "Local-first text-to-song AI model that streams full 48 kHz stereo tracks.",
+    "description": "An open-source text-to-song AI model that generates full 48 kHz stereo songs (vocals or instrumentals, up to 10 minutes) on consumer hardware, streaming faster than playback.",
+    "category": "audio-music",
+    "categoryName": "Audio & Music",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Generates full 48 kHz stereo songs up to 10 minutes",
+      "Supports vocals and instrumental tracks from text",
+      "Streams audio faster than real-time playback",
+      "Runs locally starting at 8 GB VRAM (NVIDIA/AMD/Apple Silicon/CPU)",
+      "Apache-2.0 source code with Hugging Face weights"
+    ],
+    "tags": [
+      "ai",
+      "music-generation",
+      "text-to-song",
+      "audio",
+      "python",
+      "local-ai"
+    ],
+    "owner": "ACE-Music",
+    "logo": "/assets/logos/ace-music-v1-flash.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": true
+  },
+  {
     "id": "agx",
     "slug": "agx",
     "name": "agx",
