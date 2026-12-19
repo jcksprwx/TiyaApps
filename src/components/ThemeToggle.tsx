@@ -18,7 +18,7 @@ export function ThemeToggle() {
     setIsDark(document.documentElement.classList.contains('dark'));
   }, []);
 
-  function handleToggle(event: React.MouseEvent<HTMLButtonElement>) {
+  function handleToggle() {
     const nextDark = !isDark;
     const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const doc = document as ViewTransitionDocument;
@@ -33,31 +33,29 @@ export function ThemeToggle() {
       return;
     }
 
-    const rect = event.currentTarget.getBoundingClientRect();
-    const x = event.clientX || rect.left + rect.width / 2;
-    const y = event.clientY || rect.top + rect.height / 2;
-    const endRadius = Math.hypot(
-      Math.max(x, window.innerWidth - x),
-      Math.max(y, window.innerHeight - y)
-    );
-
     const transition = doc.startViewTransition(() => {
       setIsDark(nextDark);
       applyTheme(nextDark ? 'dark' : 'light');
     });
 
+    // Sleek diagonal angled wipe transition (top-left → bottom-right for dark, reverse for light)
+    const keyframes = nextDark
+      ? [
+          'polygon(0 0, 0 0, -25% 100%, 0 100%)',
+          'polygon(0 0, 125% 0, 100% 100%, 0 100%)',
+        ]
+      : [
+          'polygon(100% 0, 100% 0, 100% 100%, 125% 100%)',
+          'polygon(-25% 0, 100% 0, 100% 100%, 0 100%)',
+        ];
+
     transition.ready
       .then(() => {
         document.documentElement.animate(
+          { clipPath: keyframes },
           {
-            clipPath: [
-              `circle(0px at ${x}px ${y}px)`,
-              `circle(${endRadius}px at ${x}px ${y}px)`,
-            ],
-          },
-          {
-            duration: 520,
-            easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
+            duration: 560,
+            easing: 'cubic-bezier(0.76, 0, 0.24, 1)',
             pseudoElement: '::view-transition-new(root)',
           }
         );
