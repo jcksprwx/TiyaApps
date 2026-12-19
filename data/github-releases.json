@@ -75,7 +75,7 @@
         "sizeFormatted": "108 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/justshivv/Opentune/releases/download/v1.2.0/NepTune-1.2.0-win-x64.exe",
-        "downloadCount": 1793,
+        "downloadCount": 1794,
         "platform": "windows",
         "arch": "x64",
         "format": "EXE",
@@ -327,7 +327,7 @@
         "sizeFormatted": "18 MB",
         "contentType": "application/vnd.android.package-archive",
         "downloadUrl": "https://github.com/justshivv/Opentune/releases/download/v1.2.0/NepTune-TV-v1.2.0.apk",
-        "downloadCount": 1637,
+        "downloadCount": 1638,
         "platform": "android",
         "arch": "Universal",
         "format": "APK",
@@ -399,14 +399,14 @@
         "sizeFormatted": "557 B",
         "contentType": "text/plain; charset=utf-8",
         "downloadUrl": "https://github.com/justshivv/Opentune/releases/download/v1.2.0/SHA256SUMS.txt",
-        "downloadCount": 10865,
+        "downloadCount": 10866,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:16:05.188Z",
+    "lastSyncedAt": "2026-12-19T07:19:42.505Z",
     "error": null
   },
   "vlc": {
@@ -419,7 +419,7 @@
     "htmlUrl": "https://github.com/videolan/vlc/releases",
     "body": "",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T07:16:15.864Z",
+    "lastSyncedAt": "2026-12-19T07:19:54.522Z",
     "error": null
   },
   "obs-studio": {
@@ -510,7 +510,7 @@
         "sizeFormatted": "152 MB",
         "contentType": "application/x-debian-package",
         "downloadUrl": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Ubuntu-26.04-x86_64.deb",
-        "downloadCount": 4473,
+        "downloadCount": 4474,
         "platform": "linux",
         "arch": "x64",
         "format": "DEB",
@@ -534,7 +534,7 @@
         "sizeFormatted": "200 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/obsproject/obs-studio/releases/download/33.0.3/OBS-Studio-33.0.3-Windows-arm64.zip",
-        "downloadCount": 4362,
+        "downloadCount": 4363,
         "platform": "windows",
         "arch": "ARM64",
         "format": "ZIP",
@@ -577,7 +577,7 @@
         "label": "Windows x64 Portable (ZIP)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:16:04.171Z",
+    "lastSyncedAt": "2026-12-19T07:19:39.803Z",
     "error": null
   },
   "sharex": {
@@ -615,7 +615,7 @@
         "label": "Windows x64 Installer"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:16:10.050Z",
+    "lastSyncedAt": "2026-12-19T07:19:47.639Z",
     "error": null
   },
   "7zip": {
@@ -634,7 +634,7 @@
         "sizeFormatted": "1.6 MB",
         "contentType": "application/x-msdownload",
         "downloadUrl": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-arm.exe",
-        "downloadCount": 5497,
+        "downloadCount": 5499,
         "platform": "windows",
         "arch": "Any",
         "format": "EXE",
@@ -670,7 +670,7 @@
         "sizeFormatted": "1.2 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-linux-arm.tar.xz",
-        "downloadCount": 30213,
+        "downloadCount": 30216,
         "platform": "linux",
         "arch": "Any",
         "format": "TAR.XZ",
@@ -682,7 +682,7 @@
         "sizeFormatted": "1.3 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-linux-arm64.tar.xz",
-        "downloadCount": 46308,
+        "downloadCount": 46313,
         "platform": "linux",
         "arch": "ARM64",
         "format": "TAR.XZ",
@@ -706,7 +706,7 @@
         "sizeFormatted": "1.6 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/ip7z/7zip/releases/download/26.06/7z2606-linux-x86.tar.xz",
-        "downloadCount": 28804,
+        "downloadCount": 28808,
         "platform": "linux",
         "arch": "x86",
         "format": "TAR.XZ",
@@ -833,7 +833,7 @@
         "label": "Archive (7Z)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:15:50.683Z",
+    "lastSyncedAt": "2026-12-19T07:19:22.893Z",
     "error": null
   },
   "powertoys": {
@@ -931,7 +931,7 @@
         "label": "Archive (ZIP)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:16:07.424Z",
+    "lastSyncedAt": "2026-12-19T07:19:44.496Z",
     "error": null
   },
   "krita": {
@@ -944,7 +944,7 @@
     "htmlUrl": "https://github.com/KDE/krita/releases",
     "body": "",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T07:15:59.787Z",
+    "lastSyncedAt": "2026-12-19T07:19:35.369Z",
     "error": null
   },
   "audacity": {
@@ -1090,7 +1090,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:15:52.337Z",
+    "lastSyncedAt": "2026-12-19T07:19:25.694Z",
     "error": null
   },
   "qbittorrent": {
@@ -1133,7 +1133,7 @@
         "sizeFormatted": "104 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/qbittorrent/qBittorrent/releases/download/release-5.3.1/qbittorrent-5.3.1_lt12_x86_64.AppImage",
-        "downloadCount": 1284,
+        "downloadCount": 1285,
         "platform": "linux",
         "arch": "x64",
         "format": "AppImage",
@@ -1157,7 +1157,7 @@
         "sizeFormatted": "105 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/qbittorrent/qBittorrent/releases/download/release-5.3.1/qbittorrent-5.3.1_x86_64.AppImage",
-        "downloadCount": 2314,
+        "downloadCount": 2315,
         "platform": "linux",
         "arch": "x64",
         "format": "AppImage",
@@ -1224,7 +1224,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:16:08.430Z",
+    "lastSyncedAt": "2026-12-19T07:19:45.546Z",
     "error": null
   },
   "localsend": {
@@ -1459,7 +1459,7 @@
         "sizeFormatted": "4.6 MB",
         "contentType": "application/gzip",
         "downloadUrl": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-CLI-1.19.1-linux-x86-64.tar.gz",
-        "downloadCount": 778,
+        "downloadCount": 779,
         "platform": "linux",
         "arch": "x86",
         "format": "TAR.GZ",
@@ -1514,7 +1514,7 @@
         "label": "Windows x86 Installer"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:16:00.817Z",
+    "lastSyncedAt": "2026-12-19T07:19:36.490Z",
     "error": null
   },
   "handbrake": {
@@ -1581,7 +1581,7 @@
         "sizeFormatted": "11 MB",
         "contentType": "application/x-compressed",
         "downloadUrl": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-source.tar.bz2",
-        "downloadCount": 22124,
+        "downloadCount": 22125,
         "platform": "other",
         "arch": "Any",
         "format": "TAR.BZ2",
@@ -1653,7 +1653,7 @@
         "sizeFormatted": "28 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrake-1.11.2-x86_64.flatpak",
-        "downloadCount": 31712,
+        "downloadCount": 31713,
         "platform": "linux",
         "arch": "x64",
         "format": "Flatpak",
@@ -1725,7 +1725,7 @@
         "sizeFormatted": "18 MB",
         "contentType": "application/x-zip-compressed",
         "downloadUrl": "https://github.com/HandBrake/HandBrake/releases/download/1.11.2/HandBrakeCLI-1.11.2-win-aarch64.zip",
-        "downloadCount": 10503,
+        "downloadCount": 10504,
         "platform": "windows",
         "arch": "ARM64",
         "format": "ZIP",
@@ -1840,7 +1840,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:15:57.325Z",
+    "lastSyncedAt": "2026-12-19T07:19:32.324Z",
     "error": null
   },
   "keepassxc": {
@@ -2003,7 +2003,7 @@
         "sizeFormatted": "174 KB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-x86_64.AppImage.zsync",
-        "downloadCount": 16183,
+        "downloadCount": 16184,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -2466,7 +2466,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:15:58.871Z",
+    "lastSyncedAt": "2026-12-19T07:19:34.278Z",
     "error": null
   },
   "notepad-plus-plus": {
@@ -2605,7 +2605,7 @@
         "sizeFormatted": "5.6 MB",
         "contentType": "application/x-compressed",
         "downloadUrl": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.portable.7z",
-        "downloadCount": 7119,
+        "downloadCount": 7120,
         "platform": "other",
         "arch": "Any",
         "format": "7Z",
@@ -2629,7 +2629,7 @@
         "sizeFormatted": "5.6 MB",
         "contentType": "application/x-compressed",
         "downloadUrl": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.portable.arm64.7z",
-        "downloadCount": 1319,
+        "downloadCount": 1320,
         "platform": "other",
         "arch": "ARM64",
         "format": "7Z",
@@ -2677,7 +2677,7 @@
         "sizeFormatted": "3.7 MB",
         "contentType": "application/x-compressed",
         "downloadUrl": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.portable.minimalist.7z",
-        "downloadCount": 2060,
+        "downloadCount": 2061,
         "platform": "other",
         "arch": "Any",
         "format": "7Z",
@@ -2701,7 +2701,7 @@
         "sizeFormatted": "3.7 MB",
         "contentType": "application/x-compressed",
         "downloadUrl": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.portable.minimalist.arm64.7z",
-        "downloadCount": 1060,
+        "downloadCount": 1061,
         "platform": "other",
         "arch": "ARM64",
         "format": "7Z",
@@ -2725,7 +2725,7 @@
         "sizeFormatted": "3.9 MB",
         "contentType": "application/x-compressed",
         "downloadUrl": "https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.portable.minimalist.x64.7z",
-        "downloadCount": 4759,
+        "downloadCount": 4760,
         "platform": "other",
         "arch": "x64",
         "format": "7Z",
@@ -2816,7 +2816,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:16:03.595Z",
+    "lastSyncedAt": "2026-12-19T07:19:39.307Z",
     "error": null
   },
   "godot": {
@@ -3063,7 +3063,7 @@
         "sizeFormatted": "1.1 GB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_mono_export_templates.tpz",
-        "downloadCount": 5972,
+        "downloadCount": 5976,
         "platform": "other",
         "arch": "Any",
         "format": "TPZ",
@@ -3219,7 +3219,7 @@
         "sizeFormatted": "67 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_windows_arm64.exe.zip",
-        "downloadCount": 540,
+        "downloadCount": 541,
         "platform": "windows",
         "arch": "ARM64",
         "format": "ZIP",
@@ -3238,7 +3238,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:15:56.868Z",
+    "lastSyncedAt": "2026-12-19T07:19:31.735Z",
     "error": null
   },
   "rustdesk": {
@@ -3449,7 +3449,7 @@
         "sizeFormatted": "257 MB",
         "contentType": "application/gzip",
         "downloadUrl": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-unsigned.tar.gz",
-        "downloadCount": 1029,
+        "downloadCount": 1030,
         "platform": "other",
         "arch": "Any",
         "format": "TAR.GZ",
@@ -3497,7 +3497,7 @@
         "sizeFormatted": "28 MB",
         "contentType": "application/vnd.android.package-archive",
         "downloadUrl": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64-signed.apk",
-        "downloadCount": 2328,
+        "downloadCount": 2329,
         "platform": "android",
         "arch": "x64",
         "format": "APK",
@@ -3612,7 +3612,7 @@
         "label": "rustdesk.sbom.json"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:16:09.483Z",
+    "lastSyncedAt": "2026-12-19T07:19:46.496Z",
     "error": null
   },
   "neovim": {
@@ -3667,7 +3667,7 @@
         "sizeFormatted": "11 MB",
         "contentType": "application/vnd.appimage",
         "downloadUrl": "https://github.com/neovim/neovim/releases/download/v0.13.0/nvim-linux-x86_64.appimage",
-        "downloadCount": 4391,
+        "downloadCount": 4393,
         "platform": "linux",
         "arch": "x64",
         "format": "AppImage",
@@ -3739,7 +3739,7 @@
         "sizeFormatted": "13 MB",
         "contentType": "application/x-msi",
         "downloadUrl": "https://github.com/neovim/neovim/releases/download/v0.13.0/nvim-win-arm64.msi",
-        "downloadCount": 961,
+        "downloadCount": 964,
         "platform": "windows",
         "arch": "ARM64",
         "format": "MSI",
@@ -3782,7 +3782,7 @@
         "label": "Windows x64 Portable (ZIP)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:16:02.479Z",
+    "lastSyncedAt": "2026-12-19T07:19:38.248Z",
     "error": null
   },
   "drawio-desktop": {
@@ -4144,7 +4144,7 @@
         "label": "latest.yml"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:15:54.064Z",
+    "lastSyncedAt": "2026-12-19T07:19:28.471Z",
     "error": null
   },
   "vscodium": {
@@ -4487,7 +4487,7 @@
         "sizeFormatted": "325 KB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-1.143.17232-anylinux-x86_64.AppImage.zsync",
-        "downloadCount": 24060,
+        "downloadCount": 24061,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -6318,7 +6318,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:16:16.332Z",
+    "lastSyncedAt": "2026-12-19T07:19:54.974Z",
     "error": null
   },
   "syncthing": {
@@ -6752,7 +6752,7 @@
         "label": "Linux DEB"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:16:11.741Z",
+    "lastSyncedAt": "2026-12-19T07:19:50.265Z",
     "error": null
   },
   "koreader": {
@@ -6843,7 +6843,7 @@
         "sizeFormatted": "39 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/koreader/koreader/releases/download/v2026.07.1/koreader-kindlehf-v2026.07.1.zip",
-        "downloadCount": 34702,
+        "downloadCount": 34703,
         "platform": "other",
         "arch": "Any",
         "format": "ZIP",
@@ -7042,7 +7042,7 @@
         "label": "Linux DEB"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:15:59.338Z",
+    "lastSyncedAt": "2026-12-19T07:19:34.849Z",
     "error": null
   },
   "ankidroid": {
@@ -7073,7 +7073,7 @@
         "sizeFormatted": "107 MB",
         "contentType": "application/vnd.android.package-archive",
         "downloadUrl": "https://github.com/ankidroid/Anki-Android/releases/download/v2.25.3/AnkiDroid-2.25.3-full-universal.apk",
-        "downloadCount": 7223,
+        "downloadCount": 7224,
         "platform": "android",
         "arch": "Universal",
         "format": "APK",
@@ -7200,7 +7200,7 @@
         "label": "Archive (TAR.GZ)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:15:51.278Z",
+    "lastSyncedAt": "2026-12-19T07:19:23.590Z",
     "error": null
   },
   "tiya-download-manager": {
@@ -7442,7 +7442,7 @@
         "label": "Windows x64 Archive"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:16:13.793Z",
+    "lastSyncedAt": "2026-12-19T07:19:52.310Z",
     "error": null
   },
   "tiyamusic": {
@@ -7660,7 +7660,7 @@
         "label": "Linux ARM64 DEB"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:16:14.324Z",
+    "lastSyncedAt": "2026-12-19T07:19:52.816Z",
     "error": null
   },
   "tiyatube": {
@@ -7842,7 +7842,7 @@
         "label": "Linux ARM64 DEB"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:16:15.341Z",
+    "lastSyncedAt": "2026-12-19T07:19:53.917Z",
     "error": null
   },
   "tiyaphotos": {
@@ -7880,7 +7880,7 @@
         "label": "Windows x64 Installer"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:16:14.829Z",
+    "lastSyncedAt": "2026-12-19T07:19:53.393Z",
     "error": null
   },
   "artefact": {
@@ -7899,7 +7899,7 @@
         "sizeFormatted": "100 MB",
         "contentType": "application/vnd.android.package-archive",
         "downloadUrl": "https://github.com/ArtefactApp/Artefact/releases/download/v3.0.0-beta.13/Artefact-v3.0.0-beta.13-arm64-v8a.apk",
-        "downloadCount": 930,
+        "downloadCount": 933,
         "platform": "android",
         "arch": "arm64-v8a",
         "format": "APK",
@@ -7954,7 +7954,7 @@
         "label": "Android x64 APK"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:15:51.774Z",
+    "lastSyncedAt": "2026-12-19T07:19:25.112Z",
     "error": null
   },
   "filmcraft": {
@@ -8513,7 +8513,7 @@
         "sizeFormatted": "98 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-cli-0.21.1-macos-universal.zip",
-        "downloadCount": 4501,
+        "downloadCount": 4502,
         "platform": "macos",
         "arch": "Universal",
         "format": "ZIP",
@@ -8568,7 +8568,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:15:54.596Z",
+    "lastSyncedAt": "2026-12-19T07:19:29.041Z",
     "error": null
   },
   "flyphotos": {
@@ -8623,14 +8623,14 @@
         "sizeFormatted": "51 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/riyasy/FlyPhotos/releases/download/v2.10.1/FlyPhotos_2.10.1_x64_Portable.zip",
-        "downloadCount": 52,
+        "downloadCount": 53,
         "platform": "other",
         "arch": "Any",
         "format": "ZIP",
         "label": "Archive (ZIP)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:15:55.832Z",
+    "lastSyncedAt": "2026-12-19T07:19:30.084Z",
     "error": null
   },
   "lightcraft": {
@@ -9213,7 +9213,7 @@
         "sizeFormatted": "155 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-cli-0.23.0-macos-universal.zip",
-        "downloadCount": 1268,
+        "downloadCount": 1269,
         "platform": "macos",
         "arch": "Universal",
         "format": "ZIP",
@@ -9225,7 +9225,7 @@
         "sizeFormatted": "88 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-web-0.23.0.zip",
-        "downloadCount": 2363,
+        "downloadCount": 2364,
         "platform": "other",
         "arch": "Any",
         "format": "ZIP",
@@ -9268,7 +9268,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:16:00.261Z",
+    "lastSyncedAt": "2026-12-19T07:19:35.881Z",
     "error": null
   },
   "misterdownloadmanager": {
@@ -9371,7 +9371,7 @@
         "sizeFormatted": "43 MB",
         "contentType": "application/vnd.android.package-archive",
         "downloadUrl": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.0/MisterDownloadManager-0.6.0-android-armeabi-v7a.apk",
-        "downloadCount": 935,
+        "downloadCount": 936,
         "platform": "android",
         "arch": "armeabi-v7a",
         "format": "APK",
@@ -9407,7 +9407,7 @@
         "sizeFormatted": "48 MB",
         "contentType": "application/vnd.android.package-archive",
         "downloadUrl": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.0/MisterDownloadManager-0.6.0-android-x86_64.apk",
-        "downloadCount": 837,
+        "downloadCount": 838,
         "platform": "android",
         "arch": "x64",
         "format": "APK",
@@ -9587,7 +9587,7 @@
         "sizeFormatted": "25 MB",
         "contentType": "application/x-debian-package",
         "downloadUrl": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.0/MisterDownloadManager-0.6.0-linux-arm64.deb",
-        "downloadCount": 960,
+        "downloadCount": 961,
         "platform": "linux",
         "arch": "ARM64",
         "format": "DEB",
@@ -9611,7 +9611,7 @@
         "sizeFormatted": "30 MB",
         "contentType": "application/x-gtar",
         "downloadUrl": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.0/MisterDownloadManager-0.6.0-linux-arm64.tar.gz",
-        "downloadCount": 456,
+        "downloadCount": 457,
         "platform": "linux",
         "arch": "ARM64",
         "format": "TAR.GZ",
@@ -9671,7 +9671,7 @@
         "sizeFormatted": "32 MB",
         "contentType": "application/x-gtar",
         "downloadUrl": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.0/MisterDownloadManager-0.6.0-linux-x86_64.tar.gz",
-        "downloadCount": 1587,
+        "downloadCount": 1588,
         "platform": "linux",
         "arch": "x64",
         "format": "TAR.GZ",
@@ -9707,7 +9707,7 @@
         "sizeFormatted": "36 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.0/MisterDownloadManager-0.6.0-portable-arm64.zip",
-        "downloadCount": 975,
+        "downloadCount": 976,
         "platform": "other",
         "arch": "ARM64",
         "format": "ZIP",
@@ -9719,7 +9719,7 @@
         "sizeFormatted": "35 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.0/MisterDownloadManager-0.6.0-portable-win7-x64.zip",
-        "downloadCount": 1724,
+        "downloadCount": 1726,
         "platform": "windows",
         "arch": "x64",
         "format": "ZIP",
@@ -9731,7 +9731,7 @@
         "sizeFormatted": "34 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.0/MisterDownloadManager-0.6.0-portable-win7-x86.zip",
-        "downloadCount": 694,
+        "downloadCount": 695,
         "platform": "windows",
         "arch": "x86",
         "format": "ZIP",
@@ -9743,7 +9743,7 @@
         "sizeFormatted": "37 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.0/MisterDownloadManager-0.6.0-portable-x86.zip",
-        "downloadCount": 1143,
+        "downloadCount": 1144,
         "platform": "other",
         "arch": "x86",
         "format": "ZIP",
@@ -9767,7 +9767,7 @@
         "sizeFormatted": "29 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.0/MisterDownloadManager-0.6.0-setup-arm64.exe",
-        "downloadCount": 2857,
+        "downloadCount": 2859,
         "platform": "windows",
         "arch": "ARM64",
         "format": "EXE",
@@ -9791,7 +9791,7 @@
         "sizeFormatted": "28 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.0/MisterDownloadManager-0.6.0-setup-win7-x86.exe",
-        "downloadCount": 1041,
+        "downloadCount": 1042,
         "platform": "windows",
         "arch": "x86",
         "format": "EXE",
@@ -9803,7 +9803,7 @@
         "sizeFormatted": "31 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.0/MisterDownloadManager-0.6.0-setup-x86.exe",
-        "downloadCount": 2516,
+        "downloadCount": 2519,
         "platform": "windows",
         "arch": "x86",
         "format": "EXE",
@@ -9935,7 +9935,7 @@
         "sizeFormatted": "35 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.0/MisterDownloadManager-0.6.0-win7-x64.zip",
-        "downloadCount": 1325,
+        "downloadCount": 1326,
         "platform": "windows",
         "arch": "x64",
         "format": "ZIP",
@@ -9947,7 +9947,7 @@
         "sizeFormatted": "34 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.0/MisterDownloadManager-0.6.0-win7-x86.zip",
-        "downloadCount": 556,
+        "downloadCount": 557,
         "platform": "windows",
         "arch": "x86",
         "format": "ZIP",
@@ -9971,7 +9971,7 @@
         "sizeFormatted": "37 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.0/MisterDownloadManager-0.6.0-x86.zip",
-        "downloadCount": 1051,
+        "downloadCount": 1053,
         "platform": "other",
         "arch": "x86",
         "format": "ZIP",
@@ -10014,7 +10014,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:16:01.903Z",
+    "lastSyncedAt": "2026-12-19T07:19:37.638Z",
     "error": null
   },
   "net-merge": {
@@ -10736,7 +10736,7 @@
         "label": "Android x64 APK"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:16:02.977Z",
+    "lastSyncedAt": "2026-12-19T07:19:38.786Z",
     "error": null
   },
   "photocraft": {
@@ -11343,7 +11343,7 @@
         "sizeFormatted": "136 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-cli-0.24.6-macos-universal.zip",
-        "downloadCount": 3962,
+        "downloadCount": 3963,
         "platform": "macos",
         "arch": "Universal",
         "format": "ZIP",
@@ -11398,7 +11398,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:16:06.787Z",
+    "lastSyncedAt": "2026-12-19T07:19:43.932Z",
     "error": null
   },
   "prism-download-manager": {
@@ -11513,7 +11513,7 @@
         "sizeFormatted": "22 MB",
         "contentType": "application/x-debian-package",
         "downloadUrl": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.4.1/Prism_1.4.1_amd64.deb",
-        "downloadCount": 281,
+        "downloadCount": 282,
         "platform": "linux",
         "arch": "x64",
         "format": "DEB",
@@ -11580,7 +11580,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:16:07.923Z",
+    "lastSyncedAt": "2026-12-19T07:19:44.983Z",
     "error": null
   },
   "stream-tube-desktop": {
@@ -11690,7 +11690,7 @@
         "label": "Linux x64 DEB"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:16:11.163Z",
+    "lastSyncedAt": "2026-12-19T07:19:49.758Z",
     "error": null
   },
   "tailremote": {
@@ -11908,7 +11908,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:16:12.241Z",
+    "lastSyncedAt": "2026-12-19T07:19:50.874Z",
     "error": null
   },
   "tele2drive": {
@@ -11946,7 +11946,7 @@
         "label": "Windows Installer"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:16:12.717Z",
+    "lastSyncedAt": "2026-12-19T07:19:51.343Z",
     "error": null
   },
   "texturecraft": {
@@ -11965,7 +11965,7 @@
         "sizeFormatted": "803 B",
         "contentType": "text/plain; charset=utf-8",
         "downloadUrl": "https://github.com/storytold/texturecraft/releases/download/v0.7.4/release-signing-key.asc",
-        "downloadCount": 116,
+        "downloadCount": 117,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -11989,7 +11989,7 @@
         "sizeFormatted": "228 B",
         "contentType": "text/plain; charset=utf-8",
         "downloadUrl": "https://github.com/storytold/texturecraft/releases/download/v0.7.4/SHA256SUMS.txt.asc",
-        "downloadCount": 204,
+        "downloadCount": 205,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -12013,7 +12013,7 @@
         "sizeFormatted": "66 MB",
         "contentType": "application/x-gtar",
         "downloadUrl": "https://github.com/storytold/texturecraft/releases/download/v0.7.4/texturecraft-0.7.4-freebsd-aarch64.tar.gz",
-        "downloadCount": 84,
+        "downloadCount": 85,
         "platform": "other",
         "arch": "ARM64",
         "format": "TAR.GZ",
@@ -12025,7 +12025,7 @@
         "sizeFormatted": "54 MB",
         "contentType": "application/x-xar",
         "downloadUrl": "https://github.com/storytold/texturecraft/releases/download/v0.7.4/texturecraft-0.7.4-freebsd-x86_64.pkg",
-        "downloadCount": 157,
+        "downloadCount": 158,
         "platform": "macos",
         "arch": "x64",
         "format": "PKG",
@@ -12037,7 +12037,7 @@
         "sizeFormatted": "71 MB",
         "contentType": "application/x-gtar",
         "downloadUrl": "https://github.com/storytold/texturecraft/releases/download/v0.7.4/texturecraft-0.7.4-freebsd-x86_64.tar.gz",
-        "downloadCount": 81,
+        "downloadCount": 82,
         "platform": "other",
         "arch": "x64",
         "format": "TAR.GZ",
@@ -12049,7 +12049,7 @@
         "sizeFormatted": "61 MB",
         "contentType": "application/vnd.appimage",
         "downloadUrl": "https://github.com/storytold/texturecraft/releases/download/v0.7.4/texturecraft-0.7.4-linux-aarch64.AppImage",
-        "downloadCount": 106,
+        "downloadCount": 107,
         "platform": "linux",
         "arch": "ARM64",
         "format": "AppImage",
@@ -12061,7 +12061,7 @@
         "sizeFormatted": "228 B",
         "contentType": "text/plain; charset=utf-8",
         "downloadUrl": "https://github.com/storytold/texturecraft/releases/download/v0.7.4/texturecraft-0.7.4-linux-aarch64.AppImage.asc",
-        "downloadCount": 80,
+        "downloadCount": 81,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -12073,7 +12073,7 @@
         "sizeFormatted": "214 KB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/storytold/texturecraft/releases/download/v0.7.4/texturecraft-0.7.4-linux-aarch64.AppImage.zsync",
-        "downloadCount": 75,
+        "downloadCount": 76,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -12085,7 +12085,7 @@
         "sizeFormatted": "228 B",
         "contentType": "text/plain; charset=utf-8",
         "downloadUrl": "https://github.com/storytold/texturecraft/releases/download/v0.7.4/texturecraft-0.7.4-linux-aarch64.AppImage.zsync.asc",
-        "downloadCount": 76,
+        "downloadCount": 77,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -12097,7 +12097,7 @@
         "sizeFormatted": "67 MB",
         "contentType": "application/x-debian-package",
         "downloadUrl": "https://github.com/storytold/texturecraft/releases/download/v0.7.4/texturecraft-0.7.4-linux-aarch64.deb",
-        "downloadCount": 349,
+        "downloadCount": 350,
         "platform": "linux",
         "arch": "ARM64",
         "format": "DEB",
@@ -12109,7 +12109,7 @@
         "sizeFormatted": "228 B",
         "contentType": "text/plain; charset=utf-8",
         "downloadUrl": "https://github.com/storytold/texturecraft/releases/download/v0.7.4/texturecraft-0.7.4-linux-aarch64.deb.asc",
-        "downloadCount": 75,
+        "downloadCount": 76,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -12121,7 +12121,7 @@
         "sizeFormatted": "44 MB",
         "contentType": "application/vnd.flatpak",
         "downloadUrl": "https://github.com/storytold/texturecraft/releases/download/v0.7.4/texturecraft-0.7.4-linux-aarch64.flatpak",
-        "downloadCount": 90,
+        "downloadCount": 91,
         "platform": "linux",
         "arch": "ARM64",
         "format": "Flatpak",
@@ -12133,7 +12133,7 @@
         "sizeFormatted": "228 B",
         "contentType": "text/plain; charset=utf-8",
         "downloadUrl": "https://github.com/storytold/texturecraft/releases/download/v0.7.4/texturecraft-0.7.4-linux-aarch64.flatpak.asc",
-        "downloadCount": 78,
+        "downloadCount": 79,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -12145,7 +12145,7 @@
         "sizeFormatted": "493 B",
         "contentType": "application/json",
         "downloadUrl": "https://github.com/storytold/texturecraft/releases/download/v0.7.4/texturecraft-0.7.4-linux-aarch64.oci-manifest.json",
-        "downloadCount": 77,
+        "downloadCount": 78,
         "platform": "other",
         "arch": "ARM64",
         "format": "JSON",
@@ -12157,7 +12157,7 @@
         "sizeFormatted": "382 B",
         "contentType": "application/pgp-signature",
         "downloadUrl": "https://github.com/storytold/texturecraft/releases/download/v0.7.4/texturecraft-0.7.4-linux-aarch64.oci.sig",
-        "downloadCount": 73,
+        "downloadCount": 74,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -12169,7 +12169,7 @@
         "sizeFormatted": "49 MB",
         "contentType": "application/zstd",
         "downloadUrl": "https://github.com/storytold/texturecraft/releases/download/v0.7.4/texturecraft-0.7.4-linux-aarch64.pkg.tar.zst",
-        "downloadCount": 223,
+        "downloadCount": 224,
         "platform": "other",
         "arch": "ARM64",
         "format": "ZST",
@@ -12181,7 +12181,7 @@
         "sizeFormatted": "119 B",
         "contentType": "application/pgp-signature",
         "downloadUrl": "https://github.com/storytold/texturecraft/releases/download/v0.7.4/texturecraft-0.7.4-linux-aarch64.pkg.tar.zst.sig",
-        "downloadCount": 91,
+        "downloadCount": 92,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -12193,7 +12193,7 @@
         "sizeFormatted": "67 MB",
         "contentType": "application/x-rpm",
         "downloadUrl": "https://github.com/storytold/texturecraft/releases/download/v0.7.4/texturecraft-0.7.4-linux-aarch64.rpm",
-        "downloadCount": 323,
+        "downloadCount": 324,
         "platform": "linux",
         "arch": "ARM64",
         "format": "RPM",
@@ -12205,7 +12205,7 @@
         "sizeFormatted": "228 B",
         "contentType": "text/plain; charset=utf-8",
         "downloadUrl": "https://github.com/storytold/texturecraft/releases/download/v0.7.4/texturecraft-0.7.4-linux-aarch64.rpm.asc",
-        "downloadCount": 77,
+        "downloadCount": 78,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -12217,7 +12217,7 @@
         "sizeFormatted": "65 MB",
         "contentType": "application/x-gtar",
         "downloadUrl": "https://github.com/storytold/texturecraft/releases/download/v0.7.4/texturecraft-0.7.4-linux-aarch64.tar.gz",
-        "downloadCount": 99,
+        "downloadCount": 100,
         "platform": "linux",
         "arch": "ARM64",
         "format": "TAR.GZ",
@@ -12229,7 +12229,7 @@
         "sizeFormatted": "228 B",
         "contentType": "text/plain; charset=utf-8",
         "downloadUrl": "https://github.com/storytold/texturecraft/releases/download/v0.7.4/texturecraft-0.7.4-linux-aarch64.tar.gz.asc",
-        "downloadCount": 75,
+        "downloadCount": 76,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -12241,7 +12241,7 @@
         "sizeFormatted": "69 MB",
         "contentType": "application/x-debian-package",
         "downloadUrl": "https://github.com/storytold/texturecraft/releases/download/v0.7.4/texturecraft-0.7.4-linux-riscv64.deb",
-        "downloadCount": 322,
+        "downloadCount": 323,
         "platform": "linux",
         "arch": "Any",
         "format": "DEB",
@@ -12253,7 +12253,7 @@
         "sizeFormatted": "228 B",
         "contentType": "text/plain; charset=utf-8",
         "downloadUrl": "https://github.com/storytold/texturecraft/releases/download/v0.7.4/texturecraft-0.7.4-linux-riscv64.deb.asc",
-        "downloadCount": 72,
+        "downloadCount": 73,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
@@ -12265,7 +12265,7 @@
         "sizeFormatted": "68 MB",
         "contentType": "application/x-rpm",
         "downloadUrl": "https://github.com/storytold/texturecraft/releases/download/v0.7.4/texturecraft-0.7.4-linux-riscv64.rpm",
-        "downloadCount": 313,
+        "downloadCount": 314,
         "platform": "linux",
         "arch": "Any",
         "format": "RPM",
@@ -12481,7 +12481,7 @@
         "sizeFormatted": "68 MB",
         "contentType": "application/x-gtar",
         "downloadUrl": "https://github.com/storytold/texturecraft/releases/download/v0.7.4/texturecraft-0.7.4-linux-x86_64.tar.gz",
-        "downloadCount": 406,
+        "downloadCount": 407,
         "platform": "linux",
         "arch": "x64",
         "format": "TAR.GZ",
@@ -12584,7 +12584,7 @@
         "label": "Archive (ZIP)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:16:13.197Z",
+    "lastSyncedAt": "2026-12-19T07:19:51.794Z",
     "error": null
   },
   "wasmdroid": {
@@ -12730,7 +12730,7 @@
         "label": "Archive (ZIP)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:16:16.994Z",
+    "lastSyncedAt": "2026-12-19T07:19:55.639Z",
     "error": null
   },
   "ytm-rs": {
@@ -12912,7 +12912,7 @@
         "label": "Linux x64 DEB"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:16:17.956Z",
+    "lastSyncedAt": "2026-12-19T07:19:56.599Z",
     "error": null
   },
   "codex": {
@@ -13075,7 +13075,7 @@
         "sizeFormatted": "3.6 KB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex",
-        "downloadCount": 151,
+        "downloadCount": 152,
         "platform": "other",
         "arch": "Any",
         "format": "CODEX",
@@ -13123,7 +13123,7 @@
         "sizeFormatted": "328 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-aarch64-pc-windows-msvc.exe",
-        "downloadCount": 246,
+        "downloadCount": 247,
         "platform": "windows",
         "arch": "ARM64",
         "format": "EXE",
@@ -13219,7 +13219,7 @@
         "sizeFormatted": "86 MB",
         "contentType": "application/x-gtar",
         "downloadUrl": "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-app-server-aarch64-apple-darwin.tar.gz",
-        "downloadCount": 60,
+        "downloadCount": 61,
         "platform": "windows",
         "arch": "ARM64",
         "format": "TAR.GZ",
@@ -13555,7 +13555,7 @@
         "sizeFormatted": "90 MB",
         "contentType": "application/x-gtar",
         "downloadUrl": "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-app-server-x86_64-unknown-linux-musl.tar.gz",
-        "downloadCount": 69,
+        "downloadCount": 70,
         "platform": "linux",
         "arch": "x64",
         "format": "TAR.GZ",
@@ -13735,7 +13735,7 @@
         "sizeFormatted": "24 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-code-mode-host-x86_64-pc-windows-msvc.exe.zip",
-        "downloadCount": 154,
+        "downloadCount": 155,
         "platform": "windows",
         "arch": "x64",
         "format": "ZIP",
@@ -13879,7 +13879,7 @@
         "sizeFormatted": "972 KB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-command-runner-x86_64-pc-windows-msvc.exe.zip",
-        "downloadCount": 132,
+        "downloadCount": 133,
         "platform": "windows",
         "arch": "x64",
         "format": "ZIP",
@@ -14227,7 +14227,7 @@
         "sizeFormatted": "183 MB",
         "contentType": "application/x-gtar",
         "downloadUrl": "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-package-aarch64-pc-windows-msvc.tar.gz",
-        "downloadCount": 404,
+        "downloadCount": 405,
         "platform": "windows",
         "arch": "ARM64",
         "format": "TAR.GZ",
@@ -14275,7 +14275,7 @@
         "sizeFormatted": "140 MB",
         "contentType": "application/zstd",
         "downloadUrl": "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-package-aarch64-unknown-linux-musl.tar.zst",
-        "downloadCount": 263,
+        "downloadCount": 264,
         "platform": "other",
         "arch": "ARM64",
         "format": "ZST",
@@ -14899,7 +14899,7 @@
         "sizeFormatted": "17 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-windows-sandbox-service-x86_64-pc-windows-msvc.exe.zip",
-        "downloadCount": 100,
+        "downloadCount": 101,
         "platform": "windows",
         "arch": "x64",
         "format": "ZIP",
@@ -15007,7 +15007,7 @@
         "sizeFormatted": "3.3 MB",
         "contentType": "application/zip",
         "downloadUrl": "https://github.com/openai/codex/releases/download/rust-v0.179.0/codex-windows-sandbox-setup-x86_64-pc-windows-msvc.exe.zip",
-        "downloadCount": 120,
+        "downloadCount": 121,
         "platform": "windows",
         "arch": "x64",
         "format": "ZIP",
@@ -15254,7 +15254,7 @@
         "label": "openai_codex_cli_bin-0.179.0-py3-none-win_arm64.whl"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:15:53.474Z",
+    "lastSyncedAt": "2026-12-19T07:19:26.701Z",
     "error": null
   },
   "flame": {
@@ -15267,7 +15267,7 @@
     "htmlUrl": "https://github.com/marcoarment/flame/releases",
     "body": "",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T07:15:55.234Z",
+    "lastSyncedAt": "2026-12-19T07:19:29.585Z",
     "error": null
   },
   "optimizerduck": {
@@ -15305,7 +15305,7 @@
         "label": "Windows x64 Installer"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:16:05.733Z",
+    "lastSyncedAt": "2026-12-19T07:19:42.969Z",
     "error": null
   },
   "blip": {
@@ -15384,7 +15384,7 @@
         "sizeFormatted": "16 KB",
         "contentType": "application/x-shellscript",
         "downloadUrl": "https://github.com/picogeeks/blip/releases/download/v0.7.5/install.sh",
-        "downloadCount": 0,
+        "downloadCount": 2,
         "platform": "other",
         "arch": "Any",
         "format": "SH",
@@ -15396,14 +15396,14 @@
         "sizeFormatted": "336 B",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/picogeeks/blip/releases/download/v0.7.5/SHA256SUMS",
-        "downloadCount": 0,
+        "downloadCount": 2,
         "platform": "other",
         "arch": "Any",
         "format": "CHECKSUM",
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:15:52.883Z",
+    "lastSyncedAt": "2026-12-19T07:19:26.218Z",
     "error": null
   },
   "glint": {
@@ -15434,7 +15434,7 @@
         "sizeFormatted": "21 MB",
         "contentType": "application/octet-stream",
         "downloadUrl": "https://github.com/shadijhade/glint/releases/download/v0.24.0/Glint_0.24.0_x64-setup.exe",
-        "downloadCount": 241,
+        "downloadCount": 243,
         "platform": "windows",
         "arch": "x64",
         "format": "EXE",
@@ -15465,7 +15465,7 @@
         "label": "latest.json"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:15:56.374Z",
+    "lastSyncedAt": "2026-12-19T07:19:31.123Z",
     "error": null
   },
   "hexstrike-ai": {
@@ -15478,7 +15478,7 @@
     "htmlUrl": "https://github.com/0x4m4/hexstrike-ai/releases",
     "body": "",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T07:15:57.871Z",
+    "lastSyncedAt": "2026-12-19T07:19:33.325Z",
     "error": null
   },
   "hypermouse": {
@@ -15552,7 +15552,7 @@
         "label": "Linux x64 DEB"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:15:58.351Z",
+    "lastSyncedAt": "2026-12-19T07:19:33.768Z",
     "error": null
   },
   "mimik": {
@@ -15650,7 +15650,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:16:01.332Z",
+    "lastSyncedAt": "2026-12-19T07:19:37.039Z",
     "error": null
   },
   "openlauncher": {
@@ -15712,7 +15712,7 @@
         "label": "Checksum / Verification"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:16:04.660Z",
+    "lastSyncedAt": "2026-12-19T07:19:41.416Z",
     "error": null
   },
   "origami-oss": {
@@ -15725,7 +15725,7 @@
     "htmlUrl": "https://github.com/facebookincubator/origami-oss/releases",
     "body": "",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T07:16:06.239Z",
+    "lastSyncedAt": "2026-12-19T07:19:43.461Z",
     "error": null
   },
   "rattle": {
@@ -15738,7 +15738,7 @@
     "htmlUrl": "https://github.com/anthropics/rattle/releases",
     "body": "",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T07:16:08.986Z",
+    "lastSyncedAt": "2026-12-19T07:19:45.998Z",
     "error": null
   },
   "soulshale": {
@@ -15751,7 +15751,7 @@
     "htmlUrl": "https://github.com/hthoene/soulshale/releases",
     "body": "",
     "assets": [],
-    "lastSyncedAt": "2026-12-19T07:16:10.668Z",
+    "lastSyncedAt": "2026-12-19T07:19:48.665Z",
     "error": null
   },
   "win11debloat": {
@@ -15801,7 +15801,1013 @@
         "label": "Windows Portable (ZIP)"
       }
     ],
-    "lastSyncedAt": "2026-12-19T07:16:17.464Z",
+    "lastSyncedAt": "2026-12-19T07:19:56.093Z",
+    "error": null
+  },
+  "anthropic-sdk-rust": {
+    "appId": "anthropic-sdk-rust",
+    "repo": "anthropics/anthropic-sdk-rust",
+    "tagName": "v0.3.0",
+    "name": "v0.3.0",
+    "publishedAt": "2026-12-18T18:45:02Z",
+    "prerelease": false,
+    "htmlUrl": "https://github.com/anthropics/anthropic-sdk-rust/releases/tag/v0.3.0",
+    "body": "### Features\n\n* **api:** add Claude Science to the product filter of the usage and cost reports\n* **api:** add connector file upload and download counts to user analytics\n* **api:** add images in MCP tool results\n\n  Send `mcp-client-2026-11-21` in place of earlier MCP beta headers. In the beta types, the items of `mcp_tool_result` content are now text or image blocks, so code that assumes text needs to check each item's type.\n\n* **api:** add none to Workspace safeguards_storage for zero data retention\n* **api:** add resource-named ID fields to Claude Tag delete responses and deprecate `id`\n* **api:** add the schema_compilation_rate_limit_exceeded error code\n* **api:** remove five webhook events that are never sent\n* **client:** remove field() and extra_fields() from the types\n\n  To read a field that the SDK doesn't know, use `serde_json::to_value(&value)?[\"name\"]`, or call `unvalidated()` on the call. Your program then needs the `serde_json` crate. Unknown fields are still kept, and sent back with the value.\n\n  `Unvalidated` has no `field()`, `header()`, `request_id()` and `request_workspace_id()` of its own any more. For headers and the request id, call `with_response()` or `raw()`. Its getters whose names ended in an underscore are now `field()`, `header()`, `request_id()`, `fallback_from()` and `drag_from()`.\n\n\n### Bug Fixes\n\n* **api:** declare organization_mcp_servers_disabled and organization_media_urls_disabled as 403 errors\n* **client:** accept url versions from 2.5.4\n* **client:** nest the futures of calls less deeply, so that large programs compile\n* **client:** return the kind Conflict for memory conflicts reported in a stream\n\n  `kind()` is now `ApiErrorKind::Conflict`, and `is_client_error()` is `true`, for a `memory_path_conflict_error` or a `memory_precondition_failed_error` inside a successful response, such as an error event in a stream. Neither becomes retryable.\n\n* **client:** say why the JSON of an Unvalidated value could not be parsed\n* **client:** stop waiting for a credential function after two minutes\n* **helpers:** keep the request ID on a streamed message that is still in progress\n\n  `message_so_far()` on a message stream now returns a message with its `request_id()` and `request_workspace_id()`, also after the stream broke off. Before, only the message from `final_message()` had them. `OutputError::Incomplete` now has a `request_id` too. Its message shows the ID, and `Error::request_id()` returns it.\n\n* **helpers:** leave the calls of a model that refused out of tool_uses()\n\n  `tool_uses()` now returns only the calls after the last `fallback` block. The result is the same as before for messages without one.\n\n\n### Chores\n\n* **internal:** remove unreleased code\n* **internal:** use newer TLS and SSH settings in the dev container\n* **tests:** test invalid, unvalidated and cut-off replies\n* **tests:** test more conversions between types\n\n\n### Documentation\n\n* **api:** attaching safeguards storage turns retention on with zero data retention\n* change a field in the examples of update methods",
+    "assets": [],
+    "lastSyncedAt": "2026-12-19T07:19:24.089Z",
+    "error": null
+  },
+  "apkstart": {
+    "appId": "apkstart",
+    "repo": "RoutineMiku/apkstart",
+    "tagName": "v0.6.7",
+    "name": "ApkStart v0.6.7",
+    "publishedAt": "2026-12-15T13:58:51Z",
+    "prerelease": false,
+    "htmlUrl": "https://github.com/RoutineMiku/apkstart/releases/tag/v0.6.7",
+    "body": "# ApkStart v0.6.7\n\n> 一句话：**合入 5 个社区 PR 做安全与稳定性加固，并修掉安装降级失败、F11 后窗口被藏、虚拟化误报、Magisk 指引误导等一批真实反馈。**\n\n---\n\n## 一、合入的社区贡献（5 个 PR）\n\n这版把社区提的几个独立修复并进来了，都带回归测试：\n\n- **shell:open 只放行 http(s)**（#188）：渲染层传来的链接此前不经校验直接交给 `shell.openExternal`，与同文件里导航/新窗口的规则不一致。现在主进程侧只放行 `http` / `https`，其余协议一律拒绝。\n- **zip 解压加上限**（#189）：声明大小来自压缩包本身、不可信，伪造小声明 + 高压缩比条目能在解析 APK 时把主进程内存吃光。同步解压限制为「声明 + 1MB」，并核对实际解出长度；两条流式解压路径也加了字节守卫。\n- **退出时不重开开机隐藏窗，计时改用单调时钟**（#161）：`_bootHideStart` 此前在进程启动时就赋了 `Environment.TickCount`，于是退出 / park 阶段仍处在「开机隐藏 20 秒窗口」内，会把用户这段时间新开的 Windows Terminal 当成自己的控制台藏掉；同时 `TickCount` 是 32 位、会回绕。现在只有真正收到 `boothide` 才开启隐藏窗口，并统一换成单调毫秒时钟 `TickMs()`。\n- **嵌入窗口找不到已嵌入画面**（#171）：崩溃重试 / 补嵌时 `FindEmulator` 看不到作为宿主子窗口的画面窗口，`_emu` 归零后再也嵌不回去，表现为一直 `attach failed (embed): emu=0` 的空窗口，只能手动 `adb emu kill` 重启。现在 `FindEmbeddedEmulator` 会在自己的窗口里找画面窗口，`park` 也能识别失效句柄；`main.js` 在补嵌仍失败时重启运行时重建画面窗口（2 分钟最多一次）。\n- **发布资产附构建来源证明**（#198，对应 issue #197）：Release 上传的便携版、增量资产、完整版与运行时整包都附 SLSA 构建来源证明，可用 `gh attestation verify` 校验；证明步骤失败只告警，不阻塞后续构建与 Gitee 同步。\n\n> 语言类 PR（#184/#187/#190/#191/#192/#193/#194/#178/#179/#150 等）暂未合入：它们基于旧版词典（1010 条），而当前词典已扩到 1422 条且为四语种体系，直接合会大面积丢词。后续单独做一轮 i18n 对齐。\n\n## 二、新一轮 debug 修复\n\n### 1. 覆盖安装旧版一直报 `INSTALL_FAILED_VERSION_DOWNGRADE`（#166）\n\n- 设备上已有更高版本时，`adb install -r` 必然失败。现在 `install()` 的全部参数组合与多分包安装都带 `-d`（允许降级），失败再按原逻辑兜底报错。\n- 手册 6.2 对应行已更新：0.6.7 起自动带 `-d` 重试；仍失败请先卸载旧版或安装更高版本。\n\n### 2. F11 / 独立窗口模式下窗口被 `fit` 藏掉（#196）\n\n- 独立窗口模式下 `Fit()` 与 `fit` 命令仍会把模拟器窗口重新摆位/隐藏，导致「按 F11 后画面没了」。现在 `agent.ps1` 的 `Fit()` 与 `fit` 分支在独立模式下直接返回，`appwin.js` 的 `fitNow()` 也同步跳过。\n- `show` / `layout` 改用 `FindEmulatorAnywhere()`，嵌入、弹出两种形态都能找回窗口。\n\n### 3. 虚拟化检测误报「无法确认是否开启」（#181 / #173）\n\n- 部分主板 WMI 读不到固件虚拟化字段（`vtFirmware` 为空），但实际 WHPX / AEHD 已可用。以前一律给 `vt-unknown` 警告；现在只要实测加速可用（`accelOk`）就直接判定 `vt-ok` 且等级为 good，不再吓用户。\n\n### 4. 窗口代理安全加固（#186）\n\n- WinAgent 每次启动生成随机 16 字节 token，Node 侧每次调用都带 `token`，`agent.ps1` 逐条校验，不匹配直接回 `unauthorized`。避免本机其他进程直接向本地端口发命令控制模拟器窗口。\n- 修复调用超时 / 写入失败时 `pending` 表项不清理导致的内存泄漏。\n\n### 5. 文档与指引更新（#200 / #170 / #196 商店版）\n\n- 手册新增 **2.3 卸载与彻底清理**：安装版、商店版、便携版三种卸载方式，以及数据目录、AVD、恢复用的残留路径清理。\n- 手册 6.8 增加商店版手动绕过只读目录的步骤（把 `resources\\runtime` 复制到 `C:\\ApkRuntime` 并改 `runtime.dir`）。\n- 手册 6.13 Magisk 章节重写：明确警告 emulator 的 ramdisk 是裸 cpio 而非 boot image，Magisk App 会报 `Unable to unpack boot image`；套壳后的 xz 载荷也解不出来。步骤改为「先准备可启动的修补 ramdisk」，并注明一键修补仍在评估中。\n- 内置中英文手册与 `docs/ApkStart-用户手册.html` 同步重新生成。\n\n> 其余 issue（#196 商店版 0xC0000135 进一步排查、#175 QEMU 0xC0000409、#174 微信闪退、#136 Gitee 无附件、#199 安装卡死）原因尚不明确或依赖特定机型/镜像，本版未做未经证实的改动，继续跟踪。\n\n---\n\n## 验证\n\n- `npm test` 全部通过：auto-test **149/149**、issue-hardening-test **24/24**（新增 zip 上限、shell:open、agent token/pending、F11、install `-d`、release.yml attestation 回归）、preflight-test **37/37**（新增 accelOk 覆盖）、manual-test **27/27**；i18n 四语种 1422 条一致。\n- Python 生成的手册 HTML 与中英文内置手册版本号统一到 0.6.7。\n\n## 升级建议\n\n- 商店版用户：直接从 Microsoft Store 更新；若此前因只读目录报 `0xC0000135`，升级后按手册 6.8 手动指定可写运行时目录。\n- 便携版用户：从 Release 下载完整包或增量更新；本版 Release 资产附带构建来源证明，可用 `gh attestation verify <文件> -R RoutineMiku/apkstart` 校验。\n",
+    "assets": [
+      {
+        "name": "ApkStart-0.6.7-Setup.exe",
+        "size": 1453978746,
+        "sizeFormatted": "1.4 GB",
+        "contentType": "application/x-msdownload",
+        "downloadUrl": "https://github.com/RoutineMiku/apkstart/releases/download/v0.6.7/ApkStart-0.6.7-Setup.exe",
+        "downloadCount": 23281,
+        "platform": "windows",
+        "arch": "Any",
+        "format": "EXE",
+        "label": "Windows Installer"
+      },
+      {
+        "name": "ApkStart-runtime-v0.6.7.zip",
+        "size": 1433704460,
+        "sizeFormatted": "1.3 GB",
+        "contentType": "application/zip",
+        "downloadUrl": "https://github.com/RoutineMiku/apkstart/releases/download/v0.6.7/ApkStart-runtime-v0.6.7.zip",
+        "downloadCount": 20052,
+        "platform": "other",
+        "arch": "Any",
+        "format": "ZIP",
+        "label": "Archive (ZIP)"
+      },
+      {
+        "name": "ApkStart-v0.6.7-app.zip",
+        "size": 3155850,
+        "sizeFormatted": "3 MB",
+        "contentType": "application/zip",
+        "downloadUrl": "https://github.com/RoutineMiku/apkstart/releases/download/v0.6.7/ApkStart-v0.6.7-app.zip",
+        "downloadCount": 1778,
+        "platform": "other",
+        "arch": "Any",
+        "format": "ZIP",
+        "label": "Archive (ZIP)"
+      },
+      {
+        "name": "ApkStart-v0.6.7-manifest.json",
+        "size": 20716,
+        "sizeFormatted": "20 KB",
+        "contentType": "application/json",
+        "downloadUrl": "https://github.com/RoutineMiku/apkstart/releases/download/v0.6.7/ApkStart-v0.6.7-manifest.json",
+        "downloadCount": 2579,
+        "platform": "other",
+        "arch": "Any",
+        "format": "JSON",
+        "label": "ApkStart-v0.6.7-manifest.json"
+      },
+      {
+        "name": "ApkStart-v0.6.7-win64-portable.zip",
+        "size": 103480094,
+        "sizeFormatted": "99 MB",
+        "contentType": "application/zip",
+        "downloadUrl": "https://github.com/RoutineMiku/apkstart/releases/download/v0.6.7/ApkStart-v0.6.7-win64-portable.zip",
+        "downloadCount": 10889,
+        "platform": "windows",
+        "arch": "x64",
+        "format": "ZIP",
+        "label": "Windows x64 Portable (ZIP)"
+      }
+    ],
+    "lastSyncedAt": "2026-12-19T07:19:24.605Z",
+    "error": null
+  },
+  "deepseek-ocr-2": {
+    "appId": "deepseek-ocr-2",
+    "repo": "deepseek-ai/DeepSeek-OCR-2",
+    "tagName": null,
+    "name": null,
+    "publishedAt": null,
+    "prerelease": false,
+    "htmlUrl": "https://github.com/deepseek-ai/DeepSeek-OCR-2/releases",
+    "body": "",
+    "assets": [],
+    "lastSyncedAt": "2026-12-19T07:19:27.356Z",
+    "error": null
+  },
+  "deskdive": {
+    "appId": "deskdive",
+    "repo": "lymvista/DeskDive",
+    "tagName": "v0.4.0",
+    "name": "DeskDive v0.4.0",
+    "publishedAt": "2026-12-19T00:18:50Z",
+    "prerelease": false,
+    "htmlUrl": "https://github.com/lymvista/DeskDive/releases/tag/v0.4.0",
+    "body": "DeskDive `v0.4.0` separates the four desktop backends (Linux X11, Linux Wayland, macOS, Windows), splits model routing into 5 swappable roles under `version = 1` config, and adds a 4-view terminal console (`deskdive ui`), an 18-command `--json` CLI, `deskdive connect` host registration, local ACP uplinks, and a single-writer resident daemon.\n\nSee the **Upgrade & Architecture Guide** in [GitHub Discussions](https://github.com/lymvista/DeskDive/discussions/137) and the 6-language **Engineering Note** at https://lymvista.github.io/DeskDive/notes/v0-4-architecture/.\n\n### Upgrading from v0.3\n\n- Existing `v0.3` configs (`[profiles.*]`) continue to load automatically. Preview or apply migration to `version = 1` with `deskdive config migrate` / `deskdive config migrate --apply`.\n- `deskdive run`, `deskdive mcp` (all 6 tools), and `deskdive doctor` remain compatible. New features are optional.\n- Generic and local provider kinds (`openai-compat`, `openai-responses`, `anthropic`, `gemini-http`, `ollama`, `openai-transcribe`, `cerebras`) return a configuration error when `model` is omitted. Aligned single-protocol defaults are `deepseek-chat`, `gemini-4-live`, and `qwen3.8-omni-flash-realtime`.\n\n### Highlights\n\n- **Wayland built into Linux release archives**: `x86_64` and `aarch64` Linux builds include `--features wayland` (`GLIBC 2.39`, Ubuntu 24.04) and `deskdive register` for KDE Plasma `ScreenShot2`.\n- **4-view terminal console (`deskdive ui`)**: 3-step setup wizard with auto system locale (6 languages) and auto-detected local ACP CLIs, plus `Live`, `Models`, `Activity`, and `System` views. Shared providers without a provider-level `model` display `Model override`.\n- **Resident daemon and safety gate**: Single-writer `DesktopClaim` (`runtime.lock`), `0700` Unix socket IPC with `SUN_LEN` fallback (or current-SID Windows Named Pipe), `standard` / `confirm_all` / `dry_run` modes, and `Calm` `300 ms` pre-click guard (`3 px` cancel on 2x macOS M4).\n- **18 `--json` CLI commands and `deskdive connect`**: Registration/removal for Claude Code, Codex, OpenCode, and Cursor, stdin-only `credential set`, private `memory` management, `usage`, `history`, and `uplink`.\n- **Local ACP uplinks**: Connects installed `qwen`, `gemini`, `claude-agent-acp`, `codex-acp`, or `qodercli` binaries over stdin/stdout JSON-RPC with native approval cards.\n- **4-platform sizes and measurements**: Linux x86_64 `18.1 MiB`, macOS Apple Silicon `13.4 MiB`, Windows x64 `14.8 MiB` (cross-compiled release check). Details and current limits live in [`docs/benchmarks.md`](https://github.com/lymvista/DeskDive/blob/main/docs/benchmarks.md).\n\n### Next steps\n\nThe merge freeze ends with `v0.4.0`. Next priorities are absorbing queued and new community PRs faster through regular `v0.4.x` releases, closing uncovered 4-platform edge cases (issues and PRs with `deskdive doctor --json` output are welcome), adapting full-duplex inference engines, reducing long-horizon memory decay, and expanding desktop and embodied-AI tests under higher concurrency.\n\n### Verify downloads\n\nCheck any archive against `SHA256SUMS`:\n- macOS: `xattr -d com.apple.quarantine \"$(command -v deskdive)\"` after verifying `SHA256SUMS`, then grant Screen Recording and Accessibility.\n- Windows: Binaries are not Authenticode-signed yet; verify `SHA256SUMS` before running.\n",
+    "assets": [
+      {
+        "name": "deskdive-aarch64-apple-darwin.tar.gz",
+        "size": 6636121,
+        "sizeFormatted": "6.3 MB",
+        "contentType": "application/gzip",
+        "downloadUrl": "https://github.com/lymvista/DeskDive/releases/download/v0.4.0/deskdive-aarch64-apple-darwin.tar.gz",
+        "downloadCount": 201,
+        "platform": "windows",
+        "arch": "ARM64",
+        "format": "TAR.GZ",
+        "label": "Windows ARM64 Portable (TAR.GZ)"
+      },
+      {
+        "name": "deskdive-aarch64-unknown-linux-gnu.tar.gz",
+        "size": 7785150,
+        "sizeFormatted": "7.4 MB",
+        "contentType": "application/gzip",
+        "downloadUrl": "https://github.com/lymvista/DeskDive/releases/download/v0.4.0/deskdive-aarch64-unknown-linux-gnu.tar.gz",
+        "downloadCount": 35,
+        "platform": "linux",
+        "arch": "ARM64",
+        "format": "TAR.GZ",
+        "label": "Linux ARM64 Archive (TAR.GZ)"
+      },
+      {
+        "name": "deskdive-x86_64-apple-darwin.tar.gz",
+        "size": 7101960,
+        "sizeFormatted": "6.8 MB",
+        "contentType": "application/gzip",
+        "downloadUrl": "https://github.com/lymvista/DeskDive/releases/download/v0.4.0/deskdive-x86_64-apple-darwin.tar.gz",
+        "downloadCount": 58,
+        "platform": "windows",
+        "arch": "x64",
+        "format": "TAR.GZ",
+        "label": "Windows x64 Portable (TAR.GZ)"
+      },
+      {
+        "name": "deskdive-x86_64-pc-windows-msvc.zip",
+        "size": 7667025,
+        "sizeFormatted": "7.3 MB",
+        "contentType": "application/zip",
+        "downloadUrl": "https://github.com/lymvista/DeskDive/releases/download/v0.4.0/deskdive-x86_64-pc-windows-msvc.zip",
+        "downloadCount": 941,
+        "platform": "windows",
+        "arch": "x64",
+        "format": "ZIP",
+        "label": "Windows x64 Portable (ZIP)"
+      },
+      {
+        "name": "deskdive-x86_64-unknown-linux-gnu.tar.gz",
+        "size": 8261995,
+        "sizeFormatted": "7.9 MB",
+        "contentType": "application/gzip",
+        "downloadUrl": "https://github.com/lymvista/DeskDive/releases/download/v0.4.0/deskdive-x86_64-unknown-linux-gnu.tar.gz",
+        "downloadCount": 200,
+        "platform": "linux",
+        "arch": "x64",
+        "format": "TAR.GZ",
+        "label": "Linux x64 Archive (TAR.GZ)"
+      },
+      {
+        "name": "SHA256SUMS",
+        "size": 522,
+        "sizeFormatted": "522 B",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/lymvista/DeskDive/releases/download/v0.4.0/SHA256SUMS",
+        "downloadCount": 798,
+        "platform": "other",
+        "arch": "Any",
+        "format": "CHECKSUM",
+        "label": "Checksum / Verification"
+      }
+    ],
+    "lastSyncedAt": "2026-12-19T07:19:27.836Z",
+    "error": null
+  },
+  "freefall": {
+    "appId": "freefall",
+    "repo": "walidboulanouar/freefall",
+    "tagName": "v0.3.0",
+    "name": "Freefall v0.3.0",
+    "publishedAt": "2026-12-17T06:43:31Z",
+    "prerelease": false,
+    "htmlUrl": "https://github.com/walidboulanouar/freefall/releases/tag/v0.3.0",
+    "body": "Freefall 0.3.0 carries about 200 changes made since 0.2.0, most of them reported or written by people testing 0.2.0. Live voice gets a faster default model and a full-duplex option, push to talk always has a way to hear you, and the Windows installer works much better. Website: https://freefall.run\n\n## Download and install\n\n**macOS 14 or later (Apple silicon): `Freefall-macOS.dmg`.** One download with everything inside: the app and its brain, no Python or command line tools needed.\n\nFreefall is not signed with an Apple Developer ID yet, so macOS blocks the first open:\n\n1. Drag Freefall to Applications and open it once. macOS says it cannot check it.\n2. Open System Settings > Privacy & Security and click **Open Anyway** (on macOS 14 you can instead right-click the app and choose **Open**).\n\nOnce is enough.\n\n**One line in Terminal (macOS).** It checks the download against this release's `SHA256SUMS` before it installs anything, needs no sudo, and skips the first-open step above:\n\n```bash\ncurl -fsSL https://freefall.run/install.sh | sh\n```\n\n**Windows (preview): `Freefall-windows-x64.msi`.** The Windows client and its brain in one installer. It is not signed yet, so Windows SmartScreen may warn the first time. Installing over 0.2.0 upgrades it in place.\n\n**Linux x86_64 (preview): `Freefall-linux-x86_64.AppImage`.** Make it executable (`chmod +x Freefall-linux-x86_64.AppImage`) and run it.\n\n**Check a download.** Every file in this release is listed in `SHA256SUMS`. In the folder where you downloaded them:\n\n```bash\nshasum -a 256 -c SHA256SUMS --ignore-missing     # macOS\nsha256sum -c SHA256SUMS --ignore-missing         # Linux\n```\n\nOn Windows, compare `Get-FileHash Freefall-windows-x64.msi -Algorithm SHA256` with the line for that file in `SHA256SUMS`.\n\n## What's new in 0.3.0\n\n### Highlights\n- Live voice uses Google's gemini-live-1 by default, chosen by measurement: in our tests it started speaking sooner than the previous default and obeyed \"stop\" every time. If it cannot connect, Freefall tries Google's previous Live model, never another company. A model you already picked is kept.\n- Full-duplex Live voice (opt-in): Google's gemini-live-duplex-1 listens while it talks. Talk over it and its voice and running actions stop; say \"stop\" and the work stops. Its actions can come several seconds late and Google's free tier allows 5 sessions a day, so it is a choice, not the default.\n- Push to talk always has a way to hear you. When your speech-to-text has no key or is down, Freefall uses a speech model already downloaded on your computer, then on a Mac Apple's on-device speech.\n- Gemini Decision 2 can be the safety check, with the Gemini key you already have, and the Mac app names Google when it is.\n- On first launch Freefall picks the best working model from our benchmark (one that passed every safety check) and keeps that pick across launches. A model you choose always wins.\n\n### Mac\n- Onboarding in three steps: sign in with an agent you already use, grant permissions (setup picks up where you left off), and pick a speech model.\n- \"See it work first\" shows a safe dry run (a scroll down) before any setup.\n- The Local option defaults to Qwen3-VL 4B, and onboarding tells you the `ollama pull` command to get it.\n- Freefall names a missing permission before it sends your request, instead of failing halfway.\n- A Screen Recording check that wrongly says the permission is missing no longer stops a request.\n- Microphones: a 48 kHz mic next to a 44.1 kHz output now starts, audio no longer goes silent on some external inputs, and Freefall tells you when no audio arrives at all.\n- The companion shows Listening only while the mic is really open, recovers by itself after an error, and says plainly what went wrong.\n- Screen capture no longer stalls while a Freefall window is showing, and a still screen no longer looks like a dead stream.\n- Private mode follows the shared app when you move it to another display.\n- The command box always stays fully on screen.\n- Settings are easier to use with VoiceOver, History search ignores stray spaces, and the task history no longer grows without limit.\n- Copy a report copies a diagnostic report with no keys, request text or screen content, and the brain's last logs are kept across restarts.\n- macOS 27.3: a build made with the newest SDK opens on 27.2, and the \"System & App Protection Override\" permission is named and explained.\n- Intel Macs are not supported, and Freefall now says so plainly instead of failing.\n- Password fields are blacked out in every frame before it leaves your Mac: the focused one always, including a focused password field on a web page, or no frame is sent. Other password fields on screen are covered on a best-effort basis, and in Chrome and other Chromium browsers it is best effort for now.\n- Lock screen, log out and Force Quit shortcuts are never sent.\n- Private Drive types only while the shared app is in front, and refuses system shortcuts and screenshots.\n- Sign in with ChatGPT: one click runs the Codex sign-in and switches to your ChatGPT plan, with the usual disclosure first.\n- `freefall doctor` reports Freefall.app's own permissions, not only those of the terminal it runs in, so an agent that installed Freefall gets the right fix.\n- When Live is refused, the app names the setting that keeps it off: the on-device speech model, or the switch that keeps your voice on this Mac.\n- When another program (Docker Desktop, for example) holds the brain's port, the app starts its brain on the next free port and says so, instead of staying \"not reachable\".\n- Building from source: `make app` signs with a stable identity, so macOS keeps the Screen Recording, Accessibility and Microphone permissions across rebuilds.\n\n### Windows (preview)\n- The installer ships a Python signed by the Python Software Foundation, so Smart App Control no longer blocks the brain.\n- The installer has setup pages and a Start menu entry, and puts `freefall-brain` and `freefall-windows` on your PATH, so they work by name in CMD and PowerShell. Uninstalling removes all of it.\n- `freefall-windows` run from a terminal starts the installed brain when none is running and stops it at the end. If the brain cannot start, you see the brain's own error instead of \"connection refused\".\n- Typing is steadier: one character at a time with a short pause. A single typed text over 1,000 characters is refused instead of half sent.\n- Background mode refuses actions that would steal focus from what you are doing, and the client refuses Background mode unless you name an app with `--private`.\n- The monitor layout refreshes when you change displays, and console programs in Windows Terminal are handled.\n- Win+L (lock) and Win+R (the Run box) ask first.\n- The client needs no Visual C++ runtime.\n- File paths type correctly, backslashes included, and held keys are released with the keyboard layout they were pressed in. The CLI shows the key codes it sends.\n- A slow answer from the brain no longer ends the session.\n- When capture cannot start, Freefall says why (a service session, or Windows refusing) instead of blaming your Windows version.\n- In File Explorer, the open folder's items are read, not the desktop icons.\n- Portrait screens are scaled down like landscape ones.\n- Private mode lists the windows it looked at when no app matches, and never picks the shared host window of Store apps.\n- `freefall doctor` checks that your microphone opens.\n\n### Linux (preview)\n- On Wayland, capture waits for the first frame instead of failing at start.\n- Private mode waits for the app to appear on the accessibility bus.\n- Ctrl+C on the AppImage stops only the processes it started.\n- The client refuses Background mode unless you name an app with `--private`.\n- Wayland capture works on niri and always links to the right screen stream.\n- Background mode presses buttons on desktops in any language.\n- Without the system's PipeWire library, the AppImage says what to install instead of a loader error, and `freefall doctor` no longer says the AppImage's own Python is missing.\n- The client takes `--max-width`.\n\n### Windows and Linux\n- An OK button in a dialog such as \"Delete report? This cannot be undone.\" now asks first, as on the Mac.\n- Scrolling moves by the amount asked, in the direction asked.\n- A missing model key, or a model that only works for the demo, ends the request at once with the brain's message. The help names the fix for your system (`setx` on Windows, `export` on Linux) and says to restart, instead of Mac-only advice.\n- The client checks that the brain on this computer is the one it started before sending it anything. A second launch says Freefall is already running instead of hanging, and on Windows a taken port moves the brain to the next free one.\n\n### All platforms\n\nSafety:\n- Quitting an app and closing a window or tab always ask first (Cmd+Q, Cmd+W, Alt+F4, Ctrl+W, Ctrl+Q, Ctrl+F4), even with confirmations turned off.\n- Pressing Return in a focused chat or text field asks first. The confirmation can never approve itself, and keys typed before a confirmation opens never answer it.\n- Replaying a saved task goes through the same safety checks, and every risky step asks again.\n- More dangerous commands are caught before they run, such as a download piped into a shell or an interpreter, encoded PowerShell, and commands disguised inside shell `case` blocks or arithmetic.\n- A stop during a routine replay ends it as stopped, never as done.\n- The Mac app and the Windows and Linux clients name every hosted service the brain sends your screen, text or audio to, the safety check and speech-to-text included.\n- On Windows and Linux, nothing is captured or sent before you agree. The client names every service that gets your screen and asks once for that set of services (Enter, or `--yes`), and remembers your answer. Without `--text` it only checks the connection and sends no screen.\n- More disguised ways to start encoded PowerShell are caught, and Microsoft Defender settings that lower protection ask first.\n- A direct command that clicks Send, or Confirm in a send dialog, asks first.\n- When the safety check rejects a step, the rest of that reply does not run.\n- Links open only when they are web or mail links (http, https, mailto).\n- Only one agent acts at a time, and the Mac app's built-in brain answers only the app.\n- When your planner runs on your own computer, the safety check and speech-to-text stay on it too, unless you choose a hosted one.\n\nSpeed and reliability:\n- Each action is checked on the first screen captured after it. In a simulated worst case (the screen frame arrives before the input is acknowledged), a verified action went from 3.6 s to 2.1 s.\n- Push to talk starts transcribing in the pause before you let go, and a fan or hum no longer keeps hands-free listening open.\n- Open menus, popovers and dialogs are found first, and a busy screen sends fewer frames to the model.\n- A streamed action runs once, even when the connection drops and retries.\n- Stop works at any moment: it cancels the running task first and is checked again right before every input.\n- When a click or Return changes nothing, the model is told, and the task is not marked done.\n- A failed task names the real cause, with the model and the server it used, and says what to do next.\n- A busy model or a dropped connection gets one retry when nothing of that step has run yet.\n- A reply cut off at the model's length limit does not run its half-written last line.\n- A model server on your own computer gets up to 300 s per reply, and a timeout there says how to fix it.\n- A screen element list with a duplicate number is refused, so an action never lands on the wrong element.\n- A rare crash when a step was refused before it started is gone, and stopping the brain cancels requests still in flight.\n- A remote pointing server is reached through your system proxy, like the other connections.\n- Quick commands without a model: find, back, forward",
+    "assets": [
+      {
+        "name": "Freefall-linux-x86_64.AppImage",
+        "size": 77621752,
+        "sizeFormatted": "74 MB",
+        "contentType": "application/vnd.appimage",
+        "downloadUrl": "https://github.com/walidboulanouar/freefall/releases/download/v0.3.0/Freefall-linux-x86_64.AppImage",
+        "downloadCount": 4875,
+        "platform": "linux",
+        "arch": "x64",
+        "format": "AppImage",
+        "label": "Linux x64 AppImage"
+      },
+      {
+        "name": "Freefall-macOS.dmg",
+        "size": 146726615,
+        "sizeFormatted": "140 MB",
+        "contentType": "application/x-apple-diskimage",
+        "downloadUrl": "https://github.com/walidboulanouar/freefall/releases/download/v0.3.0/Freefall-macOS.dmg",
+        "downloadCount": 48993,
+        "platform": "macos",
+        "arch": "Any",
+        "format": "DMG",
+        "label": "macOS DMG"
+      },
+      {
+        "name": "freefall-sbom.spdx.json",
+        "size": 154878,
+        "sizeFormatted": "151 KB",
+        "contentType": "application/json",
+        "downloadUrl": "https://github.com/walidboulanouar/freefall/releases/download/v0.3.0/freefall-sbom.spdx.json",
+        "downloadCount": 703,
+        "platform": "other",
+        "arch": "Any",
+        "format": "JSON",
+        "label": "freefall-sbom.spdx.json"
+      },
+      {
+        "name": "Freefall-windows-x64.msi",
+        "size": 30965847,
+        "sizeFormatted": "30 MB",
+        "contentType": "application/x-msi",
+        "downloadUrl": "https://github.com/walidboulanouar/freefall/releases/download/v0.3.0/Freefall-windows-x64.msi",
+        "downloadCount": 38297,
+        "platform": "windows",
+        "arch": "x64",
+        "format": "MSI",
+        "label": "Windows x64 MSI Installer"
+      },
+      {
+        "name": "freefall.rb",
+        "size": 1222,
+        "sizeFormatted": "1.2 KB",
+        "contentType": "application/x-ruby",
+        "downloadUrl": "https://github.com/walidboulanouar/freefall/releases/download/v0.3.0/freefall.rb",
+        "downloadCount": 422,
+        "platform": "other",
+        "arch": "Any",
+        "format": "RB",
+        "label": "freefall.rb"
+      },
+      {
+        "name": "SHA256SUMS",
+        "size": 441,
+        "sizeFormatted": "441 B",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/walidboulanouar/freefall/releases/download/v0.3.0/SHA256SUMS",
+        "downloadCount": 25692,
+        "platform": "other",
+        "arch": "Any",
+        "format": "CHECKSUM",
+        "label": "Checksum / Verification"
+      }
+    ],
+    "lastSyncedAt": "2026-12-19T07:19:30.629Z",
+    "error": null
+  },
+  "heartleo-zlib": {
+    "appId": "heartleo-zlib",
+    "repo": "heartleo/zlib",
+    "tagName": "v0.0.17",
+    "name": "v0.0.17",
+    "publishedAt": "2026-12-13T03:32:49Z",
+    "prerelease": false,
+    "htmlUrl": "https://github.com/heartleo/zlib/releases/tag/v0.0.17",
+    "body": "## Changelog\r\n### Features\r\n* feat(opds): add OPDS server (#85)\r\n### Fixes\r\n* fix(meta): offer similar names, mark same cover (#87)\r\n* fix(security): upgrade Go to 1.26.12\r\n* fix(tui): fix state-machine edge cases\r\n* fix(tui): polish login, config and palette (#86)\r\n* fix: guard against repeated mistakes\r\n\r\n",
+    "assets": [
+      {
+        "name": "checksums.txt",
+        "size": 1164,
+        "sizeFormatted": "1.1 KB",
+        "contentType": "text/plain; charset=utf-8",
+        "downloadUrl": "https://github.com/heartleo/zlib/releases/download/v0.0.17/checksums.txt",
+        "downloadCount": 2271,
+        "platform": "other",
+        "arch": "Any",
+        "format": "CHECKSUM",
+        "label": "Checksum / Verification"
+      },
+      {
+        "name": "zlib_0.0.17_darwin_arm64.mcpb",
+        "size": 6817677,
+        "sizeFormatted": "6.5 MB",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/heartleo/zlib/releases/download/v0.0.17/zlib_0.0.17_darwin_arm64.mcpb",
+        "downloadCount": 44,
+        "platform": "other",
+        "arch": "ARM64",
+        "format": "MCPB",
+        "label": "zlib_0.0.17_darwin_arm64.mcpb"
+      },
+      {
+        "name": "zlib_0.0.17_darwin_arm64.tar.gz",
+        "size": 6742955,
+        "sizeFormatted": "6.4 MB",
+        "contentType": "application/gzip",
+        "downloadUrl": "https://github.com/heartleo/zlib/releases/download/v0.0.17/zlib_0.0.17_darwin_arm64.tar.gz",
+        "downloadCount": 1760,
+        "platform": "windows",
+        "arch": "ARM64",
+        "format": "TAR.GZ",
+        "label": "Windows ARM64 Portable (TAR.GZ)"
+      },
+      {
+        "name": "zlib_0.0.17_darwin_x86_64.mcpb",
+        "size": 7300762,
+        "sizeFormatted": "7 MB",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/heartleo/zlib/releases/download/v0.0.17/zlib_0.0.17_darwin_x86_64.mcpb",
+        "downloadCount": 28,
+        "platform": "other",
+        "arch": "x64",
+        "format": "MCPB",
+        "label": "zlib_0.0.17_darwin_x86_64.mcpb"
+      },
+      {
+        "name": "zlib_0.0.17_darwin_x86_64.tar.gz",
+        "size": 7221054,
+        "sizeFormatted": "6.9 MB",
+        "contentType": "application/gzip",
+        "downloadUrl": "https://github.com/heartleo/zlib/releases/download/v0.0.17/zlib_0.0.17_darwin_x86_64.tar.gz",
+        "downloadCount": 203,
+        "platform": "windows",
+        "arch": "x64",
+        "format": "TAR.GZ",
+        "label": "Windows x64 Portable (TAR.GZ)"
+      },
+      {
+        "name": "zlib_0.0.17_linux_arm64.mcpb",
+        "size": 6555598,
+        "sizeFormatted": "6.3 MB",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/heartleo/zlib/releases/download/v0.0.17/zlib_0.0.17_linux_arm64.mcpb",
+        "downloadCount": 8,
+        "platform": "other",
+        "arch": "ARM64",
+        "format": "MCPB",
+        "label": "zlib_0.0.17_linux_arm64.mcpb"
+      },
+      {
+        "name": "zlib_0.0.17_linux_arm64.tar.gz",
+        "size": 6476087,
+        "sizeFormatted": "6.2 MB",
+        "contentType": "application/gzip",
+        "downloadUrl": "https://github.com/heartleo/zlib/releases/download/v0.0.17/zlib_0.0.17_linux_arm64.tar.gz",
+        "downloadCount": 198,
+        "platform": "linux",
+        "arch": "ARM64",
+        "format": "TAR.GZ",
+        "label": "Linux ARM64 Archive (TAR.GZ)"
+      },
+      {
+        "name": "zlib_0.0.17_linux_x86_64.mcpb",
+        "size": 7181607,
+        "sizeFormatted": "6.8 MB",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/heartleo/zlib/releases/download/v0.0.17/zlib_0.0.17_linux_x86_64.mcpb",
+        "downloadCount": 14,
+        "platform": "other",
+        "arch": "x64",
+        "format": "MCPB",
+        "label": "zlib_0.0.17_linux_x86_64.mcpb"
+      },
+      {
+        "name": "zlib_0.0.17_linux_x86_64.tar.gz",
+        "size": 7104603,
+        "sizeFormatted": "6.8 MB",
+        "contentType": "application/gzip",
+        "downloadUrl": "https://github.com/heartleo/zlib/releases/download/v0.0.17/zlib_0.0.17_linux_x86_64.tar.gz",
+        "downloadCount": 1183,
+        "platform": "linux",
+        "arch": "x64",
+        "format": "TAR.GZ",
+        "label": "Linux x64 Archive (TAR.GZ)"
+      },
+      {
+        "name": "zlib_0.0.17_windows_arm64.mcpb",
+        "size": 6639449,
+        "sizeFormatted": "6.3 MB",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/heartleo/zlib/releases/download/v0.0.17/zlib_0.0.17_windows_arm64.mcpb",
+        "downloadCount": 40,
+        "platform": "other",
+        "arch": "ARM64",
+        "format": "MCPB",
+        "label": "zlib_0.0.17_windows_arm64.mcpb"
+      },
+      {
+        "name": "zlib_0.0.17_windows_arm64.zip",
+        "size": 6560691,
+        "sizeFormatted": "6.3 MB",
+        "contentType": "application/zip",
+        "downloadUrl": "https://github.com/heartleo/zlib/releases/download/v0.0.17/zlib_0.0.17_windows_arm64.zip",
+        "downloadCount": 90,
+        "platform": "windows",
+        "arch": "ARM64",
+        "format": "ZIP",
+        "label": "Windows ARM64 Portable (ZIP)"
+      },
+      {
+        "name": "zlib_0.0.17_windows_x86_64.mcpb",
+        "size": 7378211,
+        "sizeFormatted": "7 MB",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/heartleo/zlib/releases/download/v0.0.17/zlib_0.0.17_windows_x86_64.mcpb",
+        "downloadCount": 62,
+        "platform": "other",
+        "arch": "x64",
+        "format": "MCPB",
+        "label": "zlib_0.0.17_windows_x86_64.mcpb"
+      },
+      {
+        "name": "zlib_0.0.17_windows_x86_64.zip",
+        "size": 7301924,
+        "sizeFormatted": "7 MB",
+        "contentType": "application/zip",
+        "downloadUrl": "https://github.com/heartleo/zlib/releases/download/v0.0.17/zlib_0.0.17_windows_x86_64.zip",
+        "downloadCount": 3554,
+        "platform": "windows",
+        "arch": "x64",
+        "format": "ZIP",
+        "label": "Windows x64 Portable (ZIP)"
+      }
+    ],
+    "lastSyncedAt": "2026-12-19T07:19:32.823Z",
+    "error": null
+  },
+  "ontology-anything": {
+    "appId": "ontology-anything",
+    "repo": "gogoymh/ontology-anything",
+    "tagName": "v0.1.0",
+    "name": "v0.1.0",
+    "publishedAt": "2026-12-13T09:55:27Z",
+    "prerelease": false,
+    "htmlUrl": "https://github.com/gogoymh/ontology-anything/releases/tag/v0.1.0",
+    "body": "### Added\n- `--schema` keeps every rule an auto-ontology-mcp export or an OWL / Turtle schema states that the schema can hold, and `property_graph` writes them under `schema`: `subclass_of`, `disjoint_with` (new on entity types), `cardinality`, `enum_values`, `keys`, `unit` (new on properties), `constraints`, `iri` and `same_as`. Rules it cannot hold are printed on stderr as well as listed in `meta.warnings`. The new keys appear only when the schema states them, so `meta.contract_version` stays `1.2`.\n- `--mode open` (alias `unconstrained`): reads and checks the `--schema` file but never shows it to the strategy, so entities, relations and their quotes come out in `property_graph` as the source states them. Set beside a `strict` run of the same input, a relation type whose ends the schema swapped shows up as the same quote with its ends reversed.\n- Held relations name both ends: every `held[]` relation in `property_graph` has `source_name`, `target_name`, `source_type`, `target_type`, and `source_id` / `target_id` when that end is in `entities` (an end that was itself held keeps its name and the type it was held under). `meta.contract_version` is `1.2`; `name` and every older key are unchanged. `tests/fixtures/property_graph/held-example.json` pins the shape.\n- `--check-direction` (`\"check_direction\": true` over HTTP and gRPC), strict mode only: the strategy reads the input once more with every relation type's ends hidden, and each relation that read states against the schema's direction is held as `schema_violation` with `detail.check: \"direction\"`. A model shown a backwards schema bends facts to fit it, so before this nothing was held. On the five domain schemas with two relation types swapped per domain, swapped relations with at least two held facts go from 3/10 to 10/10 (`scripts/direction_bench.py`, Claude Haiku through `examples/plugins/claude_cli.py`, replies recorded in `datasets/direction/cassettes`). The check doubles model calls and is off by default.\n- `property_graph` states its contract: `meta.contract` is `ontology-anything-property-graph` and `meta.contract_version` is `1.0`. `tests/fixtures/property_graph/example.json` is the pinned example (Meta Ontology Lean keeps a copy), and `tests/property_graph_contract.rs` fails when the output's key paths, value types or schema drift from it.\n- Every `iri` in an output schema carries `iri_source`: `user` for one the schema declared, `builtin` for one the built-in schema.org table filled from the name.\n- An OWL schema's rules that the schema cannot hold (`owl:disjointWith`, `owl:equivalentClass`, `owl:inverseOf`, classes defined by an `owl:Restriction`, property characteristics) are listed in `meta.warnings` with their kind, count and targets instead of being skipped silently.\n- PDF conversion leaves out Taiwanese bopomofo ruby, pinyin with only neutral tones (`de`, `men`, `le`, no tone marks), and ruby narrower than a heading's ideographs set under it, which still came out after the readings. Three Chrome PDFs join the gold set: bopomofo over Traditional Chinese, pinyin under Chinese with neutral-tone lines, and hangul under hanja.\n- `grounded_v5` is the new default strategy, adding Pass-2 entity-conditioned relation gleaning & adversarial self-critic (`+E`/`+R`/`-E`/`-R`), deterministic Hangul compound-location coalescing, strict grounded relation locality, and demonym–country co-projection closure (`closure_v5`), plus a conservative Rule-of-Three Quality Index (`Q`) in `ontology_bench`. On `datasets/open` (Re-DocRED + KLUE-NER, 100 test docs), `grounded_v5` beats `grounded_v4` on every F1 metric (Re-DocRED Entity F1 `0.866`, Relation F1 `0.512`, KLUE-NER Entity F1 `0.783`) while slashing Re-DocRED UFR 27.8× (`2.530%` → `0.091%`, combined `0.07%` = 162× lower than v1). On `datasets/gold` v3.0.0 (226 docs, 46,507 facts), `grounded_v5` achieves `0.0000%` UFR (0 / 46,418), `0.992` Entity F1, `0.975` Relation F1, `E = 1,278.2×` vs v2 / `234,023.5×` vs v1, and `Q = 109.8×` vs v2 / `164,962.6×` vs v1.\n- `grounded_v4` is the new default strategy, fixing the public-benchmark prose regression in `v2`/`v3` while preserving `v3`'s zero-LLM structured parsers, symbolic fast path, low peak heap (`0.54 MiB`), and `0.0000%` UFR on `datasets/gold`. On `datasets/open` (Re-DocRED + KLUE-NER, 100 unseen test documents), `grounded_v4` uses the resilient compact v4 protocol (`compact_v4`), grounded aliases & bridged-span recovery, Korean honorific canonicalization, pronominal coreference-aware relation verification, deterministic transitive/compositional ontology graph closure, and `google/gemini-3-flash-preview` for residual prose — reaching Re-DocRED Entity F1 `0.865` (+0.154 vs v1, +0.168 vs v3), Re-DocRED Relation F1 `0.507` (2.0× v1, 2.1× v3), and KLUE-NER Entity F1 `0.771` (+0.075 vs v1, +0.218 vs v3, 0.00% UFR) at `$0.001434/doc` (3.9× cheaper than v1).\n- `ontology_bench --compare` replays `map_reduce_v1`, `grounded_v2`, `grounded_v3` and `grounded_v4` on one gold manifest and reports entity, relaxed-entity and relation P/R/F1 per dataset. `datasets/open` adds 100 human-annotated test documents from Re-DocRED (English) and KLUE-NER (Korean) with recorded model responses, so the comparison runs offline.\n- `grounded_v3` is the new default strategy. Rust streams XML, HTML tables and TOML alongside the earlier table formats, a schema-compiled English and Korean symbolic pass extracts declarative sentences and drops prompt injections in `strict` mode, and the small model only sees the sentences left over. Audio names need a second model's agreement, and video relations are recovered from verified OCR and speech. On the v3.0.0 gold set it reaches entity F1 0.992 and relation F1 0.975 with 0 unsupported facts. `grounded_v2` and `map_reduce_v1` stay as baselines.\n- `ontology_bench` has 10 runtime suites, adding the symbolic fast path, the new structured parsers and a 10,000-entity heap profile.\n- HWP 5.0 and HWPX input. We wrote both readers from Hancom's public format documents and used no third-party HWP code. A small compound-file reader of our own opens HWP files, and the HWPX reader parses the OWPML XML parts directly. Each paragraph keeps its index and outline heading, each table row becomes one segment, the readers skip page headers and footers, and a password-protected or distribution-only file fails with a message that says so.\n- Document input: PDF, DOCX, PPTX, XLSX, EPUB and EML, through the new `oa-convert` workspace crate (pure Rust, usable on its own as a library or the `oa-convert` CLI). It is behind the default-on `documents` cargo feature.\n- Provenance can carry `page`, `slide`, `sheet`, `cell_range`, `paragraph`, `chapter` and `section`. Unset fields stay out of the JSON, so earlier outputs are byte-identical. auto-ontology-mcp `_locator` uses them too.\n- The engine sends a PDF page with no text layer through the image path, using the page's embedded image. Rust parses each XLSX sheet as a CSV table, so `--offline` works on spreadsheets.\n- GIF, BMP and TIFF images.\n- `.opus`, `.oga`, `.ogv` and `.xhtml` input.\n- `tests/every_extension.rs` runs a real sample of every extension the CLI accepts through the engine. An extension added without a sample fails the test.\n- `extract <folder>` writes one JSON line per supported file. `extract <https://...>` downloads the input first.\n- `ontology-anything` command line: `extract` a file to JSON without running a server, `serve` the HTTP and gRPC API, `doctor` to check config, API key and `ffmpeg`, and `skill install` to set up the agent skill.\n- `extract --offline` parses CSV, TSV, JSON, JSONL, YAML and Markdown tables with zero model calls and no network.\n- Claude Code plugin (`.claude-plugin/`) and agent skill (`skills/ontology-anything/SKILL.md`).\n- `examples/` with a table and a YAML schema that run offline.\n- CI on Linux, macOS and Windows, benchmark gates, release binaries for five targets, and a Docker image.\n- Stateless HTTP and gRPC extraction service for text, images, audio and video.\n- `grounded_v2` strategy with evidence verification, capped escalation and held facts; `map_reduce_v1` baseline.\n- `property_graph`, `json_ld` and `auto_ontology_mcp` output formats.\n- BLAKE3 result cache, async jobs with disk spooling, Prometheus metrics.\n- Gold benchmark (142 documents) with offline replay of recorded model responses.\n\n### Changed\n- `json_ld` declares every type and relation under the run's own vocabulary (`<base>vocab:`) and states `rdfs:subClassOf`, `rdfs:subPropertyOf`, `rdfs:domain` and `rdfs:range` only between those terms. A public term (`iri`, `same_as`) is joined by one `owl:equivalentClass` / `owl:equivalentProperty` line, so the output no longer says things like `schema:Person rdfs:subClassOf vocab:Staff`. Facts still read the public term.\n- Schema robustness benchmark: `ontology_bench --schema-robustness` extracts the 200 public benchmark test documents under seven schemas that ask for the same facts in different words (`canonical`, `renamed`, `korean`, `snake_case_yaml`, `minimal`, `extended` with distractor types, `inverted` relation directions), maps each output back to the benchmark labels and scores it against the same gold. On the schema-driven path entity F1 stays within `0.768`-`0.787` (2.0-point spread) and relation F1 within `0.297`-`0.335` (3.8 points), with no output fact outside its own schema. Answers are recorded in `datasets/schema-robustness/cassettes`; `--check` replays them offline in under a second and fails on drift from `docs/schema-robustness.json`, an off-schema fact, or a spread above 5 (entity) / 10 (relation) points. CI runs it in the benchmark gates job.\n- Bring your own algorithm: any program can be the extraction strategy. `extract --strategy ./my_algo.py` runs a script (`.py`, `.js`, `.rb`, `.pl`, `.php`, `.sh`, `.ps1`, or a binary) through a JSON stdin/stdout protocol (`examples/plugins/README.md`, example `examples/plugins/cooccurrence.py`). `[[strategies]]` in the config registers one by name for the CLI, HTTP and gRPC, and `[pipeline] default_strategy` (or `ONTOLOGY_DEFAULT_STRATEGY`) swaps the default for requests that name none. The engine checks the output: evidence quotes missing from the source, `strict` schema breaks and dangling relations go to `held`; bad JSON, a non-zero exit or a timeout fail with the cause. Requests can pick registered names only, never a path. `ontology-anything strategies` and `GET /v1/strategies` list built-in and custom strategies with the default.\n- `ontology-anything skill install` supports Google Antigravity (`--agent antigravity`: `~/.gemini/config/skills`, `.agents/skills`), xAI Grok (`--agent grok`: `~/.grok/skills`, `.grok/skills`) and Meta Muse (`--agent muse`: `~/.muse/skills`, `.muse/skills`). A bare `skill install` also writes to them when `~/.gemini/antigravity-cli`, `~/.grok` or `~/.muse` exists, and `doctor` finds them. `--help` and the README list agents as Claude, Codex, Antigravity, Grok, Muse, then the rest.\n- OntologyBench T1 adapter: `ontology-anything ossie <lake-unit> -o <dir>` builds an Apache Ossie three-layer ontology (semantic model, ontology, mapping) with EOB extensions from CSV, TSV, JSON, JSONL and Parquet files, with zero model calls (`src/ontologybench/`). It records how each file is read (`skiprows`, `nrows`, `thousands`, `delimiter`, `encoding`), infers datatypes, missing-value sentinels, minimal unique keys, single and composite joins with cardinality, `Event` hierarchies, executable constraints and metrics, and checks the result with a Rust port of `check_eob.py` before writing. On 12 units scored by the official 11-metric scorer it reaches objective `0.400` (S `0.407`, M `0.481`, O `0.313`); see `docs/ontologybench-results.md`. `scripts/ontologybench/run_t1.sh` rebuilds the masked lake from pinned upstream revisions, runs the official validators and scorer, and keeps everything in the git-ignored `.ontologybench/`.\n- The default strategy follows any user",
+    "assets": [
+      {
+        "name": "ontology-anything-v0.1.0-aarch64-apple-darwin.tar.gz",
+        "size": 10686696,
+        "sizeFormatted": "10 MB",
+        "contentType": "application/gzip",
+        "downloadUrl": "https://github.com/gogoymh/ontology-anything/releases/download/v0.1.0/ontology-anything-v0.1.0-aarch64-apple-darwin.tar.gz",
+        "downloadCount": 132,
+        "platform": "windows",
+        "arch": "ARM64",
+        "format": "TAR.GZ",
+        "label": "Windows ARM64 Portable (TAR.GZ)"
+      },
+      {
+        "name": "ontology-anything-v0.1.0-aarch64-unknown-linux-gnu.tar.gz",
+        "size": 11699152,
+        "sizeFormatted": "11 MB",
+        "contentType": "application/gzip",
+        "downloadUrl": "https://github.com/gogoymh/ontology-anything/releases/download/v0.1.0/ontology-anything-v0.1.0-aarch64-unknown-linux-gnu.tar.gz",
+        "downloadCount": 22,
+        "platform": "linux",
+        "arch": "ARM64",
+        "format": "TAR.GZ",
+        "label": "Linux ARM64 Archive (TAR.GZ)"
+      },
+      {
+        "name": "ontology-anything-v0.1.0-x86_64-apple-darwin.tar.gz",
+        "size": 11370055,
+        "sizeFormatted": "11 MB",
+        "contentType": "application/gzip",
+        "downloadUrl": "https://github.com/gogoymh/ontology-anything/releases/download/v0.1.0/ontology-anything-v0.1.0-x86_64-apple-darwin.tar.gz",
+        "downloadCount": 9,
+        "platform": "windows",
+        "arch": "x64",
+        "format": "TAR.GZ",
+        "label": "Windows x64 Portable (TAR.GZ)"
+      },
+      {
+        "name": "ontology-anything-v0.1.0-x86_64-pc-windows-msvc.zip",
+        "size": 10351679,
+        "sizeFormatted": "9.9 MB",
+        "contentType": "application/zip",
+        "downloadUrl": "https://github.com/gogoymh/ontology-anything/releases/download/v0.1.0/ontology-anything-v0.1.0-x86_64-pc-windows-msvc.zip",
+        "downloadCount": 185,
+        "platform": "windows",
+        "arch": "x64",
+        "format": "ZIP",
+        "label": "Windows x64 Portable (ZIP)"
+      },
+      {
+        "name": "ontology-anything-v0.1.0-x86_64-unknown-linux-gnu.tar.gz",
+        "size": 11952687,
+        "sizeFormatted": "11 MB",
+        "contentType": "application/gzip",
+        "downloadUrl": "https://github.com/gogoymh/ontology-anything/releases/download/v0.1.0/ontology-anything-v0.1.0-x86_64-unknown-linux-gnu.tar.gz",
+        "downloadCount": 173,
+        "platform": "linux",
+        "arch": "x64",
+        "format": "TAR.GZ",
+        "label": "Linux x64 Archive (TAR.GZ)"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 602,
+        "sizeFormatted": "602 B",
+        "contentType": "text/plain",
+        "downloadUrl": "https://github.com/gogoymh/ontology-anything/releases/download/v0.1.0/SHA256SUMS.txt",
+        "downloadCount": 205,
+        "platform": "other",
+        "arch": "Any",
+        "format": "CHECKSUM",
+        "label": "Checksum / Verification"
+      }
+    ],
+    "lastSyncedAt": "2026-12-19T07:19:40.321Z",
+    "error": null
+  },
+  "open-quickshare": {
+    "appId": "open-quickshare",
+    "repo": "ignotusbucius/open-quickshare",
+    "tagName": "v0.21.0",
+    "name": "v0.21.0",
+    "publishedAt": "2026-12-15T16:18:48Z",
+    "prerelease": false,
+    "htmlUrl": "https://github.com/ignotusbucius/open-quickshare/releases/tag/v0.21.0",
+    "body": "## New\n- **Flatpak package.** Download `open-quickshare_0.21.0_x86_64.flatpak` and run `flatpak install --user open-quickshare_0.21.0_x86_64.flatpak`. It needs the GNOME 51 runtime from Flathub, which Flatpak fetches by itself. Tray icon, notifications, autostart, the file-manager menu and transfers with no shared network all work from inside the sandbox. It is not on Flathub yet.\n- **aarch64 packages** (AppImage, deb, rpm, Flatpak) for ARM computers. They are built and checked in CI but have not been tried on ARM hardware yet. If you run one, please open an issue and say how it went.\n- **Transfer history.** A clock button in the header lists what you sent and received, with buttons to open the file or its folder. It can be switched off in Settings.\n- **Translations:** German, Spanish, French, Lithuanian, Polish and Brazilian Portuguese, chosen from your system language or in Settings. These are machine drafts; corrections from native speakers are very welcome.\n- **D-Bus interface** for scripts and desktop integrations: send files, show the window, read and change visibility, and follow transfers. See [docs/DBUS_API.md](https://github.com/ignotusbucius/open-quickshare/blob/main/docs/DBUS_API.md).\n\n## Fixes\n- **Dark mode follows the desktop** where the GTK theme does not carry the preference, including inside the Flatpak. (#35)\n- **A notification that the desktop never answers no longer holds up the transfer.** (#34)\n\n## Changed\n- **The app id is now `io.github.ignotusbucius.openquickshare`** (it was `com.github.…`), which is what Flathub requires. Your settings, trusted devices and history are moved over the first time 0.21.0 starts. If you go back to an older version afterwards, it starts with fresh settings.\n\n## Docs\n- The README comparison is shorter, and now mentions nearby (Linux port) and KuickShare, two other projects that transfer without a shared network. (#32, #36)\n\n## Downloads\nFor 64-bit Intel/AMD PCs take the `x86_64` files; for ARM take `aarch64`.\n- `.AppImage`: any distro (including Aurora, Bazzite and other atomic systems)\n- `.flatpak`: any distro with Flatpak\n- `.deb`: Debian/Ubuntu/Mint\n- `.rpm`: Fedora/openSUSE\n- Arch: [`open-quickshare-bin`](https://aur.archlinux.org/packages/open-quickshare-bin) / [`open-quickshare`](https://aur.archlinux.org/packages/open-quickshare) on the AUR (community-maintained)\n\n**Full Changelog**: https://github.com/ignotusbucius/open-quickshare/compare/v0.20.0...v0.21.0\n",
+    "assets": [
+      {
+        "name": "open-quickshare-0.21.0-1.aarch64.rpm",
+        "size": 7602073,
+        "sizeFormatted": "7.2 MB",
+        "contentType": "application/x-redhat-package-manager",
+        "downloadUrl": "https://github.com/ignotusbucius/open-quickshare/releases/download/v0.21.0/open-quickshare-0.21.0-1.aarch64.rpm",
+        "downloadCount": 28,
+        "platform": "linux",
+        "arch": "ARM64",
+        "format": "RPM",
+        "label": "Linux ARM64 RPM"
+      },
+      {
+        "name": "open-quickshare-0.21.0-1.x86_64.rpm",
+        "size": 7659992,
+        "sizeFormatted": "7.3 MB",
+        "contentType": "application/x-redhat-package-manager",
+        "downloadUrl": "https://github.com/ignotusbucius/open-quickshare/releases/download/v0.21.0/open-quickshare-0.21.0-1.x86_64.rpm",
+        "downloadCount": 46,
+        "platform": "linux",
+        "arch": "x64",
+        "format": "RPM",
+        "label": "Linux x64 RPM"
+      },
+      {
+        "name": "open-quickshare_0.21.0_aarch64.AppImage",
+        "size": 81336840,
+        "sizeFormatted": "78 MB",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/ignotusbucius/open-quickshare/releases/download/v0.21.0/open-quickshare_0.21.0_aarch64.AppImage",
+        "downloadCount": 23,
+        "platform": "linux",
+        "arch": "ARM64",
+        "format": "AppImage",
+        "label": "Linux ARM64 AppImage"
+      },
+      {
+        "name": "open-quickshare_0.21.0_aarch64.deb",
+        "size": 7598098,
+        "sizeFormatted": "7.2 MB",
+        "contentType": "application/x-debian-package",
+        "downloadUrl": "https://github.com/ignotusbucius/open-quickshare/releases/download/v0.21.0/open-quickshare_0.21.0_aarch64.deb",
+        "downloadCount": 19,
+        "platform": "linux",
+        "arch": "ARM64",
+        "format": "DEB",
+        "label": "Linux ARM64 DEB"
+      },
+      {
+        "name": "open-quickshare_0.21.0_aarch64.flatpak",
+        "size": 5817848,
+        "sizeFormatted": "5.5 MB",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/ignotusbucius/open-quickshare/releases/download/v0.21.0/open-quickshare_0.21.0_aarch64.flatpak",
+        "downloadCount": 16,
+        "platform": "linux",
+        "arch": "ARM64",
+        "format": "Flatpak",
+        "label": "Linux Flatpak"
+      },
+      {
+        "name": "open-quickshare_0.21.0_x86_64.AppImage",
+        "size": 83114488,
+        "sizeFormatted": "79 MB",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/ignotusbucius/open-quickshare/releases/download/v0.21.0/open-quickshare_0.21.0_x86_64.AppImage",
+        "downloadCount": 43,
+        "platform": "linux",
+        "arch": "x64",
+        "format": "AppImage",
+        "label": "Linux x64 AppImage"
+      },
+      {
+        "name": "open-quickshare_0.21.0_x86_64.deb",
+        "size": 7656074,
+        "sizeFormatted": "7.3 MB",
+        "contentType": "application/x-debian-package",
+        "downloadUrl": "https://github.com/ignotusbucius/open-quickshare/releases/download/v0.21.0/open-quickshare_0.21.0_x86_64.deb",
+        "downloadCount": 178,
+        "platform": "linux",
+        "arch": "x64",
+        "format": "DEB",
+        "label": "Linux x64 DEB"
+      },
+      {
+        "name": "open-quickshare_0.21.0_x86_64.flatpak",
+        "size": 6211592,
+        "sizeFormatted": "5.9 MB",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/ignotusbucius/open-quickshare/releases/download/v0.21.0/open-quickshare_0.21.0_x86_64.flatpak",
+        "downloadCount": 38,
+        "platform": "linux",
+        "arch": "x64",
+        "format": "Flatpak",
+        "label": "Linux Flatpak"
+      }
+    ],
+    "lastSyncedAt": "2026-12-19T07:19:40.835Z",
+    "error": null
+  },
+  "opensky": {
+    "appId": "opensky",
+    "repo": "saadkamal/opensky",
+    "tagName": "v0.9.2",
+    "name": "Opensky 0.9.2 · Far fewer pauses by mistake",
+    "publishedAt": "2026-12-18T13:23:09Z",
+    "prerelease": false,
+    "htmlUrl": "https://github.com/saadkamal/opensky/releases/tag/v0.9.2",
+    "body": "Opensky paused far too often with “You took control” or “The target changed. Ask again.”, mostly on Windows, even with your hands off the mouse and keyboard. This version fixes every case I could reproduce. Thank you to everyone who reported it and stayed with me while I found the causes.\n\n## Downloads\n\n| Platform | Install | Alternative |\n| --- | --- | --- |\n| Mac · Apple silicon | [Disk image](https://github.com/saadkamal/opensky/releases/download/v0.9.2/Opensky-0.9.2-mac-arm64.dmg) | [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.2/Opensky-0.9.2-mac-arm64.zip) |\n| Windows · x64 | [Setup](https://github.com/saadkamal/opensky/releases/download/v0.9.2/Opensky-0.9.2-win-x64-Setup.exe) | [Portable ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.2/Opensky-0.9.2-win-x64.zip) |\n| Linux · x64 | [AppImage](https://github.com/saadkamal/opensky/releases/download/v0.9.2/Opensky-0.9.2-linux-x64.AppImage) | [tar.gz](https://github.com/saadkamal/opensky/releases/download/v0.9.2/Opensky-0.9.2-linux-x64.tar.gz) |\n\nThe Mac and Windows downloads are signed, and Apple notarized the Mac app and disk image. [SHA-256 checksums](https://github.com/saadkamal/opensky/releases/download/v0.9.2/SHA256SUMS)\n\n## Already using Opensky?\n\n**On 0.9.1 there’s nothing to do.** Opensky gets this version by itself within a day and installs it when you quit. To have it now, choose **Check for updates** in the menu bar or tray.\n\nOn 0.6.2 to 0.9.0, choose **Check for updates** once. On 0.6.1 or earlier, or with the Windows ZIP or the Linux archive, download the new version yourself. Your AI, keys and shortcut stay as they are.\n\n## What’s fixed\n\n- **“You took control” right after Enter.** On Windows, the keyboard needs a moment to move from the bar to your app. Opensky took that moment for you taking over. Thank you @zgx949, @tazmoffatt, @Thanapat-Tae, @ZacharyZcR and @owlmystuff-creator.\n- **“You took control” after Allow.** It happened with a click on **Allow** and with the shortcut. On Windows the question could also open behind your browser, where you couldn’t see it. Questions, the bar and the pointer now stay above other windows. Thank you @aimotivz-a11y and @mukunda-jadhav.\n- **“The target changed” before typing.** A clock, a video or a list of suggestions anywhere on the screen was enough to stop Opensky. Now it looks at the box it’s about to type in. Thank you @Aprameya-Mandal, @gamer12320, @Jynxc136, @GuMingYao2023 and @nulearnmaster.\n- **“The target changed” on slower computers.** If Windows took too long to answer a question about a button, Opensky stopped. Now a slow answer isn’t a “no”, as long as the spot still looks the same.\n- **Opening an app and typing into it.** Opensky waits for the new window, and until it has drawn something.\n- **On a Mac,** Opensky no longer takes its own typing for yours.\n- **Spoken requests.** A short pause for thought doesn’t cut your sentence in two any more. Thank you @armstrongsam25 for both.\n- **After a pause** you can type something else or open the bar again. Before, only **Carry on** was left.\n\n## Safer than before\n\nIn 0.9.1, if you clicked another window or another box just before Opensky typed, the whole sentence went there and the bar said “All finished.” Now Opensky notices your click or key press and holds the rest back.\n\n## How I tested it\n\nThe real app ran on GitHub’s Windows machines with real clicks and keys, a pretend AI and a test page. These are the tries that paused by mistake:\n\n| What was done | 0.9.1 | 0.9.2 |\n| --- | --- | --- |\n| A typed request, then Enter | 133 of 160 | 0 of 200 |\n| A click approved with **Allow** | 40 of 40 | 0 of 40 |\n| Typing approved with **Allow** | 26 of 40 | 0 of 72 |\n| Click a box and type, next to a video | 40 of 40 | 0 of 160 |\n| Type an address and press Enter | 11 of 40 | 0 of 120 |\n\nIn the last run, none of 2,504 tries paused by mistake, and every try that had to stop did stop.\n\n## Good to know\n\n- I couldn’t test on a real Windows 10 or 11 computer, with several displays or with a real microphone. The Mac fixes are tested with made-up input only. If Opensky still pauses for you, [tell me what you see](https://github.com/saadkamal/opensky/issues/new?template=bug.yml).\n- If you click another box while Opensky types, it stops, but one letter can still land in the new box. I saw that once in 200 tries.\n- Pressing a key such as Space still pauses while a video plays and no text box is selected.\n- Holding Enter for more than about half a second still pauses.\n- On Windows, if you ask Opensky to open an app that’s already in front, such as Settings or Mail, and then type, it waits about five seconds and skips the text. Ask again and it types.\n- On Windows, a small helper now starts when you open the bar and stays for up to ten minutes. It tells Opensky which box has the keyboard. It never reads names or text, and nothing is stored or sent. [SECURITY.md](https://github.com/saadkamal/opensky/blob/main/SECURITY.md) has the details.\n\n[Full changelog](https://github.com/saadkamal/opensky/compare/v0.9.1...v0.9.2)\n",
+    "assets": [
+      {
+        "name": "latest-linux.yml",
+        "size": 386,
+        "sizeFormatted": "386 B",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/saadkamal/opensky/releases/download/v0.9.2/latest-linux.yml",
+        "downloadCount": 66,
+        "platform": "other",
+        "arch": "Any",
+        "format": "YML",
+        "label": "latest-linux.yml"
+      },
+      {
+        "name": "latest-mac.yml",
+        "size": 351,
+        "sizeFormatted": "351 B",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/saadkamal/opensky/releases/download/v0.9.2/latest-mac.yml",
+        "downloadCount": 340,
+        "platform": "other",
+        "arch": "Any",
+        "format": "YML",
+        "label": "latest-mac.yml"
+      },
+      {
+        "name": "latest.yml",
+        "size": 359,
+        "sizeFormatted": "359 B",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/saadkamal/opensky/releases/download/v0.9.2/latest.yml",
+        "downloadCount": 1419,
+        "platform": "other",
+        "arch": "Any",
+        "format": "YML",
+        "label": "latest.yml"
+      },
+      {
+        "name": "Opensky-0.9.2-linux-x64.AppImage",
+        "size": 131127252,
+        "sizeFormatted": "125 MB",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/saadkamal/opensky/releases/download/v0.9.2/Opensky-0.9.2-linux-x64.AppImage",
+        "downloadCount": 627,
+        "platform": "linux",
+        "arch": "x64",
+        "format": "AppImage",
+        "label": "Linux x64 AppImage"
+      },
+      {
+        "name": "Opensky-0.9.2-linux-x64.tar.gz",
+        "size": 125285310,
+        "sizeFormatted": "119 MB",
+        "contentType": "application/x-gtar",
+        "downloadUrl": "https://github.com/saadkamal/opensky/releases/download/v0.9.2/Opensky-0.9.2-linux-x64.tar.gz",
+        "downloadCount": 261,
+        "platform": "linux",
+        "arch": "x64",
+        "format": "TAR.GZ",
+        "label": "Linux x64 Archive (TAR.GZ)"
+      },
+      {
+        "name": "Opensky-0.9.2-mac-arm64.dmg",
+        "size": 192263677,
+        "sizeFormatted": "183 MB",
+        "contentType": "application/x-apple-diskimage",
+        "downloadUrl": "https://github.com/saadkamal/opensky/releases/download/v0.9.2/Opensky-0.9.2-mac-arm64.dmg",
+        "downloadCount": 1486,
+        "platform": "macos",
+        "arch": "ARM64",
+        "format": "DMG",
+        "label": "macOS ARM64 DMG"
+      },
+      {
+        "name": "Opensky-0.9.2-mac-arm64.zip",
+        "size": 187206756,
+        "sizeFormatted": "179 MB",
+        "contentType": "application/zip",
+        "downloadUrl": "https://github.com/saadkamal/opensky/releases/download/v0.9.2/Opensky-0.9.2-mac-arm64.zip",
+        "downloadCount": 395,
+        "platform": "macos",
+        "arch": "ARM64",
+        "format": "ZIP",
+        "label": "macOS ARM64 Archive (ZIP)"
+      },
+      {
+        "name": "Opensky-0.9.2-win-x64-Setup.exe",
+        "size": 187222576,
+        "sizeFormatted": "179 MB",
+        "contentType": "application/x-msdownload",
+        "downloadUrl": "https://github.com/saadkamal/opensky/releases/download/v0.9.2/Opensky-0.9.2-win-x64-Setup.exe",
+        "downloadCount": 9390,
+        "platform": "windows",
+        "arch": "x64",
+        "format": "EXE",
+        "label": "Windows x64 Installer"
+      },
+      {
+        "name": "Opensky-0.9.2-win-x64-Setup.exe.blockmap",
+        "size": 195714,
+        "sizeFormatted": "191 KB",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/saadkamal/opensky/releases/download/v0.9.2/Opensky-0.9.2-win-x64-Setup.exe.blockmap",
+        "downloadCount": 18,
+        "platform": "other",
+        "arch": "Any",
+        "format": "CHECKSUM",
+        "label": "Checksum / Verification"
+      },
+      {
+        "name": "Opensky-0.9.2-win-x64.zip",
+        "size": 223592244,
+        "sizeFormatted": "213 MB",
+        "contentType": "application/zip",
+        "downloadUrl": "https://github.com/saadkamal/opensky/releases/download/v0.9.2/Opensky-0.9.2-win-x64.zip",
+        "downloadCount": 1502,
+        "platform": "windows",
+        "arch": "x64",
+        "format": "ZIP",
+        "label": "Windows x64 Portable (ZIP)"
+      },
+      {
+        "name": "SHA256SUMS",
+        "size": 922,
+        "sizeFormatted": "922 B",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/saadkamal/opensky/releases/download/v0.9.2/SHA256SUMS",
+        "downloadCount": 1798,
+        "platform": "other",
+        "arch": "Any",
+        "format": "CHECKSUM",
+        "label": "Checksum / Verification"
+      }
+    ],
+    "lastSyncedAt": "2026-12-19T07:19:42.000Z",
+    "error": null
+  },
+  "sdmaid-se": {
+    "appId": "sdmaid-se",
+    "repo": "d4rken-org/sdmaid-se",
+    "tagName": "v2.3.0-rc0",
+    "name": "v2.3.0-rc0",
+    "publishedAt": "2026-12-11T22:31:07Z",
+    "prerelease": false,
+    "htmlUrl": "https://github.com/d4rken-org/sdmaid-se/releases/tag/v2.3.0-rc0",
+    "body": "<!-- Release notes generated using configuration in .github/release.yml at v2.3.0-rc0 -->\n\n## What's Changed\n### :rocket: Enhancements\n* AppCleaner: Press the hidden Clear cache button on Android 17 via ADB by @d4rken in https://github.com/d4rken-org/sdmaid-se/pull/2942\n* General: Quieter dashboard bottom bar with a ready hint when idle by @darken-desk[bot] in https://github.com/d4rken-org/sdmaid-se/pull/2954\n* AppCleaner: Add a Show settings button to the app details page by @darken-desk[bot] in https://github.com/d4rken-org/sdmaid-se/pull/2955\n* AppCleaner: Show more in debug logs when ADB can't find Clear cache by @d4rken in https://github.com/d4rken-org/sdmaid-se/pull/2961\n### :lady_beetle: Bug fixes\n* Fix: Keep the contact form from being cut off when the keyboard opens by @d4rken in https://github.com/d4rken-org/sdmaid-se/pull/2937\n* Analyzer: Show a readable result when some files can't be deleted by @d4rken in https://github.com/d4rken-org/sdmaid-se/pull/2943\n* AppCleaner: Fix cache clearing on Samsung One UI 9.5 by @d4rken in https://github.com/d4rken-org/sdmaid-se/pull/2949\n* AppCleaner: Fix timeouts for apps with long names on Samsung phones by @darken-desk[bot] in https://github.com/d4rken-org/sdmaid-se/pull/2950\n* AppCleaner: Scroll to a hidden Clear cache button on Realme phones by @d4rken in https://github.com/d4rken-org/sdmaid-se/pull/2951\n* AppControl: Fix force-stop getting stuck on OnePlus and OPPO phones by @d4rken in https://github.com/d4rken-org/sdmaid-se/pull/2952\n* Fix: Make the debug log, update and news card buttons stand out by @darken-desk[bot] in https://github.com/d4rken-org/sdmaid-se/pull/2953\n* AppControl: Fix force stop getting stuck on Realme's confirm dialog by @darken-desk[bot] in https://github.com/d4rken-org/sdmaid-se/pull/2956\n* AppCleaner: Keep apps listed when clearing their cache freed nothing by @darken-desk[bot] in https://github.com/d4rken-org/sdmaid-se/pull/2960\n### :shrug: Other changes\n* General: Make automated tests less likely to fail on download errors by @d4rken in https://github.com/d4rken-org/sdmaid-se/pull/2925\n* General: Release new test versions on Google Play to all testers at once by @d4rken in https://github.com/d4rken-org/sdmaid-se/pull/2924\n* AppControl: Fix force stop getting stuck on some ColorOS devices by @darken-desk[bot] in https://github.com/d4rken-org/sdmaid-se/pull/2930\n* Analyzer: Update folder view after deleting files in Swiper by @darken-desk[bot] in https://github.com/d4rken-org/sdmaid-se/pull/2931\n* AppControl: Show the APK's SHA-256 in app details and export names by @darken-desk[bot] in https://github.com/d4rken-org/sdmaid-se/pull/2934\n* AppCleaner: Force-stop no longer turns off accessibility or keyboard by @darken-desk[bot] in https://github.com/d4rken-org/sdmaid-se/pull/2935\n* Analyzer: Show free space and single readings on the Storage Trend chart by @darken-desk[bot] in https://github.com/d4rken-org/sdmaid-se/pull/2936\n* Fix: Contact form now counts Chinese, Japanese and Thai text by @darken-desk[bot] in https://github.com/d4rken-org/sdmaid-se/pull/2938\n* Squeezer: Fix video compression failing on Android 11 and older by @darken-desk[bot] in https://github.com/d4rken-org/sdmaid-se/pull/2939\n* General: Document why Android 17 hides Clear cache from automation by @d4rken in https://github.com/d4rken-org/sdmaid-se/pull/2940\n* General: Give each CI job its own Gradle cache and a Maven mirror by @darken-desk[bot] in https://github.com/d4rken-org/sdmaid-se/pull/2947\n* General: Clickable section links on the docs site by @d4rken in https://github.com/d4rken-org/sdmaid-se/pull/2948\n* Fix: Don't abort AppCleaner scans or debug logs on storage errors by @darken-desk[bot] in https://github.com/d4rken-org/sdmaid-se/pull/2929\n* AppCleaner: Make a slow-runner test less flaky by @d4rken in https://github.com/d4rken-org/sdmaid-se/pull/2957\n* General: Keep device testing notes for AI assistants in the repository by @d4rken in https://github.com/d4rken-org/sdmaid-se/pull/2958\n* General: Update translations from Crowdin by @d4rken in https://github.com/d4rken-org/sdmaid-se/pull/2959\n* General: Fix wrong F-Droid signing info in the FAQ and Security page by @d4rken in https://github.com/d4rken-org/sdmaid-se/pull/2962\n\n\n**Full Changelog**: https://github.com/d4rken-org/sdmaid-se/compare/v2.2.3-rc0...v2.3.0-rc0",
+    "assets": [
+      {
+        "name": "eu.darken.sdmse-v2.3.0-rc0-20300000-FOSS-RELEASE.apk",
+        "size": 18359855,
+        "sizeFormatted": "18 MB",
+        "contentType": "application/vnd.android.package-archive",
+        "downloadUrl": "https://github.com/d4rken-org/sdmaid-se/releases/download/v2.3.0-rc0/eu.darken.sdmse-v2.3.0-rc0-20300000-FOSS-RELEASE.apk",
+        "downloadCount": 45333,
+        "platform": "android",
+        "arch": "Universal",
+        "format": "APK",
+        "label": "Android Universal APK"
+      }
+    ],
+    "lastSyncedAt": "2026-12-19T07:19:47.090Z",
+    "error": null
+  },
+  "sleepytoken": {
+    "appId": "sleepytoken",
+    "repo": "erkamyaman/sleepytoken",
+    "tagName": "v1.1.0",
+    "name": "v1.1.0",
+    "publishedAt": "2026-12-14T09:00:26Z",
+    "prerelease": false,
+    "htmlUrl": "https://github.com/erkamyaman/sleepytoken/releases/tag/v1.1.0",
+    "body": "\n- A custom agent whose command has a folder in it, like `./bin/my-agent`, is found from the folder sleepytoken was started in and run by its full path. Before, `status` showed it as installed, but each run started in the task folder and failed with `No such file or directory` (#232).\n- Repository note files are found whatever their case, like `todo.md` or `Ideas.md`, and their location uses the name on disk. Before, only the upper-case names were looked up: on Linux `todo.md` was not read as a note, and on macOS its lines counted twice, once at a `TODO.md` path that does not exist (#208).\n- Azure OpenAI's limit line, `Please retry after 6 seconds.`, sets the wake-up six seconds on, and `try again after 2 minutes` is read the same way. Before, `retry after` was not read, so the night waited `retry_minutes` instead. Qwen's `retry after the reset time`, with no span, is still not a wait (#229).\n- `run --agents codex` with `[agents.codex] enabled = false` in the config fails with `'codex' is disabled in the config (enabled = false) in --agents`. Before, it said `unknown agent 'codex'`, though `sleepytoken config` shows codex as `disabled`. A name the config does not know still gets the `unknown agent` message (#231).\n- `run --out=~/nights` writes to `$HOME/nights`, like `out = \"~/nights\"` in the config. Before, the shell left a `~` after `=` as it was, so a folder named `~` was made in the current directory. A path without `~` is used as is (#230).\n- `sleepytoken config` marks a `picker` that names no agent, like a mistyped `picker = \"codx\"`, with `(unknown agent, not used)`. Before, it showed the name as if it were applied, while the night passed it over and let the usual order choose the agent that picks the work (#222, #227 by @cykaan).\n- `sleepytoken config` fails on `max_tasks = 0` with the same error as `sleepytoken run` (`max_tasks must be at least 1`). Before, it showed `budget 0 tasks` as if the file were fine, and the night then failed at bedtime (#215, #228 by @cykaan).\n- `retry_minutes = 0` in the config fails with `retry_minutes in config must be at least 1`, in `sleepytoken run` and `sleepytoken config`, like `run_minutes = 0`. Before, `config` showed `0m retry` as if the file were fine, and an agent that hit a limit without a reset time was asked again at once, all night (#223, #225 by @cykaan).\n- Task folder names keep accented Latin letters as plain ones, so `Çeviri dosyalarını güncelle` becomes `ceviri-dosyalarini-guncelle` instead of `eviri-dosyalar-n-g-ncelle`, and `Straße` becomes `strasse`. A title with no Latin letters still gives `task` (#218).\n- The grill step marks each answer with its source, and an answer nothing in your notes, sessions or files backs as `Source: guess`. The morning report opens with a *Guessed answers* section listing those questions per task, with what would settle each one, and the summary line says how many there are to check (`2 guesses to check`). Before, a guess read like any other answer in `GRILL.md`.\n- Repositories reachable under two names, like `~/code` and `~/Code` on macOS, or through a link, are found once, so each TODO comment counts as one mention instead of two (#98).\n- Ideas hide more kinds of keys as `[redacted]`: temporary AWS keys (`ASIA…`, like `AKIA…`), Stripe secret and restricted keys (`sk_live_…`, `sk_test_…`, `rk_live_…`, `rk_test_…`), GitLab personal access tokens (`glpat-…`) and Hugging Face tokens (`hf_…`). The test keys are now written in two halves, so secret scanners run on the repository find no AWS key in it (#67, #199 by @cykaan).\n- Copilot's limit line, `Rate limited. Pausing 2 pending messages for 5 minutes before continuing.`, sets the wake-up five minutes on. Before, the wait was not read, so the night waited `retry_minutes` instead. `for` without the pause, as in `Ran the tests for 5 minutes.`, is still not a wait (#198 by @cykaan).\n- `run --for 1h --until 07:00` fails with `the argument '--for <DURATION>' cannot be used with '--until <UNTIL>'`. Before, `--until` was dropped without a word and the night ran for the `--for` duration. `--for` with `wake` in the config still runs for the duration (#197 by @cykaan).\n- `run --agents codx` fails with `unknown agent 'codx' in --agents (known: claude, codex, …)` before the night starts, so a typo no longer waits out `--at` first. Before, it said `no coding agent found on PATH (looked for claude, codex, …)`, as if no agent were installed. An `--agents` list of known agents that are all missing says `no agent in --agents is on PATH` (#196 by @cykaan).\n- `sleepytoken status --json` and `sleepytoken report --json` print JSON for scripts, like `ideas --json`: each agent with whether it is installed, the percent left (5-hour and weekly), the reset and blocked-until times and its note, plus the pinned and remembered task counts; and the night folder with the text of its `REPORT.md`. The plain output is unchanged (#93).\n- A `.zst` session file is skipped when it unpacks to more than the size cap, like a plain file over the cap. Before, only the packed size was checked, so a small archive could unpack to gigabytes in memory. `sleepytoken run` also stops on `SIGTERM` or `SIGHUP` (from `kill`, `timeout`, launchd or systemd) the way it does on Ctrl-C, instead of exiting at once (#67).\n- Ideas keep long file paths and names, like `src/components/dashboard/RevenueChartWidget.tsx` or a long kebab-case or snake_case name, instead of showing them as `[redacted].tsx`. A run of 40 or more key-like characters is only hidden when it has a digit in it, as keys, base64 and commit hashes do.\n- Retry waits written without spaces, like OpenAI's `Please try again in 6m0s.`, `1m12.5s` and `250ms`, or `try again in 1h30m`, set the wake-up. Before, a unit followed straight by a digit (`h3`, `m0`) did not match, so the night waited `retry_minutes` instead.\n- Codex's message after it gives up on `429 Too Many Requests`, `Try again at 2026-12-14 09:00:05 UTC.`, sets the wake-up to that time, turned into local time. Before, the date was not read, so the night waited `retry_minutes` instead. A date and time without `UTC` (or `Z`) is still left alone, as its zone is unknown.\n- Codex limit messages with a date, like `try again at Dec 14th, 2026 9:00 AM.`, set the wake-up to that time. Before, the `th` (or `st`, `nd`, `rd`) after the day kept the date from matching, so the night waited `retry_minutes` and asked again. The year Codex writes is now used instead of guessed.\n- Markdown notes: lines inside an Obsidian comment (`%% ... %%`) or an HTML comment (`<!-- ... -->`), on one line or across several, are skipped, as neither is shown in the note. Before, a `- [ ]` box or an `Idea:` line in a comment block was listed as an idea, with the closing `%%` glued on. A `%%` or `<!--` inside a fenced block (its info string included) or in front matter opens nothing, and Apple Notes, which are plain text, keep both as written.\n- Markdown notes: Logseq tasks are read. A block that starts with `TODO`, `DOING`, `LATER`, `NOW` or `WAITING`, like `- TODO Write the post about the night runner`, is an open task, as a `- [ ]` box is; `DONE` and `CANCELED` blocks are closed. Before, only `- [ ]` boxes and `TODO:` lines with a colon were read, so a Logseq journal's tasks were never seen.\n- Markdown notes: unchecked tasks and `Idea:` lines inside blockquotes and Obsidian callouts now appear in `sleepytoken ideas` (#128).\n- Markdown notes skip Logseq's internal `logseq/` folder when it contains `config.edn`. Copies in `bak/` and `version-files/` no longer inflate mention counts or bring back completed tasks (#96).\n- `ideas` now reads TODO and FIXME comments in active linked Git worktrees. Before, it counted those worktrees as repositories but skipped their comments (#97).\n- `sleepytoken config` marks each `markdown`, `org` or `repos` entry that does not exist with `(not found)`, like a mistyped `~/note` for `~/notes`. Before, it showed the path as if it were read, while the sources skipped it without a word (#135).\n- `sleepytoken config` marks an `[agents.<name>]` table that does nothing with `(unknown agent, no command)`: a mistyped built-in like `[agents.gemeni]`, or a custom agent without a `command`. Before, it showed the table as applied while the night ignored it (#134).\n- A custom agent whose command starts with `~/`, like `command = [\"~/bin/my-agent\", \"{prompt}\"]`, is found and runs, like `~` everywhere else in the config. Before, `status` showed it as `not installed` and the night skipped it (#103).\n- Bear: only notes changed in the last four months (120 days) are read, as the README says and as for Apple Notes. Before, an open box in a note from years ago was still listed (#95).\n- A package with a version in an idea, like `react@18.3.1` or `next@14.2.5`, is kept instead of shown as `[redacted]`: an email address is only hidden when it ends in a top-level domain of letters, like `.com` or `.io`. `team@example.com` is still redacted (#166).\n- Markdown notes: the lines of YAML front matter, the closing `---` included, are skipped. Before, a `next:` key, as in daily note templates, was listed as an idea with the closing `---` and the first line of the note glued on (#167).\n- `run --at 7pm` fails with `start time \"7pm\" is not HH:MM`. Before, a bad `--at` said `wake time`, the same as a bad `--until` or `wake` in the config, which still do (#165).\n- The morning report says `1 agent`, `1 run` and `1 limit hit` for a count of one, in `REPORT.md`, the `good morning` line and the notification. Before, it said `1 agents`, `1 runs` and `1 limits hit` (#146).\n- `run --for 0m` (or `0h`, `0s`) fails with the `--for takes a duration like 6h, 90m or 1h30m` error before the night starts. Before, it set the wake time to now and stopped with \"the wake time has already passed\", though no wake time was given. `0h30m` is still 30 minutes (#152).\n- `run --for 6h` shows the night as `(6h 0m)` instead of `(5h 59m)`: the span on the night's first line is rounded to the nearest minute, as the start is taken a few milliseconds after the wake time is set (#145).\n- `sleepytoken ideas | head` (and `ideas --json | head`) stops quietly when the reader closes the pipe, like `status` and `replay`. Before, a list longer than the pipe buffer panicked with `failed printing to stdout: Broken pipe` (#148).\n- Org notes: statistics cookies like `[1/3]`, `[50%]`, `[/]` or `[%]` are dropped from heading titles, so `* TODO Ship the checklist generator [1/3]` is listed as `TODO: Ship the checklist generator` and keeps the same text as the counter moves. Other brackets, like `[draft]` or a link, stay (#151).\n- README: the config example has `out` (where the night folders go), `days` (how far back sources are read), `retry_minutes` (the wait after a limit message with no reset time) and `notify_url` (where the morning summary is sent, `https://` or `http://` only) (#136).\n- `sleepytoken config` fails on `run_minutes = 0` with the same error as `sleepytoken run` (`run_minutes in config must be at least 1`). Before, it showed `0m/run` as if the file were fine, and the night failed at bedtime (#133).\n- `sleepytoken report` and `replay` with a folder that does not exist, like a mistyped night, say `no night folder at <path>`. Before, they said the night may still be running, or had no events (#132).\n- `--help` describes `ideas --limit` (how many ideas to show), the `<TEXT>` of `pin` (the task for the next night) and the `[NIGHT]` of `report` and `replay` (a night's folder, like `~/sleepytoken/2026-12-08`, the latest night when left out). A test fails on any argument without help (#130).\n- Markdown notes: lists under headings like `## TODOs`, `## To-do` or `## To-Dos` are read as ideas, as under `## TODO`. Before, the plural and the hyphen kept the heading from matching (#129).\n- `sleepytoken pin \" \"` fails with `nothing to pin` instead of queueing an empty task, and `status` no longer counts a blank `- ` line as pinned for tonight (#131).\n- Markd",
+    "assets": [
+      {
+        "name": "SHA256SUMS",
+        "size": 572,
+        "sizeFormatted": "572 B",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/erkamyaman/sleepytoken/releases/download/v1.1.0/SHA256SUMS",
+        "downloadCount": 287,
+        "platform": "other",
+        "arch": "Any",
+        "format": "CHECKSUM",
+        "label": "Checksum / Verification"
+      },
+      {
+        "name": "sleepytoken-v1.1.0-aarch64-apple-darwin.tar.gz",
+        "size": 1601590,
+        "sizeFormatted": "1.5 MB",
+        "contentType": "application/x-gtar",
+        "downloadUrl": "https://github.com/erkamyaman/sleepytoken/releases/download/v1.1.0/sleepytoken-v1.1.0-aarch64-apple-darwin.tar.gz",
+        "downloadCount": 142,
+        "platform": "windows",
+        "arch": "ARM64",
+        "format": "TAR.GZ",
+        "label": "Windows ARM64 Portable (TAR.GZ)"
+      },
+      {
+        "name": "sleepytoken-v1.1.0-aarch64-unknown-linux-gnu.tar.gz",
+        "size": 1654758,
+        "sizeFormatted": "1.6 MB",
+        "contentType": "application/x-gtar",
+        "downloadUrl": "https://github.com/erkamyaman/sleepytoken/releases/download/v1.1.0/sleepytoken-v1.1.0-aarch64-unknown-linux-gnu.tar.gz",
+        "downloadCount": 38,
+        "platform": "linux",
+        "arch": "ARM64",
+        "format": "TAR.GZ",
+        "label": "Linux ARM64 Archive (TAR.GZ)"
+      },
+      {
+        "name": "sleepytoken-v1.1.0-x86_64-apple-darwin.tar.gz",
+        "size": 1710138,
+        "sizeFormatted": "1.6 MB",
+        "contentType": "application/x-gtar",
+        "downloadUrl": "https://github.com/erkamyaman/sleepytoken/releases/download/v1.1.0/sleepytoken-v1.1.0-x86_64-apple-darwin.tar.gz",
+        "downloadCount": 23,
+        "platform": "windows",
+        "arch": "x64",
+        "format": "TAR.GZ",
+        "label": "Windows x64 Portable (TAR.GZ)"
+      },
+      {
+        "name": "sleepytoken-v1.1.0-x86_64-pc-windows-msvc.zip",
+        "size": 1676355,
+        "sizeFormatted": "1.6 MB",
+        "contentType": "application/zip",
+        "downloadUrl": "https://github.com/erkamyaman/sleepytoken/releases/download/v1.1.0/sleepytoken-v1.1.0-x86_64-pc-windows-msvc.zip",
+        "downloadCount": 276,
+        "platform": "windows",
+        "arch": "x64",
+        "format": "ZIP",
+        "label": "Windows x64 Portable (ZIP)"
+      },
+      {
+        "name": "sleepytoken-v1.1.0-x86_64-unknown-linux-gnu.tar.gz",
+        "size": 1786002,
+        "sizeFormatted": "1.7 MB",
+        "contentType": "application/x-gtar",
+        "downloadUrl": "https://github.com/erkamyaman/sleepytoken/releases/download/v1.1.0/sleepytoken-v1.1.0-x86_64-unknown-linux-gnu.tar.gz",
+        "downloadCount": 202,
+        "platform": "linux",
+        "arch": "x64",
+        "format": "TAR.GZ",
+        "label": "Linux x64 Archive (TAR.GZ)"
+      },
+      {
+        "name": "sleepytoken.rb",
+        "size": 1297,
+        "sizeFormatted": "1.3 KB",
+        "contentType": "application/x-ruby",
+        "downloadUrl": "https://github.com/erkamyaman/sleepytoken/releases/download/v1.1.0/sleepytoken.rb",
+        "downloadCount": 11,
+        "platform": "other",
+        "arch": "Any",
+        "format": "RB",
+        "label": "sleepytoken.rb"
+      }
+    ],
+    "lastSyncedAt": "2026-12-19T07:19:48.173Z",
+    "error": null
+  },
+  "sparkyfitness": {
+    "appId": "sparkyfitness",
+    "repo": "CodeWithCJ/SparkyFitness",
+    "tagName": "v1.13.2",
+    "name": "v1.13.2",
+    "publishedAt": "2026-11-30T19:03:58Z",
+    "prerelease": false,
+    "htmlUrl": "https://github.com/CodeWithCJ/SparkyFitness/releases/tag/v1.13.2",
+    "body": "### 💙 Support SparkyFitness\r\n\r\nIf SparkyFitness has been useful to you & your family, please consider [sponsoring on GitHub](https://github.com/sponsors/CodeWithCJ) or supporting via [Ko-fi](https://ko-fi.com/sparkyapps). Your support helps cover recurring costs such as AI coding tools, development infrastructure, and Apple & Google Developer memberships to keep the project actively maintained.\r\n\r\n---\r\n\r\n> [!IMPORTANT]\r\n> 💾 **Upgrade Notice:** Always remember to back up your database and environment before upgrading to a new version.\r\n>\r\n> 👍 **Community Prioritization:** Want to see a specific feature or fix in the next release? Add a 👍 reaction to open [Issues](https://github.com/CodeWithCJ/SparkyFitness/issues) to help us prioritize what to build next!\r\n\r\n---\r\n\r\n## 🚀 Key Highlights\r\n\r\n<!-- Add key release highlights here -->\r\n\r\n-**refer v1.13.0 for more details**\r\n\r\n<!-- Release notes generated using configuration in .github/release.yml at v1.13.2 -->\r\n\r\n## What's Changed\r\n### Fixes\r\n* fix(build): run the EAS Android build serially so a cold compile fits in memory by @CodeWithCJ in https://github.com/CodeWithCJ/SparkyFitness/pull/3891\r\n* fix(web): no \"Failed to load cycle settings\" on the login page and after signing out by @zeusal in https://github.com/CodeWithCJ/SparkyFitness/pull/3887\r\n* fix(mobile): remove Android NotificationListenerService to unblock Play Protect sideloading by @vcdx71 in https://github.com/CodeWithCJ/SparkyFitness/pull/3896\r\n### Other Changes\r\n* chore(i18n): sync translations from Weblate by @sparkyfitness-sync[bot] in https://github.com/CodeWithCJ/SparkyFitness/pull/3897\r\n\r\n\r\n**Full Changelog**: https://github.com/CodeWithCJ/SparkyFitness/compare/v1.13.1...v1.13.2\r\n",
+    "assets": [
+      {
+        "name": "app-release.aab",
+        "size": 147141450,
+        "sizeFormatted": "140 MB",
+        "contentType": "application/x-authorware-bin",
+        "downloadUrl": "https://github.com/CodeWithCJ/SparkyFitness/releases/download/v1.13.2/app-release.aab",
+        "downloadCount": 44,
+        "platform": "other",
+        "arch": "Any",
+        "format": "AAB",
+        "label": "app-release.aab"
+      },
+      {
+        "name": "app-release.apk",
+        "size": 228830274,
+        "sizeFormatted": "218 MB",
+        "contentType": "application/vnd.android.package-archive",
+        "downloadUrl": "https://github.com/CodeWithCJ/SparkyFitness/releases/download/v1.13.2/app-release.apk",
+        "downloadCount": 2269,
+        "platform": "android",
+        "arch": "Universal",
+        "format": "APK",
+        "label": "Android Universal APK"
+      },
+      {
+        "name": "default.env.example",
+        "size": 10498,
+        "sizeFormatted": "10 KB",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/CodeWithCJ/SparkyFitness/releases/download/v1.13.2/default.env.example",
+        "downloadCount": 104,
+        "platform": "other",
+        "arch": "Any",
+        "format": "EXAMPLE",
+        "label": "default.env.example"
+      },
+      {
+        "name": "default.env.simple.example",
+        "size": 1323,
+        "sizeFormatted": "1.3 KB",
+        "contentType": "application/octet-stream",
+        "downloadUrl": "https://github.com/CodeWithCJ/SparkyFitness/releases/download/v1.13.2/default.env.simple.example",
+        "downloadCount": 51,
+        "platform": "other",
+        "arch": "Any",
+        "format": "EXAMPLE",
+        "label": "default.env.simple.example"
+      },
+      {
+        "name": "docker-compose.prod.yml",
+        "size": 13445,
+        "sizeFormatted": "13 KB",
+        "contentType": "text/yaml",
+        "downloadUrl": "https://github.com/CodeWithCJ/SparkyFitness/releases/download/v1.13.2/docker-compose.prod.yml",
+        "downloadCount": 183,
+        "platform": "other",
+        "arch": "Any",
+        "format": "YML",
+        "label": "docker-compose.prod.yml"
+      },
+      {
+        "name": "SparkyFitness.tar.gz",
+        "size": 316562502,
+        "sizeFormatted": "302 MB",
+        "contentType": "application/gzip",
+        "downloadUrl": "https://github.com/CodeWithCJ/SparkyFitness/releases/download/v1.13.2/SparkyFitness.tar.gz",
+        "downloadCount": 71,
+        "platform": "other",
+        "arch": "Any",
+        "format": "TAR.GZ",
+        "label": "Archive (TAR.GZ)"
+      },
+      {
+        "name": "wearos-release.apk",
+        "size": 55163090,
+        "sizeFormatted": "53 MB",
+        "contentType": "application/vnd.android.package-archive",
+        "downloadUrl": "https://github.com/CodeWithCJ/SparkyFitness/releases/download/v1.13.2/wearos-release.apk",
+        "downloadCount": 165,
+        "platform": "android",
+        "arch": "Universal",
+        "format": "APK",
+        "label": "Android Universal APK"
+      }
+    ],
+    "lastSyncedAt": "2026-12-19T07:19:49.217Z",
     "error": null
   }
 }
