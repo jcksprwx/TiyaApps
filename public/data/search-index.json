@@ -2621,6 +2621,44 @@
     "featured": true
   },
   {
+    "id": "microg-re",
+    "slug": "microg-re",
+    "name": "MicroG-RE",
+    "tagline": "Open-source GmsCore fork for Morphe patched Android apps.",
+    "description": "MicroG-RE is an Apache-2.0 open-source GmsCore implementation maintained by MorpheApp to provide Google account sign-in and core services support for Morphe patched Android apps.",
+    "category": "android-applications",
+    "categoryName": "Android Applications",
+    "platforms": [
+      "android"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "GmsCore fork tailored for Morphe patched apps",
+      "Account sign-in and core services without root",
+      "Direct official APK releases on GitHub",
+      "Apache-2.0 open-source implementation"
+    ],
+    "languages": [
+      "Java",
+      "Kotlin"
+    ],
+    "tags": [
+      "android",
+      "microg",
+      "gmscore",
+      "morphe",
+      "apk",
+      "java"
+    ],
+    "owner": "MorpheApp",
+    "logo": "/assets/logos/microg-re.webp",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "mimik",
     "slug": "mimik",
     "name": "Mimik",
