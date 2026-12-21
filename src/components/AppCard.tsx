@@ -58,24 +58,22 @@ export function AppCard({ app, className = '' }: AppCardProps) {
   };
 
   return (
-    <motion.article
+    <article
       ref={cardRef}
-      layout="position"
       onMouseMove={handleMouseMove}
-      onHoverStart={() => setHovered(true)}
-      onHoverEnd={() => setHovered(false)}
+      onMouseEnter={() => setHovered(true)}
+      onMouseLeave={() => setHovered(false)}
       onFocusCapture={() => setHovered(true)}
       onBlurCapture={(e) => {
         if (!e.currentTarget.contains(e.relatedTarget as Node)) {
           setHovered(false);
         }
       }}
-      transition={{ type: 'spring', stiffness: 360, damping: 30, mass: 0.8 }}
       style={{ '--card-accent': catColor } as React.CSSProperties}
       className={[
-        'group relative flex flex-col overflow-hidden border bg-[var(--bg-elevated)] transition-[border-color,background-color,box-shadow] duration-250',
+        'group relative flex h-full min-h-[214px] flex-col overflow-hidden border bg-[var(--bg-elevated)] transition-[border-color,background-color,box-shadow] duration-300',
         isPreviewOpen
-          ? 'z-10 border-[var(--line-strong)] shadow-[0_18px_40px_-24px_rgba(0,0,0,0.45)]'
+          ? 'z-10 border-[var(--line-strong)] shadow-[0_20px_48px_-24px_rgba(0,0,0,0.45)]'
           : 'border-[var(--line)]',
         className,
       ].join(' ')}
@@ -83,7 +81,7 @@ export function AppCard({ app, className = '' }: AppCardProps) {
       {/* Animated top category-colored accent sweep */}
       <span
         aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 top-0 z-20 h-[2px] origin-left transition-transform duration-300 ease-out"
+        className="pointer-events-none absolute inset-x-0 top-0 z-30 h-[2px] origin-left transition-transform duration-300 ease-out"
         style={{
           background: `linear-gradient(90deg, ${catColor}, var(--accent))`,
           transform: isPreviewOpen ? 'scaleX(1)' : 'scaleX(0)',
@@ -93,10 +91,10 @@ export function AppCard({ app, className = '' }: AppCardProps) {
       {/* Ambient corner color glow + cursor-following spotlight */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 transition-opacity duration-300"
+        className="pointer-events-none absolute inset-0 z-0 transition-opacity duration-300"
         style={{
           opacity: isPreviewOpen ? 1 : 0,
-          background: `radial-gradient(280px circle at var(--mx, 50%) var(--my, 20%), color-mix(in srgb, ${catColor} 14%, transparent), transparent 68%), radial-gradient(360px circle at 100% 0%, color-mix(in srgb, ${catColor} 12%, transparent), transparent 62%)`,
+          background: `radial-gradient(280px circle at var(--mx, 50%) var(--my, 20%), color-mix(in srgb, ${catColor} 15%, transparent), transparent 68%), radial-gradient(360px circle at 100% 0%, color-mix(in srgb, ${catColor} 13%, transparent), transparent 62%)`,
         }}
       />
 
@@ -110,7 +108,7 @@ export function AppCard({ app, className = '' }: AppCardProps) {
                 y: isPreviewOpen ? -2 : 0,
                 rotate: isPreviewOpen ? -2 : 0,
               }}
-              transition={{ type: 'spring', stiffness: 400, damping: 22 }}
+              transition={{ type: 'spring', stiffness: 400, damping: 24 }}
               className="h-12 w-12 shrink-0 overflow-hidden rounded-xl border border-[var(--line)] bg-[var(--bg-subtle)] transition-shadow duration-300"
               style={
                 isPreviewOpen
@@ -190,75 +188,110 @@ export function AppCard({ app, className = '' }: AppCardProps) {
           </div>
         </div>
 
-        {/* Description */}
-        <a href={`/apps/${app.slug}`} className="mt-3.5 block">
-          <p className="line-clamp-2 text-sm leading-relaxed text-[var(--text-secondary)]">
-            {isPreviewOpen ? app.description : app.tagline}
-          </p>
-        </a>
+        {/* Fixed-height body slot: description smoothly cross-fades with highlights drawer (zero row height jump!) */}
+        <div className="relative mt-3.5 flex-1">
+          <a
+            href={`/apps/${app.slug}`}
+            className="block transition-all duration-250 ease-out"
+            style={{
+              opacity: hovered ? 0 : 1,
+              transform: hovered ? 'translateY(-6px)' : 'translateY(0)',
+              pointerEvents: hovered ? 'none' : 'auto',
+            }}
+          >
+            <p className="line-clamp-2 text-sm leading-relaxed text-[var(--text-secondary)]">
+              {app.tagline}
+            </p>
+            <div className="mt-4 flex flex-wrap items-center justify-between gap-2">
+              <div className="flex flex-wrap items-center gap-2">
+                <PlatformBadges platforms={app.platforms} />
+                <LanguageBadge languages={app.languages} limit={1} />
+              </div>
+              <span className="rounded-sm border border-emerald-500/25 bg-emerald-500/10 px-1.5 py-0.5 font-mono text-[9px] font-semibold uppercase tracking-[0.06em] text-emerald-700 dark:text-emerald-300">
+                {distributionLabel(app.distributionType)}
+              </span>
+            </div>
+          </a>
 
-        {/* Stylish framed preview reveal (features + highlights) */}
-        <AnimatePresence initial={false}>
-          {isPreviewOpen && (
-            <motion.div
-              key="preview"
-              initial={{ opacity: 0, height: 0 }}
-              animate={{ opacity: 1, height: 'auto' }}
-              exit={{ opacity: 0, height: 0 }}
-              transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }}
-              className="overflow-hidden"
-            >
-              <div
-                className="relative mt-4 border bg-[var(--bg)]/75 p-3.5 backdrop-blur-sm"
+          {/* Desktop smooth floating highlights overlay — occupies exact same slot, never expands the row */}
+          <AnimatePresence>
+            {hovered && (
+              <motion.a
+                key="hover-highlights"
+                href={`/apps/${app.slug}`}
+                initial={{ opacity: 0, y: 12, scale: 0.985 }}
+                animate={{ opacity: 1, y: 0, scale: 1 }}
+                exit={{ opacity: 0, y: 8, scale: 0.985 }}
+                transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }}
+                className="absolute inset-0 z-20 hidden flex-col justify-between overflow-hidden border bg-[var(--bg)]/90 px-3 py-2.5 backdrop-blur-md md:flex"
                 style={{
-                  borderColor: `color-mix(in srgb, ${catColor} 32%, var(--line))`,
+                  borderColor: `color-mix(in srgb, ${catColor} 38%, var(--line))`,
+                  boxShadow: `inset 2px 0 0 ${catColor}`,
                 }}
               >
-                <span
-                  aria-hidden="true"
-                  className="absolute inset-y-0 left-0 w-[2px]"
-                  style={{ backgroundColor: catColor }}
-                />
-                <div className="mb-2.5 flex items-center justify-between gap-2">
+                <div className="flex items-center justify-between gap-2">
                   <span
-                    className="inline-flex items-center gap-1.5 font-mono text-[10px] font-bold uppercase tracking-[0.14em]"
+                    className="inline-flex items-center gap-1 font-mono text-[9px] font-bold uppercase tracking-[0.14em]"
                     style={{ color: catColor }}
                   >
-                    <Sparkles className="h-3 w-3" aria-hidden="true" />
+                    <Sparkles className="h-2.5 w-2.5" aria-hidden="true" />
                     Key Highlights
                   </span>
-                  {app.release?.tagName && (
-                    <span className="font-mono text-[9px] font-medium uppercase tracking-[0.08em] text-[var(--text-muted)]">
-                      {app.release.tagName}
-                    </span>
-                  )}
+                  <span className="font-mono text-[9px] uppercase tracking-[0.08em] text-[var(--text-muted)]">
+                    {app.release?.tagName ?? app.license}
+                  </span>
                 </div>
-                <FeatureList
-                  features={app.features}
-                  limit={3}
-                  animate
-                  compact
-                  accentColor={catColor}
-                />
-              </div>
-            </motion.div>
-          )}
-        </AnimatePresence>
+                <ul className="mt-1 space-y-1">
+                  {app.features.slice(0, 2).map((feat, idx) => (
+                    <motion.li
+                      key={feat}
+                      initial={{ opacity: 0, x: -6 }}
+                      animate={{ opacity: 1, x: 0 }}
+                      transition={{ duration: 0.2, delay: 0.04 + idx * 0.05, ease: [0.22, 1, 0.36, 1] }}
+                      className="flex items-center gap-2 text-[11px] font-medium leading-tight text-[var(--text)]"
+                    >
+                      <span
+                        className="h-1.5 w-1.5 shrink-0 rotate-45"
+                        style={{ backgroundColor: catColor }}
+                        aria-hidden="true"
+                      />
+                      <span className="truncate">{feat}</span>
+                    </motion.li>
+                  ))}
+                </ul>
+              </motion.a>
+            )}
+          </AnimatePresence>
 
-        {/* Meta strip */}
-        <div className="mt-auto flex flex-wrap items-center justify-between gap-2 pt-4">
-          <div className="flex flex-wrap items-center gap-2">
-            <PlatformBadges platforms={app.platforms} prominent={isPreviewOpen} />
-            <LanguageBadge languages={app.languages} limit={isPreviewOpen ? 2 : 1} />
-          </div>
-          <div className="flex items-center gap-2">
-            <span className="rounded-sm border border-emerald-500/25 bg-emerald-500/10 px-1.5 py-0.5 font-mono text-[9px] font-semibold uppercase tracking-[0.06em] text-emerald-700 dark:text-emerald-300">
-              {distributionLabel(app.distributionType)}
-            </span>
-          </div>
+          {/* Mobile inline expand/collapse (since touch has no hover) */}
+          <AnimatePresence initial={false}>
+            {expandedMobile && (
+              <motion.div
+                key="mobile-preview"
+                initial={{ opacity: 0, height: 0 }}
+                animate={{ opacity: 1, height: 'auto' }}
+                exit={{ opacity: 0, height: 0 }}
+                transition={{ duration: 0.22, ease: [0.22, 1, 0.36, 1] }}
+                className="overflow-hidden md:hidden"
+              >
+                <div
+                  className="relative mt-3 border bg-[var(--bg)]/80 p-3"
+                  style={{ borderColor: `color-mix(in srgb, ${catColor} 32%, var(--line))` }}
+                >
+                  <FeatureList
+                    features={app.features}
+                    limit={3}
+                    animate
+                    compact
+                    accentColor={catColor}
+                  />
+                </div>
+              </motion.div>
+            )}
+          </AnimatePresence>
         </div>
 
-        {/* Stats + actions footer (always accessible on mobile & desktop) */}
+        {/* Stats + actions footer (always aligned across every card in the row) */}
         <div className="mt-3.5 flex items-center justify-between gap-2 border-t border-[var(--line)] pt-3.5">
           <GitHubStats
             stars={app.stats?.stars}
@@ -289,6 +322,6 @@ export function AppCard({ app, className = '' }: AppCardProps) {
           </div>
         </div>
       </div>
-    </motion.article>
+    </article>
   );
 }
