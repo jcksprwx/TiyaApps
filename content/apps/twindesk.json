@@ -1,0 +1,55 @@
+{
+  "id": "twindesk",
+  "slug": "twindesk",
+  "name": "TwinDesk",
+  "tagline": "Unify your computers, phones, and tablets as one workspace.",
+  "description": "Free, open-source cross-device continuity tool that shares screens, apps, files, clipboard, calls, texts, notifications, mouse, and keyboard across macOS, Windows, Linux, Android, iOS, and Web.",
+  "longDescription": "TwinDesk turns all your desktops and mobile devices into one seamless desk with zero accounts, zero cloud dependency, and direct peer-to-peer connectivity across platforms.",
+  "repository": {
+    "owner": "InukaAsith",
+    "name": "TwinDesk",
+    "url": "https://github.com/InukaAsith/TwinDesk"
+  },
+  "website": "https://twin-desk.vercel.app",
+  "logo": "/assets/logos/twindesk.png",
+  "screenshots": [
+    "/assets/screenshots/twindesk-1.jpg",
+    "/assets/screenshots/twindesk-2.jpg"
+  ],
+  "category": "system-utilities",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android"
+  ],
+  "license": "GPL-3.0",
+  "licenseUrl": "https://github.com/InukaAsith/TwinDesk/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "JavaScript",
+    "Kotlin",
+    "Swift"
+  ],
+  "features": [
+    "Share screens, apps, files, clipboard, and input devices",
+    "Sync calls, texts, and notifications across OSes",
+    "Works on Windows, macOS, Linux, Android, iOS, and Web",
+    "Zero account, zero cloud, local-first architecture"
+  ],
+  "tags": [
+    "continuity",
+    "screen-sharing",
+    "file-sharing",
+    "cross-platform",
+    "android"
+  ],
+  "featured": true,
+  "recommended": true,
+  "addedAt": "2026-12-21",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  }
+}

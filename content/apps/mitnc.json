@@ -1,0 +1,45 @@
+{
+  "id": "mitnc",
+  "slug": "mitnc",
+  "name": "MITNC License",
+  "tagline": "MIT-style permissive software license (MIT + No Claude).",
+  "description": "MITNC-1.0 is an MIT-style permissive software license template granting broad usage rights with a restriction excluding Anthropic, PBC.",
+  "longDescription": "Maintained by the-shop on GitHub, MITNC-1.0 provides a drop-in license text modeled after the classic MIT license with an explicit exclusion clause.",
+  "repository": {
+    "owner": "the-shop",
+    "name": "mitnc",
+    "url": "https://github.com/the-shop/mitnc"
+  },
+  "website": "",
+  "logo": "/assets/logos/mitnc.png",
+  "screenshots": [],
+  "category": "developer-tools",
+  "platforms": [
+    "windows",
+    "linux",
+    "macos"
+  ],
+  "license": "MITNC-1.0",
+  "licenseUrl": "https://github.com/the-shop/mitnc",
+  "distributionType": "source-available",
+  "languages": [],
+  "features": [
+    "Drop-in MIT-style software license text",
+    "Clear permissive terms with explicit exclusion clause",
+    "Lightweight single-file repository template"
+  ],
+  "tags": [
+    "license",
+    "mit",
+    "legal",
+    "template"
+  ],
+  "featured": false,
+  "recommended": false,
+  "addedAt": "2026-12-21",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": false,
+    "includePrereleases": false
+  }
+}

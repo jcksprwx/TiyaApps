@@ -537,6 +537,45 @@
     "featured": false
   },
   {
+    "id": "bolttorrent",
+    "slug": "bolttorrent",
+    "name": "BoltTorrent",
+    "tagline": "Fast native BitTorrent client built in Rust with GPU-accelerated UI.",
+    "description": "A fast BitTorrent client for Windows and macOS built in Rust with a native GPU-accelerated window, qBittorrent Web API compatibility, and VPN kill switch seeding protection.",
+    "category": "internet-browsers",
+    "categoryName": "Internet & Browsers",
+    "platforms": [
+      "windows",
+      "macos"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Native GPU-accelerated desktop UI powered by Rust",
+      "qBittorrent-compatible Web API support",
+      "VPN-only seeding with built-in kill switch",
+      "BitTorrent v2 and I2P protocol support"
+    ],
+    "languages": [
+      "Rust",
+      "Python",
+      "PowerShell"
+    ],
+    "tags": [
+      "bittorrent",
+      "rust",
+      "gpui",
+      "vpn",
+      "p2p"
+    ],
+    "owner": "Piwqust",
+    "logo": "/assets/logos/bolttorrent.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "bookorbit",
     "slug": "bookorbit",
     "name": "BookOrbit",
@@ -1731,6 +1770,44 @@
     "featured": false
   },
   {
+    "id": "frame-rust",
+    "slug": "frame-rust",
+    "name": "Frame",
+    "tagline": "Lightweight Windows live wallpaper engine written in Rust.",
+    "description": "A low-overhead Windows 10/11 live wallpaper engine built in Rust supporting Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web, and interactive apps.",
+    "category": "customization",
+    "categoryName": "Customization",
+    "platforms": [
+      "windows"
+    ],
+    "license": "Custom",
+    "distributionType": "source-available",
+    "features": [
+      "Supports Wallpaper Engine scenes and Live2D (Cubism 3/4/5)",
+      "Video, web, and interactive desktop wallpapers",
+      "DirectX 12 rendering with low RAM and GPU overhead",
+      "Built for Windows 10 and Windows 11"
+    ],
+    "languages": [
+      "Rust",
+      "JavaScript",
+      "HTML"
+    ],
+    "tags": [
+      "wallpaper",
+      "rust",
+      "windows",
+      "live2d",
+      "directx12"
+    ],
+    "owner": "aliumutidiz",
+    "logo": "/assets/logos/frame-rust.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "freefall",
     "slug": "freefall",
     "name": "Freefall",
@@ -2069,6 +2146,46 @@
     "owner": "0x4m4",
     "logo": "/assets/logos/hexstrike-ai.png",
     "stars": 16175,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
+    "id": "hyperbox",
+    "slug": "hyperbox",
+    "name": "Hyperbox",
+    "tagline": "Hyper-fast native email client written in Rust and Qt.",
+    "description": "A modern, open-source, local-first email client written in Rust and QtQuick with instant SQLite FTS5 search, built-in calendar, and MCP server support for Linux, macOS, and Windows.",
+    "category": "communication",
+    "categoryName": "Communication",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "GPL-3.0",
+    "distributionType": "open-source",
+    "features": [
+      "Native Rust + QtQuick engine with zero Electron overhead",
+      "Local-first SQLite FTS5 instant search and undo",
+      "Unified inbox for Gmail, Outlook, iCloud, IMAP, and JMAP",
+      "Built-in calendar, booking links, and MCP server"
+    ],
+    "languages": [
+      "Rust",
+      "QML",
+      "TypeScript"
+    ],
+    "tags": [
+      "email",
+      "rust",
+      "qt",
+      "calendar",
+      "mcp"
+    ],
+    "owner": "daedlock",
+    "logo": "/assets/logos/hyperbox.svg",
+    "stars": 0,
     "version": null,
     "publishedAt": null,
     "featured": false
@@ -2695,6 +2812,46 @@
     "featured": false
   },
   {
+    "id": "mirotalk",
+    "slug": "mirotalk",
+    "name": "MiroTalk",
+    "tagline": "Self-hosted P2P WebRTC video conferencing with no time limits.",
+    "description": "Open-source, self-hosted P2P WebRTC video conferencing for fast, private browser-based meetings with screen sharing, chat, whiteboard, and recording.",
+    "category": "communication",
+    "categoryName": "Communication",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "license": "AGPL-3.0",
+    "distributionType": "open-source",
+    "features": [
+      "Peer-to-peer WebRTC browser meeting rooms",
+      "Built-in screen sharing, chat, and whiteboard",
+      "Self-hostable via Docker or Node.js",
+      "No downloads, accounts, or time limits"
+    ],
+    "languages": [
+      "JavaScript",
+      "CSS",
+      "HTML"
+    ],
+    "tags": [
+      "webrtc",
+      "video-conferencing",
+      "self-hosted",
+      "p2p",
+      "chat"
+    ],
+    "owner": "miroslavpejic85",
+    "logo": "/assets/logos/mirotalk.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "misterdownloadmanager",
     "slug": "misterdownloadmanager",
     "name": "Mister Download Manager",
@@ -2734,6 +2891,40 @@
     "version": "v0.6.1",
     "publishedAt": "2026-12-20T04:07:44Z",
     "featured": true
+  },
+  {
+    "id": "mitnc",
+    "slug": "mitnc",
+    "name": "MITNC License",
+    "tagline": "MIT-style permissive software license (MIT + No Claude).",
+    "description": "MITNC-1.0 is an MIT-style permissive software license template granting broad usage rights with a restriction excluding Anthropic, PBC.",
+    "category": "developer-tools",
+    "categoryName": "Developer Tools",
+    "platforms": [
+      "windows",
+      "linux",
+      "macos"
+    ],
+    "license": "MITNC-1.0",
+    "distributionType": "source-available",
+    "features": [
+      "Drop-in MIT-style software license text",
+      "Clear permissive terms with explicit exclusion clause",
+      "Lightweight single-file repository template"
+    ],
+    "languages": [],
+    "tags": [
+      "license",
+      "mit",
+      "legal",
+      "template"
+    ],
+    "owner": "the-shop",
+    "logo": "/assets/logos/mitnc.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
   },
   {
     "id": "mornye-desktop",
@@ -3231,6 +3422,46 @@
     "stars": 6701,
     "version": "v0.9.9",
     "publishedAt": "2026-12-21T04:25:04Z",
+    "featured": false
+  },
+  {
+    "id": "opentick",
+    "slug": "opentick",
+    "name": "OpenTick",
+    "tagline": "Lightweight native TradingView alternative with zero API keys.",
+    "description": "An open-source TradingView alternative packaged into a single native binary with a 130 KB UI, ~8 MB RAM usage, zero dependencies, and no signup or API keys required.",
+    "category": "productivity",
+    "categoryName": "Productivity",
+    "platforms": [
+      "windows",
+      "linux",
+      "macos"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "Single native binary with 130 KB UI and ~8 MB RAM",
+      "Zero runtime dependencies and no signup required",
+      "Built with Rattle for lightweight performance",
+      "Dark and light theme market exploration views"
+    ],
+    "languages": [
+      "HTML",
+      "JavaScript",
+      "Starlark"
+    ],
+    "tags": [
+      "finance",
+      "charts",
+      "tradingview",
+      "rattle",
+      "lightweight"
+    ],
+    "owner": "RitOnchain",
+    "logo": "/assets/logos/opentick.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
     "featured": false
   },
   {
@@ -4460,6 +4691,44 @@
     "featured": true
   },
   {
+    "id": "try-omarchy-windows",
+    "slug": "try-omarchy-windows",
+    "name": "Try Omarchy Windows",
+    "tagline": "Run Omarchy Linux smoothly on Windows with zero hassle.",
+    "description": "Use Omarchy Linux (Arch + Hyprland) directly on Windows via a streamlined QEMU-based launcher with pre-configured graphics and setup.",
+    "category": "system-utilities",
+    "categoryName": "System Utilities",
+    "platforms": [
+      "windows"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "Run Omarchy Linux (Arch + Hyprland) on Windows",
+      "Automated QEMU virtual machine launcher",
+      "Zero dual-booting or manual partitioning needed",
+      "GPU-accelerated Venus rendering support"
+    ],
+    "languages": [
+      "Go",
+      "Python",
+      "PowerShell"
+    ],
+    "tags": [
+      "linux",
+      "omarchy",
+      "hyprland",
+      "windows",
+      "qemu"
+    ],
+    "owner": "omacom",
+    "logo": "/assets/logos/try-omarchy-windows.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "turso",
     "slug": "turso",
     "name": "Turso",
@@ -4497,6 +4766,87 @@
     "stars": 25636,
     "version": "v0.8.4",
     "publishedAt": "2026-11-20T09:28:03Z",
+    "featured": false
+  },
+  {
+    "id": "twindesk",
+    "slug": "twindesk",
+    "name": "TwinDesk",
+    "tagline": "Unify your computers, phones, and tablets as one workspace.",
+    "description": "Free, open-source cross-device continuity tool that shares screens, apps, files, clipboard, calls, texts, notifications, mouse, and keyboard across macOS, Windows, Linux, Android, iOS, and Web.",
+    "category": "system-utilities",
+    "categoryName": "System Utilities",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux",
+      "android"
+    ],
+    "license": "GPL-3.0",
+    "distributionType": "open-source",
+    "features": [
+      "Share screens, apps, files, clipboard, and input devices",
+      "Sync calls, texts, and notifications across OSes",
+      "Works on Windows, macOS, Linux, Android, iOS, and Web",
+      "Zero account, zero cloud, local-first architecture"
+    ],
+    "languages": [
+      "JavaScript",
+      "Kotlin",
+      "Swift"
+    ],
+    "tags": [
+      "continuity",
+      "screen-sharing",
+      "file-sharing",
+      "cross-platform",
+      "android"
+    ],
+    "owner": "InukaAsith",
+    "logo": "/assets/logos/twindesk.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": true
+  },
+  {
+    "id": "unslop-anything",
+    "slug": "unslop-anything",
+    "name": "Unslop Anything",
+    "tagline": "Agent skill that detects and fixes AI-looking UI and UX.",
+    "description": "An MIT-licensed agent skill that finds and repairs generic AI-generated UI/UX patterns across mobile apps, web apps, and websites.",
+    "category": "developer-tools",
+    "categoryName": "Developer Tools",
+    "platforms": [
+      "windows",
+      "linux",
+      "macos"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "Detects generic AI-generated UI and UX anti-patterns",
+      "Works across web apps, mobile apps, and websites",
+      "Built as a reusable agent skill and npm package",
+      "Improves accessibility, hierarchy, and visual craft"
+    ],
+    "languages": [
+      "JavaScript",
+      "Rust",
+      "TypeScript"
+    ],
+    "tags": [
+      "ai",
+      "ui",
+      "ux",
+      "design",
+      "agent-skills"
+    ],
+    "owner": "erkamyaman",
+    "logo": "/assets/logos/unslop-anything.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
     "featured": false
   },
   {

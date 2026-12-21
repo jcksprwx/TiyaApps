@@ -1,0 +1,53 @@
+{
+  "id": "mirotalk",
+  "slug": "mirotalk",
+  "name": "MiroTalk",
+  "tagline": "Self-hosted P2P WebRTC video conferencing with no time limits.",
+  "description": "Open-source, self-hosted P2P WebRTC video conferencing for fast, private browser-based meetings with screen sharing, chat, whiteboard, and recording.",
+  "longDescription": "MiroTalk delivers lightweight, decentralized peer-to-peer video meeting rooms straight in the browser with no downloads, no accounts, and no time limits.",
+  "repository": {
+    "owner": "miroslavpejic85",
+    "name": "mirotalk",
+    "url": "https://github.com/miroslavpejic85/mirotalk"
+  },
+  "website": "https://p2p.mirotalk.com",
+  "logo": "/assets/logos/mirotalk.png",
+  "screenshots": [
+    "/assets/screenshots/mirotalk-1.png"
+  ],
+  "category": "communication",
+  "platforms": [
+    "linux",
+    "windows",
+    "macos"
+  ],
+  "license": "AGPL-3.0",
+  "licenseUrl": "https://github.com/miroslavpejic85/mirotalk/blob/master/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "JavaScript",
+    "CSS",
+    "HTML"
+  ],
+  "features": [
+    "Peer-to-peer WebRTC browser meeting rooms",
+    "Built-in screen sharing, chat, and whiteboard",
+    "Self-hostable via Docker or Node.js",
+    "No downloads, accounts, or time limits"
+  ],
+  "tags": [
+    "webrtc",
+    "video-conferencing",
+    "self-hosted",
+    "p2p",
+    "chat"
+  ],
+  "featured": false,
+  "recommended": true,
+  "addedAt": "2026-12-21",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": false,
+    "includePrereleases": false
+  }
+}

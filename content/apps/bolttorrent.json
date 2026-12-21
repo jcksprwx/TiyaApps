@@ -1,0 +1,56 @@
+{
+  "id": "bolttorrent",
+  "slug": "bolttorrent",
+  "name": "BoltTorrent",
+  "tagline": "Fast native BitTorrent client built in Rust with GPU-accelerated UI.",
+  "description": "A fast BitTorrent client for Windows and macOS built in Rust with a native GPU-accelerated window, qBittorrent Web API compatibility, and VPN kill switch seeding protection.",
+  "longDescription": "BoltTorrent combines a high-performance Rust BitTorrent engine with a responsive GPUI desktop interface, two visual themes, qBittorrent-compatible Web API support, I2P, BitTorrent v2, and built-in VPN-only seeding with a kill switch.",
+  "repository": {
+    "owner": "Piwqust",
+    "name": "BoltTorrent",
+    "url": "https://github.com/Piwqust/BoltTorrent"
+  },
+  "website": "",
+  "logo": "/assets/logos/bolttorrent.svg",
+  "screenshots": [
+    "/assets/screenshots/bolttorrent-1.png",
+    "/assets/screenshots/bolttorrent-2.png"
+  ],
+  "category": "internet-browsers",
+  "platforms": [
+    "windows",
+    "macos"
+  ],
+  "license": "Apache-2.0",
+  "licenseUrl": "https://github.com/Piwqust/BoltTorrent/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "Rust",
+    "Python",
+    "PowerShell"
+  ],
+  "features": [
+    "Native GPU-accelerated desktop UI powered by Rust",
+    "qBittorrent-compatible Web API support",
+    "VPN-only seeding with built-in kill switch",
+    "BitTorrent v2 and I2P protocol support"
+  ],
+  "tags": [
+    "bittorrent",
+    "rust",
+    "gpui",
+    "vpn",
+    "p2p"
+  ],
+  "systemRequirements": [
+    "Windows 10/11 or macOS"
+  ],
+  "featured": false,
+  "recommended": true,
+  "addedAt": "2026-12-21",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  }
+}

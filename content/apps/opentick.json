@@ -1,0 +1,54 @@
+{
+  "id": "opentick",
+  "slug": "opentick",
+  "name": "OpenTick",
+  "tagline": "Lightweight native TradingView alternative with zero API keys.",
+  "description": "An open-source TradingView alternative packaged into a single native binary with a 130 KB UI, ~8 MB RAM usage, zero dependencies, and no signup or API keys required.",
+  "longDescription": "Written in Anthropic's Rattle framework, OpenTick delivers fast, self-contained market charting and exploration in a tiny native executable with minimal memory footprint.",
+  "repository": {
+    "owner": "RitOnchain",
+    "name": "opentick",
+    "url": "https://github.com/RitOnchain/opentick"
+  },
+  "website": "https://x.com/RitOnchain",
+  "logo": "/assets/logos/opentick.png",
+  "screenshots": [
+    "/assets/screenshots/opentick-1.png",
+    "/assets/screenshots/opentick-2.png"
+  ],
+  "category": "productivity",
+  "platforms": [
+    "windows",
+    "linux",
+    "macos"
+  ],
+  "license": "MIT",
+  "licenseUrl": "https://github.com/RitOnchain/opentick/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "HTML",
+    "JavaScript",
+    "Starlark"
+  ],
+  "features": [
+    "Single native binary with 130 KB UI and ~8 MB RAM",
+    "Zero runtime dependencies and no signup required",
+    "Built with Rattle for lightweight performance",
+    "Dark and light theme market exploration views"
+  ],
+  "tags": [
+    "finance",
+    "charts",
+    "tradingview",
+    "rattle",
+    "lightweight"
+  ],
+  "featured": false,
+  "recommended": false,
+  "addedAt": "2026-12-21",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": false,
+    "includePrereleases": false
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "unslop-anything",
+  "slug": "unslop-anything",
+  "name": "Unslop Anything",
+  "tagline": "Agent skill that detects and fixes AI-looking UI and UX.",
+  "description": "An MIT-licensed agent skill that finds and repairs generic AI-generated UI/UX patterns across mobile apps, web apps, and websites.",
+  "longDescription": "Unslop Anything analyzes typography, layout rhythm, contrast, accessibility, and visual hierarchy to turn generic AI-looking interfaces into distinctive, polished designs.",
+  "repository": {
+    "owner": "erkamyaman",
+    "name": "unslop-anything",
+    "url": "https://github.com/erkamyaman/unslop-anything"
+  },
+  "website": "https://www.npmjs.com/package/unslop-anything",
+  "logo": "/assets/logos/unslop-anything.png",
+  "screenshots": [
+    "/assets/screenshots/unslop-anything-1.png"
+  ],
+  "category": "developer-tools",
+  "platforms": [
+    "windows",
+    "linux",
+    "macos"
+  ],
+  "license": "MIT",
+  "licenseUrl": "https://github.com/erkamyaman/unslop-anything/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "JavaScript",
+    "Rust",
+    "TypeScript"
+  ],
+  "features": [
+    "Detects generic AI-generated UI and UX anti-patterns",
+    "Works across web apps, mobile apps, and websites",
+    "Built as a reusable agent skill and npm package",
+    "Improves accessibility, hierarchy, and visual craft"
+  ],
+  "tags": [
+    "ai",
+    "ui",
+    "ux",
+    "design",
+    "agent-skills"
+  ],
+  "featured": false,
+  "recommended": false,
+  "addedAt": "2026-12-21",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "hyperbox",
+  "slug": "hyperbox",
+  "name": "Hyperbox",
+  "tagline": "Hyper-fast native email client written in Rust and Qt.",
+  "description": "A modern, open-source, local-first email client written in Rust and QtQuick with instant SQLite FTS5 search, built-in calendar, and MCP server support for Linux, macOS, and Windows.",
+  "longDescription": "Hyperbox avoids Electron and embedded browsers entirely, rendering HTML emails directly through litehtml and GPU-accelerated QtQuick components for instant startup, offline speed, unified IMAP/JMAP/Gmail/Outlook inboxes, and built-in scheduling.",
+  "repository": {
+    "owner": "daedlock",
+    "name": "hyperbox",
+    "url": "https://github.com/daedlock/hyperbox"
+  },
+  "website": "https://hyperbox.email",
+  "logo": "/assets/logos/hyperbox.svg",
+  "screenshots": [
+    "/assets/screenshots/hyperbox-1.png",
+    "/assets/screenshots/hyperbox-2.png"
+  ],
+  "category": "communication",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "license": "GPL-3.0",
+  "licenseUrl": "https://github.com/daedlock/hyperbox/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "Rust",
+    "QML",
+    "TypeScript"
+  ],
+  "features": [
+    "Native Rust + QtQuick engine with zero Electron overhead",
+    "Local-first SQLite FTS5 instant search and undo",
+    "Unified inbox for Gmail, Outlook, iCloud, IMAP, and JMAP",
+    "Built-in calendar, booking links, and MCP server"
+  ],
+  "tags": [
+    "email",
+    "rust",
+    "qt",
+    "calendar",
+    "mcp"
+  ],
+  "featured": false,
+  "recommended": true,
+  "addedAt": "2026-12-21",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  }
+}
