@@ -35,7 +35,7 @@
     ],
     "owner": "ip7z",
     "logo": "/assets/logos/7zip.svg",
-    "stars": 4854,
+    "stars": 4855,
     "version": "26.06",
     "publishedAt": "2026-11-07T11:45:33Z",
     "featured": false
@@ -75,7 +75,7 @@
     ],
     "owner": "ACE-Music",
     "logo": "/assets/logos/ace-music-v1-flash.svg",
-    "stars": 6228,
+    "stars": 6592,
     "version": "v0.3.2",
     "publishedAt": "2026-12-18T03:30:02Z",
     "featured": true
@@ -111,7 +111,7 @@
     ],
     "owner": "xsser",
     "logo": "/assets/logos/agx.svg",
-    "stars": 778,
+    "stars": 780,
     "version": null,
     "publishedAt": null,
     "featured": false
@@ -188,7 +188,7 @@
     ],
     "owner": "ankidroid",
     "logo": "/assets/logos/ankidroid.png",
-    "stars": 12510,
+    "stars": 12514,
     "version": "v2.25.3",
     "publishedAt": "2026-10-17T15:34:13Z",
     "featured": false
@@ -226,7 +226,7 @@
     ],
     "owner": "anthropics",
     "logo": "/assets/logos/anthropic-sdk-rust.svg",
-    "stars": 228,
+    "stars": 234,
     "version": "v0.3.0",
     "publishedAt": "2026-12-18T18:45:02Z",
     "featured": false
@@ -262,7 +262,7 @@
     ],
     "owner": "RoutineMiku",
     "logo": "/assets/logos/apkstart.svg",
-    "stars": 13269,
+    "stars": 13292,
     "version": "v0.6.7",
     "publishedAt": "2026-12-15T13:58:51Z",
     "featured": false
@@ -297,7 +297,7 @@
     ],
     "owner": "Ray-lea",
     "logo": "/assets/logos/argus.svg",
-    "stars": 29022,
+    "stars": 29668,
     "version": "v0.9.1",
     "publishedAt": "2026-12-17T20:01:33Z",
     "featured": false
@@ -336,7 +336,7 @@
     ],
     "owner": "storytold",
     "logo": "/assets/logos/artcraft.svg",
-    "stars": 44033,
+    "stars": 44044,
     "version": "artcraft-v0.41.1",
     "publishedAt": "2026-11-07T02:49:42Z",
     "featured": true
@@ -375,7 +375,7 @@
     ],
     "owner": "ArtefactApp",
     "logo": "/assets/logos/artefact.png",
-    "stars": 1128,
+    "stars": 1129,
     "version": "v3.0.0-beta.13",
     "publishedAt": "2026-12-18T14:46:24Z",
     "featured": false
@@ -415,7 +415,7 @@
     ],
     "owner": "audacity",
     "logo": "/assets/logos/audacity.png",
-    "stars": 19397,
+    "stars": 19401,
     "version": "Audacity-4.0.2",
     "publishedAt": "2026-11-02T10:01:34Z",
     "featured": true
@@ -457,7 +457,7 @@
     ],
     "owner": "dvar0",
     "logo": "/assets/logos/autochart.svg",
-    "stars": 181,
+    "stars": 185,
     "version": "v0.3.1",
     "publishedAt": "2026-12-16T22:37:27Z",
     "featured": false
@@ -531,7 +531,7 @@
     ],
     "owner": "picogeeks",
     "logo": "/assets/logos/blip.svg",
-    "stars": 328,
+    "stars": 344,
     "version": "v0.8.1",
     "publishedAt": "2026-12-20T18:58:40Z",
     "featured": false
@@ -570,7 +570,7 @@
     ],
     "owner": "bookorbit",
     "logo": "/assets/logos/bookorbit.svg",
-    "stars": 8646,
+    "stars": 8680,
     "version": "v3.13.0",
     "publishedAt": "2026-12-16T16:17:49Z",
     "featured": false
@@ -613,7 +613,7 @@
     ],
     "owner": "brave",
     "logo": "/assets/logos/brave.png",
-    "stars": 24546,
+    "stars": 24544,
     "version": "v1.101.67",
     "publishedAt": "2026-12-18T07:25:15Z",
     "featured": true
@@ -652,7 +652,7 @@
     ],
     "owner": "storytold",
     "logo": "/assets/logos/cadcraft.png",
-    "stars": 9163,
+    "stars": 9172,
     "version": "v0.22.1",
     "publishedAt": "2026-12-17T08:05:23Z",
     "featured": false
@@ -693,7 +693,7 @@
     ],
     "owner": "openai",
     "logo": "/assets/logos/codex.svg",
-    "stars": 139340,
+    "stars": 139395,
     "version": "rust-v0.179.0",
     "publishedAt": "2026-12-17T22:51:58Z",
     "featured": true
@@ -732,7 +732,7 @@
     ],
     "owner": "storytold",
     "logo": "/assets/logos/craft-anything.png",
-    "stars": 54398,
+    "stars": 54479,
     "version": "v0.7.0",
     "publishedAt": "2026-12-08T17:40:00Z",
     "featured": true
@@ -771,7 +771,7 @@
     ],
     "owner": "storytold",
     "logo": "/assets/logos/craft-launcher.svg",
-    "stars": 6192,
+    "stars": 6195,
     "version": "v0.21.0",
     "publishedAt": "2026-12-14T20:22:40Z",
     "featured": false
@@ -810,7 +810,7 @@
     ],
     "owner": "storytold",
     "logo": "/assets/logos/deckcraft.png",
-    "stars": 5230,
+    "stars": 5233,
     "version": "v0.20.0",
     "publishedAt": "2026-11-28T20:55:59Z",
     "featured": false
@@ -846,7 +846,7 @@
     ],
     "owner": "deepseek-ai",
     "logo": "/assets/logos/deepseek-ocr-2.svg",
-    "stars": 3703,
+    "stars": 3710,
     "version": null,
     "publishedAt": null,
     "featured": false
@@ -885,7 +885,7 @@
     ],
     "owner": "storytold",
     "logo": "/assets/logos/designcraft.png",
-    "stars": 5623,
+    "stars": 5626,
     "version": "v0.23.0",
     "publishedAt": "2026-12-20T02:06:11Z",
     "featured": false
@@ -919,7 +919,7 @@
     ],
     "owner": "lymvista",
     "logo": "/assets/logos/deskdive.png",
-    "stars": 4458,
+    "stars": 4610,
     "version": "v0.4.1",
     "publishedAt": "2026-12-20T00:50:36Z",
     "featured": false
@@ -962,7 +962,7 @@
     ],
     "owner": "ARahim3",
     "logo": "/assets/logos/digup.svg",
-    "stars": 7096,
+    "stars": 7107,
     "version": "v0.6.2",
     "publishedAt": "2026-10-21T18:32:07Z",
     "featured": true
@@ -1002,9 +1002,9 @@
     ],
     "owner": "jgraph",
     "logo": "/assets/logos/drawio-desktop.png",
-    "stars": 64535,
-    "version": "v32.8.8",
-    "publishedAt": "2026-12-15T08:25:32Z",
+    "stars": 64543,
+    "version": "v33.0.6",
+    "publishedAt": "2026-12-20T22:00:56Z",
     "featured": false
   },
   {
@@ -1041,7 +1041,7 @@
     ],
     "owner": "storytold",
     "logo": "/assets/logos/effectcraft.png",
-    "stars": 10010,
+    "stars": 10017,
     "version": "v0.27.0",
     "publishedAt": "2026-12-20T14:17:33Z",
     "featured": true
@@ -1079,7 +1079,7 @@
     ],
     "owner": "doorlessai",
     "logo": "/assets/logos/explainer-video.svg",
-    "stars": 4361,
+    "stars": 4541,
     "version": null,
     "publishedAt": null,
     "featured": false
@@ -1118,7 +1118,7 @@
     ],
     "owner": "storytold",
     "logo": "/assets/logos/figcraft.png",
-    "stars": 6154,
+    "stars": 6158,
     "version": "v0.21.0",
     "publishedAt": "2026-12-16T13:18:18Z",
     "featured": false
@@ -1155,7 +1155,7 @@
     ],
     "owner": "storytold",
     "logo": "/assets/logos/filmcraft.png",
-    "stars": 20157,
+    "stars": 20167,
     "version": "v0.21.1",
     "publishedAt": "2026-12-07T05:12:12Z",
     "featured": false
@@ -1193,7 +1193,7 @@
     ],
     "owner": "marcoarment",
     "logo": "/assets/logos/flame.svg",
-    "stars": 771,
+    "stars": 797,
     "version": null,
     "publishedAt": null,
     "featured": false
@@ -1232,7 +1232,7 @@
     ],
     "owner": "builtbybel",
     "logo": "/assets/logos/fluentcleaner.png",
-    "stars": 8437,
+    "stars": 8445,
     "version": "26.12.26",
     "publishedAt": "2026-12-20T10:24:56Z",
     "featured": true
@@ -1383,9 +1383,9 @@
     ],
     "owner": "nodemode-dev",
     "logo": "/assets/logos/formcut.svg",
-    "stars": 21,
-    "version": "v2.37.2",
-    "publishedAt": "2026-12-20T20:38:12Z",
+    "stars": 22,
+    "version": "v2.37.3",
+    "publishedAt": "2026-12-21T03:37:32Z",
     "featured": true
   },
   {
@@ -1498,8 +1498,8 @@
     "owner": "nodemode-dev",
     "logo": "/assets/logos/formpath.svg",
     "stars": 10,
-    "version": "v0.75.1",
-    "publishedAt": "2026-12-20T20:38:13Z",
+    "version": "v0.76.0",
+    "publishedAt": "2026-12-21T01:09:13Z",
     "featured": false
   },
   {
@@ -1726,8 +1726,8 @@
     "owner": "nodemode-dev",
     "logo": "/assets/logos/formwav.svg",
     "stars": 11,
-    "version": "v2.48.4",
-    "publishedAt": "2026-12-19T00:45:59Z",
+    "version": "v2.48.5",
+    "publishedAt": "2026-12-21T01:09:18Z",
     "featured": false
   },
   {
@@ -1759,7 +1759,7 @@
     ],
     "owner": "walidboulanouar",
     "logo": "/assets/logos/freefall.png",
-    "stars": 35929,
+    "stars": 36665,
     "version": "v0.3.0",
     "publishedAt": "2026-12-17T06:43:31Z",
     "featured": false
@@ -1795,7 +1795,7 @@
     ],
     "owner": "shadijhade",
     "logo": "/assets/logos/glint.svg",
-    "stars": 379,
+    "stars": 425,
     "version": "v0.25.0",
     "publishedAt": "2026-12-19T22:04:52Z",
     "featured": false
@@ -1836,7 +1836,7 @@
     ],
     "owner": "godotengine",
     "logo": "/assets/logos/godot.png",
-    "stars": 122555,
+    "stars": 122580,
     "version": "4.8-stable",
     "publishedAt": "2026-12-10T19:16:23Z",
     "featured": true
@@ -1877,7 +1877,7 @@
     ],
     "owner": "aaif-goose",
     "logo": "/assets/logos/goose.png",
-    "stars": 57936,
+    "stars": 57951,
     "version": "v1.64.0",
     "publishedAt": "2026-12-17T17:58:54Z",
     "featured": true
@@ -1916,7 +1916,7 @@
     ],
     "owner": "storytold",
     "logo": "/assets/logos/gridcraft.png",
-    "stars": 8290,
+    "stars": 8295,
     "version": "v0.20.0",
     "publishedAt": "2026-11-29T04:23:55Z",
     "featured": false
@@ -1957,7 +1957,7 @@
     ],
     "owner": "HandBrake",
     "logo": "/assets/logos/handbrake.png",
-    "stars": 25454,
+    "stars": 25459,
     "version": "1.12.0",
     "publishedAt": "2026-12-20T19:02:19Z",
     "featured": false
@@ -1992,7 +1992,7 @@
     ],
     "owner": "heartleo",
     "logo": "/assets/logos/heartleo-zlib.svg",
-    "stars": 6694,
+    "stars": 6711,
     "version": "v0.0.18",
     "publishedAt": "2026-12-20T11:58:30Z",
     "featured": false
@@ -2031,7 +2031,7 @@
     ],
     "owner": "helix-editor",
     "logo": "/assets/logos/helix.png",
-    "stars": 47344,
+    "stars": 47347,
     "version": "25.07.1",
     "publishedAt": "2025-07-18T15:13:19Z",
     "featured": true
@@ -2068,7 +2068,7 @@
     ],
     "owner": "0x4m4",
     "logo": "/assets/logos/hexstrike-ai.png",
-    "stars": 16138,
+    "stars": 16175,
     "version": null,
     "publishedAt": null,
     "featured": false
@@ -2106,7 +2106,7 @@
     ],
     "owner": "Dazfasta",
     "logo": "/assets/logos/hypermouse.svg",
-    "stars": 117,
+    "stars": 118,
     "version": "v1.2.0",
     "publishedAt": "2026-12-19T04:43:32Z",
     "featured": false
@@ -2145,7 +2145,7 @@
     ],
     "owner": "Jaksenc",
     "logo": "/assets/logos/icon-design.svg",
-    "stars": 1048,
+    "stars": 1054,
     "version": "v0.2.0",
     "publishedAt": "2026-12-09T23:07:58Z",
     "featured": false
@@ -2185,7 +2185,7 @@
     ],
     "owner": "tiann",
     "logo": "/assets/logos/idroid.svg",
-    "stars": 17637,
+    "stars": 17798,
     "version": "v0.11.0",
     "publishedAt": "2026-12-19T11:10:20Z",
     "featured": true
@@ -2226,7 +2226,7 @@
     ],
     "owner": "rizonesoft",
     "logo": "/assets/logos/impossible-os.svg",
-    "stars": 1328,
+    "stars": 1348,
     "version": null,
     "publishedAt": null,
     "featured": false
@@ -2265,7 +2265,7 @@
     ],
     "owner": "keepassxreboot",
     "logo": "/assets/logos/keepassxc.png",
-    "stars": 30749,
+    "stars": 30755,
     "version": "2.8.0",
     "publishedAt": "2026-10-21T21:57:23Z",
     "featured": true
@@ -2304,7 +2304,7 @@
     ],
     "owner": "koreader",
     "logo": "/assets/logos/koreader.svg",
-    "stars": 31938,
+    "stars": 31943,
     "version": "v2026.07.1",
     "publishedAt": "2026-08-01T11:10:30Z",
     "featured": false
@@ -2345,7 +2345,7 @@
     ],
     "owner": "KDE",
     "logo": "/assets/logos/krita.svg",
-    "stars": 11011,
+    "stars": 11018,
     "version": null,
     "publishedAt": null,
     "featured": false
@@ -2382,7 +2382,7 @@
     ],
     "owner": "storytold",
     "logo": "/assets/logos/lightcraft.png",
-    "stars": 17118,
+    "stars": 17121,
     "version": "v0.23.0",
     "publishedAt": "2026-12-13T22:58:14Z",
     "featured": false
@@ -2424,7 +2424,7 @@
     ],
     "owner": "PurpleDoubleD",
     "logo": "/assets/logos/locally-uncensored.png",
-    "stars": 9988,
+    "stars": 10012,
     "version": "v3.1.8",
     "publishedAt": "2026-12-15T02:59:34Z",
     "featured": true
@@ -2465,7 +2465,7 @@
     ],
     "owner": "localsend",
     "logo": "/assets/logos/localsend.png",
-    "stars": 105134,
+    "stars": 105199,
     "version": "v1.19.1",
     "publishedAt": "2026-12-12T13:22:09Z",
     "featured": true
@@ -2504,7 +2504,7 @@
     ],
     "owner": "storytold",
     "logo": "/assets/logos/loopcraft.png",
-    "stars": 306,
+    "stars": 312,
     "version": null,
     "publishedAt": null,
     "featured": false
@@ -2536,7 +2536,7 @@
     ],
     "owner": "alexrel",
     "logo": "/assets/logos/macamp.svg",
-    "stars": 324,
+    "stars": 325,
     "version": "v0.20",
     "publishedAt": "2026-12-20T00:22:43Z",
     "featured": false
@@ -2575,7 +2575,7 @@
     ],
     "owner": "storytold",
     "logo": "/assets/logos/materialcraft.png",
-    "stars": 589,
+    "stars": 593,
     "version": "v0.5.0",
     "publishedAt": "2026-12-07T12:12:33Z",
     "featured": false
@@ -2615,7 +2615,7 @@
     ],
     "owner": "aarush-io",
     "logo": "/assets/logos/melo.png",
-    "stars": 714,
+    "stars": 716,
     "version": "v1.6.0",
     "publishedAt": "2026-12-17T13:39:20Z",
     "featured": true
@@ -2653,7 +2653,7 @@
     ],
     "owner": "MorpheApp",
     "logo": "/assets/logos/microg-re.webp",
-    "stars": 7275,
+    "stars": 7289,
     "version": "7.6.2",
     "publishedAt": "2026-12-14T19:38:49Z",
     "featured": false
@@ -2689,7 +2689,7 @@
     ],
     "owner": "westpoint-io",
     "logo": "/assets/logos/mimik.svg",
-    "stars": 2788,
+    "stars": 2803,
     "version": "desktop-v1.4.0",
     "publishedAt": "2026-12-15T19:45:50Z",
     "featured": false
@@ -2730,7 +2730,7 @@
     ],
     "owner": "anefzaoui",
     "logo": "/assets/logos/misterdownloadmanager.png",
-    "stars": 26126,
+    "stars": 26184,
     "version": "v0.6.1",
     "publishedAt": "2026-12-20T04:07:44Z",
     "featured": true
@@ -2811,7 +2811,7 @@
     ],
     "owner": "mornyeapp",
     "logo": "/assets/logos/mornye.png",
-    "stars": 8758,
+    "stars": 8771,
     "version": "v5.5.5",
     "publishedAt": "2026-12-18T19:04:29Z",
     "featured": false
@@ -2852,7 +2852,7 @@
     ],
     "owner": "MorpheApp",
     "logo": "/assets/logos/morphe-manager.svg",
-    "stars": 11813,
+    "stars": 11819,
     "version": "v2.12.0",
     "publishedAt": "2026-12-20T12:11:44Z",
     "featured": true
@@ -2929,7 +2929,7 @@
     ],
     "owner": "neovim",
     "logo": "/assets/logos/neovim.png",
-    "stars": 104499,
+    "stars": 104506,
     "version": "v0.13.0",
     "publishedAt": "2026-12-09T17:42:01Z",
     "featured": false
@@ -2966,7 +2966,7 @@
     ],
     "owner": "net-merge",
     "logo": "/assets/logos/net-merge.png",
-    "stars": 5133,
+    "stars": 5142,
     "version": "v0.4.6",
     "publishedAt": "2026-12-15T07:36:03Z",
     "featured": false
@@ -3003,7 +3003,7 @@
     ],
     "owner": "notepad-plus-plus",
     "logo": "/assets/logos/notepad-plus-plus.svg",
-    "stars": 30213,
+    "stars": 30212,
     "version": "v8.9.9.1",
     "publishedAt": "2026-11-12T01:22:26Z",
     "featured": false
@@ -3043,7 +3043,7 @@
     ],
     "owner": "obsproject",
     "logo": "/assets/logos/obs-studio.png",
-    "stars": 81338,
+    "stars": 81351,
     "version": "33.0.3",
     "publishedAt": "2026-11-22T02:06:35Z",
     "featured": true
@@ -3080,7 +3080,7 @@
     ],
     "owner": "gogoymh",
     "logo": "/assets/logos/ontology-anything.svg",
-    "stars": 1518,
+    "stars": 1640,
     "version": "v0.1.0",
     "publishedAt": "2026-12-13T09:55:27Z",
     "featured": false
@@ -3115,7 +3115,7 @@
     ],
     "owner": "ignotusbucius",
     "logo": "/assets/logos/open-quickshare.png",
-    "stars": 99,
+    "stars": 100,
     "version": "v0.21.0",
     "publishedAt": "2026-12-15T16:18:48Z",
     "featured": false
@@ -3155,7 +3155,7 @@
     ],
     "owner": "openface-ai",
     "logo": "/assets/logos/openface.svg",
-    "stars": 525,
+    "stars": 528,
     "version": "v0.5.0",
     "publishedAt": "2026-12-19T12:34:10Z",
     "featured": false
@@ -3191,7 +3191,7 @@
     ],
     "owner": "bonfiglioalessio",
     "logo": "/assets/logos/openlauncher.png",
-    "stars": 216,
+    "stars": 221,
     "version": "v1.6.0",
     "publishedAt": "2026-12-19T13:04:44Z",
     "featured": false
@@ -3228,9 +3228,9 @@
     ],
     "owner": "saadkamal",
     "logo": "/assets/logos/opensky.svg",
-    "stars": 6558,
-    "version": "v0.9.8",
-    "publishedAt": "2026-12-20T19:57:28Z",
+    "stars": 6701,
+    "version": "v0.9.9",
+    "publishedAt": "2026-12-21T04:25:04Z",
     "featured": false
   },
   {
@@ -3265,7 +3265,7 @@
     ],
     "owner": "justshivv",
     "logo": "/assets/logos/opentune.png",
-    "stars": 1542,
+    "stars": 1548,
     "version": "v1.2.0",
     "publishedAt": "2026-12-09T06:16:10Z",
     "featured": true
@@ -3301,7 +3301,7 @@
     ],
     "owner": "itsfatduck",
     "logo": "/assets/logos/optimizerduck.png",
-    "stars": 14759,
+    "stars": 14784,
     "version": "v2.30.0",
     "publishedAt": "2026-12-05T14:23:39Z",
     "featured": false
@@ -3337,7 +3337,7 @@
     ],
     "owner": "facebookincubator",
     "logo": "/assets/logos/origami-oss.svg",
-    "stars": 628,
+    "stars": 637,
     "version": null,
     "publishedAt": null,
     "featured": false
@@ -3376,7 +3376,7 @@
     ],
     "owner": "storytold",
     "logo": "/assets/logos/pdfcraft.png",
-    "stars": 24069,
+    "stars": 24094,
     "version": "v0.23.2",
     "publishedAt": "2026-12-02T11:09:44Z",
     "featured": true
@@ -3416,7 +3416,7 @@
     ],
     "owner": "ersinkoc",
     "logo": "/assets/logos/phonebox.svg",
-    "stars": 18655,
+    "stars": 18725,
     "version": "v0.11.8",
     "publishedAt": "2026-12-19T14:50:28Z",
     "featured": false
@@ -3453,7 +3453,7 @@
     ],
     "owner": "storytold",
     "logo": "/assets/logos/photocraft.png",
-    "stars": 85288,
+    "stars": 85324,
     "version": "v0.24.6",
     "publishedAt": "2026-12-10T22:33:27Z",
     "featured": false
@@ -3529,7 +3529,7 @@
     ],
     "owner": "microsoft",
     "logo": "/assets/logos/powertoys.svg",
-    "stars": 142613,
+    "stars": 142627,
     "version": "v0.102.3290",
     "publishedAt": "2026-12-01T04:59:17Z",
     "featured": true
@@ -3569,7 +3569,7 @@
     ],
     "owner": "FortoGraphy",
     "logo": "/assets/logos/prism-download-manager.png",
-    "stars": 6060,
+    "stars": 6127,
     "version": "v1.4.2",
     "publishedAt": "2026-12-20T11:40:33Z",
     "featured": false
@@ -3608,7 +3608,7 @@
     ],
     "owner": "qbittorrent",
     "logo": "/assets/logos/qbittorrent.svg",
-    "stars": 42905,
+    "stars": 42917,
     "version": "release-5.3.1",
     "publishedAt": "2026-11-24T08:51:57Z",
     "featured": false
@@ -3643,7 +3643,7 @@
     ],
     "owner": "anthropics",
     "logo": "/assets/logos/rattle.svg",
-    "stars": 25313,
+    "stars": 26611,
     "version": null,
     "publishedAt": null,
     "featured": false
@@ -3680,7 +3680,7 @@
     ],
     "owner": "actionbook",
     "logo": "/assets/logos/rust-skills.svg",
-    "stars": 1886,
+    "stars": 1887,
     "version": null,
     "publishedAt": null,
     "featured": false
@@ -3721,7 +3721,7 @@
     ],
     "owner": "rustdesk",
     "logo": "/assets/logos/rustdesk.png",
-    "stars": 136574,
+    "stars": 136631,
     "version": "1.5.5",
     "publishedAt": "2026-12-08T11:40:02Z",
     "featured": true
@@ -3755,7 +3755,7 @@
     ],
     "owner": "RustJX",
     "logo": "/assets/logos/rustjx.svg",
-    "stars": 331,
+    "stars": 332,
     "version": "v0.3.1",
     "publishedAt": "2026-12-18T23:50:15Z",
     "featured": false
@@ -3792,7 +3792,7 @@
     ],
     "owner": "danieldaeschle",
     "logo": "/assets/logos/rusty-teams.png",
-    "stars": 3539,
+    "stars": 3565,
     "version": "v0.11.0",
     "publishedAt": "2026-12-18T22:43:47Z",
     "featured": false
@@ -3832,7 +3832,7 @@
     ],
     "owner": "gelenmedya",
     "logo": "/assets/logos/rustyfiles.svg",
-    "stars": 16701,
+    "stars": 17007,
     "version": "v1.3.2",
     "publishedAt": "2026-12-20T18:26:03Z",
     "featured": true
@@ -3868,7 +3868,7 @@
     ],
     "owner": "d4rken-org",
     "logo": "/assets/logos/sdmaid-se.png",
-    "stars": 8746,
+    "stars": 8752,
     "version": "v2.3.0-rc0",
     "publishedAt": "2026-12-11T22:31:07Z",
     "featured": true
@@ -3905,7 +3905,7 @@
     ],
     "owner": "ShareX",
     "logo": "/assets/logos/sharex.png",
-    "stars": 42469,
+    "stars": 42483,
     "version": "v22.5.0",
     "publishedAt": "2026-11-26T18:27:47Z",
     "featured": true
@@ -3940,7 +3940,7 @@
     ],
     "owner": "erkamyaman",
     "logo": "/assets/logos/sleepytoken.png",
-    "stars": 2331,
+    "stars": 2363,
     "version": "v1.1.0",
     "publishedAt": "2026-12-14T09:00:26Z",
     "featured": false
@@ -3977,7 +3977,7 @@
     ],
     "owner": "hthoene",
     "logo": "/assets/logos/soulshale.svg",
-    "stars": 361,
+    "stars": 371,
     "version": null,
     "publishedAt": null,
     "featured": false
@@ -4016,7 +4016,7 @@
     ],
     "owner": "storytold",
     "logo": "/assets/logos/soundcraft.png",
-    "stars": 4857,
+    "stars": 4861,
     "version": "v0.21.0",
     "publishedAt": "2026-11-29T07:39:09Z",
     "featured": false
@@ -4053,7 +4053,7 @@
     ],
     "owner": "CodeWithCJ",
     "logo": "/assets/logos/sparkyfitness.svg",
-    "stars": 7512,
+    "stars": 7519,
     "version": "v1.13.2",
     "publishedAt": "2026-11-30T19:03:58Z",
     "featured": false
@@ -4093,7 +4093,7 @@
     ],
     "owner": "yaji33",
     "logo": "/assets/logos/stiq.png",
-    "stars": 59,
+    "stars": 60,
     "version": "v0.2.2",
     "publishedAt": "2026-12-20T13:35:20Z",
     "featured": false
@@ -4135,7 +4135,7 @@
     ],
     "owner": "Avaneesh-Inamdar",
     "logo": "/assets/logos/stream-tube-desktop.png",
-    "stars": 3040,
+    "stars": 3046,
     "version": "v1.0.7",
     "publishedAt": "2026-12-13T19:50:23Z",
     "featured": false
@@ -4174,7 +4174,7 @@
     ],
     "owner": "syncthing",
     "logo": "/assets/logos/syncthing.svg",
-    "stars": 91912,
+    "stars": 91925,
     "version": "v2.2.0",
     "publishedAt": "2026-12-08T10:17:33Z",
     "featured": false
@@ -4214,7 +4214,7 @@
     ],
     "owner": "LewisOrton",
     "logo": "/assets/logos/tailremote.png",
-    "stars": 12321,
+    "stars": 12515,
     "version": "v2.3.2",
     "publishedAt": "2026-12-19T14:05:46Z",
     "featured": false
@@ -4251,7 +4251,7 @@
     ],
     "owner": "dimzfrantic",
     "logo": "/assets/logos/tele2drive.png",
-    "stars": 540,
+    "stars": 546,
     "version": "v0.11.1",
     "publishedAt": "2026-12-10T07:36:44Z",
     "featured": false
@@ -4288,7 +4288,7 @@
     ],
     "owner": "storytold",
     "logo": "/assets/logos/texturecraft.png",
-    "stars": 929,
+    "stars": 930,
     "version": "v0.7.4",
     "publishedAt": "2026-12-18T00:28:13Z",
     "featured": false
@@ -4533,7 +4533,7 @@
     ],
     "owner": "storytold",
     "logo": "/assets/logos/vectorcraft.png",
-    "stars": 12660,
+    "stars": 12666,
     "version": "v0.26.0",
     "publishedAt": "2026-12-16T16:51:40Z",
     "featured": true
@@ -4574,7 +4574,7 @@
     ],
     "owner": "videolan",
     "logo": "/assets/logos/vlc.png",
-    "stars": 20882,
+    "stars": 20885,
     "version": null,
     "publishedAt": null,
     "featured": false
@@ -4614,7 +4614,7 @@
     ],
     "owner": "VSCodium",
     "logo": "/assets/logos/vscodium.png",
-    "stars": 34573,
+    "stars": 34579,
     "version": "1.143.17232",
     "publishedAt": "2026-10-28T08:54:31Z",
     "featured": true
@@ -4651,7 +4651,7 @@
     ],
     "owner": "rokartur",
     "logo": "/assets/logos/vsrustium.svg",
-    "stars": 14138,
+    "stars": 14234,
     "version": "v1.151.0.4",
     "publishedAt": "2026-12-18T08:44:59Z",
     "featured": true
@@ -4689,7 +4689,7 @@
     ],
     "owner": "Aditya1404Sal",
     "logo": "/assets/logos/wasmdroid.svg",
-    "stars": 2227,
+    "stars": 2246,
     "version": "v0.0.1",
     "publishedAt": "2026-12-11T07:41:43Z",
     "featured": false
@@ -4725,7 +4725,7 @@
     ],
     "owner": "Raphire",
     "logo": "/assets/logos/win11debloat.svg",
-    "stars": 66342,
+    "stars": 66361,
     "version": "2026.12.09",
     "publishedAt": "2026-12-09T20:09:09Z",
     "featured": true
@@ -4757,7 +4757,7 @@
     ],
     "owner": "blue0x1",
     "logo": "/assets/logos/winfour.svg",
-    "stars": 201,
+    "stars": 207,
     "version": "v1.0.2",
     "publishedAt": "2026-12-17T21:42:43Z",
     "featured": false
@@ -4796,7 +4796,7 @@
     ],
     "owner": "storytold",
     "logo": "/assets/logos/wordcraft.png",
-    "stars": 19533,
+    "stars": 19543,
     "version": "v0.21.0",
     "publishedAt": "2026-12-09T14:37:43Z",
     "featured": true
@@ -4831,7 +4831,7 @@
     ],
     "owner": "arikw",
     "logo": "/assets/logos/wrappli.svg",
-    "stars": 459,
+    "stars": 465,
     "version": "v0.1.12",
     "publishedAt": "2026-12-19T10:00:45Z",
     "featured": false
@@ -4872,7 +4872,7 @@
     ],
     "owner": "subhra74",
     "logo": "/assets/logos/xdm.png",
-    "stars": 9355,
+    "stars": 9365,
     "version": "9.0.13",
     "publishedAt": "2026-12-16T06:35:41Z",
     "featured": true
@@ -4912,9 +4912,9 @@
     ],
     "owner": "grapedjuice",
     "logo": "/assets/logos/ytm-rs.png",
-    "stars": 5497,
-    "version": "v0.4.2",
-    "publishedAt": "2026-12-10T22:10:30Z",
+    "stars": 5569,
+    "version": "v0.5.0",
+    "publishedAt": "2026-12-21T01:17:34Z",
     "featured": false
   }
 ]
