@@ -71,7 +71,7 @@ export function AppCard({ app, className = '' }: AppCardProps) {
       }}
       style={{ '--card-accent': catColor } as React.CSSProperties}
       className={[
-        'group relative flex h-full min-h-[214px] flex-col overflow-hidden border bg-[var(--bg-elevated)] transition-[border-color,background-color,box-shadow] duration-300',
+        'group relative flex h-full min-h-[246px] flex-col overflow-hidden border bg-[var(--bg-elevated)] transition-[border-color,background-color,box-shadow] duration-300',
         isPreviewOpen
           ? 'z-10 border-[var(--line-strong)] shadow-[0_20px_48px_-24px_rgba(0,0,0,0.45)]'
           : 'border-[var(--line)]',
@@ -213,23 +213,23 @@ export function AppCard({ app, className = '' }: AppCardProps) {
             </div>
           </a>
 
-          {/* Desktop smooth floating highlights overlay — occupies exact same slot, never expands the row */}
+          {/* Desktop smooth floating highlights overlay — shows all 3 full highlights, never expands the row */}
           <AnimatePresence>
             {hovered && (
               <motion.a
                 key="hover-highlights"
                 href={`/apps/${app.slug}`}
-                initial={{ opacity: 0, y: 12, scale: 0.985 }}
+                initial={{ opacity: 0, y: 10, scale: 0.985 }}
                 animate={{ opacity: 1, y: 0, scale: 1 }}
                 exit={{ opacity: 0, y: 8, scale: 0.985 }}
-                transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }}
-                className="absolute inset-0 z-20 hidden flex-col justify-between overflow-hidden border bg-[var(--bg)]/90 px-3 py-2.5 backdrop-blur-md md:flex"
+                transition={{ duration: 0.22, ease: [0.22, 1, 0.36, 1] }}
+                className="absolute inset-0 z-20 hidden flex-col justify-start gap-1.5 overflow-y-auto border bg-[var(--bg)]/92 px-3 py-2.5 backdrop-blur-md md:flex"
                 style={{
                   borderColor: `color-mix(in srgb, ${catColor} 38%, var(--line))`,
                   boxShadow: `inset 2px 0 0 ${catColor}`,
                 }}
               >
-                <div className="flex items-center justify-between gap-2">
+                <div className="flex shrink-0 items-center justify-between gap-2">
                   <span
                     className="inline-flex items-center gap-1 font-mono text-[9px] font-bold uppercase tracking-[0.14em]"
                     style={{ color: catColor }}
@@ -241,21 +241,21 @@ export function AppCard({ app, className = '' }: AppCardProps) {
                     {app.release?.tagName ?? app.license}
                   </span>
                 </div>
-                <ul className="mt-1 space-y-1">
-                  {app.features.slice(0, 2).map((feat, idx) => (
+                <ul className="space-y-1.5">
+                  {app.features.slice(0, 3).map((feat, idx) => (
                     <motion.li
                       key={feat}
                       initial={{ opacity: 0, x: -6 }}
                       animate={{ opacity: 1, x: 0 }}
-                      transition={{ duration: 0.2, delay: 0.04 + idx * 0.05, ease: [0.22, 1, 0.36, 1] }}
-                      className="flex items-center gap-2 text-[11px] font-medium leading-tight text-[var(--text)]"
+                      transition={{ duration: 0.2, delay: 0.04 + idx * 0.045, ease: [0.22, 1, 0.36, 1] }}
+                      className="flex items-start gap-2 text-[11px] font-medium leading-[1.35] text-[var(--text)]"
                     >
                       <span
-                        className="h-1.5 w-1.5 shrink-0 rotate-45"
+                        className="mt-[5px] h-1.5 w-1.5 shrink-0 rotate-45"
                         style={{ backgroundColor: catColor }}
                         aria-hidden="true"
                       />
-                      <span className="truncate">{feat}</span>
+                      <span>{feat}</span>
                     </motion.li>
                   ))}
                 </ul>
