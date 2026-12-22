@@ -500,6 +500,44 @@
     "featured": false
   },
   {
+    "id": "beetroot",
+    "slug": "beetroot",
+    "name": "Beetroot",
+    "tagline": "Open-source Windows clipboard manager with OCR, tags, and search.",
+    "description": "Free, Apache-2.0 open-source clipboard manager for Windows featuring searchable history, tags, offline text tools, built-in OCR, optional BYOK AI, 9 themes, and 26 languages.",
+    "category": "productivity",
+    "categoryName": "Productivity",
+    "platforms": [
+      "windows"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Searchable clipboard history with tags and rich previews",
+      "Built-in OCR and offline text transformation tools",
+      "Optional AI actions using your own API key (BYOK)",
+      "9 themes, 26 languages, and app exclusion privacy controls"
+    ],
+    "languages": [
+      "TypeScript",
+      "Rust",
+      "CSS"
+    ],
+    "tags": [
+      "clipboard",
+      "ocr",
+      "productivity",
+      "windows",
+      "rust"
+    ],
+    "owner": "mnardit",
+    "logo": "/assets/logos/beetroot.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "blip",
     "slug": "blip",
     "name": "blip",
@@ -2700,6 +2738,80 @@
     "featured": false
   },
   {
+    "id": "madify",
+    "slug": "madify",
+    "name": "Madify",
+    "tagline": "Ultra-lightweight Rust web browser for Windows under 1 MB.",
+    "description": "A fast, lightweight web browser for Windows 10 and 11 written in Rust — under 1 MB with 12 themes, encrypted DNS, built-in ad blocking, and self-closing private tabs.",
+    "category": "internet-browsers",
+    "categoryName": "Internet & Browsers",
+    "platforms": [
+      "windows"
+    ],
+    "license": "Custom",
+    "distributionType": "freeware",
+    "features": [
+      "Tiny Windows binary footprint under 1 MB",
+      "Encrypted DNS (DoH) and built-in ad blocking",
+      "Self-closing private browsing tabs",
+      "12 built-in visual themes"
+    ],
+    "languages": [
+      "Rust"
+    ],
+    "tags": [
+      "browser",
+      "windows",
+      "rust",
+      "adblock",
+      "lightweight"
+    ],
+    "owner": "madriztra",
+    "logo": "/assets/logos/madify.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
+    "id": "maglev",
+    "slug": "maglev",
+    "name": "Maglev",
+    "tagline": "All-in-one Android torrent client, download manager & video downloader.",
+    "description": "Free, GPL-3.0 open-source Android app combining a torrent client, multi-connection download manager, video downloader (YouTube, Reels, X), subtitle fetcher, RSS auto-downloads, and ad-free browser.",
+    "category": "android-applications",
+    "categoryName": "Android Applications",
+    "platforms": [
+      "android"
+    ],
+    "license": "GPL-3.0",
+    "distributionType": "open-source",
+    "features": [
+      "Torrent client, download manager, and video downloader in one",
+      "Save videos from YouTube, Instagram Reels, and X",
+      "Auto-fetch subtitles, search 50+ sources, and RSS auto-download",
+      "Ad-free built-in browser with no account required"
+    ],
+    "languages": [
+      "TypeScript",
+      "Kotlin",
+      "Rust"
+    ],
+    "tags": [
+      "android",
+      "torrent",
+      "downloader",
+      "video-downloader",
+      "apk"
+    ],
+    "owner": "Kaos599",
+    "logo": "/assets/logos/maglev.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "materialcraft",
     "slug": "materialcraft",
     "name": "MaterialCraft",
@@ -3921,6 +4033,43 @@
     "featured": false
   },
   {
+    "id": "rbu",
+    "slug": "rbu",
+    "name": "Rust Bulk Uninstaller",
+    "tagline": "Bulk-uninstall Windows apps and clean up leftover files.",
+    "description": "An Apache-2.0 open-source Windows utility written in Rust to batch-uninstall software, remove leftover traces, and keep your system lean and fast.",
+    "category": "system-utilities",
+    "categoryName": "System Utilities",
+    "platforms": [
+      "windows"
+    ],
+    "license": "Apache-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Batch-uninstall multiple Windows applications at once",
+      "Clean up leftover files and residual app data",
+      "Fast native Rust engine with minimal overhead",
+      "Dark and light desktop interface modes"
+    ],
+    "languages": [
+      "Rust",
+      "PowerShell"
+    ],
+    "tags": [
+      "uninstaller",
+      "cleanup",
+      "windows",
+      "rust",
+      "utility"
+    ],
+    "owner": "5wi5wi",
+    "logo": "/assets/logos/rbu.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "rust-skills",
     "slug": "rust-skills",
     "name": "Rust Skills",
@@ -4108,6 +4257,45 @@
     "version": "v1.3.2",
     "publishedAt": "2026-12-20T18:26:03Z",
     "featured": true
+  },
+  {
+    "id": "rustyrelay",
+    "slug": "rustyrelay",
+    "name": "RustyRelay",
+    "tagline": "Low-latency audio streaming from Windows PC to Android or browser.",
+    "description": "Lightweight, clean-room, low-latency audio streaming utility written in Rust that streams system audio from a Windows PC to an Android device or any web browser.",
+    "category": "audio-music",
+    "categoryName": "Audio & Music",
+    "platforms": [
+      "windows",
+      "android"
+    ],
+    "license": "Custom",
+    "distributionType": "source-available",
+    "features": [
+      "Low-latency PC-to-Android wireless audio streaming",
+      "Stream audio directly to any web browser",
+      "Lightweight native desktop host built in Rust",
+      "Simple local-network pairing and live status graph"
+    ],
+    "languages": [
+      "Rust",
+      "Kotlin",
+      "TypeScript"
+    ],
+    "tags": [
+      "audio",
+      "streaming",
+      "rust",
+      "windows",
+      "android"
+    ],
+    "owner": "Sujalx77",
+    "logo": "/assets/logos/rustyrelay.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
   },
   {
     "id": "sdmaid-se",

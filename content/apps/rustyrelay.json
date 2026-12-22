@@ -1,0 +1,56 @@
+{
+  "id": "rustyrelay",
+  "slug": "rustyrelay",
+  "name": "RustyRelay",
+  "tagline": "Low-latency audio streaming from Windows PC to Android or browser.",
+  "description": "Lightweight, clean-room, low-latency audio streaming utility written in Rust that streams system audio from a Windows PC to an Android device or any web browser.",
+  "longDescription": "Built with Rust, Kotlin, and TypeScript, RustyRelay turns your phone or browser into a crisp wireless speaker for your Windows PC with minimal delay and simple local-network pairing.",
+  "repository": {
+    "owner": "Sujalx77",
+    "name": "RustyRelay",
+    "url": "https://github.com/Sujalx77/RustyRelay"
+  },
+  "website": "",
+  "logo": "/assets/logos/rustyrelay.png",
+  "screenshots": [
+    "/assets/screenshots/rustyrelay-1.png",
+    "/assets/screenshots/rustyrelay-2.png"
+  ],
+  "category": "audio-music",
+  "platforms": [
+    "windows",
+    "android"
+  ],
+  "license": "Custom",
+  "licenseUrl": "https://github.com/Sujalx77/RustyRelay",
+  "distributionType": "source-available",
+  "languages": [
+    "Rust",
+    "Kotlin",
+    "TypeScript"
+  ],
+  "features": [
+    "Low-latency PC-to-Android wireless audio streaming",
+    "Stream audio directly to any web browser",
+    "Lightweight native desktop host built in Rust",
+    "Simple local-network pairing and live status graph"
+  ],
+  "tags": [
+    "audio",
+    "streaming",
+    "rust",
+    "windows",
+    "android"
+  ],
+  "systemRequirements": [
+    "Windows PC and Android device (or browser) on the same local network"
+  ],
+  "featured": false,
+  "recommended": true,
+  "addedAt": "2026-12-22",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  }
+}
