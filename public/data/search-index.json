@@ -816,6 +816,47 @@
     "featured": false
   },
   {
+    "id": "cron-job-org",
+    "slug": "cron-job-org",
+    "name": "cron-job.org",
+    "tagline": "Free, open-source web-based cron job scheduling service.",
+    "description": "cron-job.org is a free, GPL-2.0 open-source web cron service that executes scheduled HTTP/HTTPS jobs reliably on your behalf, with self-hosting support, execution history, and failure notifications.",
+    "category": "developer-tools",
+    "categoryName": "Developer Tools",
+    "platforms": [
+      "linux",
+      "windows",
+      "macos"
+    ],
+    "license": "GPL-2.0",
+    "distributionType": "open-source",
+    "features": [
+      "Schedule recurring HTTP/HTTPS cron jobs down to the minute",
+      "Execution history, response inspection, and failure alerts",
+      "Free hosted service or fully self-hostable backend",
+      "REST API and multi-user dashboard interface"
+    ],
+    "languages": [
+      "JavaScript",
+      "PHP",
+      "C++",
+      "Thrift"
+    ],
+    "tags": [
+      "cron",
+      "scheduler",
+      "automation",
+      "self-hosted",
+      "webhook"
+    ],
+    "owner": "pschlan",
+    "logo": "/assets/logos/cron-job-org.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "deckcraft",
     "slug": "deckcraft",
     "name": "DeckCraft",

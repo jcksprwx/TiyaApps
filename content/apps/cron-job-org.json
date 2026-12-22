@@ -1,0 +1,52 @@
+{
+  "id": "cron-job-org",
+  "slug": "cron-job-org",
+  "name": "cron-job.org",
+  "tagline": "Free, open-source web-based cron job scheduling service.",
+  "description": "cron-job.org is a free, GPL-2.0 open-source web cron service that executes scheduled HTTP/HTTPS jobs reliably on your behalf, with self-hosting support, execution history, and failure notifications.",
+  "longDescription": "Built with JavaScript, PHP, C++, and Apache Thrift, cron-job.org lets developers and site owners schedule recurring HTTP requests down to the minute without managing their own crontab infrastructure. It can be used via the free hosted service or self-hosted from the official GitHub repository.",
+  "repository": {
+    "owner": "pschlan",
+    "name": "cron-job.org",
+    "url": "https://github.com/pschlan/cron-job.org"
+  },
+  "website": "https://cron-job.org",
+  "logo": "/assets/logos/cron-job-org.png",
+  "screenshots": [],
+  "category": "developer-tools",
+  "platforms": [
+    "linux",
+    "windows",
+    "macos"
+  ],
+  "license": "GPL-2.0",
+  "licenseUrl": "https://github.com/pschlan/cron-job.org/blob/master/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "JavaScript",
+    "PHP",
+    "C++",
+    "Thrift"
+  ],
+  "features": [
+    "Schedule recurring HTTP/HTTPS cron jobs down to the minute",
+    "Execution history, response inspection, and failure alerts",
+    "Free hosted service or fully self-hostable backend",
+    "REST API and multi-user dashboard interface"
+  ],
+  "tags": [
+    "cron",
+    "scheduler",
+    "automation",
+    "self-hosted",
+    "webhook"
+  ],
+  "featured": false,
+  "recommended": true,
+  "addedAt": "2026-12-22",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": false,
+    "includePrereleases": false
+  }
+}
