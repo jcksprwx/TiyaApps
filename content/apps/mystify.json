@@ -1,0 +1,58 @@
+{
+  "id": "mystify",
+  "slug": "mystify",
+  "name": "Mystify",
+  "tagline": "Independent Spotify desktop client for Windows built in Rust.",
+  "description": "Mystify is an independent, MIT-licensed Spotify desktop client for Windows built in Rust with a customizable sidebar, custom themes, synced lyrics, built-in equalizer, and queue management with undo.",
+  "longDescription": "Written primarily in Rust with JavaScript, C++, and Python, Mystify offers a fast, native, customizable Spotify listening experience on Windows featuring synced lyrics, an integrated equalizer, section customization, custom theme creation, and full queue undo.",
+  "repository": {
+    "owner": "Angelydapeely56",
+    "name": "Mystify",
+    "url": "https://github.com/Angelydapeely56/Mystify"
+  },
+  "website": "",
+  "logo": "/assets/logos/mystify.png",
+  "screenshots": [
+    "/assets/screenshots/mystify-1.webp",
+    "/assets/screenshots/mystify-2.webp",
+    "/assets/screenshots/mystify-3.webp"
+  ],
+  "category": "audio-music",
+  "platforms": [
+    "windows"
+  ],
+  "license": "MIT",
+  "licenseUrl": "https://github.com/Angelydapeely56/Mystify/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "Rust",
+    "JavaScript",
+    "C++",
+    "Python"
+  ],
+  "features": [
+    "Independent native Spotify desktop client built in Rust",
+    "Customizable sidebar, sections, and custom theme creator",
+    "Synced lyrics view and built-in audio equalizer",
+    "Queue management with full undo support"
+  ],
+  "tags": [
+    "music",
+    "spotify",
+    "rust",
+    "windows",
+    "lyrics",
+    "themes"
+  ],
+  "systemRequirements": [
+    "Windows 10 or Windows 11"
+  ],
+  "featured": false,
+  "recommended": true,
+  "addedAt": "2026-12-26",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  }
+}

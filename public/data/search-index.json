@@ -3238,6 +3238,46 @@
     "featured": false
   },
   {
+    "id": "mystify",
+    "slug": "mystify",
+    "name": "Mystify",
+    "tagline": "Independent Spotify desktop client for Windows built in Rust.",
+    "description": "Mystify is an independent, MIT-licensed Spotify desktop client for Windows built in Rust with a customizable sidebar, custom themes, synced lyrics, built-in equalizer, and queue management with undo.",
+    "category": "audio-music",
+    "categoryName": "Audio & Music",
+    "platforms": [
+      "windows"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "Independent native Spotify desktop client built in Rust",
+      "Customizable sidebar, sections, and custom theme creator",
+      "Synced lyrics view and built-in audio equalizer",
+      "Queue management with full undo support"
+    ],
+    "languages": [
+      "Rust",
+      "JavaScript",
+      "C++",
+      "Python"
+    ],
+    "tags": [
+      "music",
+      "spotify",
+      "rust",
+      "windows",
+      "lyrics",
+      "themes"
+    ],
+    "owner": "Angelydapeely56",
+    "logo": "/assets/logos/mystify.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "neovim",
     "slug": "neovim",
     "name": "Neovim",
@@ -4331,6 +4371,46 @@
     "stars": 8833,
     "version": "v2.3.0-rc0",
     "publishedAt": "2026-12-11T22:31:07Z",
+    "featured": true
+  },
+  {
+    "id": "seelen-ui",
+    "slug": "seelen-ui",
+    "name": "Seelen UI",
+    "tagline": "The fully customizable desktop environment for Windows 10 and 11.",
+    "description": "Seelen UI is a free, AGPL-3.0 open-source desktop environment replacement for Windows 10 and 11 featuring a customizable dock, tiling window manager, app launcher, desktop widgets, media module, and rich theme support.",
+    "category": "customization",
+    "categoryName": "Customization",
+    "platforms": [
+      "windows"
+    ],
+    "license": "AGPL-3.0",
+    "distributionType": "open-source",
+    "features": [
+      "Customizable dock, taskbar, and modular desktop bar",
+      "Built-in tiling window manager and app launcher",
+      "Desktop widgets, media controls, and theme engine",
+      "Multilanguage UI built with Rust, Svelte, and TypeScript"
+    ],
+    "languages": [
+      "Rust",
+      "TypeScript",
+      "Svelte",
+      "CSS"
+    ],
+    "tags": [
+      "windows",
+      "customization",
+      "desktop-environment",
+      "tiling-window-manager",
+      "dock",
+      "rust"
+    ],
+    "owner": "eythaann",
+    "logo": "/assets/logos/seelen-ui.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
     "featured": true
   },
   {

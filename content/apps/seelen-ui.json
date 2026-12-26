@@ -1,0 +1,59 @@
+{
+  "id": "seelen-ui",
+  "slug": "seelen-ui",
+  "name": "Seelen UI",
+  "tagline": "The fully customizable desktop environment for Windows 10 and 11.",
+  "description": "Seelen UI is a free, AGPL-3.0 open-source desktop environment replacement for Windows 10 and 11 featuring a customizable dock, tiling window manager, app launcher, desktop widgets, media module, and rich theme support.",
+  "longDescription": "Built with Rust, TypeScript, Svelte, and CSS, Seelen UI transforms Windows 10/11 into a sleek, modular workspace with a configurable top bar and dock, built-in tiling window manager, fast app launcher, media controls, desktop widgets, and community-driven themes.",
+  "repository": {
+    "owner": "eythaann",
+    "name": "Seelen-UI",
+    "url": "https://github.com/eythaann/Seelen-UI"
+  },
+  "website": "https://seelen.io/",
+  "logo": "/assets/logos/seelen-ui.png",
+  "screenshots": [
+    "/assets/screenshots/seelen-ui-1.png",
+    "/assets/screenshots/seelen-ui-2.png",
+    "/assets/screenshots/seelen-ui-3.png",
+    "/assets/screenshots/seelen-ui-4.png"
+  ],
+  "category": "customization",
+  "platforms": [
+    "windows"
+  ],
+  "license": "AGPL-3.0",
+  "licenseUrl": "https://github.com/eythaann/Seelen-UI/blob/master/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "Rust",
+    "TypeScript",
+    "Svelte",
+    "CSS"
+  ],
+  "features": [
+    "Customizable dock, taskbar, and modular desktop bar",
+    "Built-in tiling window manager and app launcher",
+    "Desktop widgets, media controls, and theme engine",
+    "Multilanguage UI built with Rust, Svelte, and TypeScript"
+  ],
+  "tags": [
+    "windows",
+    "customization",
+    "desktop-environment",
+    "tiling-window-manager",
+    "dock",
+    "rust"
+  ],
+  "systemRequirements": [
+    "Windows 10 or Windows 11"
+  ],
+  "featured": true,
+  "recommended": true,
+  "addedAt": "2026-12-22",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  }
+}
