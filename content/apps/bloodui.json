@@ -1,0 +1,52 @@
+{
+  "id": "bloodui",
+  "slug": "bloodui",
+  "name": "BloodUI",
+  "tagline": "GPUI replicated in Bloodlang with full parity.",
+  "description": "BloodUI replicates Zed's GPU-accelerated GPUI desktop UI framework in Bloodlang with full parity, targeting fast, native cross-platform application rendering.",
+  "longDescription": "Maintained by Mail-0, BloodUI is a GPU-accelerated UI framework project bringing GPUI's architecture and capabilities to Bloodlang, accompanied by Rust, Astro, TypeScript, and JavaScript tooling and documentation.",
+  "repository": {
+    "owner": "Mail-0",
+    "name": "BloodUI",
+    "url": "https://github.com/Mail-0/BloodUI"
+  },
+  "website": "",
+  "logo": "/assets/logos/bloodui.svg",
+  "screenshots": [],
+  "category": "developer-tools",
+  "platforms": [
+    "windows",
+    "linux",
+    "macos"
+  ],
+  "license": "Custom",
+  "licenseUrl": "https://github.com/Mail-0/BloodUI",
+  "distributionType": "source-available",
+  "languages": [
+    "Rust",
+    "Astro",
+    "TypeScript",
+    "JavaScript"
+  ],
+  "features": [
+    "GPUI desktop UI framework replicated in Bloodlang",
+    "Designed for full feature and rendering parity",
+    "Built alongside Rust, TypeScript, and Astro tooling",
+    "Cross-platform native GPU UI architecture"
+  ],
+  "tags": [
+    "gpui",
+    "ui-framework",
+    "bloodlang",
+    "rust",
+    "developer-tools"
+  ],
+  "featured": false,
+  "recommended": false,
+  "addedAt": "2026-12-29",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": false,
+    "includePrereleases": false
+  }
+}

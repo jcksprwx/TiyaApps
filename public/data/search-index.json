@@ -575,6 +575,47 @@
     "featured": false
   },
   {
+    "id": "bloodui",
+    "slug": "bloodui",
+    "name": "BloodUI",
+    "tagline": "GPUI replicated in Bloodlang with full parity.",
+    "description": "BloodUI replicates Zed's GPU-accelerated GPUI desktop UI framework in Bloodlang with full parity, targeting fast, native cross-platform application rendering.",
+    "category": "developer-tools",
+    "categoryName": "Developer Tools",
+    "platforms": [
+      "windows",
+      "linux",
+      "macos"
+    ],
+    "license": "Custom",
+    "distributionType": "source-available",
+    "features": [
+      "GPUI desktop UI framework replicated in Bloodlang",
+      "Designed for full feature and rendering parity",
+      "Built alongside Rust, TypeScript, and Astro tooling",
+      "Cross-platform native GPU UI architecture"
+    ],
+    "languages": [
+      "Rust",
+      "Astro",
+      "TypeScript",
+      "JavaScript"
+    ],
+    "tags": [
+      "gpui",
+      "ui-framework",
+      "bloodlang",
+      "rust",
+      "developer-tools"
+    ],
+    "owner": "Mail-0",
+    "logo": "/assets/logos/bloodui.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "bolttorrent",
     "slug": "bolttorrent",
     "name": "BoltTorrent",
