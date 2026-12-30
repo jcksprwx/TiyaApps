@@ -1,0 +1,49 @@
+{
+  "id": "haemoglobin",
+  "slug": "haemoglobin",
+  "name": "Haemoglobin",
+  "tagline": "Memory-safe rewrite of the Blood programming language in 100% safe Rust.",
+  "description": "Haemoglobin is an MIT-licensed, memory-safe rewrite of the Blood programming language implemented in 100% safe Rust.",
+  "longDescription": "Maintained by swombat, Haemoglobin reimplements the Blood programming language with an emphasis on memory safety, reliability, and maintainability by writing the entire codebase in 100% safe Rust.",
+  "repository": {
+    "owner": "swombat",
+    "name": "haemoglobin",
+    "url": "https://github.com/swombat/haemoglobin"
+  },
+  "website": "",
+  "logo": "/assets/logos/haemoglobin.png",
+  "screenshots": [],
+  "category": "developer-tools",
+  "platforms": [
+    "windows",
+    "linux",
+    "macos"
+  ],
+  "license": "MIT",
+  "licenseUrl": "https://github.com/swombat/haemoglobin/blob/main/LICENSE",
+  "distributionType": "open-source",
+  "languages": [
+    "Rust"
+  ],
+  "features": [
+    "Rewrite of the Blood programming language in safe Rust",
+    "100% safe Rust codebase with no unsafe blocks",
+    "MIT-licensed open-source compiler and tooling",
+    "Cross-platform Rust ecosystem compatibility"
+  ],
+  "tags": [
+    "rust",
+    "programming-language",
+    "blood",
+    "compiler",
+    "developer-tools"
+  ],
+  "featured": false,
+  "recommended": false,
+  "addedAt": "2026-12-30",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": false,
+    "includePrereleases": false
+  }
+}

@@ -2204,6 +2204,44 @@
     "featured": false
   },
   {
+    "id": "haemoglobin",
+    "slug": "haemoglobin",
+    "name": "Haemoglobin",
+    "tagline": "Memory-safe rewrite of the Blood programming language in 100% safe Rust.",
+    "description": "Haemoglobin is an MIT-licensed, memory-safe rewrite of the Blood programming language implemented in 100% safe Rust.",
+    "category": "developer-tools",
+    "categoryName": "Developer Tools",
+    "platforms": [
+      "windows",
+      "linux",
+      "macos"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "Rewrite of the Blood programming language in safe Rust",
+      "100% safe Rust codebase with no unsafe blocks",
+      "MIT-licensed open-source compiler and tooling",
+      "Cross-platform Rust ecosystem compatibility"
+    ],
+    "languages": [
+      "Rust"
+    ],
+    "tags": [
+      "rust",
+      "programming-language",
+      "blood",
+      "compiler",
+      "developer-tools"
+    ],
+    "owner": "swombat",
+    "logo": "/assets/logos/haemoglobin.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "handbrake",
     "slug": "handbrake",
     "name": "HandBrake",
