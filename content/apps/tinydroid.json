@@ -1,0 +1,58 @@
+{
+  "id": "tinydroid",
+  "slug": "tinydroid",
+  "name": "TinyDroid",
+  "tagline": "Lightweight Android 11 emulator using only 50 MB of RAM.",
+  "description": "TinyDroid runs Android 11 apps in a single process without a virtual machine, using around 50 MB of RAM on Windows, Linux, and directly in the browser.",
+  "longDescription": "Written in C, Rust, Java, and Python, TinyDroid eliminates heavy VM overhead by running Android 11 applications inside one lightweight host process with ARM64 JIT support, ADB compatibility, and official binary releases for desktop platforms.",
+  "repository": {
+    "owner": "zhinea",
+    "name": "tinydroid",
+    "url": "https://github.com/zhinea/tinydroid"
+  },
+  "website": "https://tinydroid.biome.id",
+  "logo": "/assets/logos/tinydroid.png",
+  "screenshots": [
+    "/assets/screenshots/tinydroid-1.webp",
+    "/assets/screenshots/tinydroid-2.webp"
+  ],
+  "category": "android-applications",
+  "platforms": [
+    "windows",
+    "linux"
+  ],
+  "license": "Custom",
+  "licenseUrl": "https://github.com/zhinea/tinydroid",
+  "distributionType": "source-available",
+  "languages": [
+    "C",
+    "Rust",
+    "Java",
+    "Python"
+  ],
+  "features": [
+    "Runs Android 11 apps in ~50 MB of RAM with no VM",
+    "Single-process architecture with ARM64 JIT support",
+    "Works on Windows, Linux, and in the browser",
+    "Built-in ADB support and ultra-fast startup"
+  ],
+  "tags": [
+    "android",
+    "emulator",
+    "lightweight",
+    "windows",
+    "linux",
+    "rust"
+  ],
+  "systemRequirements": [
+    "Windows or Linux desktop"
+  ],
+  "featured": false,
+  "recommended": true,
+  "addedAt": "2026-12-30",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  }
+}

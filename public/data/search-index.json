@@ -4875,6 +4875,47 @@
     "featured": false
   },
   {
+    "id": "tinydroid",
+    "slug": "tinydroid",
+    "name": "TinyDroid",
+    "tagline": "Lightweight Android 11 emulator using only 50 MB of RAM.",
+    "description": "TinyDroid runs Android 11 apps in a single process without a virtual machine, using around 50 MB of RAM on Windows, Linux, and directly in the browser.",
+    "category": "android-applications",
+    "categoryName": "Android Applications",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "license": "Custom",
+    "distributionType": "source-available",
+    "features": [
+      "Runs Android 11 apps in ~50 MB of RAM with no VM",
+      "Single-process architecture with ARM64 JIT support",
+      "Works on Windows, Linux, and in the browser",
+      "Built-in ADB support and ultra-fast startup"
+    ],
+    "languages": [
+      "C",
+      "Rust",
+      "Java",
+      "Python"
+    ],
+    "tags": [
+      "android",
+      "emulator",
+      "lightweight",
+      "windows",
+      "linux",
+      "rust"
+    ],
+    "owner": "zhinea",
+    "logo": "/assets/logos/tinydroid.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "tiya-download-manager",
     "slug": "tiya-download-manager",
     "name": "Tiya Download Manager",
