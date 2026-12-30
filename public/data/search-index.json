@@ -4542,6 +4542,48 @@
     "featured": false
   },
   {
+    "id": "sanderling",
+    "slug": "sanderling",
+    "name": "Sanderling",
+    "tagline": "Fast, lightweight Rust web browser with ad blocking and Chromium extensions.",
+    "description": "Sanderling is a fast, MIT-licensed open-source web browser built in Rust with its own JavaScript engine and WebGL support. Blocks ads out of the box and runs Chromium extensions on Windows, macOS, and Linux.",
+    "category": "internet-browsers",
+    "categoryName": "Internet & Browsers",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "license": "MIT",
+    "distributionType": "open-source",
+    "features": [
+      "Independent Rust browser engine with its own JS engine and WebGL",
+      "Built-in ad blocking out of the box",
+      "Supports Chromium browser extensions",
+      "Cross-platform preview builds for Windows, macOS, and Linux"
+    ],
+    "languages": [
+      "Rust",
+      "WebIDL",
+      "Python",
+      "HTML"
+    ],
+    "tags": [
+      "browser",
+      "rust",
+      "servo",
+      "adblock",
+      "extensions",
+      "cross-platform"
+    ],
+    "owner": "sanderlingbrowser",
+    "logo": "/assets/logos/sanderling.svg",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "sdmaid-se",
     "slug": "sdmaid-se",
     "name": "SD Maid 2/SE",
