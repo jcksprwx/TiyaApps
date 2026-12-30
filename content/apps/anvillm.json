@@ -1,0 +1,59 @@
+{
+  "id": "anvillm",
+  "slug": "anvillm",
+  "name": "AnviLLM",
+  "tagline": "Local AI chat app for Windows written in Rust — no server needed.",
+  "description": "AnviLLM is a native Windows local AI chat application written in Rust and Slint. Runs large models such as Qwen4 35B-A3B on a 6 GB GPU with 16 GB RAM without needing a separate server.",
+  "longDescription": "Built with Rust, JavaScript, Slint, and PowerShell, AnviLLM brings private, self-contained local LLM inference to Windows desktops. Users can download, choose, load, and chat with large quantized models directly on consumer GPUs without configuring external inference servers.",
+  "repository": {
+    "owner": "r00tw00t",
+    "name": "AnviLLM",
+    "url": "https://github.com/r00tw00t/AnviLLM"
+  },
+  "website": "",
+  "logo": "/assets/logos/anvillm.ico",
+  "screenshots": [
+    "/assets/screenshots/anvillm-1.png",
+    "/assets/screenshots/anvillm-2.png",
+    "/assets/screenshots/anvillm-3.png"
+  ],
+  "category": "productivity",
+  "platforms": [
+    "windows"
+  ],
+  "license": "Custom",
+  "licenseUrl": "https://github.com/r00tw00t/AnviLLM",
+  "distributionType": "source-available",
+  "languages": [
+    "Rust",
+    "JavaScript",
+    "Slint",
+    "PowerShell"
+  ],
+  "features": [
+    "Runs large local AI models (e.g., Qwen4 35B-A3B) on 6 GB VRAM",
+    "Native Windows desktop UI built in Rust and Slint",
+    "Zero external server setup required",
+    "Simple guided model selection, loading, and chat workflow"
+  ],
+  "tags": [
+    "ai",
+    "llm",
+    "local-ai",
+    "rust",
+    "windows",
+    "slint"
+  ],
+  "systemRequirements": [
+    "Windows 10 or Windows 11",
+    "6 GB+ GPU VRAM and 16 GB+ RAM recommended for larger models"
+  ],
+  "featured": false,
+  "recommended": true,
+  "addedAt": "2026-12-30",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  }
+}

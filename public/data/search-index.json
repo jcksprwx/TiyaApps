@@ -276,6 +276,46 @@
     "featured": false
   },
   {
+    "id": "anvillm",
+    "slug": "anvillm",
+    "name": "AnviLLM",
+    "tagline": "Local AI chat app for Windows written in Rust — no server needed.",
+    "description": "AnviLLM is a native Windows local AI chat application written in Rust and Slint. Runs large models such as Qwen4 35B-A3B on a 6 GB GPU with 16 GB RAM without needing a separate server.",
+    "category": "productivity",
+    "categoryName": "Productivity",
+    "platforms": [
+      "windows"
+    ],
+    "license": "Custom",
+    "distributionType": "source-available",
+    "features": [
+      "Runs large local AI models (e.g., Qwen4 35B-A3B) on 6 GB VRAM",
+      "Native Windows desktop UI built in Rust and Slint",
+      "Zero external server setup required",
+      "Simple guided model selection, loading, and chat workflow"
+    ],
+    "languages": [
+      "Rust",
+      "JavaScript",
+      "Slint",
+      "PowerShell"
+    ],
+    "tags": [
+      "ai",
+      "llm",
+      "local-ai",
+      "rust",
+      "windows",
+      "slint"
+    ],
+    "owner": "r00tw00t",
+    "logo": "/assets/logos/anvillm.ico",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "apkstart",
     "slug": "apkstart",
     "name": "ApkStart",
