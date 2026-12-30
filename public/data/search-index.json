@@ -1,5 +1,49 @@
 [
   {
+    "id": "1-wave",
+    "slug": "1-wave",
+    "name": "1-wave",
+    "tagline": "Ad-free lossless music player for Android, Android TV, Windows, and Linux.",
+    "description": "1-wave is a free, GPL-3.0 open-source music player with no ads and no account required. Supports Android, Android TV, Windows, and Linux with lossless FLAC playback, USB DAC output, and offline downloads.",
+    "category": "audio-music",
+    "categoryName": "Audio & Music",
+    "platforms": [
+      "android",
+      "windows",
+      "linux"
+    ],
+    "license": "GPL-3.0",
+    "distributionType": "open-source",
+    "features": [
+      "Lossless FLAC playback and bit-perfect USB DAC output",
+      "Available on Android, Android TV, Windows, and Linux",
+      "Built-in offline downloads with zero ads or accounts",
+      "GPL-3.0 open-source player written in Kotlin"
+    ],
+    "languages": [
+      "Kotlin",
+      "Python",
+      "Shell",
+      "PowerShell"
+    ],
+    "tags": [
+      "music",
+      "flac",
+      "lossless",
+      "android",
+      "android-tv",
+      "windows",
+      "linux",
+      "kotlin"
+    ],
+    "owner": "xskysharma",
+    "logo": "/assets/logos/1-wave.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "7zip",
     "slug": "7zip",
     "name": "7-Zip",
