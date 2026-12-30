@@ -1,0 +1,60 @@
+{
+  "id": "apple-music-rust",
+  "slug": "apple-music-rust",
+  "name": "Apple Music Rust",
+  "tagline": "Native Rust Apple Music player with lossless audio & liquid glass UI.",
+  "description": "A native desktop player for your Apple Music subscription written in Rust, supporting lossless playback up to 24-bit / 192 kHz on Windows and Linux, animated lyrics, album-reactive liquid glass UI, a studio equalizer, DJ-style transitions, and live sped up / slowed + reverb effects.",
+  "longDescription": "Built in Rust with JavaScript and Shell tooling, Apple Music Rust brings a fluid, native Apple Music experience to Windows and Linux. Highlights include high-resolution lossless streaming up to 24-bit / 192 kHz, animated synced lyrics, dynamic liquid glass theming matched to the playing track, a studio equalizer, seamless DJ-style transitions, and real-time audio effects.",
+  "repository": {
+    "owner": "cheditx",
+    "name": "apple-music-rust",
+    "url": "https://github.com/cheditx/apple-music-rust"
+  },
+  "website": "",
+  "logo": "/assets/logos/apple-music-rust.png",
+  "screenshots": [
+    "/assets/screenshots/apple-music-rust-1.webp",
+    "/assets/screenshots/apple-music-rust-2.webp",
+    "/assets/screenshots/apple-music-rust-3.webp"
+  ],
+  "category": "audio-music",
+  "platforms": [
+    "windows",
+    "linux"
+  ],
+  "license": "Custom",
+  "licenseUrl": "https://github.com/cheditx/apple-music-rust",
+  "distributionType": "source-available",
+  "languages": [
+    "Rust",
+    "JavaScript",
+    "Shell"
+  ],
+  "features": [
+    "Lossless playback up to 24-bit / 192 kHz on Windows and Linux",
+    "Album-reactive liquid glass UI and animated lyrics",
+    "Studio equalizer and DJ-style crossfade transitions",
+    "Live sped up and slowed + reverb audio effects"
+  ],
+  "tags": [
+    "music",
+    "apple-music",
+    "rust",
+    "lossless",
+    "windows",
+    "linux",
+    "lyrics"
+  ],
+  "systemRequirements": [
+    "Windows or Linux desktop",
+    "Active Apple Music subscription"
+  ],
+  "featured": false,
+  "recommended": true,
+  "addedAt": "2026-12-30",
+  "status": "active",
+  "releaseTracking": {
+    "enabled": true,
+    "includePrereleases": false
+  }
+}

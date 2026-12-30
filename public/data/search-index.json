@@ -312,6 +312,47 @@
     "featured": false
   },
   {
+    "id": "apple-music-rust",
+    "slug": "apple-music-rust",
+    "name": "Apple Music Rust",
+    "tagline": "Native Rust Apple Music player with lossless audio & liquid glass UI.",
+    "description": "A native desktop player for your Apple Music subscription written in Rust, supporting lossless playback up to 24-bit / 192 kHz on Windows and Linux, animated lyrics, album-reactive liquid glass UI, a studio equalizer, DJ-style transitions, and live sped up / slowed + reverb effects.",
+    "category": "audio-music",
+    "categoryName": "Audio & Music",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "license": "Custom",
+    "distributionType": "source-available",
+    "features": [
+      "Lossless playback up to 24-bit / 192 kHz on Windows and Linux",
+      "Album-reactive liquid glass UI and animated lyrics",
+      "Studio equalizer and DJ-style crossfade transitions",
+      "Live sped up and slowed + reverb audio effects"
+    ],
+    "languages": [
+      "Rust",
+      "JavaScript",
+      "Shell"
+    ],
+    "tags": [
+      "music",
+      "apple-music",
+      "rust",
+      "lossless",
+      "windows",
+      "linux",
+      "lyrics"
+    ],
+    "owner": "cheditx",
+    "logo": "/assets/logos/apple-music-rust.png",
+    "stars": 0,
+    "version": null,
+    "publishedAt": null,
+    "featured": false
+  },
+  {
     "id": "argus",
     "slug": "argus",
     "name": "Argus",
