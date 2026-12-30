@@ -5621,9 +5621,9 @@
   {
     "id": "ytm-rs",
     "slug": "ytm-rs",
-    "name": "ytm-rs",
+    "name": "Aeri (ytm-rs)",
     "tagline": "Fast, native YouTube Music desktop app built in Rust.",
-    "description": "A fast, native YouTube Music desktop client for Windows, macOS, and Linux written in Rust with egui. Features synced karaoke lyrics, 30 themes, Discord Rich Presence, and Last.fm scrobbling.",
+    "description": "A fast, native YouTube Music desktop client for Windows, macOS, and Linux written in Rust with egui (formerly ytm-rs). Features synced karaoke lyrics, 30 themes, Discord Rich Presence, and Last.fm scrobbling.",
     "category": "audio-music",
     "categoryName": "Audio & Music",
     "platforms": [
@@ -5635,15 +5635,18 @@
     "distributionType": "open-source",
     "features": [
       "Fast native Rust desktop client (no Electron)",
-      "Synced karaoke lyrics view",
-      "30 built-in customizable themes",
+      "Synced karaoke lyrics and 30 customizable themes",
+      "Listen Together and Spotify playlist transfer",
       "Discord Rich Presence and Last.fm scrobbling",
       "Windows, macOS, and Linux release packages"
     ],
     "languages": [
-      "Rust"
+      "Rust",
+      "Shell"
     ],
     "tags": [
+      "aeri",
+      "ytm-rs",
       "music",
       "youtube-music",
       "rust",

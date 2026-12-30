@@ -1,17 +1,23 @@
 {
   "id": "ytm-rs",
   "slug": "ytm-rs",
-  "name": "ytm-rs",
+  "name": "Aeri (ytm-rs)",
   "tagline": "Fast, native YouTube Music desktop app built in Rust.",
-  "description": "A fast, native YouTube Music desktop client for Windows, macOS, and Linux written in Rust with egui. Features synced karaoke lyrics, 30 themes, Discord Rich Presence, and Last.fm scrobbling.",
-  "longDescription": "ytm-rs is an Electron-free YouTube Music desktop client built in pure Rust using egui. It delivers crisp performance across Windows, macOS, and Linux with synced karaoke lyrics, 30 customizable themes, Discord Rich Presence, and Last.fm integration.",
+  "description": "A fast, native YouTube Music desktop client for Windows, macOS, and Linux written in Rust with egui (formerly ytm-rs). Features synced karaoke lyrics, 30 themes, Discord Rich Presence, and Last.fm scrobbling.",
+  "longDescription": "Renamed from ytm-rs to Aeri, this Electron-free YouTube Music desktop client is built in pure Rust using egui. It delivers crisp performance across Windows, macOS, and Linux with synced karaoke lyrics, 30 customizable themes, Listen Together, Spotify playlist transfer, Discord Rich Presence, and Last.fm integration.",
   "repository": {
     "owner": "grapedjuice",
-    "name": "ytm-rs",
-    "url": "https://github.com/grapedjuice/ytm-rs"
+    "name": "aeri",
+    "url": "https://github.com/grapedjuice/aeri"
   },
-  "website": "http://aerimusic.app/",
-  "screenshots": [],
+  "website": "https://aerimusic.app/",
+  "logo": "/assets/logos/ytm-rs.png",
+  "screenshots": [
+    "/assets/screenshots/ytm-rs-1.jpg",
+    "/assets/screenshots/ytm-rs-2.jpg",
+    "/assets/screenshots/ytm-rs-3.jpg",
+    "/assets/screenshots/ytm-rs-4.webp"
+  ],
   "category": "audio-music",
   "platforms": [
     "windows",
@@ -19,19 +25,22 @@
     "linux"
   ],
   "license": "GPL-3.0",
-  "licenseUrl": "https://github.com/grapedjuice/ytm-rs/blob/main/LICENSE",
+  "licenseUrl": "https://github.com/grapedjuice/aeri/blob/main/LICENSE",
   "distributionType": "open-source",
   "languages": [
-    "Rust"
+    "Rust",
+    "Shell"
   ],
   "features": [
     "Fast native Rust desktop client (no Electron)",
-    "Synced karaoke lyrics view",
-    "30 built-in customizable themes",
+    "Synced karaoke lyrics and 30 customizable themes",
+    "Listen Together and Spotify playlist transfer",
     "Discord Rich Presence and Last.fm scrobbling",
     "Windows, macOS, and Linux release packages"
   ],
   "tags": [
+    "aeri",
+    "ytm-rs",
     "music",
     "youtube-music",
     "rust",
@@ -49,6 +58,5 @@
   "releaseTracking": {
     "enabled": true,
     "includePrereleases": false
-  },
-  "logo": "/assets/logos/ytm-rs.png"
+  }
 }
